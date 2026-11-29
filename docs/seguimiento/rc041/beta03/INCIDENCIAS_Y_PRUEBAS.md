@@ -55,3 +55,54 @@ PPSSPP 1.20.4, misma ISO BETA03, continuación desde partida normal cargada. Cap
 - **B03-005 ampliada**: panel comercial conserva Lv, HP, ATK, DEF, HIT, MV, SP, INT, SPD, RES, además de ATQ.; revisar convención global, no asumir que todas deban sustituirse. Evidencia 36_catalogo.png.
 
 Pendiente: Encuesta, otros NPC/establecimientos, desbloqueo de destino de combate (solo Pot-au-Feu accesible en mapa observado), combate y DLC. No se guardaron sobre la partida normal las transacciones de prueba. No se alteró el ejecutable ni la ISO.
+
+## Fichas de corrección y evidencia visual — 2026-11-28
+
+Los recortes PNG incluidos en `evidencias/` provienen directamente de las capturas de PPSSPP: se redujeron a escala aproximada de PSP y cuatro tonos de gris para facilitar la transferencia, sin redibujar texto. Los originales completos a color se conservan aparte en el paquete QA. Las soluciones siguientes son hipótesis de implementación, no parches aplicados.
+
+### B03-001 — nombre y descripción concatenados
+![Inventario: texto invade el panel](evidencias/B03-001-002.png)
+
+**Reproducción:** START → Objetos, con las tres pastillas iniciales. También Calle Mayor → Rosenqueen → Vender. **Actual:** «Pastilla para la toRecupera HP.» aparece sin límite visual y se superpone al precio en venta. **Esperado:** nombre completo dentro del panel, descripción solo en su campo. **Posible solución:** inspeccionar el registro de objeto en original y traducción, medir capacidad del campo en bytes incluyendo terminador, buscar referencias desde inventario y comercio. Si el campo es fijo, restaurar el terminador y usar «Pastilla antitusiva» solo si cabe y conserva significado; si es referenciado, reubicar cadena y actualizar punteros de manera verificable. No truncar a ciegas ni usar una reducción global de fuente para ocultar concatenación. **Regresión:** listar todos los objetos en compra, venta, equipar e inventario; verificar precios, descripciones y consumibles. Originales: `qa_beta03_menus/03_objetos.png`, `qa_beta03_combate/42_vender.png`, `45_venta_resultado.png`.
+
+### B03-002 — botón Desechar
+![Botón Desechar rebasa panel](evidencias/B03-001-002.png)
+
+**Reproducción:** START → Objetos. **Actual:** la última parte de «Desechar» rebasa el borde derecho. **Esperado:** palabra íntegra, centrada, sin colisión. **Posible solución:** medir avance real del texto, margen del icono y ancho de panel; reducir espaciado local, ampliar panel o emplear «Tirar» si el glosario lo permite. Verificar si el rótulo es texto o atlas antes de editar. **Regresión:** abrir, cancelar y confirmar descarte en una partida de prueba.
+
+### B03-003 — Habilidad
+![Rótulo fuera del recuadro](evidencias/B03-003.png)
+
+**Reproducción:** START → Estado → Prier. **Actual:** «Habilidad» supera el marco derecho. **Esperado:** rótulo legible dentro del botón. **Posible solución:** ajuste local de avance/ancho o «Hab.» si es necesario; mantener icono y navegación. **Regresión:** todos los personajes y ventanas de habilidades. Original: `qa_beta03_menus/10_estado_prier.png`.
+
+### B03-004 — tipografía
+**Reproducción:** diálogo de inicio o NPC de iglesia. **Actual:** avance entre caracteres ancho, líneas cortas incluso con espacio libre; no todos los textos se desbordan. **Posible solución:** medir FontB, ancho de glifos, tabla de avances y cálculo de salto de línea frente al original. Ajustar por clases de glifos si es viable y reprocesar saltos; preservar CP932/control, tildes, ñ y signos. **Regresión:** cajas de 1–3 líneas, texto largo, menús, números, símbolos. Evidencia completa: `qa_beta03/dialogo_completo.png`, `qa_beta03_continuacion/11_dialogo_centro_completo.png`.
+
+### B03-005 — coherencia estadística
+**Reproducción:** Estado, Ordenar y Rosenqueen. **Actual:** HP y PV coexisten; ATK, HIT, NEXT, Lv, etc., junto a traducciones como ATQ. **Posible solución:** establecer equivalencias aprobadas y compatibles con el ancho (p.ej. ATQ, DEF, NIV), auditar apariciones de cada sigla, incluida textura de estadísticas; conservar las convenciones intencionales del glosario. **Regresión:** no cambiar estadísticas, fórmulas ni identificadores internos. Originales: `qa_beta03_menus/10_estado_prier.png`, `26_ordenar_real.png`, `qa_beta03_combate/36_catalogo.png`.
+
+### B03-006 / B03-007 — metadatos de guardado
+**Reproducción:** guardar en una ranura nueva del capítulo 1 → Fin → Seguir. **Actual:** Chapter 1 - On the Job Training, Level, Clear Number, Play Time. **Esperado:** títulos de capítulo coherentes con el juego, etiquetas en español y valores intactos. **Posible solución:** localizar las cadenas que alimentan SAVEDATA_TITLE y SAVEDATA_DETAIL, incluyendo formato y variables, en recursos o ejecutable PSP; traducir en origen y respetar tamaños máximos de SFO. No editar únicamente el guardado ya generado. **Regresión:** guardar y cargar nuevas ranuras en capítulos principales/adicionales; probar compatibilidad con guardados anteriores. Original: `qa_beta03_menus/42_lista_carga.png`.
+
+### B03-008 — idioma de diálogos del sistema
+**Reproducción:** Guardar y Seguir. **Actual:** Back, Enter, Load completed, Save completed en inglés en PPSSPP configurado en inglés. **Posible solución:** repetir el escenario con SystemParam.Language = 3 (español) y, si persiste, comparar idioma solicitado por juego a las utilidades PSP. No modificar recursos del juego hasta atribuir la cadena. **Regresión:** comparar la misma pantalla con ambos idiomas y PSP real si está disponible. Original: `qa_beta03_menus/43_carga_confirmacion.png`.
+
+### B03-009 — aviso de salida
+**Reproducción:** START → Fin. **Actual exacto observado:** «Reiniciar provocará ¡Pérdida! ¿Seguro?». **Posible solución:** cotejar texto original y, si advierte pérdida de progreso sin guardar, usar «Perderás el progreso no guardado. ¿Continuar?» en el número de líneas permitido. **Regresión:** ambas respuestas, conservar cancelación y retorno al título. Original: `qa_beta03_menus/27_fin.png`.
+
+### B03-010 — rendimiento de entorno
+No se clasifica como fallo del ROM: OpenGL por software y audio virtual, sin GPU física. **Posible solución:** repetir en PPSSPP con aceleración y PSP real; medir velocidad de emulación y FPS. Evidencia técnica: ppsspp.log.
+
+### B03-011 — confirmación de compra
+![Confirmación muestra solo Com](evidencias/B03-011.png)
+
+**Reproducción:** Rosenqueen → Comprar → Puño viril. **Actual:** «Com» persistente, con Ok. **Esperado:** pregunta completa inequívoca. **Posible solución:** identificar la cadena original y su longitud real; comprobar terminación, referencia o UV si es gráfico. Reparar campo, reubicar si procede, y usar «¿Comprar?» cuando el significado coincida. **Regresión:** confirmar/cancelar artículos de precios distintos, saldo insuficiente, inventario lleno. Original: `qa_beta03_combate/38_compra_texto.png`.
+
+### B03-012 — confirmación de venta
+**Reproducción:** Rosenqueen → Vender → Puño viril. **Actual:** «Vende :» y «Ok». **Posible solución:** cotejar intención original y sustituir por «¿Vender?» y «Aceptar»/«OK» según espacio y glosario. Evitar espacio antes de dos puntos. **Regresión:** confirmar/cancelar, saldo e inventario correctos. Original: `qa_beta03_combate/44_venta_confirmacion.png`.
+
+### B03-013 — contadores comerciales
+**Reproducción:** Rosenqueen, menú de compra y venta. **Actual:** «Resta» 250→249→250; «Rango tienda». **Posible solución:** verificar que el primero representa plazas libres y no existencias; si se confirma usar «Huecos libres» o «Libres». Para el segundo cotejar rango/nivel comercial y optar por «Nivel de tienda» o «Rango de tienda» según función. **Regresión:** verificar contadores tras operaciones, desbloqueo de rangos y sus límites. Originales: `qa_beta03_combate/35_tienda_menu.png`, `39_compra_resultado.png`, `45_venta_resultado.png`.
+
+## Continuación dinámica — 2026-11-28
+Se reconstruyó nuevamente la ISO y los cuatro EDAT a partir del EXE BETA03; los cinco SHA-256 de destino coinciden. Se recuperó el estado 2 (tercera ranura visual) de la iglesia del paquete QA. Se ejecutó PPSSPP 1.20.4 con OpenGL por software, Xvfb y audio dummy. Se configuró idioma PSP español para pruebas posteriores; no se ha repetido aún la interfaz de guardado. Se accedió al interior de la iglesia (PASS), se visualizó «Enfermería» (PASS del rótulo) y se abrió un diálogo del NPC anciano (PASS en primera página examinada, texto español). Evidencias completas: `qa_beta03_continuacion/02_estado_restaurado.png`, `05_iglesia.png`, `06_acercar.png`, `11_dialogo_centro_completo.png`. No se ha certificado combate ni acceso efectivo a Enfermería. La prueba de movimiento y navegación continúa por ramas; no hay nuevas incidencias confirmadas en esta muestra.
