@@ -275,8 +275,41 @@ def append_member(stream, iso, key, blob):
     stream.write(struct.pack("<I",len(blob))+struct.pack(">I",len(blob)))
 
 def metadata_hits(raw):
-    return {s.decode():[i for i in range(len(raw)) if raw.startswith(s,i)]
-            for s in (b"Chapter 1 - On the Job Training",b"Clear Number",b"Play Time")}
+    results={}
+    for text in ("Chapter 1 - On the Job Training","On the Job Training","Chapter %d",
+                 "Clear Number","Play Time","Level"):
+        for encoding in ("ascii","utf-16le"):
+            needle=text.encode(encoding); found=[];start=0
+            while True:
+                p=raw.find(needle,start)
+                if p<0:break
+                found.append(p);start=p+len(needle)
+            if found:
+                results[text+" / "+encoding]={"count":len(found),"offsets":found[:100]}
+    return results
+
+def font_metrics(raw, members):
+    """Lectura de fnt/ftd, sin inferir unidades de avance ni cambiar glifos."""
+    f0,f1=members["fontB.fnt"];t0,t1=members["fontB.ftd"]
+    fnt,ftd=raw[f0:f1],raw[t0:t1]
+    require(len(fnt)==len(ftd)==23232,"FontB metadatos distintos")
+    require(struct.unpack_from("<H",fnt)[0]==struct.unpack_from("<H",ftd)[0]==11615,
+            "FontB cabecera distinta")
+    candidates={"«":"f050","»":"f051","¿":"f04e","¡":"f04f","? ASCII":"3f",
+                "? ancho":"8148","( ancho":"8169",") ancho":"816a","a ASCII":"61"}
+    report={}
+    for label,code in candidates.items():
+        pair=bytes.fromhex(code)
+        if len(pair)==1:
+            i=pair[0]-31
+        else:
+            a,b=pair
+            lead=a-0x81 if a<=0x9f else 31+a-0xe0
+            i=96+lead*192+b-0x40
+        gid=struct.unpack_from("<H",fnt,i*2)[0]
+        metric=struct.unpack_from("<H",ftd,i*2)[0]
+        report[label]=dict(code=code,index=i,gid=gid,ftd_hex=f"{metric:04x}")
+    return report
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
@@ -306,6 +339,10 @@ def main():
     report=dict(version="RC041-BETA04-A-candidata",input_sha256=BETA03_SHA,
                 changes=changes,blocked=blocked,
                 metadata_eboot=metadata_hits(e1),
+                metadata_start=metadata_hits(d1),
+                metadata_scriptpack=metadata_hits(beta.read("/PSP_GAME/USRDIR/SCRIPTPACK.DAT")),
+                fontB_original=font_metrics(d0,m0),
+                fontB_beta03=font_metrics(d1,m1),
                 not_addressed=["B03-002","B03-003","B03-004","B03-005","B03-006","B03-007",
                                "B03-008","B03-009","B03-010","B03-014","DLC"],
                 runtime_verified=False,applied=False)
