@@ -148,3 +148,18 @@ Revisar rama y diff antes de subir. La corrección del ROM queda subordinada a r
 - B03-006/007: investigar el productor de SAVEDATA_TITLE y SAVEDATA_DETAIL en EBOOT y scripts; las intervenciones de `historico_beta02/bootmenus.py` prueban que ya existían cadenas de guardado en EBOOT, pero no ubican los cuatro metadatos pendientes.
 
 Estado: diagnóstico preliminar y herramienta de restauración documental, sin pruebas nuevas de emulación ni modificación de los binarios. No cerrar incidencias por este avance.
+
+## Subsanación técnica — 2026-11-29
+
+**Nueva etapa:** [RC041 BETA04-A candidata](../../../../parcheador/rc041_beta04_candidata/README.md). La BETA03 sigue siendo la referencia. No se ha alterado ninguna ISO/DLC/EXE ni main.
+
+- B03-011: causa localizada en el catálogo de EBOOT: offset 784224, Buy → Com, cambio histórico de tres bytes. El código candidato sustituye por Compra si ambas versiones acreditan siete bytes con terminador y relleno cero.
+- B03-012: offset 784256, Sell： → Vende:. Propuesta Venta:, misma reserva verificada.
+- B03-013: offsets 784280 (Left： → Resta:) y 783680 (Store Rank %s → Rango tienda %s). Propuesta Libres: y Rango: %s, conservando formato.
+- B03-001: el perfil kis.dat confirma un nombre de 21 bytes. El texto de 20 bytes, más eventual icono y NUL, puede agotar la reserva. Se añadió reparación condicionada a una fila única y a ausencia de NUL realmente demostrada. No se ha probado esa hipótesis sobre BETA03.
+- B03-014: fuentes_es.py registra FTD 0x0101 para «» y fontb_manual.py conserva las métricas. Se añadió lectura comparativa de FNT/FTD; no se cambia el valor sin comprobar su significado y efecto.
+- B03-006/007: auditoría de ubicaciones ASCII/UTF-16LE; generación de SFO aún no intervenida.
+- B03-002/003: las anclas EBOOT históricas Drop→Tira y Skills→Hab. difieren del texto observado. Localizar el atlas o dibujador efectivo.
+- Evidencias: aún no se han reemplazado los PNG grises por originales a color. Conservarlos como referencias provisionales, no como evidencia final.
+
+Se publicó un módulo de construcción local, diez pruebas unitarias sintéticas y un workflow limitado a la rama QA. La comprobación de longitudes de las cuatro propuestas EBOOT y del nombre compacto se ejecutó de forma independiente; los tests Python y PPSSPP no se han ejecutado en esta sesión debido al fallo del entorno. El conector no ha devuelto resultados CI confirmados. Todas las incidencias permanecen abiertas. No atribuir resultado PASS a una candidata no ejecutada.
