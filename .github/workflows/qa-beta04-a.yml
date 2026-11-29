@@ -1,0 +1,21 @@
+name: QA BETA04-A (formatos sintéticos)
+on:
+  push:
+    branches:
+      - qa/beta03-betatesting-20261127
+    paths:
+      - 'parcheador/rc041_beta04_candidata/**'
+      - '.github/workflows/qa-beta04-a.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Comprobación sintáctica
+        run: python3 -m py_compile parcheador/rc041_beta04_candidata/subsanar_beta03.py
+      - name: Pruebas de anclas, campos y compresión
+        run: python3 -m unittest discover -s parcheador/rc041_beta04_candidata -p 'test_*.py' -v
