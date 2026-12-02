@@ -80,7 +80,8 @@ class TestFont(unittest.TestCase):
     def test_quote_native_synthetic(self):
         for code,gid in (("f050",2433),("f051",2434)):
             raw=bytearray(132112); raw[:4]=b"\x00\x02\x00\x02"
-            for i in range(16):raw[19+4*i]=17*i
+            for i,value in enumerate((0,17,34,51,68,85,102,119,135,153,170,187,204,221,238,255)):
+                raw[19+4*i]=value
             src,dst=m.compact_quote(code)
             slot=gid%1296; x0=slot%36*14; y0=slot//36*14
             def addr(x,y):
