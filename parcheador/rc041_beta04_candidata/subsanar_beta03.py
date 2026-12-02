@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Candidata local RC041 BETA04-A; no distribuye ISO ni datos comerciales.
+"""Candidata local RC041 BETA04-B; no distribuye ISO ni datos comerciales.
 Aplica únicamente anclas autenticadas, con copia nueva y diario. No certifica PPSSPP.
 """
 import argparse
@@ -99,7 +99,7 @@ def kis_patch(original, current, verify_identity=True):
     require(0<n and 8+148*n<=len(original) and current[:8]==original[:8],
             "kis.dat cabecera/layout no coincide")
     variants=(b"cough drop", b"coughdrop", b"cough candy", b"cough tablet",
-              b"cough medicine", b"throat lozenge", b"throat candy", b"throat drop")
+              b"cough medicine", b"throat lozenge", b"throat candy", b"throat drop", b"lozenge")
     wanted=b"Pastilla para la tos"
     compact=b"Pastilla para tos"
     matches, suspects=[],[]
@@ -312,6 +312,26 @@ def font_metrics(raw, members):
         report[label]=dict(code=code,index=i,gid=gid,ftd_hex=f"{metric:04x}")
     return report
 
+def incidence_status(changes, blocked):
+    """Cuenta inserciones, no cierres visuales. Agrupa los dos campos B03-013."""
+    expected = {"B03-001":1,"B03-006":16,"B03-007":1,"B03-011":1,
+                "B03-012":1,"B03-013":2}
+    result = {}
+    for i in range(1,15):
+        ident=f"B03-{i:03d}"
+        def belongs(row):
+            return row["id"] == ident or (ident=="B03-013" and row["id"] in ("B03-013a","B03-013b"))
+        n=sum(belongs(row) for row in changes)
+        rejected=sum(belongs(row) for row in blocked)
+        total=expected.get(ident,0)
+        state=("all_anchors_accepted" if total and n==total and not rejected else
+               "partial" if n else "blocked" if rejected else
+               "environment_pending" if i in (8,10) else
+               "measurement_only" if i in (2,3,4,14) else "not_implemented")
+        result[ident]={"state":state,"accepted":n,"expected":total,"blocked":rejected,
+                       "runtime_verified":False}
+    return result
+
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--original",type=Path,required=True)
@@ -355,8 +375,8 @@ def main():
                 ink_beta03=glyph_metrics({k:d1[a:b] for k,(a,b) in m1.items() if "fontb" in k.lower()}),
                 fontB_original=font_metrics(d0,m0),
                 fontB_beta03=font_metrics(d1,m1),
-                not_addressed=["B03-002","B03-003","B03-004","B03-005","B03-006","B03-007",
-                               "B03-008","B03-009","B03-010","B03-014","DLC"],
+                incidences=incidence_status(changes, blocked),
+                dlc_modified=False,
                 runtime_verified=False,applied=False)
     print(json.dumps(report,ensure_ascii=False,indent=2))
     if not args.apply:
