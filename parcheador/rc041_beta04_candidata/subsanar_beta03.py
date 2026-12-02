@@ -10,7 +10,7 @@ from pathlib import Path
 import shutil
 import struct
 import tempfile
-from medidas_beta04 import metadata_patch, glyph_metrics
+from medidas_beta04 import metadata_patch, glyph_metrics, shift_closing_quote
 
 BASE_SHA = "4360707b251a0f7776a222512926f1f58fb47bda0060b667168de8a1e122e9f5"
 BETA03_SHA = "7f10a641fe29cb40816d8aa4040d82b4adad3e74715dcbe62fae1e3a8059e691"
@@ -345,10 +345,24 @@ def font_metrics(raw, members):
         report[label]=dict(code=code,index=i,gid=gid,ftd_hex=f"{metric:04x}")
     return report
 
+def apply_quote_sprite(raw, members, dx):
+    """Patch actual DAT member; keep all offsets and non-target bytes identical."""
+    font={k:raw[a:b] for k,(a,b) in members.items() if "fontb" in k.lower()}
+    try:
+        name,texture,info=shift_closing_quote(font,dx)
+    except (ValueError,KeyError,struct.error) as exc:
+        return raw,[],[dict(id="B03-014",reason=str(exc))]
+    a,b=members[name]
+    require(len(texture)==b-a,"TXP tamaño distinto")
+    out=raw[:a]+texture+raw[b:]
+    require(dat_entries(out)==members,"Cambió índice DAT")
+    row=dict(id="B03-014",resource="ISO_START/"+name,offset=a,size=b-a,**info)
+    return out,[row],[]
+
 def incidence_status(changes, blocked):
     """Cuenta inserciones, no cierres visuales. Agrupa los dos campos B03-013."""
     expected = {"B03-001":1,"B03-006":16,"B03-007":1,"B03-011":1,
-                "B03-012":1,"B03-013":2,"B03-009":2}
+                "B03-012":1,"B03-013":2,"B03-009":2,"B03-014":1}
     result = {}
     for i in range(1,15):
         ident=f"B03-{i:03d}"
@@ -371,6 +385,7 @@ def main():
     ap.add_argument("--beta03",type=Path,required=True)
     ap.add_argument("--output",type=Path,required=True,help="Directorio de salida nuevo")
     ap.add_argument("--apply",action="store_true",help="Construir ISO candidata; sin esto sólo audita")
+    ap.add_argument("--quote-shift",type=int,choices=(-2,-1,1,2),help="Experimental: desplazar sprite nativo de cierre de comillas; requiere QA visual")
     args=ap.parse_args()
     require(sha_file(args.original)==BASE_SHA,"ISO base desconocida")
     require(sha_file(args.beta03)==BETA03_SHA,"ISO BETA03 desconocida")
@@ -397,10 +412,14 @@ def main():
     a,b=m0["kis.dat"];c,d=m1["kis.dat"]
     k,ok,bad=kis_patch(d0[a:b],d1[c:d])
     changes+=ok;blocked+=bad
-    if ok:
-        new_d=d1[:c]+k+d1[d:]
+    new_d=d1[:c]+k+d1[d:] if ok else d1
+    if args.quote_shift is not None:
+        new_d,gfx_ok,gfx_bad=apply_quote_sprite(new_d,m1,args.quote_shift)
+        changes+=gfx_ok;blocked+=gfx_bad
+    if new_d!=d1:
         require(dat_entries(new_d)==m1,"Cambió índice DAT")
         replacements[START]=lzs_recode(l1,d1,new_d)
+        require(lzs_decode(replacements[START])[0]==new_d,"START no reversible")
     report=dict(version="RC041-BETA04-B-candidata",input_sha256=BETA03_SHA,
                 changes=changes,blocked=blocked,
                 metadata_eboot=metadata_hits(e1),

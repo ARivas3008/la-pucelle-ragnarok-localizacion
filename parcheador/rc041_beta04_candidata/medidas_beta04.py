@@ -117,3 +117,72 @@ def quote_patch(raw,gid,code,measured_advance):
     if raw[:1040]!=out[:1040] or any(a!=b and i not in allowed for i,(a,b) in enumerate(zip(raw,out))):
         raise ValueError('cambio fuera de celda')
     return bytes(out)
+
+
+def shift_closing_quote(members, dx):
+    """Move the existing closing-quote sprite, without scaling or FTD edits.
+
+    Experimental: dx is an explicit candidate pixel shift, not a measurement.
+    Caller must validate the previous glyph and following punctuation in PPSSPP.
+    """
+    if type(dx) is not int or dx not in (-2,-1,1,2):
+        raise ValueError("Desplazamiento candidato: -2, -1, 1 o 2 px")
+    fnt=struct.unpack("<11616H",members["fontB.fnt"])
+    ftd=struct.unpack("<11616H",members["fontB.ftd"])
+    if fnt[0]!=11615 or ftd[0]!=11615:
+        raise ValueError("Cabecera FontB inesperada")
+    idx=96+(31+0xf0-0xe0)*192+0x51-0x40
+    gid=fnt[idx]
+    if gid!=2434 or [i for i,v in enumerate(fnt[1:],1) if v==gid]!=[idx]:
+        raise ValueError("GID de comilla distinto o compartido")
+    page,slot=divmod(gid,1296)
+    name=f"FontB{page:04}.txp"
+    raw=members[name]
+    if len(raw)!=132112 or raw[:4]!=b"\x00\x02\x00\x02":
+        raise ValueError("TXP inesperado")
+    pal=[raw[19+4*i] for i in range(16)]
+    alpha=(0,17,34,51,68,85,102,119,135,153,170,187,204,221,238,255)
+    if sorted(pal)!=list(alpha):
+        raise ValueError("CLUT no autenticada")
+    blank=pal.index(0)
+    src,_=compact_quote("f051")
+    x0,y0=slot%36*14,slot//36*14
+    def addr(x,y):
+        x+=x0;y+=y0
+        return 1040+((y//8)*16+x//32)*128+(y%8)*16+(x%32)//2,x%2
+    old=[[0]*14 for _ in range(14)]
+    new=[[blank]*14 for _ in range(14)]
+    ink=[]
+    for y in range(14):
+        for x in range(14):
+            p,h=addr(x,y); v=(raw[p]>>(4*h))&15;old[y][x]=v
+            if pal[v]!=alpha[src[y][x]]:
+                raise ValueError("La comilla efectiva no coincide con el sprite manual")
+            if pal[v]:
+                nx=x+dx
+                if not 0<=nx<14:
+                    raise ValueError("Desplazamiento recorta el sprite")
+                new[y][nx]=v;ink.append((x,y,v))
+    if not ink:
+        raise ValueError("Sprite sin tinta")
+    out=bytearray(raw);masks={}
+    for y in range(14):
+        for x in range(14):
+            p,h=addr(x,y);mask=15<<(4*h)
+            out[p]=(out[p]&~mask)|(new[y][x]<<(4*h))
+            masks[p]=masks.get(p,0)|mask
+    if out[:1040]!=raw[:1040] or any((a^b)&~masks.get(i,0) for i,(a,b) in enumerate(zip(raw,out))):
+        raise ValueError("Cambio fuera del glifo")
+    # Read back every nibble, including the blank background.
+    for y in range(14):
+        for x in range(14):
+            p,h=addr(x,y)
+            if (out[p]>>(4*h))&15!=new[y][x]:
+                raise ValueError("Relectura gráfica incorrecta")
+    box=[min(x for x,y,v in ink),min(y for x,y,v in ink),
+         max(x for x,y,v in ink)+1,max(y for x,y,v in ink)+1]
+    return name,bytes(out),dict(gid=gid,code="f051",dx=dx,
+        before_bbox=box,after_bbox=[box[0]+dx,box[1],box[2]+dx,box[3]],
+        ink_pixels=len(ink),ftd_unchanged=True,clut_unchanged=True,
+        before_sha256=hashlib.sha256(raw).hexdigest(),
+        after_sha256=hashlib.sha256(out).hexdigest(),runtime_verified=False)
