@@ -112,5 +112,37 @@ class TestReport(unittest.TestCase):
         self.assertEqual(r["B03-011"]["state"],"blocked")
         self.assertTrue(all(not x["runtime_verified"] for x in r.values()))
 
+class TestExitWarning(unittest.TestCase):
+    def fixture(self):
+        a=bytearray(b"\xA5"*800000); b=bytearray(a)
+        for off,old,prev,target in s.EXIT_WARNING:
+            cap=len(old)+1
+            a[off:off+cap]=old+b"\0"
+            b[off:off+cap]=prev.ljust(cap-1,b" ")+b"\0"
+        return bytes(a),b
+    def test_two_lines_atomic_and_bounds(self):
+        a,b=self.fixture()
+        out,ok,bad=s.exit_warning_patch(a,bytes(b),False)
+        self.assertEqual(len(ok),2)
+        self.assertFalse(bad)
+        self.assertEqual(len(out),len(b))
+        for off,old,prev,target in s.EXIT_WARNING:
+            cap=len(old)+1
+            self.assertEqual(out[off:off+cap],target.ljust(cap-1,b" ")+b"\0")
+            self.assertEqual(out[off-1],b[off-1])
+            self.assertEqual(out[off+cap],b[off+cap])
+        self.assertEqual(out[791780:791794],b[791780:791794])
+    def test_no_partial_if_second_line_different(self):
+        a,b=self.fixture()
+        b[791720]=0x41
+        out,ok,bad=s.exit_warning_patch(a,bytes(b),False)
+        self.assertEqual(out,b)
+        self.assertFalse(ok)
+        self.assertEqual(bad[0]["id"],"B03-009")
+    def test_requires_base_hash(self):
+        a,b=self.fixture()
+        with self.assertRaises(ValueError):
+            s.exit_warning_patch(a,bytes(b))
+
 if __name__=="__main__":
     unittest.main()

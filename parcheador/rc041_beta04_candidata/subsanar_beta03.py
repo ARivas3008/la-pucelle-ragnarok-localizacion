@@ -74,6 +74,39 @@ def menu_patch(original, current, verify_identity=True):
             "Cambio fuera de anclas EBOOT")
     return bytes(out), changes, blocked
 
+# B03-009: los dos renglones forman un único aviso. Anclas documentadas en
+# ROM-030_eboot_cotejo.json y menus_fuera_corpus.json. No se amplía ninguna
+# reserva ni se modifica la pregunta posterior (791780).
+EXIT_WARNING = (
+    (791688,b"Resetting will result in",b"Reiniciar provocar\xf0\x40",b"Al reiniciar perder\xf0\x40s"),
+    (791720,b"lost data\x81\x49",b"\xf0\x4fP\xf0\x41rdida!",b"los datos."),
+)
+
+def exit_warning_patch(original,current,verify_identity=True):
+    if verify_identity:
+        require(sha(original)==BASE_EBOOT_SHA,"EBOOT original desconocido")
+    require(len(original)==len(current),"EBOOT ha cambiado de tamaño")
+    planned=[]
+    for off,old,prev,target in EXIT_WARNING:
+        cap=len(old)+1
+        old_slot=old+b"\0"
+        prior_slot=current[off:off+cap]
+        variants=(prev.ljust(cap,b"\0"),prev.ljust(cap-1,b" ")+b"\0")
+        if (len(target)>=cap or len(prev)>=cap or original[off:off+cap]!=old_slot
+                or prior_slot not in variants):
+            return current,[],[dict(id="B03-009",offset=off,
+                reason="No coinciden ambos renglones del aviso; no se modifica ninguno")]
+        planned.append((off,prior_slot,target.ljust(cap-1,b" ")+b"\0"))
+    out=bytearray(current)
+    changes=[]
+    for off,before,after in planned:
+        out[off:off+len(before)]=after
+        changes.append(journal("B03-009",EBOOT,off,before,after))
+    allowed={i for off,before,_ in planned for i in range(off,off+len(before))}
+    require(len(out)==len(current) and all(i in allowed for i,(a,b) in enumerate(zip(current,out)) if a!=b),
+            "Cambio fuera del aviso")
+    return bytes(out),changes,[]
+
 def dat_entries(raw):
     require(len(raw)>=16, "DAT corto")
     n = struct.unpack_from("<I",raw)[0]
@@ -315,7 +348,7 @@ def font_metrics(raw, members):
 def incidence_status(changes, blocked):
     """Cuenta inserciones, no cierres visuales. Agrupa los dos campos B03-013."""
     expected = {"B03-001":1,"B03-006":16,"B03-007":1,"B03-011":1,
-                "B03-012":1,"B03-013":2}
+                "B03-012":1,"B03-013":2,"B03-009":2}
     result = {}
     for i in range(1,15):
         ident=f"B03-{i:03d}"
@@ -345,6 +378,8 @@ def main():
     base,beta=ISO(args.original),ISO(args.beta03)
     e0,e1=base.read(EBOOT),beta.read(EBOOT)
     new_e,changes,blocked=menu_patch(e0,e1)
+    new_e,exit_ok,exit_bad=exit_warning_patch(e0,new_e)
+    changes+=exit_ok;blocked+=exit_bad
     # BETA04-B: no se cambia ningún bloque de guardado sin ancla íntegra.
     before_metadata=new_e
     new_e,meta_ok,meta_bad=metadata_patch(e0,new_e)
