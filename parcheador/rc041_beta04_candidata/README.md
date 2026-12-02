@@ -40,3 +40,26 @@ La segunda orden es auditoría (sin escritura). Revisar la salida JSON. Para con
 
 ## Estado real
 Código candidato y diez pruebas unitarias sintéticas escritas; workflow CI restringido a rama QA. No se ha podido ejecutar Python ni PPSSPP en la sesión del 29 de noviembre. No hay resultados CI confirmados. Ninguna incidencia se declara cerrada; no se ha generado una ISO BETA04 ni ejecutable de distribución.
+
+
+## BETA04-B — 2026-12-02, avance de subsanación
+
+La rama separada conserva BETA04-A. El constructor incluye ahora medidas de tinta de FontB y un parche condicionado de metadatos de guardado (B03-006/007). Los títulos se toman de GFX-007; se abrevia el encabezado o el artículo inicial si la reserva no permite el título íntegro. El formato conserva los cinco marcadores numéricos. No se ha probado la generación de PARAM.SFO de una nueva partida.
+
+Prueba local sobre ISO base autenticada SHA-256 4360707b251a0f7776a222512926f1f58fb47bda0060b667168de8a1e122e9f5: 16 títulos y un bloque de detalle de 96 bytes aceptados; 521 bytes cambiados en EBOOT, 22 recursos restantes idénticos, ISO piloto SHA-256 2a71b4d40a287ec568fb43de3926ebf29612cacade3b3e42976b5dd49b299d48. PPSSPP 1.20.4 registró Booted tras ejecutar su cargador interno con audio dummy, pero la captura fue negra; no se considera PASS visual. La ISO BETA03 exacta no está disponible en el entorno, por lo que no se reconstruyó la candidata completa ni el EXE.
+
+B03-011: se confirmó en EBOOT base que el intervalo 784224..784230 es 42757900814600. El NUL de Buy está en 784227 y el siguiente signo 8146 en 784228; el reemplazo de siete bytes debe permanecer bloqueado. Se localizó un par MIPS LUI/ADDIU en 346688/346708 que forma 0x088c370c, dirección virtual de Buy. No se reubica sin validar todas las referencias y una reserva real.
+
+B03-001: kis.dat base, 154 registros. Filas 141 y 142, nombres Cough Drop y Lozenge, ambos con descripción de recuperación HP. No se atribuye el fallo a un registro sin disponer de BETA03. B03-014: la tinta manual de F050/F051 ocupa 10×9 en celdas de 14×14; el piloto acerca los dos trazos 2 px y ocupa 8×9, sin cambiar altura, intensidades, tablas ni CLUT. Ambas pruebas de ida y vuelta sobre una fixture manual y CLUT original pasan; el guard rechaza avance de 8 px y exige al menos 9 px MEDIDOS. No activar automáticamente quote_patch: confirmar el avance real y el gid/alias en la fuente efectiva, y reproducir en PPSSPP. No se han cambiado texturas de BETA03. No se ha cerrado ninguna de las 14 incidencias.
+
+B03-002/003: el auditor mide la tinta y ofrece validate_layout para detectar recortes/colisiones usando posiciones reales proyectadas. No presupone que los valores FTD sean anchura o avance. Falta captura de los botones en BETA03 y determinar su recurso efectivo.
+
+## Auditoría de regresión 2026-12-02
+
+Se amplía la suite sintética de BETA04-B: metadatos (16 títulos y detalle, rechazo de anclas), caso Lozenge con ancla única, rechazo de ambigüedad, geometría y edición de comillas en fixture TXP y estado por incidencia. El workflow específico incluye ahora la rama BETA04-B. Se conserva el bloqueo de Buy, no se activa automáticamente quote_patch y no se modifican DLC ni corpus. El informe distingue anclas aceptadas de certificación visual. No se atribuye la compilación general v0.19.0 a BETA04-B. Las pruebas de esta suite no requieren recursos comerciales ni demuestran que una corrección se vea en PPSSPP. La ISO BETA03 exacta sigue siendo requisito para construir la versión acumulativa.
+
+B03-009: se añade reparación atómica de dos renglones del aviso de reinicio, offsets 791688 y 791720, propuesta «Al reiniciar perderás / los datos.» conservando «¿Seguro?». Se cotejan el EBOOT base autenticado y las dos anclas completas de BETA03; si falla cualquiera no se aplica ninguna. Se mantiene la codificación FontB de á (F040). Basado en ROM-030_eboot_cotejo.json y menus_fuera_corpus.json. No certificado visualmente; confirmar que los saltos y el aviso encajan y que cancelar/aceptar mantienen sus funciones.
+
+## B03-014 — desplazamiento nativo experimental, sin redimensionar
+
+El actualizador admite `--quote-shift -2` (también -1, 1, 2) para desplazar rígidamente el sprite de cierre F051 dos píxeles hacia la izquierda, conservando todos sus índices CLUT, dimensiones de tinta 10×9, FNT/FTD, cabecera TXP y demás glifos. Se autentica la ISO BETA03 y el GID no compartido, la celda manual y paleta; si no coinciden, se bloquea. No se activa por defecto porque falta medir la separación con la letra anterior y el signo siguiente en PPSSPP. No se desplaza el interrogante global ni se modifica la fuente de otros caracteres. El constructor combina la modificación con las reparaciones textuales y recomprime START una sola vez, verificando relectura e índice. El workflow compila un actualizador Windows independiente que exige ISO base y BETA03 exacta, no el parcheador general v0.19.0 ni un instalador desde cero. Ejemplo: `LaPucelle_BETA04B_Actualizador.exe --original base.iso --beta03 beta03.iso --output QA_BETA04_GFX --quote-shift -2 --apply`. Omitir --apply para auditoría. Probar ambos signos adyacentes, diálogo original y restantes apariciones del cierre; no considerar PASS visual hasta capturas. No se distribuyen ISO/DLC.

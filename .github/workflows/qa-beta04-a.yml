@@ -1,8 +1,9 @@
-name: QA BETA04-A (formatos sintéticos)
+name: QA BETA04-B (formatos sintéticos)
 on:
   push:
     branches:
       - qa/beta03-betatesting-20261127
+      - qa/beta04-b-medicion-20261202
     paths:
       - 'parcheador/rc041_beta04_candidata/**'
       - '.github/workflows/qa-beta04-a.yml'
@@ -16,6 +17,33 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Comprobación sintáctica
-        run: python3 -m py_compile parcheador/rc041_beta04_candidata/subsanar_beta03.py
+        run: python3 -m py_compile parcheador/rc041_beta04_candidata/subsanar_beta03.py parcheador/rc041_beta04_candidata/medidas_beta04.py
       - name: Pruebas de anclas, campos y compresión
         run: python3 -m unittest discover -s parcheador/rc041_beta04_candidata -p 'test_*.py' -v
+
+  updater-windows:
+    needs: tests
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Empaquetar actualizador BETA04-B independiente
+        run: |
+          python -m pip install pyinstaller==6.11.1
+          python -m PyInstaller --onefile --name LaPucelle_BETA04B_Actualizador --distpath beta04_dist parcheador/rc041_beta04_candidata/subsanar_beta03.py
+      - name: Comprobar CLI del EXE
+        shell: pwsh
+        run: |
+          $exe = "beta04_dist/LaPucelle_BETA04B_Actualizador.exe"
+          $help = & $exe --help | Out-String
+          if ($LASTEXITCODE -ne 0 -or $help -notmatch 'quote-shift' -or $help -notmatch 'beta03') { throw "CLI incompleta" }
+          $hash = (Get-FileHash $exe -Algorithm SHA256).Hash.ToLowerInvariant()
+          "$hash  LaPucelle_BETA04B_Actualizador.exe" | Set-Content beta04_dist/SHA256SUMS.txt -Encoding ascii
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LaPucelle-BETA04B-Actualizador-EXPERIMENTAL
+          path: beta04_dist/*
+          if-no-files-found: error
