@@ -10,6 +10,7 @@ from pathlib import Path
 import shutil
 import struct
 import tempfile
+from medidas_beta04 import metadata_patch, glyph_metrics
 
 BASE_SHA = "4360707b251a0f7776a222512926f1f58fb47bda0060b667168de8a1e122e9f5"
 BETA03_SHA = "7f10a641fe29cb40816d8aa4040d82b4adad3e74715dcbe62fae1e3a8059e691"
@@ -324,6 +325,15 @@ def main():
     base,beta=ISO(args.original),ISO(args.beta03)
     e0,e1=base.read(EBOOT),beta.read(EBOOT)
     new_e,changes,blocked=menu_patch(e0,e1)
+    # BETA04-B: no se cambia ningún bloque de guardado sin ancla íntegra.
+    before_metadata=new_e
+    new_e,meta_ok,meta_bad=metadata_patch(e0,new_e)
+    for row in meta_ok:
+        off,cap=row["offset"],row["capacity"]
+        j=journal(row["id"],EBOOT,off,before_metadata[off:off+cap],new_e[off:off+cap])
+        j["text"]=row["text"]
+        changes.append(j)
+    blocked+=meta_bad
     replacements={}
     if new_e!=e1:replacements[EBOOT]=new_e
     l0,l1=base.read(START),beta.read(START)
@@ -336,11 +346,13 @@ def main():
         new_d=d1[:c]+k+d1[d:]
         require(dat_entries(new_d)==m1,"Cambió índice DAT")
         replacements[START]=lzs_recode(l1,d1,new_d)
-    report=dict(version="RC041-BETA04-A-candidata",input_sha256=BETA03_SHA,
+    report=dict(version="RC041-BETA04-B-candidata",input_sha256=BETA03_SHA,
                 changes=changes,blocked=blocked,
                 metadata_eboot=metadata_hits(e1),
                 metadata_start=metadata_hits(d1),
                 metadata_scriptpack=metadata_hits(beta.read("/PSP_GAME/USRDIR/SCRIPTPACK.DAT")),
+                ink_original=glyph_metrics({k:d0[a:b] for k,(a,b) in m0.items() if "fontb" in k.lower()}),
+                ink_beta03=glyph_metrics({k:d1[a:b] for k,(a,b) in m1.items() if "fontb" in k.lower()}),
                 fontB_original=font_metrics(d0,m0),
                 fontB_beta03=font_metrics(d1,m1),
                 not_addressed=["B03-002","B03-003","B03-004","B03-005","B03-006","B03-007",
@@ -353,7 +365,7 @@ def main():
     require(args.output.parent.is_dir(),"Falta directorio padre")
     # No se publica salida parcial; temporal en mismo filesystem.
     with tempfile.TemporaryDirectory(prefix=".beta04-",dir=args.output.parent) as td:
-        out=Path(td)/"RC041_BETA04_A_CANDIDATA.iso"
+        out=Path(td)/"RC041_BETA04_B_CANDIDATA.iso"
         shutil.copyfile(args.beta03,out)
         with out.open("r+b") as f:
             if EBOOT in replacements:
@@ -372,7 +384,7 @@ def main():
                         check.read(key)==beta.read(key),"Recurso no autorizado cambió: "+key)
         require(sha_file(args.beta03)==BETA03_SHA,"BETA03 fue alterada")
         report.update(applied=True,output_sha256=sha_file(out),output_size=out.stat().st_size)
-        (Path(td)/"QA_BETA04_A.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+        (Path(td)/"QA_BETA04_B.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
         # Mover directorio mediante rename; TemporaryDirectory sólo limpia ruta antigua.
         os.rename(td,args.output)
     print("Candidata construida; pendiente de verificación visual en PPSSPP.")
