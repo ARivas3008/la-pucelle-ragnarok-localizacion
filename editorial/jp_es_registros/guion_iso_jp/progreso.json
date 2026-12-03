@@ -2,21 +2,22 @@
   "fuente": "GAME_SCRIPT_JP.txt",
   "sha256_iso_fuente_documentado": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
   "lineas_totales_fuente": 64263,
-  "lineas_fuente_revisadas_hasta": 19927,
+  "lineas_fuente_revisadas_hasta": 24927,
   "lineas_por_bloque": 5000,
-  "registros_es_consolidados": 13925,
-  "eventos_consolidados": 2979,
+  "registros_es_consolidados": 17445,
+  "eventos_consolidados": 3715,
   "lote_anterior": {
-    "desde": 19201,
-    "hasta": 19927,
-    "archivo": "avance_19201_19927_es.csv",
-    "commit": "d336d53ed7eb9fce32cf713d2ecc51e36dcfea66",
-    "ultimo_offset": "0000B97C"
+    "desde": 23739,
+    "hasta": 24927,
+    "archivo": "avance_23739_24927_es.csv",
+    "commit": "9b5928397e8e3cb9b85ba7473123cd5e48d0c13c",
+    "ultimo_offset": "0000EF7E"
   },
   "siguiente_bloque": {
-    "desde": 19928,
-    "hasta": 24927,
-    "primer_evento": "203301"
+    "desde": 24928,
+    "hasta": 29927,
+    "primer_evento": "208101",
+    "nota": "Continuación del mismo evento; offset 0000EFA0."
   },
   "registros_historicos_no_alineados": 185,
   "alcance": "ISO japonesa; DLC pendientes de extracción/alineación",
@@ -35,23 +36,23 @@
     "hablantes_confirmados": false,
     "nota_eventos": "Número de encabezados de evento traducidos, no IDs numéricos distintos; algunos eventos se repiten en el recurso con otros offsets.",
     "nota_visibilidad": "87 registros explícitamente marcados requiere_validacion_visibilidad en último lote; no se presupone que otros sean visibles; pendientes de cotejo técnico.",
-    "nota_unicidad_ultimo_lote": "3460 claves únicas en los cuatro lotes del objetivo 14928–19927; hash de secuencia 2183004120 cotejado con extracción local, 23 registros con marcadores preservados, sin vacíos; sin auditoría global."
+    "nota_unicidad_ultimo_lote": "3520 claves únicas del bloque, hash de secuencia línea/recurso/evento/offset 2800088063 cotejado con extracción local; 21 registros con marcadores preservados, sin vacíos. No auditoría global."
   },
   "publicacion": "Solo propuestas españolas y metadatos; no se copia el guion japonés íntegro ni la ISO.",
   "ventana_actual": {
-    "numero": 4,
-    "desde": 15463,
-    "hasta": 20462,
+    "numero": 5,
+    "desde": 20463,
+    "hasta": 25462,
     "lineas_revisadas": 4465,
     "estado": "en_revision"
   },
   "registros_pendientes_visibilidad_identificados": 87,
-  "registros_propuesta_editorial": 13838,
+  "registros_propuesta_editorial": 17358,
   "auditoria_acumulada": {
     "registros_anteriores_verificados": 1506,
     "duplicados_anteriores": 0,
-    "registros_nuevos_desde_auditoria": 12419,
-    "rango_contiguo": "1-19927",
+    "registros_nuevos_desde_auditoria": 15939,
+    "rango_contiguo": "1-24927",
     "nota": "Identificadores únicos por recurso y offset en cada lote; comprobación global anterior hasta línea 2029."
   },
   "ventanas_completadas": [
@@ -76,9 +77,37 @@
       "lineas_revisadas": 5000,
       "estado": "revision_editorial_completa",
       "nota": "Cobertura provisional; pendiente QA integral."
+    },
+    {
+      "numero": 4,
+      "desde": 15463,
+      "hasta": 20462,
+      "lineas_revisadas": 5000,
+      "estado": "revision_editorial_completa",
+      "nota": "Cobertura provisional, QA global pendiente."
     }
   ],
   "objetivo_solicitado": {
+    "desde": 19928,
+    "hasta": 24927,
+    "lineas": 5000,
+    "lineas_revisadas": 5000,
+    "estado": "revision_editorial_completa",
+    "registros": 3520,
+    "traducciones_nuevas": 581,
+    "reutilizaciones_y_adaptaciones_exactas": 2939,
+    "archivos": [
+      "avance_19928_22699_es.csv",
+      "avance_22700_22920_es.csv",
+      "avance_22921_23181_es.csv",
+      "avance_23182_23564_es.csv",
+      "avance_23565_23625_es.csv",
+      "avance_23626_23738_es.csv",
+      "avance_23739_24927_es.csv"
+    ],
+    "qa": "Claves de la extracción local y marcadores comprobados; sin reinserción."
+  },
+  "objetivo_anterior": {
     "desde": 14928,
     "hasta": 19927,
     "lineas": 5000,
@@ -95,12 +124,6 @@
     ],
     "qa": "Claves y marcadores cotejados; no reinserción."
   },
-  "objetivo_anterior": {
-    "desde": 14459,
-    "hasta": 19458,
-    "lineas": 5000,
-    "lineas_revisadas": 469
-  },
-  "reutilizacion_exacta_acumulada_identificada": 7005,
-  "nota_ultimo_lote": "Objetivo de 5000 líneas fuente cumplido: 3460 registros, 816 nuevas propuestas y 2644 reutilizaciones/adaptaciones por coincidencia exacta japonesa, 762 encabezados; no implica 5000 intervenciones nuevas. Se conservan propuestas editoriales provisionales, falta unificar Mooboo/Môbû y topónimos, confirmar hablantes, reconciliar archivo alternativo solapado 14820–15231 (no sumado) y total histórico de referencia 64263 frente a extracción local de 58882 líneas. Sin reinserción ni PPSSPP."
+  "reutilizacion_exacta_acumulada_identificada": 9944,
+  "nota_ultimo_lote": "5000 líneas fuente, 3520 registros, 581 propuestas traducidas y 2939 reutilizaciones o variantes coincidentes; 736 encabezados. Traducción editorial, no insertar aún. Se mantienen las dudas terminológicas (Balsam, Crecepelo Z, bouillon y dominio de las tinieblas), hablantes inferidos, archivo alternativo solapado y discrepancia de 64263 vs 58882 líneas. El corte exacto del bloque cae dentro del evento 208101, que continúa en 24928. Sin reinserción ni PPSSPP."
 }
