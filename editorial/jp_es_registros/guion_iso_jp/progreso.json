@@ -2,21 +2,21 @@
   "fuente": "GAME_SCRIPT_JP.txt",
   "sha256_iso_fuente_documentado": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
   "lineas_totales_fuente": 64263,
-  "lineas_fuente_revisadas_hasta": 18618,
+  "lineas_fuente_revisadas_hasta": 19927,
   "lineas_por_bloque": 5000,
-  "registros_es_consolidados": 12889,
-  "eventos_consolidados": 2846,
+  "registros_es_consolidados": 13925,
+  "eventos_consolidados": 2979,
   "lote_anterior": {
-    "desde": 15463,
-    "hasta": 18618,
-    "archivo": "avance_15463_18618_es.csv",
-    "commit": "832e4ef4b9d65a641f849ffcf3dc8f06bc1a5fdc",
-    "ultimo_offset": "0001B5E9"
+    "desde": 19201,
+    "hasta": 19927,
+    "archivo": "avance_19201_19927_es.csv",
+    "commit": "d336d53ed7eb9fce32cf713d2ecc51e36dcfea66",
+    "ultimo_offset": "0000B97C"
   },
   "siguiente_bloque": {
-    "desde": 18619,
-    "hasta": 19927,
-    "primer_evento": "401"
+    "desde": 19928,
+    "hasta": 24927,
+    "primer_evento": "203301"
   },
   "registros_historicos_no_alineados": 185,
   "alcance": "ISO japonesa; DLC pendientes de extracción/alineación",
@@ -35,23 +35,23 @@
     "hablantes_confirmados": false,
     "nota_eventos": "Número de encabezados de evento traducidos, no IDs numéricos distintos; algunos eventos se repiten en el recurso con otros offsets.",
     "nota_visibilidad": "87 registros explícitamente marcados requiere_validacion_visibilidad en último lote; no se presupone que otros sean visibles; pendientes de cotejo técnico.",
-    "nota_unicidad_ultimo_lote": "2000 claves distintas; eventos completos idénticos en japonés y mismo ID de evento, desplazamiento -384; huellas fuente 3603875939 y destino 3661292027; 12 registros con marcadores cotejados; sin auditoría global."
+    "nota_unicidad_ultimo_lote": "3460 claves únicas en los cuatro lotes del objetivo 14928–19927; hash de secuencia 2183004120 cotejado con extracción local, 23 registros con marcadores preservados, sin vacíos; sin auditoría global."
   },
   "publicacion": "Solo propuestas españolas y metadatos; no se copia el guion japonés íntegro ni la ISO.",
   "ventana_actual": {
     "numero": 4,
     "desde": 15463,
     "hasta": 20462,
-    "lineas_revisadas": 3156,
+    "lineas_revisadas": 4465,
     "estado": "en_revision"
   },
   "registros_pendientes_visibilidad_identificados": 87,
-  "registros_propuesta_editorial": 12802,
+  "registros_propuesta_editorial": 13838,
   "auditoria_acumulada": {
     "registros_anteriores_verificados": 1506,
     "duplicados_anteriores": 0,
-    "registros_nuevos_desde_auditoria": 11383,
-    "rango_contiguo": "1-18618",
+    "registros_nuevos_desde_auditoria": 12419,
+    "rango_contiguo": "1-19927",
     "nota": "Identificadores únicos por recurso y offset en cada lote; comprobación global anterior hasta línea 2029."
   },
   "ventanas_completadas": [
@@ -82,7 +82,18 @@
     "desde": 14928,
     "hasta": 19927,
     "lineas": 5000,
-    "lineas_revisadas": 3691
+    "lineas_revisadas": 5000,
+    "estado": "revision_editorial_completa",
+    "registros": 3460,
+    "traducciones_nuevas": 816,
+    "reutilizaciones_y_adaptaciones_exactas": 2644,
+    "archivos": [
+      "avance_14928_15462_es.csv",
+      "avance_15463_18618_es.csv",
+      "avance_18619_19200_es.csv",
+      "avance_19201_19927_es.csv"
+    ],
+    "qa": "Claves y marcadores cotejados; no reinserción."
   },
   "objetivo_anterior": {
     "desde": 14459,
@@ -90,6 +101,6 @@
     "lineas": 5000,
     "lineas_revisadas": 469
   },
-  "reutilizacion_exacta_acumulada_identificada": 6487,
-  "nota_ultimo_lote": "2000 reutilizaciones exactas verificadas de eventos completos en talk03_jp.dat a talk04_jp.dat, con offsets propios y terminología heredada provisional. Detectado archivo editorial alternativo avance_14820_15231_es.csv solapado con lotes canónicos, no sumado al contador; pendiente reconciliación. Sin reinserción/PPSSPP."
+  "reutilizacion_exacta_acumulada_identificada": 7005,
+  "nota_ultimo_lote": "Objetivo de 5000 líneas fuente cumplido: 3460 registros, 816 nuevas propuestas y 2644 reutilizaciones/adaptaciones por coincidencia exacta japonesa, 762 encabezados; no implica 5000 intervenciones nuevas. Se conservan propuestas editoriales provisionales, falta unificar Mooboo/Môbû y topónimos, confirmar hablantes, reconciliar archivo alternativo solapado 14820–15231 (no sumado) y total histórico de referencia 64263 frente a extracción local de 58882 líneas. Sin reinserción ni PPSSPP."
 }
