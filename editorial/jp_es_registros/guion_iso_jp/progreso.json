@@ -2,22 +2,22 @@
   "fuente": "GAME_SCRIPT_JP.txt",
   "sha256_iso_fuente_documentado": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
   "lineas_totales_fuente": 64263,
-  "lineas_fuente_revisadas_hasta": 44927,
+  "lineas_fuente_revisadas_hasta": 49927,
   "lineas_por_bloque": 5000,
-  "registros_es_consolidados": 30827,
-  "eventos_consolidados": 7003,
+  "registros_es_consolidados": 34311,
+  "eventos_consolidados": 7757,
   "lote_anterior": {
-    "desde": 43009,
-    "hasta": 44927,
-    "archivo": "avance_43009_44927_es.csv",
-    "commit": "aae99864322d0f6327f29cf5e9b0e8c33c98ee81",
-    "ultimo_offset": "0001309B"
+    "desde": 47356,
+    "hasta": 49927,
+    "archivo": "avance_47356_49927_es.csv",
+    "commit": "1dc14f5a753bc6d93d31287c1796c11bc29ccba3",
+    "ultimo_offset": "000168CA"
   },
   "siguiente_bloque": {
-    "desde": 44928,
-    "hasta": 49927,
-    "primer_evento": "213503",
-    "primer_offset": "000130BE"
+    "desde": 49928,
+    "hasta": 54927,
+    "primer_evento": "274702",
+    "primer_offset": "000168DE"
   },
   "registros_historicos_no_alineados": 185,
   "alcance": "ISO japonesa; DLC pendientes de extracción/alineación",
@@ -36,23 +36,23 @@
     "hablantes_confirmados": false,
     "nota_eventos": "Número de encabezados de evento traducidos, no IDs numéricos distintos; algunos eventos se repiten en el recurso con otros offsets.",
     "nota_visibilidad": "87 registros explícitamente marcados requiere_validacion_visibilidad en último lote; no se presupone que otros sean visibles; pendientes de cotejo técnico.",
-    "nota_unicidad_ultimo_lote": "3390 claves recurso/offset y líneas únicas; hash de secuencia 1558889392 cotejado con extracción ISO; 25 registros con marcadores exactos, sin vacíos, orden correcto. Sin auditoría histórica global."
+    "nota_unicidad_ultimo_lote": "3484 claves recurso/offset y líneas únicas; hash de secuencia 2554727547 cotejado con extracción ISO; 17 registros con marcadores exactos, sin vacíos, orden correcto. Sin auditoría histórica global."
   },
   "publicacion": "Solo propuestas españolas y metadatos; no se copia el guion japonés íntegro ni la ISO.",
   "ventana_actual": {
-    "numero": 9,
-    "desde": 40463,
-    "hasta": 45462,
+    "numero": 10,
+    "desde": 45463,
+    "hasta": 50462,
     "lineas_revisadas": 4465,
     "estado": "en_revision"
   },
   "registros_pendientes_visibilidad_identificados": 87,
-  "registros_propuesta_editorial": 30740,
+  "registros_propuesta_editorial": 34224,
   "auditoria_acumulada": {
     "registros_anteriores_verificados": 1506,
     "duplicados_anteriores": 0,
-    "registros_nuevos_desde_auditoria": 29321,
-    "rango_contiguo": "1-44927",
+    "registros_nuevos_desde_auditoria": 32805,
+    "rango_contiguo": "1-49927",
     "nota": "Identificadores únicos por recurso y offset en cada lote; comprobación global anterior hasta línea 2029."
   },
   "ventanas_completadas": [
@@ -117,9 +117,38 @@
       "lineas_revisadas": 5000,
       "estado": "revision_editorial_completa",
       "nota": "Cobertura provisional; QA global pendiente."
+    },
+    {
+      "numero": 9,
+      "desde": 40463,
+      "hasta": 45462,
+      "lineas_revisadas": 5000,
+      "estado": "revision_editorial_completa",
+      "nota": "Cobertura provisional; QA global pendiente."
     }
   ],
   "objetivo_solicitado": {
+    "desde": 44928,
+    "hasta": 49927,
+    "lineas": 5000,
+    "lineas_revisadas": 5000,
+    "estado": "revision_editorial_completa",
+    "registros": 3484,
+    "traducciones_nuevas": 940,
+    "reutilizaciones_y_adaptaciones_exactas": 2544,
+    "archivos": [
+      "avance_44928_46393_es.csv",
+      "avance_46394_46628_es.csv",
+      "avance_46629_46846_es.csv",
+      "avance_46847_46951_es.csv",
+      "avance_46952_47081_es.csv",
+      "avance_47082_47289_es.csv",
+      "avance_47290_47355_es.csv",
+      "avance_47356_49927_es.csv"
+    ],
+    "qa": "ISO japonesa SHA-256 confirmado localmente; SCRIPTPACK.DAT, tabla de eventos y extracción CP932 de talk11, script11 y talk12; índice reconstruido con ancla 44925 y delta histórico +2348; igualdad de textos japoneses, IDs y diferencias de offset cotejados. 3484 claves y líneas únicas; 17 registros con marcadores preservados. Sin reinserción."
+  },
+  "objetivo_anterior": {
     "desde": 39928,
     "hasta": 44927,
     "lineas": 5000,
@@ -138,24 +167,6 @@
     ],
     "qa": "ISO japonesa SHA-256 confirmado localmente; SCRIPTPACK.DAT, tabla de eventos y extracción CP932 de talk10, script10 y talk11; índice reconstruido anclado al offset 0xDD4D con delta histórico +2348; secuencias japonesas, IDs y diferencias de offset cotejados. 3390 claves y líneas únicas; 25 registros con marcadores preservados. Sin reinserción."
   },
-  "objetivo_anterior": {
-    "desde": 34928,
-    "hasta": 39927,
-    "lineas": 5000,
-    "lineas_revisadas": 5000,
-    "estado": "revision_editorial_completa",
-    "registros": 3336,
-    "traducciones_nuevas": 494,
-    "reutilizaciones_y_adaptaciones_exactas": 2842,
-    "archivos": [
-      "avance_34928_34995_es.csv",
-      "avance_34996_35263_es.csv",
-      "avance_35264_38647_es.csv",
-      "avance_38648_38917_es.csv",
-      "avance_38918_39927_es.csv"
-    ],
-    "qa": "SHA-256 de ISO original confirmado; lectura de tabla de eventos SCRIPTPACK.DAT y textos CP932, índice reconstruido con ancla 34927 y delta histórico +2348; igualdad de texto japonés, evento y diferencia de offsets constante para reutilizaciones; hashes de metadatos origen/destino cotejados."
-  },
-  "reutilizacion_exacta_acumulada_identificada": 21240,
-  "nota_ultimo_lote": "5000 líneas de referencia: 3390 registros, 677 propuestas nuevas y 2713 coincidencias japonesas verificadas por texto, evento y delta de offset; 800 encabezados de eventos. Incluye Fátima, Angélica y nacimiento del Príncipe de las Tinieblas. Adaptación provisional del juego fonético 婚約者/こんにゃく y nombres ficticios, hablantes inferidos. Reconciliación del índice histórico y QA global pendientes; no reinserción ni PPSSPP."
+  "reutilizacion_exacta_acumulada_identificada": 23784,
+  "nota_ultimo_lote": "5000 líneas de referencia: 3484 registros, 940 propuestas nuevas y 2544 coincidencias japonesas verificadas por texto, evento y delta de offset; 754 encabezados. Incluye revelación de Alouette, pruebas de Hermes, reconciliación de Éclair, Salade, decisión de Prier e intervención de Noir. Nombres de técnicas y grafías provisionales, hablantes inferidos. Reconciliación del índice histórico y QA global pendientes; no reinserción ni PPSSPP."
 }
