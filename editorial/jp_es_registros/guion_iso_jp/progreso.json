@@ -2,26 +2,26 @@
   "fuente": "GAME_SCRIPT_JP.txt",
   "sha256_iso_fuente_documentado": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
   "lineas_totales_fuente": 64263,
-  "lineas_fuente_revisadas_hasta": 10163,
+  "lineas_fuente_revisadas_hasta": 10467,
   "lineas_por_bloque": 5000,
-  "registros_es_consolidados": 6986,
-  "eventos_consolidados": 1578,
+  "registros_es_consolidados": 7286,
+  "eventos_consolidados": 1580,
   "lote_anterior": {
-    "desde": 9925,
-    "hasta": 10163,
-    "archivo": "avance_09925_10163_es.csv",
-    "commit": "54f007ed09a4508e6a29e33deb05126aeb07dd3c",
-    "ultimo_offset": "0001D2FB"
+    "desde": 10164,
+    "hasta": 10467,
+    "archivo": "avance_10164_10467_es.csv",
+    "commit": "59ddc5ca29d3b4bdb811d868dc247f70eb0f4600",
+    "ultimo_offset": "0001F91C"
   },
   "siguiente_bloque": {
-    "desde": 10164,
-    "hasta": 10462,
-    "primer_evento": "0"
+    "desde": 10468,
+    "hasta": 15462,
+    "primer_evento": "211"
   },
   "registros_historicos_no_alineados": 185,
   "alcance": "ISO japonesa; DLC pendientes de extracción/alineación",
   "qa": {
-    "ids_unicos": 6986,
+    "ids_unicos": 7286,
     "marcadores_comprobados": [
       "A1",
       "￥",
@@ -39,20 +39,20 @@
   },
   "publicacion": "Solo propuestas españolas y metadatos; no se copia el guion japonés íntegro ni la ISO.",
   "ventana_actual": {
-    "numero": 2,
-    "desde": 5463,
-    "hasta": 10462,
-    "lineas_revisadas": 4701,
+    "numero": 3,
+    "desde": 10463,
+    "hasta": 15462,
+    "lineas_revisadas": 5,
     "estado": "en_revision",
-    "nota": "Se preservó íntegro el evento 280301 al cruzar el límite de ventana."
+    "nota": "Evento 210 conservado íntegro al cruzar límite."
   },
   "registros_pendientes_visibilidad_identificados": 87,
-  "registros_propuesta_editorial": 6899,
+  "registros_propuesta_editorial": 7199,
   "auditoria_acumulada": {
     "registros_anteriores_verificados": 1506,
     "duplicados_anteriores": 0,
-    "registros_nuevos_desde_auditoria": 5480,
-    "rango_contiguo": "1-10163",
+    "registros_nuevos_desde_auditoria": 5780,
+    "rango_contiguo": "1-10467",
     "nota": "Identificadores únicos por recurso y offset en cada lote; comprobación global anterior hasta línea 2029."
   },
   "ventanas_completadas": [
@@ -62,19 +62,26 @@
       "hasta": 5462,
       "lineas_revisadas": 5000,
       "estado": "revision_editorial_completa"
+    },
+    {
+      "numero": 2,
+      "desde": 5463,
+      "hasta": 10462,
+      "lineas_revisadas": 5000,
+      "estado": "revision_editorial_completa"
     }
   ],
   "objetivo_solicitado": {
+    "desde": 10164,
+    "hasta": 15163,
+    "lineas": 5000,
+    "lineas_revisadas": 304
+  },
+  "objetivo_anterior": {
     "desde": 6535,
     "hasta": 11534,
     "lineas": 5000,
     "lineas_revisadas": 3629
-  },
-  "objetivo_anterior": {
-    "desde": 5879,
-    "hasta": 15878,
-    "lineas": 10000,
-    "lineas_revisadas": 656
   },
   "reutilizacion_exacta_acumulada_identificada": 2142
 }
