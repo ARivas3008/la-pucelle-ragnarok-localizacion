@@ -2,20 +2,20 @@
   "fuente": "GAME_SCRIPT_JP.txt",
   "sha256_iso_fuente_documentado": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
   "lineas_totales_fuente": 64263,
-  "lineas_fuente_revisadas_hasta": 29927,
+  "lineas_fuente_revisadas_hasta": 34927,
   "lineas_por_bloque": 5000,
-  "registros_es_consolidados": 20874,
-  "eventos_consolidados": 4496,
+  "registros_es_consolidados": 24101,
+  "eventos_consolidados": 5379,
   "lote_anterior": {
-    "desde": 27984,
-    "hasta": 29927,
-    "archivo": "avance_27984_29927_es.csv",
-    "commit": "22af64dfa83899a061c39cddb3ba620618d9b611",
-    "ultimo_offset": "00013120"
+    "desde": 31606,
+    "hasta": 34927,
+    "archivo": "avance_31606_34927_es.csv",
+    "commit": "c4b8995c59cb8192dbae041d62b31562e17fedda",
+    "ultimo_offset": "0001A9E9"
   },
   "siguiente_bloque": {
-    "desde": 29928,
-    "hasta": 34927
+    "desde": 34928,
+    "hasta": 39927
   },
   "registros_historicos_no_alineados": 185,
   "alcance": "ISO japonesa; DLC pendientes de extracción/alineación",
@@ -34,23 +34,23 @@
     "hablantes_confirmados": false,
     "nota_eventos": "Número de encabezados de evento traducidos, no IDs numéricos distintos; algunos eventos se repiten en el recurso con otros offsets.",
     "nota_visibilidad": "87 registros explícitamente marcados requiere_validacion_visibilidad en último lote; no se presupone que otros sean visibles; pendientes de cotejo técnico.",
-    "nota_unicidad_ultimo_lote": "3429 claves únicas y números de línea únicos; hash de secuencia 4217390730 cotejado con extracción local de la ISO. 27 registros con marcadores exactos, sin vacíos. Numeración histórica reproducida y siete pausas no indexadas guardadas en qa_pausas_cap06_no_indexadas.csv. Cuatro IDs ambiguos corregidos en este lote; corregir alias heredados en lotes históricos durante QA global."
+    "nota_unicidad_ultimo_lote": "3227 claves recurso/offset únicas y números de línea únicos; hash de secuencia 2411498672 cotejado con extracción local; 17 registros con marcadores preservados; sin vacíos. Ocho registros mantienen alias múltiples de la tabla original (0,219101 y 0,220101); no se pierde información. No auditoría histórica global."
   },
   "publicacion": "Solo propuestas españolas y metadatos; no se copia el guion japonés íntegro ni la ISO.",
   "ventana_actual": {
-    "numero": 6,
-    "desde": 25463,
-    "hasta": 30462,
+    "numero": 7,
+    "desde": 30463,
+    "hasta": 35462,
     "lineas_revisadas": 4465,
     "estado": "en_revision"
   },
   "registros_pendientes_visibilidad_identificados": 87,
-  "registros_propuesta_editorial": 20787,
+  "registros_propuesta_editorial": 24014,
   "auditoria_acumulada": {
     "registros_anteriores_verificados": 1506,
     "duplicados_anteriores": 0,
-    "registros_nuevos_desde_auditoria": 19368,
-    "rango_contiguo": "1-29927",
+    "registros_nuevos_desde_auditoria": 22595,
+    "rango_contiguo": "1-34927",
     "nota": "Identificadores únicos por recurso y offset en cada lote; comprobación global anterior hasta línea 2029."
   },
   "ventanas_completadas": [
@@ -91,9 +91,33 @@
       "lineas_revisadas": 5000,
       "estado": "revision_editorial_completa",
       "nota": "Cobertura provisional, QA global pendiente."
+    },
+    {
+      "numero": 6,
+      "desde": 25463,
+      "hasta": 30462,
+      "lineas_revisadas": 5000,
+      "estado": "revision_editorial_completa",
+      "nota": "Cobertura editorial provisional; pendiente QA global."
     }
   ],
   "objetivo_solicitado": {
+    "desde": 29928,
+    "hasta": 34927,
+    "lineas": 5000,
+    "lineas_revisadas": 5000,
+    "estado": "revision_editorial_completa",
+    "registros": 3227,
+    "traducciones_nuevas": 225,
+    "reutilizaciones_y_adaptaciones_exactas": 3002,
+    "archivos": [
+      "avance_29928_31369_es.csv",
+      "avance_31370_31605_es.csv",
+      "avance_31606_34927_es.csv"
+    ],
+    "qa": "ISO japonesa SHA-256 confirmado; reconstrucción de índice de recursos SCRIPTPACK.DAT, anclada al último offset publicado, con desplazamiento histórico +2348; coincidencias por secuencias de texto japonés e ID de evento; claves y marcadores cotejados."
+  },
+  "objetivo_anterior": {
     "desde": 24928,
     "hasta": 29927,
     "lineas": 5000,
@@ -111,26 +135,6 @@
     ],
     "qa": "Cotejo directo de ISO japonesa por SHA-256; extracción de tabla de eventos y textos CP932 de opcode 01 y narración script06 opcode 32; claves de todos los registros y marcadores cotejados."
   },
-  "objetivo_anterior": {
-    "desde": 19928,
-    "hasta": 24927,
-    "lineas": 5000,
-    "lineas_revisadas": 5000,
-    "estado": "revision_editorial_completa",
-    "registros": 3520,
-    "traducciones_nuevas": 581,
-    "reutilizaciones_y_adaptaciones_exactas": 2939,
-    "archivos": [
-      "avance_19928_22699_es.csv",
-      "avance_22700_22920_es.csv",
-      "avance_22921_23181_es.csv",
-      "avance_23182_23564_es.csv",
-      "avance_23565_23625_es.csv",
-      "avance_23626_23738_es.csv",
-      "avance_23739_24927_es.csv"
-    ],
-    "qa": "Claves de la extracción local y marcadores comprobados; sin reinserción."
-  },
-  "reutilizacion_exacta_acumulada_identificada": 12683,
-  "nota_ultimo_lote": "5000 líneas fuente de referencia, 3429 registros, 690 propuestas nuevas y 2739 reutilizaciones por igualdad binaria o secuencia textual japonesa verificada, 781 encabezados. ISO JP SHA-256 confirmado. Las pausas que el índice histórico omite quedan aparte, sin contarlas. Falta QA de hablantes, nombres y términos (Hermes, Fátima, Inochium, bouillon), reconciliar archivo alternativo solapado y discrepancia del total histórico. Sin reinserción ni PPSSPP."
+  "reutilizacion_exacta_acumulada_identificada": 15685,
+  "nota_ultimo_lote": "5000 líneas de referencia, 3227 registros: 225 propuestas nuevas y 3002 coincidencias de secuencias japonesas con mismo evento. 883 encabezados. ISO original SHA-256 confirmado. Índice reconstruido a partir de SCRIPTPACK.DAT con desplazamiento histórico +2348 comprobado en anclas del capítulo 7; pendiente reconciliación global del total de referencia. Nombres de demonios, nombres propios, voces y terminología provisionales. Sin reinserción ni PPSSPP."
 }
