@@ -2,21 +2,21 @@
   "fuente": "GAME_SCRIPT_JP.txt",
   "sha256_iso_fuente_documentado": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
   "lineas_totales_fuente": 64263,
-  "lineas_fuente_revisadas_hasta": 14927,
+  "lineas_fuente_revisadas_hasta": 15462,
   "lineas_por_bloque": 5000,
-  "registros_es_consolidados": 10465,
-  "eventos_consolidados": 2217,
+  "registros_es_consolidados": 10889,
+  "eventos_consolidados": 2268,
   "lote_anterior": {
-    "desde": 14820,
-    "hasta": 14927,
-    "archivo": "avance_14820_14927_es.csv",
-    "commit": "c764c19ab0a392105fc48dc842ec5f274e641677",
-    "ultimo_offset": "00021925"
+    "desde": 14928,
+    "hasta": 15462,
+    "archivo": "avance_14928_15462_es.csv",
+    "commit": "4c2b3a6b54314e3c425eb7972c55a4e9df97017a",
+    "ultimo_offset": "000095A0"
   },
   "siguiente_bloque": {
-    "desde": 14928,
-    "hasta": 19458,
-    "primer_evento": "314"
+    "desde": 15463,
+    "hasta": 19927,
+    "primer_evento": "201417"
   },
   "registros_historicos_no_alineados": 185,
   "alcance": "ISO japonesa; DLC pendientes de extracción/alineación",
@@ -35,24 +35,23 @@
     "hablantes_confirmados": false,
     "nota_eventos": "Número de encabezados de evento traducidos, no IDs numéricos distintos; algunos eventos se repiten en el recurso con otros offsets.",
     "nota_visibilidad": "87 registros explícitamente marcados requiere_validacion_visibilidad en último lote; no se presupone que otros sean visibles; pendientes de cotejo técnico.",
-    "nota_unicidad_ultimo_lote": "106 offsets distintos transcritos del evento 313; sin auditoría global."
+    "nota_unicidad_ultimo_lote": "424 claves únicas en lote; cotejo de secuencia línea/recurso/evento/offset contra extracción local, hash 965506457; marcador ￥ conservado. Sin auditoría histórica global."
   },
   "publicacion": "Solo propuestas españolas y metadatos; no se copia el guion japonés íntegro ni la ISO.",
   "ventana_actual": {
-    "numero": 3,
-    "desde": 10463,
-    "hasta": 15462,
-    "lineas_revisadas": 4465,
-    "estado": "en_revision",
-    "nota": "Evento 210 conservado íntegro al cruzar límite."
+    "numero": 4,
+    "desde": 15463,
+    "hasta": 20462,
+    "lineas_revisadas": 0,
+    "estado": "en_revision"
   },
   "registros_pendientes_visibilidad_identificados": 87,
-  "registros_propuesta_editorial": 10378,
+  "registros_propuesta_editorial": 10802,
   "auditoria_acumulada": {
     "registros_anteriores_verificados": 1506,
     "duplicados_anteriores": 0,
-    "registros_nuevos_desde_auditoria": 8959,
-    "rango_contiguo": "1-14927",
+    "registros_nuevos_desde_auditoria": 9383,
+    "rango_contiguo": "1-15462",
     "nota": "Identificadores únicos por recurso y offset en cada lote; comprobación global anterior hasta línea 2029."
   },
   "ventanas_completadas": [
@@ -69,20 +68,28 @@
       "hasta": 10462,
       "lineas_revisadas": 5000,
       "estado": "revision_editorial_completa"
+    },
+    {
+      "numero": 3,
+      "desde": 10463,
+      "hasta": 15462,
+      "lineas_revisadas": 5000,
+      "estado": "revision_editorial_completa",
+      "nota": "Cobertura provisional; pendiente QA integral."
     }
   ],
   "objetivo_solicitado": {
+    "desde": 14928,
+    "hasta": 19927,
+    "lineas": 5000,
+    "lineas_revisadas": 535
+  },
+  "objetivo_anterior": {
     "desde": 14459,
     "hasta": 19458,
     "lineas": 5000,
     "lineas_revisadas": 469
   },
-  "objetivo_anterior": {
-    "desde": 14141,
-    "hasta": 19140,
-    "lineas": 5000,
-    "lineas_revisadas": 318
-  },
-  "reutilizacion_exacta_acumulada_identificada": 4361,
-  "nota_ultimo_lote": "106 propuestas editoriales, evento 313, sin reinserción. La extracción local disponible tiene 58.882 líneas según wc -l frente a 64.263 del guion de referencia; los offsets y numeración coinciden en el tramo inspeccionado. Pendiente reconciliar totales, verificar hablantes y terminología."
+  "reutilizacion_exacta_acumulada_identificada": 4487,
+  "nota_ultimo_lote": "298 propuestas nuevas y 126 coincidencias japonesas exactas cotejadas en variantes, con metadatos independientes; 51 encabezados. Grafías de nombres, términos y hablantes provisionales. Sin reinserción ni PPSSPP. Total de extracción local discrepante con referencia histórica."
 }
