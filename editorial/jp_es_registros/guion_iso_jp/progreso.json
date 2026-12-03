@@ -2,26 +2,26 @@
   "fuente": "GAME_SCRIPT_JP.txt",
   "sha256_iso_fuente_documentado": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
   "lineas_totales_fuente": 64263,
-  "lineas_fuente_revisadas_hasta": 7035,
+  "lineas_fuente_revisadas_hasta": 7992,
   "lineas_por_bloque": 5000,
-  "registros_es_consolidados": 4920,
-  "eventos_consolidados": 1047,
+  "registros_es_consolidados": 5539,
+  "eventos_consolidados": 1216,
   "lote_anterior": {
-    "desde": 6535,
-    "hasta": 7035,
-    "archivo": "avance_06535_07035_es.csv",
-    "commit": "670d261930f216cf5cfd44f575d4cc1409c9bb1b",
-    "ultimo_offset": "0000AD2B"
+    "desde": 7036,
+    "hasta": 7992,
+    "archivo": "avance_07036_07992_es.csv",
+    "commit": "556c77e1d75d156846b6aaef817ba4297db359dd",
+    "ultimo_offset": "00010775"
   },
   "siguiente_bloque": {
-    "desde": 7036,
+    "desde": 7993,
     "hasta": 10462,
-    "primer_evento": "202302"
+    "primer_evento": "210121"
   },
   "registros_historicos_no_alineados": 185,
   "alcance": "ISO japonesa; DLC pendientes de extracción/alineación",
   "qa": {
-    "ids_unicos": 4920,
+    "ids_unicos": 5539,
     "marcadores_comprobados": [
       "A1",
       "￥",
@@ -42,17 +42,17 @@
     "numero": 2,
     "desde": 5463,
     "hasta": 10462,
-    "lineas_revisadas": 1573,
+    "lineas_revisadas": 2530,
     "estado": "en_revision",
     "nota": "Se preservó íntegro el evento 280301 al cruzar el límite de ventana."
   },
   "registros_pendientes_visibilidad_identificados": 87,
-  "registros_propuesta_editorial": 4833,
+  "registros_propuesta_editorial": 5452,
   "auditoria_acumulada": {
     "registros_anteriores_verificados": 1506,
     "duplicados_anteriores": 0,
-    "registros_nuevos_desde_auditoria": 3414,
-    "rango_contiguo": "1-7035",
+    "registros_nuevos_desde_auditoria": 4033,
+    "rango_contiguo": "1-7992",
     "nota": "Identificadores únicos por recurso y offset en cada lote; comprobación global anterior hasta línea 2029."
   },
   "ventanas_completadas": [
@@ -68,7 +68,7 @@
     "desde": 6535,
     "hasta": 11534,
     "lineas": 5000,
-    "lineas_revisadas": 501
+    "lineas_revisadas": 1458
   },
   "objetivo_anterior": {
     "desde": 5879,
@@ -76,5 +76,5 @@
     "lineas": 10000,
     "lineas_revisadas": 656
   },
-  "reutilizacion_exacta_acumulada_identificada": 307
+  "reutilizacion_exacta_acumulada_identificada": 926
 }
