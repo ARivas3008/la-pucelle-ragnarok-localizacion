@@ -2,26 +2,26 @@
   "fuente": "GAME_SCRIPT_JP.txt",
   "sha256_iso_fuente_documentado": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
   "lineas_totales_fuente": 64263,
-  "lineas_fuente_revisadas_hasta": 14140,
+  "lineas_fuente_revisadas_hasta": 14458,
   "lineas_por_bloque": 5000,
-  "registros_es_consolidados": 9702,
-  "eventos_consolidados": 2205,
+  "registros_es_consolidados": 10014,
+  "eventos_consolidados": 2208,
   "lote_anterior": {
-    "desde": 12212,
-    "hasta": 14140,
-    "archivo": "avance_12212_14140_es.csv",
-    "commit": "2aa971d02e85d0651988cc844b8886bb79c05087",
-    "ultimo_offset": "0001B731"
+    "desde": 14141,
+    "hasta": 14458,
+    "archivo": "avance_14141_14458_es.csv",
+    "commit": "4f3cb4811ba863b40b6b537915f14ce050693b1f",
+    "ultimo_offset": "0001DE05"
   },
   "siguiente_bloque": {
-    "desde": 14141,
-    "hasta": 15462,
-    "primer_evento": "pendiente de lectura; posible continuación evento 130"
+    "desde": 14459,
+    "hasta": 19140,
+    "primer_evento": "304"
   },
   "registros_historicos_no_alineados": 185,
   "alcance": "ISO japonesa; DLC pendientes de extracción/alineación",
   "qa": {
-    "ids_unicos": 9702,
+    "ids_unicos": 10014,
     "marcadores_comprobados": [
       "A1",
       "￥",
@@ -42,17 +42,17 @@
     "numero": 3,
     "desde": 10463,
     "hasta": 15462,
-    "lineas_revisadas": 3678,
+    "lineas_revisadas": 3996,
     "estado": "en_revision",
     "nota": "Evento 210 conservado íntegro al cruzar límite."
   },
   "registros_pendientes_visibilidad_identificados": 87,
-  "registros_propuesta_editorial": 9615,
+  "registros_propuesta_editorial": 9927,
   "auditoria_acumulada": {
     "registros_anteriores_verificados": 1506,
     "duplicados_anteriores": 0,
-    "registros_nuevos_desde_auditoria": 8196,
-    "rango_contiguo": "1-14140",
+    "registros_nuevos_desde_auditoria": 8508,
+    "rango_contiguo": "1-14458",
     "nota": "Identificadores únicos por recurso y offset en cada lote; comprobación global anterior hasta línea 2029."
   },
   "ventanas_completadas": [
@@ -72,16 +72,17 @@
     }
   ],
   "objetivo_solicitado": {
+    "desde": 14141,
+    "hasta": 19140,
+    "lineas": 5000,
+    "lineas_revisadas": 318
+  },
+  "objetivo_anterior": {
     "desde": 10164,
     "hasta": 15163,
     "lineas": 5000,
     "lineas_revisadas": 3977
   },
-  "objetivo_anterior": {
-    "desde": 6535,
-    "hasta": 11534,
-    "lineas": 5000,
-    "lineas_revisadas": 3629
-  },
-  "reutilizacion_exacta_acumulada_identificada": 4361
+  "reutilizacion_exacta_acumulada_identificada": 4361,
+  "nota_ultimo_lote": "Traducción directa de tres eventos completos y cierre de evento 130. SHA-256 de ISO reproducido; coincidencia del offset 0001B731 y línea 14140. Control local de recuento, offsets únicos en lote y conservación de ￥; pendiente cotejo técnico, hablantes y glosario global. Ventana de 5000 incompleta."
 }
