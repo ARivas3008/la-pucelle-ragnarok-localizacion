@@ -2,20 +2,20 @@
   "fuente": "GAME_SCRIPT_JP.txt",
   "sha256_iso_fuente_documentado": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
   "lineas_totales_fuente": 64263,
-  "lineas_fuente_revisadas_hasta": 34927,
+  "lineas_fuente_revisadas_hasta": 39927,
   "lineas_por_bloque": 5000,
-  "registros_es_consolidados": 24101,
-  "eventos_consolidados": 5379,
+  "registros_es_consolidados": 27437,
+  "eventos_consolidados": 6203,
   "lote_anterior": {
-    "desde": 31606,
-    "hasta": 34927,
-    "archivo": "avance_31606_34927_es.csv",
-    "commit": "c4b8995c59cb8192dbae041d62b31562e17fedda",
-    "ultimo_offset": "0001A9E9"
+    "desde": 38918,
+    "hasta": 39927,
+    "archivo": "avance_38918_39927_es.csv",
+    "commit": "d71da807a5b2b4a2d972c569dd7db6461244865b",
+    "ultimo_offset": "0000DD4D"
   },
   "siguiente_bloque": {
-    "desde": 34928,
-    "hasta": 39927
+    "desde": 39928,
+    "hasta": 44927
   },
   "registros_historicos_no_alineados": 185,
   "alcance": "ISO japonesa; DLC pendientes de extracción/alineación",
@@ -34,23 +34,23 @@
     "hablantes_confirmados": false,
     "nota_eventos": "Número de encabezados de evento traducidos, no IDs numéricos distintos; algunos eventos se repiten en el recurso con otros offsets.",
     "nota_visibilidad": "87 registros explícitamente marcados requiere_validacion_visibilidad en último lote; no se presupone que otros sean visibles; pendientes de cotejo técnico.",
-    "nota_unicidad_ultimo_lote": "3227 claves recurso/offset únicas y números de línea únicos; hash de secuencia 2411498672 cotejado con extracción local; 17 registros con marcadores preservados; sin vacíos. Ocho registros mantienen alias múltiples de la tabla original (0,219101 y 0,220101); no se pierde información. No auditoría histórica global."
+    "nota_unicidad_ultimo_lote": "3336 claves recurso/offset y líneas únicas, hash 3916195357 cotejado con extracción ISO; 24 registros con marcadores conservados; sin vacíos, orden correcto. No auditoría histórica global."
   },
   "publicacion": "Solo propuestas españolas y metadatos; no se copia el guion japonés íntegro ni la ISO.",
   "ventana_actual": {
-    "numero": 7,
-    "desde": 30463,
-    "hasta": 35462,
+    "numero": 8,
+    "desde": 35463,
+    "hasta": 40462,
     "lineas_revisadas": 4465,
     "estado": "en_revision"
   },
   "registros_pendientes_visibilidad_identificados": 87,
-  "registros_propuesta_editorial": 24014,
+  "registros_propuesta_editorial": 27350,
   "auditoria_acumulada": {
     "registros_anteriores_verificados": 1506,
     "duplicados_anteriores": 0,
-    "registros_nuevos_desde_auditoria": 22595,
-    "rango_contiguo": "1-34927",
+    "registros_nuevos_desde_auditoria": 25931,
+    "rango_contiguo": "1-39927",
     "nota": "Identificadores únicos por recurso y offset en cada lote; comprobación global anterior hasta línea 2029."
   },
   "ventanas_completadas": [
@@ -99,9 +99,35 @@
       "lineas_revisadas": 5000,
       "estado": "revision_editorial_completa",
       "nota": "Cobertura editorial provisional; pendiente QA global."
+    },
+    {
+      "numero": 7,
+      "desde": 30463,
+      "hasta": 35462,
+      "lineas_revisadas": 5000,
+      "estado": "revision_editorial_completa",
+      "nota": "Cobertura editorial provisional; pendiente QA global."
     }
   ],
   "objetivo_solicitado": {
+    "desde": 34928,
+    "hasta": 39927,
+    "lineas": 5000,
+    "lineas_revisadas": 5000,
+    "estado": "revision_editorial_completa",
+    "registros": 3336,
+    "traducciones_nuevas": 494,
+    "reutilizaciones_y_adaptaciones_exactas": 2842,
+    "archivos": [
+      "avance_34928_34995_es.csv",
+      "avance_34996_35263_es.csv",
+      "avance_35264_38647_es.csv",
+      "avance_38648_38917_es.csv",
+      "avance_38918_39927_es.csv"
+    ],
+    "qa": "SHA-256 de ISO original confirmado; lectura de tabla de eventos SCRIPTPACK.DAT y textos CP932, índice reconstruido con ancla 34927 y delta histórico +2348; igualdad de texto japonés, evento y diferencia de offsets constante para reutilizaciones; hashes de metadatos origen/destino cotejados."
+  },
+  "objetivo_anterior": {
     "desde": 29928,
     "hasta": 34927,
     "lineas": 5000,
@@ -117,24 +143,6 @@
     ],
     "qa": "ISO japonesa SHA-256 confirmado; reconstrucción de índice de recursos SCRIPTPACK.DAT, anclada al último offset publicado, con desplazamiento histórico +2348; coincidencias por secuencias de texto japonés e ID de evento; claves y marcadores cotejados."
   },
-  "objetivo_anterior": {
-    "desde": 24928,
-    "hasta": 29927,
-    "lineas": 5000,
-    "lineas_revisadas": 5000,
-    "estado": "revision_editorial_completa",
-    "registros": 3429,
-    "traducciones_nuevas": 690,
-    "reutilizaciones_y_adaptaciones_exactas": 2739,
-    "archivos": [
-      "avance_24928_27125_es.csv",
-      "avance_27126_27623_es.csv",
-      "avance_27624_27801_es.csv",
-      "avance_27802_27983_es.csv",
-      "avance_27984_29927_es.csv"
-    ],
-    "qa": "Cotejo directo de ISO japonesa por SHA-256; extracción de tabla de eventos y textos CP932 de opcode 01 y narración script06 opcode 32; claves de todos los registros y marcadores cotejados."
-  },
-  "reutilizacion_exacta_acumulada_identificada": 15685,
-  "nota_ultimo_lote": "5000 líneas de referencia, 3227 registros: 225 propuestas nuevas y 3002 coincidencias de secuencias japonesas con mismo evento. 883 encabezados. ISO original SHA-256 confirmado. Índice reconstruido a partir de SCRIPTPACK.DAT con desplazamiento histórico +2348 comprobado en anclas del capítulo 7; pendiente reconciliación global del total de referencia. Nombres de demonios, nombres propios, voces y terminología provisionales. Sin reinserción ni PPSSPP."
+  "reutilizacion_exacta_acumulada_identificada": 18527,
+  "nota_ultimo_lote": "5000 líneas de referencia: 3336 registros, 494 propuestas nuevas, 2842 reutilizaciones por igualdad japonesa y evento, 824 encabezados; voces y grafías de Yattanya, Dana Albijouaise, Fiançailles provisionales. Índice histórico reconstruido con delta +2348; reconciliación global pendiente. Sin reinserción ni PPSSPP."
 }
