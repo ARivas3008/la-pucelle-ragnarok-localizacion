@@ -2,44 +2,55 @@
   "fuente": "GAME_SCRIPT_JP.txt",
   "sha256_iso_fuente_documentado": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
   "lineas_totales_fuente": 64263,
-  "lineas_fuente_revisadas_hasta": 2029,
+  "lineas_fuente_revisadas_hasta": 2451,
   "lineas_por_bloque": 5000,
-  "registros_es_consolidados": 1506,
-  "eventos_consolidados": 259,
+  "registros_es_consolidados": 1773,
+  "eventos_consolidados": 333,
   "lote_anterior": {
-    "desde": 1651,
-    "hasta": 2029,
-    "archivo": "avance_01651_02029_es.csv",
-    "commit": "4becbc2976134770220ba1522bea2b38d711dcdf",
-    "ultimo_offset": "00012E0D"
+    "desde": 2030,
+    "hasta": 2451,
+    "archivo": "avance_02030_02451_es.csv",
+    "commit": "c3eb2546a1f4958065e591313625c03996568393",
+    "ultimo_offset": "00008BC3"
   },
   "siguiente_bloque": {
-    "desde": 2030,
+    "desde": 2452,
     "hasta": 5462,
-    "primer_evento": "1905"
+    "primer_evento": "201301"
   },
   "registros_historicos_no_alineados": 185,
   "alcance": "ISO japonesa; DLC pendientes de extracción/alineación",
   "qa": {
-    "ids_unicos": 1506,
+    "ids_unicos": 1773,
     "marcadores_comprobados": [
       "A1",
       "￥",
       "□",
       "△",
       "○",
-      "♪"
+      "♪",
+      "†"
     ],
     "reinsercion": false,
     "ppsspp": false,
     "hablantes_confirmados": false,
-    "nota_eventos": "Número de encabezados de evento traducidos, no IDs numéricos distintos; algunos eventos se repiten en el recurso con otros offsets."
+    "nota_eventos": "Número de encabezados de evento traducidos, no IDs numéricos distintos; algunos eventos se repiten en el recurso con otros offsets.",
+    "nota_visibilidad": "87 registros explícitamente marcados requiere_validacion_visibilidad en último lote; no se presupone que otros sean visibles; pendientes de cotejo técnico."
   },
   "publicacion": "Solo propuestas españolas y metadatos; no se copia el guion japonés íntegro ni la ISO.",
   "ventana_actual": {
     "desde": 463,
     "hasta": 5462,
-    "lineas_revisadas": 1567,
+    "lineas_revisadas": 1989,
     "estado": "en_revision"
+  },
+  "registros_pendientes_visibilidad_identificados": 87,
+  "registros_propuesta_editorial": 1686,
+  "auditoria_acumulada": {
+    "registros_anteriores_verificados": 1506,
+    "duplicados_anteriores": 0,
+    "registros_nuevos": 267,
+    "rango_contiguo": "1-2451",
+    "nota": "Los IDs se distinguen por recurso y offset; los encabezados de evento pueden repetirse."
   }
 }
