@@ -2,21 +2,21 @@
   "fuente": "GAME_SCRIPT_JP.txt",
   "sha256_iso_fuente_documentado": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
   "lineas_totales_fuente": 64263,
-  "lineas_fuente_revisadas_hasta": 15462,
+  "lineas_fuente_revisadas_hasta": 18618,
   "lineas_por_bloque": 5000,
-  "registros_es_consolidados": 10889,
-  "eventos_consolidados": 2268,
+  "registros_es_consolidados": 12889,
+  "eventos_consolidados": 2846,
   "lote_anterior": {
-    "desde": 14928,
-    "hasta": 15462,
-    "archivo": "avance_14928_15462_es.csv",
-    "commit": "4c2b3a6b54314e3c425eb7972c55a4e9df97017a",
-    "ultimo_offset": "000095A0"
+    "desde": 15463,
+    "hasta": 18618,
+    "archivo": "avance_15463_18618_es.csv",
+    "commit": "832e4ef4b9d65a641f849ffcf3dc8f06bc1a5fdc",
+    "ultimo_offset": "0001B5E9"
   },
   "siguiente_bloque": {
-    "desde": 15463,
+    "desde": 18619,
     "hasta": 19927,
-    "primer_evento": "201417"
+    "primer_evento": "401"
   },
   "registros_historicos_no_alineados": 185,
   "alcance": "ISO japonesa; DLC pendientes de extracción/alineación",
@@ -35,23 +35,23 @@
     "hablantes_confirmados": false,
     "nota_eventos": "Número de encabezados de evento traducidos, no IDs numéricos distintos; algunos eventos se repiten en el recurso con otros offsets.",
     "nota_visibilidad": "87 registros explícitamente marcados requiere_validacion_visibilidad en último lote; no se presupone que otros sean visibles; pendientes de cotejo técnico.",
-    "nota_unicidad_ultimo_lote": "424 claves únicas en lote; cotejo de secuencia línea/recurso/evento/offset contra extracción local, hash 965506457; marcador ￥ conservado. Sin auditoría histórica global."
+    "nota_unicidad_ultimo_lote": "2000 claves distintas; eventos completos idénticos en japonés y mismo ID de evento, desplazamiento -384; huellas fuente 3603875939 y destino 3661292027; 12 registros con marcadores cotejados; sin auditoría global."
   },
   "publicacion": "Solo propuestas españolas y metadatos; no se copia el guion japonés íntegro ni la ISO.",
   "ventana_actual": {
     "numero": 4,
     "desde": 15463,
     "hasta": 20462,
-    "lineas_revisadas": 0,
+    "lineas_revisadas": 3156,
     "estado": "en_revision"
   },
   "registros_pendientes_visibilidad_identificados": 87,
-  "registros_propuesta_editorial": 10802,
+  "registros_propuesta_editorial": 12802,
   "auditoria_acumulada": {
     "registros_anteriores_verificados": 1506,
     "duplicados_anteriores": 0,
-    "registros_nuevos_desde_auditoria": 9383,
-    "rango_contiguo": "1-15462",
+    "registros_nuevos_desde_auditoria": 11383,
+    "rango_contiguo": "1-18618",
     "nota": "Identificadores únicos por recurso y offset en cada lote; comprobación global anterior hasta línea 2029."
   },
   "ventanas_completadas": [
@@ -82,7 +82,7 @@
     "desde": 14928,
     "hasta": 19927,
     "lineas": 5000,
-    "lineas_revisadas": 535
+    "lineas_revisadas": 3691
   },
   "objetivo_anterior": {
     "desde": 14459,
@@ -90,6 +90,6 @@
     "lineas": 5000,
     "lineas_revisadas": 469
   },
-  "reutilizacion_exacta_acumulada_identificada": 4487,
-  "nota_ultimo_lote": "298 propuestas nuevas y 126 coincidencias japonesas exactas cotejadas en variantes, con metadatos independientes; 51 encabezados. Grafías de nombres, términos y hablantes provisionales. Sin reinserción ni PPSSPP. Total de extracción local discrepante con referencia histórica."
+  "reutilizacion_exacta_acumulada_identificada": 6487,
+  "nota_ultimo_lote": "2000 reutilizaciones exactas verificadas de eventos completos en talk03_jp.dat a talk04_jp.dat, con offsets propios y terminología heredada provisional. Detectado archivo editorial alternativo avance_14820_15231_es.csv solapado con lotes canónicos, no sumado al contador; pendiente reconciliación. Sin reinserción/PPSSPP."
 }
