@@ -2,26 +2,26 @@
   "fuente": "GAME_SCRIPT_JP.txt",
   "sha256_iso_fuente_documentado": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
   "lineas_totales_fuente": 64263,
-  "lineas_fuente_revisadas_hasta": 14458,
+  "lineas_fuente_revisadas_hasta": 14819,
   "lineas_por_bloque": 5000,
-  "registros_es_consolidados": 10014,
-  "eventos_consolidados": 2208,
+  "registros_es_consolidados": 10359,
+  "eventos_consolidados": 2216,
   "lote_anterior": {
-    "desde": 14141,
-    "hasta": 14458,
-    "archivo": "avance_14141_14458_es.csv",
-    "commit": "28214a38663edb4a86ae72beb09ef436705ef561",
-    "ultimo_offset": "0001DE05"
+    "desde": 14459,
+    "hasta": 14819,
+    "archivo": "avance_14459_14819_es.csv",
+    "commit": "b4ff0d96fbb52624ef3cd98c8cc87c1a43b7b552",
+    "ultimo_offset": "00020B15"
   },
   "siguiente_bloque": {
-    "desde": 14459,
-    "hasta": 19140,
-    "primer_evento": "304"
+    "desde": 14820,
+    "hasta": 19458,
+    "primer_evento": "313"
   },
   "registros_historicos_no_alineados": 185,
   "alcance": "ISO japonesa; DLC pendientes de extracción/alineación",
   "qa": {
-    "ids_unicos": 10014,
+    "ids_unicos": 10359,
     "marcadores_comprobados": [
       "A1",
       "￥",
@@ -36,24 +36,24 @@
     "hablantes_confirmados": false,
     "nota_eventos": "Número de encabezados de evento traducidos, no IDs numéricos distintos; algunos eventos se repiten en el recurso con otros offsets.",
     "nota_visibilidad": "87 registros explícitamente marcados requiere_validacion_visibilidad en último lote; no se presupone que otros sean visibles; pendientes de cotejo técnico.",
-    "nota_unicidad_ultimo_lote": "312 claves coinciden con extracción local, sin duplicados dentro del lote; no se ha revalidado la totalidad de IDs históricos."
+    "nota_unicidad_ultimo_lote": "345 claves coinciden con extracción local, huella 704399763; sin duplicados dentro del lote; no revalidado el conjunto histórico."
   },
   "publicacion": "Solo propuestas españolas y metadatos; no se copia el guion japonés íntegro ni la ISO.",
   "ventana_actual": {
     "numero": 3,
     "desde": 10463,
     "hasta": 15462,
-    "lineas_revisadas": 3996,
+    "lineas_revisadas": 4357,
     "estado": "en_revision",
     "nota": "Evento 210 conservado íntegro al cruzar límite."
   },
   "registros_pendientes_visibilidad_identificados": 87,
-  "registros_propuesta_editorial": 9927,
+  "registros_propuesta_editorial": 10272,
   "auditoria_acumulada": {
     "registros_anteriores_verificados": 1506,
     "duplicados_anteriores": 0,
-    "registros_nuevos_desde_auditoria": 8508,
-    "rango_contiguo": "1-14458",
+    "registros_nuevos_desde_auditoria": 8853,
+    "rango_contiguo": "1-14819",
     "nota": "Identificadores únicos por recurso y offset en cada lote; comprobación global anterior hasta línea 2029."
   },
   "ventanas_completadas": [
@@ -73,17 +73,17 @@
     }
   ],
   "objetivo_solicitado": {
+    "desde": 14459,
+    "hasta": 19458,
+    "lineas": 5000,
+    "lineas_revisadas": 361
+  },
+  "objetivo_anterior": {
     "desde": 14141,
     "hasta": 19140,
     "lineas": 5000,
     "lineas_revisadas": 318
   },
-  "objetivo_anterior": {
-    "desde": 10164,
-    "hasta": 15163,
-    "lineas": 5000,
-    "lineas_revisadas": 3977
-  },
   "reutilizacion_exacta_acumulada_identificada": 4361,
-  "nota_ultimo_lote": "Traducción directa de tres eventos completos y cierre de evento 130. SHA-256 de ISO reproducido; coincidencia del offset 0001B731 y línea 14140. Control local de recuento, offsets únicos en lote y conservación de ￥; pendiente cotejo técnico, hablantes y glosario global. Ventana de 5000 incompleta. Segunda lectura de tratamientos y cotejo íntegro de 312 claves línea/recurso/evento/offset con extracción local; coincidencia de huella de control 3606178089. Las grafías de nombres institucionales y moneda son provisionales. No se ha efectuado auditoría global de IDs anteriores en este turno."
+  "nota_ultimo_lote": "345 propuestas traducidas directamente del japonés, 8 encabezados. Cotejo de claves con extracción local, marcadores ♪ y ￥ preservados; registros editoriales no insertables todavía. Se mantienen las dudas sobre hablantes, grafías y terminología. No se han ejecutado pruebas PPSSPP ni auditoría histórica global."
 }
