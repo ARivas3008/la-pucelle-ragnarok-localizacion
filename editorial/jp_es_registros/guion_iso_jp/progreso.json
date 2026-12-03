@@ -10,7 +10,7 @@
     "desde": 14141,
     "hasta": 14458,
     "archivo": "avance_14141_14458_es.csv",
-    "commit": "4f3cb4811ba863b40b6b537915f14ce050693b1f",
+    "commit": "28214a38663edb4a86ae72beb09ef436705ef561",
     "ultimo_offset": "0001DE05"
   },
   "siguiente_bloque": {
@@ -35,7 +35,8 @@
     "ppsspp": false,
     "hablantes_confirmados": false,
     "nota_eventos": "Número de encabezados de evento traducidos, no IDs numéricos distintos; algunos eventos se repiten en el recurso con otros offsets.",
-    "nota_visibilidad": "87 registros explícitamente marcados requiere_validacion_visibilidad en último lote; no se presupone que otros sean visibles; pendientes de cotejo técnico."
+    "nota_visibilidad": "87 registros explícitamente marcados requiere_validacion_visibilidad en último lote; no se presupone que otros sean visibles; pendientes de cotejo técnico.",
+    "nota_unicidad_ultimo_lote": "312 claves coinciden con extracción local, sin duplicados dentro del lote; no se ha revalidado la totalidad de IDs históricos."
   },
   "publicacion": "Solo propuestas españolas y metadatos; no se copia el guion japonés íntegro ni la ISO.",
   "ventana_actual": {
@@ -84,5 +85,5 @@
     "lineas_revisadas": 3977
   },
   "reutilizacion_exacta_acumulada_identificada": 4361,
-  "nota_ultimo_lote": "Traducción directa de tres eventos completos y cierre de evento 130. SHA-256 de ISO reproducido; coincidencia del offset 0001B731 y línea 14140. Control local de recuento, offsets únicos en lote y conservación de ￥; pendiente cotejo técnico, hablantes y glosario global. Ventana de 5000 incompleta."
+  "nota_ultimo_lote": "Traducción directa de tres eventos completos y cierre de evento 130. SHA-256 de ISO reproducido; coincidencia del offset 0001B731 y línea 14140. Control local de recuento, offsets únicos en lote y conservación de ￥; pendiente cotejo técnico, hablantes y glosario global. Ventana de 5000 incompleta. Segunda lectura de tratamientos y cotejo íntegro de 312 claves línea/recurso/evento/offset con extracción local; coincidencia de huella de control 3606178089. Las grafías de nombres institucionales y moneda son provisionales. No se ha efectuado auditoría global de IDs anteriores en este turno."
 }
