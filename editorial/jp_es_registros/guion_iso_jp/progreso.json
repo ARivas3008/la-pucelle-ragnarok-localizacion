@@ -2,26 +2,26 @@
   "fuente": "GAME_SCRIPT_JP.txt",
   "sha256_iso_fuente_documentado": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
   "lineas_totales_fuente": 64263,
-  "lineas_fuente_revisadas_hasta": 2451,
+  "lineas_fuente_revisadas_hasta": 2850,
   "lineas_por_bloque": 5000,
-  "registros_es_consolidados": 1773,
-  "eventos_consolidados": 333,
+  "registros_es_consolidados": 2021,
+  "eventos_consolidados": 408,
   "lote_anterior": {
-    "desde": 2030,
-    "hasta": 2451,
-    "archivo": "avance_02030_02451_es.csv",
-    "commit": "c3eb2546a1f4958065e591313625c03996568393",
-    "ultimo_offset": "00008BC3"
+    "desde": 2452,
+    "hasta": 2850,
+    "archivo": "avance_02452_02850_es.csv",
+    "commit": "ee0798778ef1bbef6988af84dc2d89abb0b76ded",
+    "ultimo_offset": "0000AEEB"
   },
   "siguiente_bloque": {
-    "desde": 2452,
+    "desde": 2851,
     "hasta": 5462,
-    "primer_evento": "201301"
+    "primer_evento": "202302"
   },
   "registros_historicos_no_alineados": 185,
   "alcance": "ISO japonesa; DLC pendientes de extracción/alineación",
   "qa": {
-    "ids_unicos": 1773,
+    "ids_unicos": 2021,
     "marcadores_comprobados": [
       "A1",
       "￥",
@@ -41,16 +41,16 @@
   "ventana_actual": {
     "desde": 463,
     "hasta": 5462,
-    "lineas_revisadas": 1989,
+    "lineas_revisadas": 2388,
     "estado": "en_revision"
   },
   "registros_pendientes_visibilidad_identificados": 87,
-  "registros_propuesta_editorial": 1686,
+  "registros_propuesta_editorial": 1934,
   "auditoria_acumulada": {
     "registros_anteriores_verificados": 1506,
     "duplicados_anteriores": 0,
-    "registros_nuevos": 267,
-    "rango_contiguo": "1-2451",
-    "nota": "Los IDs se distinguen por recurso y offset; los encabezados de evento pueden repetirse."
+    "registros_nuevos_desde_auditoria": 515,
+    "rango_contiguo": "1-2850",
+    "nota": "Identificadores únicos por recurso y offset en cada lote; comprobación global anterior hasta línea 2029."
   }
 }
