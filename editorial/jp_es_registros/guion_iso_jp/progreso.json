@@ -2,26 +2,26 @@
   "fuente": "GAME_SCRIPT_JP.txt",
   "sha256_iso_fuente_documentado": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
   "lineas_totales_fuente": 64263,
-  "lineas_fuente_revisadas_hasta": 6473,
+  "lineas_fuente_revisadas_hasta": 6534,
   "lineas_por_bloque": 5000,
-  "registros_es_consolidados": 4556,
+  "registros_es_consolidados": 4613,
   "eventos_consolidados": 952,
   "lote_anterior": {
-    "desde": 6251,
-    "hasta": 6473,
-    "archivo": "avance_06251_06473_es.csv",
-    "commit": "15d19f34449e8d20abb5a2f78321d004ff19ec48",
-    "ultimo_offset": "000214AD"
+    "desde": 6474,
+    "hasta": 6534,
+    "archivo": "avance_06474_06534_es.csv",
+    "commit": "25091988330a2afd4a59b1b9adb46c5f69123177",
+    "ultimo_offset": "0000805D"
   },
   "siguiente_bloque": {
-    "desde": 6474,
+    "desde": 6535,
     "hasta": 10462,
-    "primer_evento": "script01.dat"
+    "primer_evento": "talk02_jp.dat"
   },
   "registros_historicos_no_alineados": 185,
   "alcance": "ISO japonesa; DLC pendientes de extracción/alineación",
   "qa": {
-    "ids_unicos": 4556,
+    "ids_unicos": 4613,
     "marcadores_comprobados": [
       "A1",
       "￥",
@@ -42,17 +42,17 @@
     "numero": 2,
     "desde": 5463,
     "hasta": 10462,
-    "lineas_revisadas": 1011,
+    "lineas_revisadas": 1072,
     "estado": "en_revision",
     "nota": "Se preservó íntegro el evento 280301 al cruzar el límite de ventana."
   },
   "registros_pendientes_visibilidad_identificados": 87,
-  "registros_propuesta_editorial": 4469,
+  "registros_propuesta_editorial": 4526,
   "auditoria_acumulada": {
     "registros_anteriores_verificados": 1506,
     "duplicados_anteriores": 0,
-    "registros_nuevos_desde_auditoria": 3050,
-    "rango_contiguo": "1-6473",
+    "registros_nuevos_desde_auditoria": 3107,
+    "rango_contiguo": "1-6534",
     "nota": "Identificadores únicos por recurso y offset en cada lote; comprobación global anterior hasta línea 2029."
   },
   "ventanas_completadas": [
@@ -68,6 +68,6 @@
     "desde": 5879,
     "hasta": 15878,
     "lineas": 10000,
-    "lineas_revisadas": 595
+    "lineas_revisadas": 656
   }
 }
