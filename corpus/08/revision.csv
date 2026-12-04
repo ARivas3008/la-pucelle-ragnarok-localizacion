@@ -410,7 +410,7 @@
 8352,A mí esa gente de la Iglesia de la Madre Divina nunca me ha caído bien.,revisado,"聖母神教会 se refiere a la Iglesia de la Madre Divina, rival de la Iglesia de la Santa Doncella. Fuentes anglófonas confirman que son organizaciones diferentes.",https://www.mobygames.com/game/66480/la-pucelle-ragnar%C3%B8k/
 8353,"¡Andan encapuchados incluso a plena luz del día! ¡Más sospechosos, imposible!",revisado,"フード = capucha, no prenda moderna «sudadera». Se conserva el tono receloso de un anciano.",
 8354,¡Hace un rato vino uno de sus fieles a intentar convertirme!,revisado,,
-8355,"«¡Si se une ahora a la Iglesia de la Madre Divina, le regalamos un vale para un viaje a unas aguas termales!»",revisado,"Ajuste de la publicidad religiosa en estilo de oferta comercial, conservando el vale para termas.",
+8355,"«¡Si se une ahora a la Iglesia de la Madre Divina, le garantizamos un vale de regalo para un viaje a unas termas!»",revisado,"Ajuste de la publicidad religiosa en estilo de oferta comercial, conservando el vale para termas. | Cotejo transversal 03: Recupera もれなく: incentivo garantizado para todos los nuevos fieles; mantiene voz publicitaria.",entrada.csv; contexto de escena
 8356,"¡Eso fue lo que me soltó, el muy caradura!",revisado,ぬかしおって expresa desprecio por lo dicho; no significa «etcétera».,
 8357,¡Y pensar que estuve a punto de hacerme fiel suyo!,revisado,,
 8358,Parece que los de la banda del Escargot han venido… ¿Qué fechoría estarán tramando?,revisado,"エスカルゴ団 = banda asociada al Escargot, no «banda de los caracoles».",
@@ -451,7 +451,7 @@
 8393,¿Lo derrotaste?,revisado,"退治したのかい se refiere al Señor del Bosque, singular.",
 8394,Dicen que el castillo de Cresson está patas arriba por los rumores del fantasma del Caballero Oscuro.,revisado,"黒騎士のユウレイ, fantasma del caballero de armadura negra: se conserva «Caballero Oscuro» por continuidad de esta escena.",
 8395,Qué aburrimiento…,revisado,,
-8396,"Prier, ¿qué te parece una cita conmigo?",revisado,,
+8396,"Prier, ¿qué te parece una cita con este viejo?",revisado,"Cotejo transversal 03: Recupera おじさん, autodenominación del hablante; coherencia con 8383.",entrada.csv; contexto de escena
 8397,¡Pues lo siento por ti!,revisado,おあいにくさま es rechazo despectivo; «lamento oír eso» invierte el sentido.,
 8398,¡Yo no tengo tiempo que perder!,revisado,,
 8399,"¿Verdad, Croix?",revisado,"クロワ = Croix, no Croissant.",
