@@ -20,26 +20,26 @@
 4947,¡Tenemos que apresurarnos...!,revisado,Conserva la frase suspensiva original.,
 4948,Éclair...,revisado,Vocativo aislado cotejado con エクレール; puntos suspensivos normalizados.,
 4949,"Te preocupa Homard, ¿verdad?",revisado,"オマール corresponde a Homard, no Omar; la formulación evita presumir género del interlocutor.",https://nisamerica.com/nis-classics/vol-3/la-pucelle
-4950,No...,revisado,Vacilación cotejada con いいえ.......,
-4951,Estoy segura de que él no perderá.,revisado,絶対に expresa convicción firme; sujeto masculino conservado.,
-4952,De verdad lo creo.,revisado,"わたしは、そう、信じています: reafirma la confianza, sin convertirse en un mero «creo que sí».",
-4953,Pero...,revisado,Se conserva la duda que interrumpe la afirmación anterior.,
+4950,No…,revisado,Vacilación cotejada con いいえ....... | Pasada 06: 10: elipsis uniforme.,"corpus/05/entrada.csv, grupo 4950"
+4951,"Él no perderá, de eso estoy segura.",revisado,"絶対に expresa convicción firme; sujeto masculino conservado. | Pasada 06: 4,6: conserva la certeza explícita de 絶対に.","corpus/05/entrada.csv, grupo 4951"
+4952,Eso es lo que creo.,revisado,"わたしは、そう、信じています: reafirma la confianza, sin convertirse en un mero «creo que sí». | Pasada 06: 6,8: conserva reafirmación de fe, tras la negación.","corpus/05/entrada.csv, grupo 4952"
+4953,Pero…,revisado,Se conserva la duda que interrumpe la afirmación anterior. | Pasada 06: 10: elipsis uniforme.,"corpus/05/entrada.csv, grupo 4953"
 4954,"Te entiendo, Éclair.",revisado,Grafía oficial Éclair; respuesta empática en el contexto.,https://nisamerica.com/nis-classics/vol-3/la-pucelle
 4955,"¡Deprisa, a la habitación de Hermes!",revisado,Llamada colectiva a acudir a su habitación.,
 4956,"¡Como dijo la diosa Poitreene, seamos la espada y el escudo que protejan a la Doncella de la Luz!",revisado,"光の聖女 corresponde al título Maiden of Light (Doncella de la Luz), no «Santa de la Luz»; Poitreene es la diosa.",https://nisamerica.com/nis-classics/vol-3/la-pucelle
 4957,"¡Protegeré a Alouette, cueste lo que cueste!",revisado,守ってみせる expresa determinación personal.,
-4958,¡Tú y Éclair tienen una mirada mucho más decidida!,revisado,"顔つき significa expresión del rostro, no belleza física. Evita «más guapos».",
-4959,¡Hay que mostrarles esa determinación a Prier y a Alouette cuanto antes!,revisado,"その顔 retoma las expresiones decididas de 4958, sin literalizar «esa cara».",
+4958,¡Tanto tú como Éclair muestran una mirada mucho más decidida!,revisado,"顔つき significa expresión del rostro, no belleza física. Evita «más guapos». | Pasada 06: 5,7: sujeto coordinado y naturalidad, conserva la valoración.","corpus/05/entrada.csv, grupo 4958"
+4959,¡Hay que mostrarles esas caras a Prier y a Alouette cuanto antes!,revisado,"その顔 retoma las expresiones decididas de 4958, sin literalizar «esa cara». | Pasada 06: 3,8: recupera 顔 y enlace con la mirada del diálogo anterior.","corpus/05/entrada.csv, grupo 4959"
 4960,¡Apresurémonos a la iglesia!,revisado,Imperativo exhortativo colectivo.,
 4961,"¡Deprisa, al bosque de Meuniere!",revisado,Nombre de zona coherente con Meuniere Forest de la versión inglesa.,https://gamefaqs.gamespot.com/ps2/566126-la-pucelle-tactics/faqs/82620/enemy-list
 4962,¡No permitiré que los de la Iglesia de la Madre Divina maten al guardián del bosque!,revisado,"聖母神教会 = Church of the Divine Mother, distinta de la Iglesia de la Doncella Sagrada; 森のヌシ es el guardián del bosque.",https://www.worthplaying.com/article/2004/4/27/previews/16673-ps2-preview-la-pucelle-tactics/
-4963,"Tenías razón, hermana...",revisado,"姉さん como apelación directa, no afirmación sobre una hermana ausente; se conserva la duda final.",
+4963,"Tenías razón, hermana…",revisado,"姉さん como apelación directa, no afirmación sobre una hermana ausente; se conserva la duda final. | Pasada 06: 10: elipsis uniforme.","corpus/05/entrada.csv, grupo 4963"
 4964,"¡En cualquier caso, vayamos deprisa al bosque de Meuniere!",revisado,とにかく significa «en cualquier caso» y no «en fin» despectivo.,
 4965,¡El guardián del bosque está en peligro!,revisado,危険だ aquí indica peligro que amenaza al guardián; la MTL invertía el sentido.,
 4966,¡Ya te dije que era sospechoso! ¡Tiene cara de maleante!,revisado,悪党ヅラ es «cara de maleante»; mantiene el humor y descaro.,
 4967,"La próxima vez, mejor le damos una paliza a cualquiera que tenga cara de maleante.",revisado,Contraste humorístico con la prudencia del interlocutor; ブッ飛ばす denota golpear violentamente.,
-4968,"P-pero... ¿no te parece un poco exagerado, hermana?",revisado,"Se conserva el tartamudeo inicial そ, y la apelación 姉さん.",
-4969,Su suerte se acabó en cuanto aparecieron por la enfermería de la Iglesia de la Doncella Sagrada.,revisado,"病棟 es pabellón/enfermería, no sala de cuidados paliativos; 聖女会 remite a la facción de la Doncella Sagrada.",https://www.worthplaying.com/article/2004/4/27/previews/16673-ps2-preview-la-pucelle-tactics/
+4968,"P-pero… ¿no te parece demasiado extremo, hermana?",revisado,"Se conserva el tartamudeo inicial そ, y la apelación 姉さん. | Pasada 06: 6,7,10: conserva titubeo y grado de 極端すぎ.","corpus/05/entrada.csv, grupo 4968"
+4969,Su suerte se acabó en cuanto aparecieron por la enfermería de la Iglesia de la Santa Doncella.,revisado,"病棟 es pabellón/enfermería, no sala de cuidados paliativos; 聖女会 remite a la facción de la Doncella Sagrada. | Pasada 06: 8: unifica 聖女会 con 6737/6744 y 11427.","https://www.worthplaying.com/article/2004/4/27/previews/16673-ps2-preview-la-pucelle-tactics/ | corpus/05/entrada.csv, grupo 4969"
 4970,Quien hace el mal acaba recibiendo su castigo.,revisado,Frase sentenciosa sin añadir solemnidad ajena al japonés.,
 4971,Se lo buscaron.,revisado,自業自得: consecuencia de sus propios actos.,
 4972,"Tú también deberías andarte con ojo, Croix.",revisado,"クロワ es Croix (no Croissant), con advertencia burlona.",https://nisamerica.com/nis-classics/vol-3/la-pucelle

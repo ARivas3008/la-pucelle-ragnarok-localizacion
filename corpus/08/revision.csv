@@ -410,24 +410,24 @@
 8352,A mí esa gente de la Iglesia de la Madre Divina nunca me ha caído bien.,revisado,"聖母神教会 se refiere a la Iglesia de la Madre Divina, rival de la Iglesia de la Santa Doncella. Fuentes anglófonas confirman que son organizaciones diferentes.",https://www.mobygames.com/game/66480/la-pucelle-ragnar%C3%B8k/
 8353,"¡Andan encapuchados incluso a plena luz del día! ¡Más sospechosos, imposible!",revisado,"フード = capucha, no prenda moderna «sudadera». Se conserva el tono receloso de un anciano.",
 8354,¡Hace un rato vino uno de sus fieles a intentar convertirme!,revisado,,
-8355,"«¡Si se une ahora a la Iglesia de la Madre Divina, le garantizamos un vale de regalo para un viaje a unas termas!»",revisado,"Ajuste de la publicidad religiosa en estilo de oferta comercial, conservando el vale para termas. | Cotejo transversal 03: Recupera もれなく: incentivo garantizado para todos los nuevos fieles; mantiene voz publicitaria.",entrada.csv; contexto de escena
+8355,"«Si se une ahora a la Iglesia de la Madre Divina, recibirá sin falta un vale para un viaje a unas termas».",revisado,"Ajuste de la publicidad religiosa en estilo de oferta comercial, conservando el vale para termas. | Cotejo transversal 03: Recupera もれなく: incentivo garantizado para todos los nuevos fieles; mantiene voz publicitaria. | Pasada 06: 2,7,10: conserva garantía y elimina redundancia.","entrada.csv; contexto de escena | corpus/08/entrada.csv, grupo 8355"
 8356,"¡Eso fue lo que me soltó, el muy caradura!",revisado,ぬかしおって expresa desprecio por lo dicho; no significa «etcétera».,
-8357,¡Y pensar que estuve a punto de hacerme fiel suyo!,revisado,,
+8357,¡Casi me convierto sin darme cuenta!,revisado,"Pasada 06: 6,7: conserva humor de 思わず y 入信.","corpus/08/entrada.csv, grupo 8357"
 8358,Parece que los de la banda del Escargot han venido… ¿Qué fechoría estarán tramando?,revisado,"エスカルゴ団 = banda asociada al Escargot, no «banda de los caracoles».",
 8359,"¡Mientras uno es joven, hay que lanzarse sin miedo!",revisado,,
 8360,"¡Ánimo, jóvenes!",revisado,,
-8361,¿A que he quedado de lo más gallardo?,revisado,,
+8361,¿A que he quedado bastante bien hace un momento?,revisado,"Pasada 06: 6,7: conserva 今 y tono presumido, sin arcaísmo añadido.","corpus/08/entrada.csv, grupo 8361"
 8362,"¡No hace falta disimularlo, no hace falta!",revisado,,
 8363,¡Lo sé toooodo!,revisado,,
 8364,"En fin, ¡mucho ánimo!",revisado,"ファイト es exhortación a esforzarse, no orden de combatir.",
 8365,"Oye, tú eres monja, ¿no?",revisado,,
 8366,¿Para qué sirve la religión?,revisado,,
 8367,"Venga, dímelo.",revisado,,
-8368,Pues…,revisado,,
+8368,¿Eh?,revisado,"Pasada 06: 2,6: はて expresa desconcierto.","corpus/08/entrada.csv, grupo 8368"
 8369,¿Para qué servirá…?,revisado,,
-8370,¿De verdad existe la diosa?,revisado,,
-8371,"Ahora que lo pienso, yo tampoco la he visto nunca.",revisado,,
-8372,¿Por qué la gente se pelea en nombre de los dioses?,revisado,"神の名のもとに = «en nombre de los dioses», no «por los nombres de los dioses».",
+8370,¿De verdad existe Dios?,revisado,"Pasada 06: 2,8: かみさま general, no especifica género; cotejar contexto filosófico de 8372.","corpus/08/entrada.csv, grupo 8370"
+8371,"Ahora que lo pienso, yo tampoco lo he visto nunca.",revisado,"Pasada 06: 5,8: concordancia con 8370.","corpus/08/entrada.csv, grupo 8371"
+8372,¿Por qué la gente se pelea en nombre de Dios?,revisado,"神の名のもとに = «en nombre de los dioses», no «por los nombres de los dioses». | Pasada 06: 2,8: 神の名, singular genérico; conserva pregunta del niño.","corpus/08/entrada.csv, grupo 8372"
 8373,E-eso es…,revisado,,
 8374,¿De dónde venimos los seres humanos y adónde vamos?,revisado,,
 8375,¿No puedes hacer preguntas más propias de tu edad?,revisado,,

@@ -101,22 +101,22 @@
 2242,"¡Cállate, cállate, cállateeeee!",revisado,El original reitera tres imperativos y culmina en un alarido; corregido carácter espurio final del MTL.,
 2243,¡Croix!,revisado,"Cotejado directamente con el japonés y ambos grupos vecinos; revisados sentido, tono y signos de puntuación. Se comprobó el original japonés y se mantuvo la opción ya acertada, sin depender de la MTL.",
 2244,¡Recuerda quién eres en realidad!,revisado,"本当の姿 refiere a su verdadera naturaleza o identidad, no su aspecto físico.",
-2245,¡Tú no eres ningún príncipe de las tinieblas!,revisado,闇の王子 corresponde al título «príncipe de las tinieblas»; no confundir con 魔王. AVISO: RESEGMENTAR_2; cotejar distribución de cajas en la reinserción.,https://nisamerica.com/nis-classics/vol-3/la-pucelle
+2245,¡El verdadero Croix no es ningún príncipe de las tinieblas!,revisado,"闇の王子 corresponde al título «príncipe de las tinieblas»; no confundir con 魔王. AVISO: RESEGMENTAR_2; cotejar distribución de cajas en la reinserción. | Pasada 06: 2,8: recupera 本当のあなた, identidad real en paralelo con la línea anterior.","https://nisamerica.com/nis-classics/vol-3/la-pucelle | corpus/03/entrada.csv, grupo 2245"
 2246,¡No te dejes vencer por el poder de la oscuridad!,revisado,闇のちから se conserva como poder de la oscuridad; coherente con 2239.,
 2247,Cincuenta años.,revisado,"Cotejado directamente con el japonés y ambos grupos vecinos; revisados sentido, tono y signos de puntuación.",
 2248,Llevo todo ese tiempo esperando este día…,revisado,"Cotejado directamente con el japonés y ambos grupos vecinos; revisados sentido, tono y signos de puntuación.",
 2249,¡Siente el peso de cincuenta años concentrado en mi puño!,revisado,"我が拳: puño singular; «cincuenta años» refiere al tiempo acumulado, no experiencia genérica. AVISO: RESEGMENTAR_2; cotejar distribución de cajas en la reinserción.",
 2250,Prier…,revisado,"プリエ es Prier, no «Plié», según glosario y edición oficial.",https://nisamerica.com/nis-classics/vol-3/la-pucelle
-2251,Ese poder de la justicia en el que crees…,revisado,El objeto de 見せてもらおう (2252) es la fuerza de la justicia en la que Prier cree.,
+2251,El poder de la justicia en la que crees…,revisado,"El objeto de 見せてもらおう (2252) es la fuerza de la justicia en la que Prier cree. | Pasada 06: 2,7: la justicia es el objeto de la fe; no el poder.","corpus/03/entrada.csv, grupo 2251"
 2252,¡Muéstramelo!,revisado,"Cotejado directamente con el japonés y ambos grupos vecinos; revisados sentido, tono y signos de puntuación.",
 2253,¡No hace falta que me lo digas!,revisado,"Cotejado directamente con el japonés y ambos grupos vecinos; revisados sentido, tono y signos de puntuación.",
 2254,No es por nadie más…,revisado,Fragmento que se completa con 2255; no inventar referente del «nadie».,
 2255,¡Te derrotaré por aquello en lo que creo!,revisado,"Cotejado directamente con el japonés y ambos grupos vecinos; revisados sentido, tono y signos de puntuación. AVISO: RESEGMENTAR_2; cotejar distribución de cajas en la reinserción. Se comprobó el original japonés y se mantuvo la opción ya acertada, sin depender de la MTL.",
 2256,Hay una última cosa que quiero preguntarte…,revisado,"Cotejado directamente con el japonés y ambos grupos vecinos; revisados sentido, tono y signos de puntuación.",
-2257,¿Por qué luchas?,revisado,"Cotejado directamente con el japonés y ambos grupos vecinos; revisados sentido, tono y signos de puntuación.",
+2257,¿Para qué luchas?,revisado,"Cotejado directamente con el japonés y ambos grupos vecinos; revisados sentido, tono y signos de puntuación. | Pasada 06: 2: なんのため pregunta por la finalidad, no por la causa.","corpus/03/entrada.csv, grupo 2257"
 2258,¡Para proteger a quien amo!,revisado,愛する人 es singular o colectivo ambiguo; «quien amo» evita forzar el plural del MTL.,
 2259,Muy bien…,revisado,"Cotejado directamente con el japonés y ambos grupos vecinos; revisados sentido, tono y signos de puntuación.",
-2260,Entonces yo también lucharé con todas mis fuerzas para estar a la altura.,revisado,死力を尽くす significa luchar hasta el límite de las fuerzas; evita el calco «hacer todo lo posible». AVISO: RESEGMENTAR_2; cotejar distribución de cajas en la reinserción.,
+2260,Entonces yo también lucharé con todas mis fuerzas para responder a tu determinación.,revisado,"死力を尽くす significa luchar hasta el límite de las fuerzas; evita el calco «hacer todo lo posible». AVISO: RESEGMENTAR_2; cotejar distribución de cajas en la reinserción. | Pasada 06: 2,6: それに応える responde a la declaración previa, no a una comparación de capacidad.","corpus/03/entrada.csv, grupo 2260"
 2261,¡Para cumplir mi misión como Doncella de la Luz!,revisado,Consistencia del título 光の聖女 («Doncella de la Luz»).,https://nisamerica.com/nis-classics/vol-3/la-pucelle
 2262,¡Para protegerme a mí misma…,revisado,Inicio de respuesta que termina en 2263; se conserva una estructura sintáctica abierta.,
 2263,y también al Sacro Reino de Paprica!,revisado,聖パプリカ王国: sacralidad del reino expresada y nombre Paprica conservado; cotejar toponimia en interfaz.,https://nippon1.jp/consumer/lapucelle_ragnarok/

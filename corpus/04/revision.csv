@@ -101,10 +101,10 @@
 3979,"Para atender enseguida las peticiones de nuestros clientes, solo vendemos los productos que tenemos expuestos.",revisado,展示商品 significa los productos mostrados; no implica artículos de segunda mano o liquidación.,
 3980,"¡Por eso les pedimos que respondan a la encuesta después de comprar, gyaa!",revisado,Se conserva el sufijo expresivo ギャー y el tratamiento de cortesía a los clientes.,
 3981,"Al contestarla, piensen bien en cómo quieren desarrollar a sus compañeros.",revisado,"育てる alude al desarrollo de los compañeros del equipo, no a prestarles ayuda puntual.",
-3982,Sus respuestas decidirán qué ofreceremos y condicionarán las próximas batallas.,revisado,El surtido depende de la respuesta y repercute en la estrategia de combate.,
+3982,Eso se reflejará en nuestro surtido y afectará a las próximas batallas.,revisado,"El surtido depende de la respuesta y repercute en la estrategia de combate. | Pasada 06: 2,3: 反映 no implica que las respuestas decidan por completo el surtido.","corpus/04/entrada.csv, grupo 3982"
 3983,"¡A eso se le llama estrategia, gyaa!",revisado,La MTL convertía una afirmación sobre estrategia en pregunta burlona; se rectifica.,
 3984,"¡Cuánto tiempo sin verlos, gyaa!",revisado,La muletilla ギャー se mantiene para conservar la voz del dependiente.,
-3985,"¡Como no venían, el negocio se nos vino abajo, gyaa!",revisado,"商売あがったり es «el negocio se arruina» por falta de clientes, no literalmente quiebra legal.",
+3985,"¡Sin sus visitas, el negocio se nos vino abajo, gyaa!",revisado,"商売あがったり es «el negocio se arruina» por falta de clientes, no literalmente quiebra legal. | Pasada 06: 6,7: conserva el tic y el tono del comerciante.","corpus/04/entrada.csv, grupo 3985"
 3986,¿Puedo hacer un último anuncio?,revisado,"CM alude a publicidad, en tono autoconsciente.",
 3987,"En Akihabara, Tokio,",revisado,Primera parte de una misma oración repartida entre los grupos 3987–3989.,
 3988,"en la segunda planta de la tienda principal de Messe Sanoh,",revisado,Referencia real de Akihabara a la tienda Messe Sanoh; se preservan nombre y planta 2F sin actualizar la ubicación al presente.,https://ascii.jp/elem/000/000/329/329099/
