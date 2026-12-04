@@ -212,7 +212,7 @@
 2353,¿Será posible que ella sea…?,revisado,Suspensión deliberada sin inventar la identidad.,
 2354,Diosa Poitreene…,revisado,"Nombre cotejado en la localización inglesa; difiere de Poiturine en un grupo previamente aprobado, pendiente de armonización global.",https://www.neoseeker.com/la-pucelle/faqs/78770-a.html
 2355,"Por favor, concédenos tu protección…",revisado,Invocación directa a la diosa de 2354.,
-2356,"Si esa chiquilla tiene a un demonio como este a su servicio, es que es más fuerte que todos esos tipos…",revisado,Registro coloquial y relación amo-sirviente preservados.,
+2356,"Si esa chiquilla tiene a un demonio como este a su servicio, es que, como mínimo, es más fuerte que esos tipos…",revisado,"Registro coloquial y relación amo-sirviente preservados. | Cotejo transversal 03: Recupera 少なくとも (como mínimo), que limita la inferencia del hablante.",entrada.csv; contexto de escena
 2357,Pero ¿qué demonios está pasando aquí…?,revisado,まったく expresa exasperación.,
 2358,Así que esa niña es quien manda sobre ese demonio…,revisado,"親玉 significa cabecilla o jefatura, no un mal abstracto.",
 2359,No cabe duda de que está pasando algo muy gordo.,revisado,ヤバい conserva tono alarmado y popular.,
@@ -415,7 +415,7 @@
 2556,¡Voy a purificarte!,revisado,Cotejo con el japonés y contexto inmediato; texto y registro revisados.,
 2557,"Oh, malvado ser de las tinieblas…",revisado,Cotejo con el japonés y contexto inmediato; texto y registro revisados.,
 2558,¡Voy a purificarte!,revisado,浄化 se ajusta al glosario de Purificación.,
-2559,"Con esa cara, ¡cualquiera sabe de qué será capaz!",revisado,"Se conserva la advertencia, no se inventan ataques específicos.",
+2559,"Con esa cara, ¡vete a saber qué será capaz de hacer!",revisado,"Se conserva la advertencia, no se inventan ataques específicos. | Cotejo transversal 03: わかりません expresa incertidumbre; se elimina la ambigüedad de cualquiera sabe.",entrada.csv; contexto de escena
 2560,¡Más vale tener aún más cuidado de lo normal!,revisado,Cotejo con el japonés y contexto inmediato; texto y registro revisados.,
 2561,¡H-her-hermana!,revisado,Se conserva el tartamudeo alarmado de Culotte.,
 2562,¿¡Q-q-qué hacemos!?,revisado,Cotejo con el japonés y contexto inmediato; texto y registro revisados.,
