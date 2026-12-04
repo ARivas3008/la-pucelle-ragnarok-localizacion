@@ -234,11 +234,11 @@
   "revision_literaria": {
     "estado": "en_curso",
     "universo_provisional_propuestas_es": 46999,
-    "registros_cotejados_en_lotes_literarios": 13885,
-    "registros_corregidos": 4541,
-    "registros_conservados": 9344,
-    "porcentaje": 29.54318176982489,
-    "pendientes": 33114,
+    "registros_cotejados_en_lotes_literarios": 14086,
+    "registros_corregidos": 4670,
+    "registros_conservados": 9416,
+    "porcentaje": 29.97085044362646,
+    "pendientes": 32913,
     "criterio": "Cotejo de escena completa JP y propuesta ES, sentido, continuidad, registro, ortografía y terminología. No certifica hablantes, visibilidad ni reinserción.",
     "lotes": [
       {
@@ -727,6 +727,29 @@
             "Inochium, Jujube, Grand Champignon y Anillo de las Setas: validar rótulos y grafías."
           ]
         }
+      },
+      {
+        "id": "LIT-B02-007",
+        "archivo": "revision_literaria/LIT-B02-007_equivalencias_19315_19639.csv",
+        "commit": "d63c3e0148710759fc5632232acac215b6af371f",
+        "blob_sha": "747a927b02f5549dce5a39c66a49d934e102a202",
+        "registros": 201,
+        "corregidos": 129,
+        "conservados": 72,
+        "desde_linea_canonica": 19315,
+        "hasta_linea_canonica": 19639,
+        "estado": "equivalencia_evento_jp_verificada_no_insertar",
+        "qa": {
+          "claves_unicas": 201,
+          "propuestas_vacias": 0,
+          "marcadores_es_sin_diferencias": true,
+          "csv_remoto_identico": true,
+          "entradas_cabecera_binaria_identicas": 1009,
+          "bytes_datos_identicos": 78827,
+          "desplazamiento_offset_fuente": "0x80",
+          "desplazamiento_linea": 16960,
+          "nota": "Comparación binaria talk05/talk01 de cabeceras y datos de la ISO; correspondencia de cada evento y offset con las 201 filas fuente 2355–2679."
+        }
       }
     ],
     "pendiente_terminologia": "Soberano/a de los Demonios para 魔王, provisional hasta normalización global y comprobación de espacio; no sustituir ciegamente títulos distintos.",
@@ -737,36 +760,47 @@
       "registros_ordinales_desde": 10001,
       "registros_ordinales_hasta": 20000,
       "linea_canonica_inicio": 14445,
-      "registros_cotejados": 3542,
-      "registros_pendientes": 6458,
-      "porcentaje": 35.42,
+      "registros_cotejados": 3743,
+      "registros_pendientes": 6257,
+      "porcentaje": 37.43,
       "estado": "en_revision"
     },
     "siguiente": {
-      "ordinal": 13543,
-      "linea_canonica": 19315,
+      "ordinal": 13744,
+      "linea_canonica": 19642,
       "recurso": "ISO/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk05_jp.dat",
-      "evento": "201101",
-      "offset_hex": "000082E9"
+      "evento": "201604",
+      "offset_hex": "00009EE3"
     },
     "ultima_ventana": {
       "desde_linea_canonica": 14642,
       "hasta_linea_canonica": 19641,
-      "ultima_linea_textual_revisada": 19308,
-      "lineas_fisicas_tramo": 4667,
-      "registros": 3355,
-      "corregidos": 1062,
-      "conservados": 2293,
+      "ultima_linea_textual_revisada": 19639,
+      "lineas_fisicas_tramo": 5000,
+      "registros": 3556,
+      "corregidos": 1191,
+      "conservados": 2365,
       "cotejo_directo": 1213,
-      "equivalencias_verificadas": 2142,
-      "estado": "parcial_no_insertar",
+      "equivalencias_verificadas": 2343,
+      "estado": "cobertura_literaria_ventana_completa_pendiente_qa_independiente_no_insertar",
       "archivos": [
         "revision_literaria/LIT-B02-002_14642_14819.csv",
         "revision_literaria/LIT-B02-003_14822_15227.csv",
         "revision_literaria/LIT-B02-004_equivalencias_15234_18617.csv",
         "revision_literaria/LIT-B02-005_18620_18856.csv",
-        "revision_literaria/LIT-B02-006_18859_19308.csv"
-      ]
+        "revision_literaria/LIT-B02-006_18859_19308.csv",
+        "revision_literaria/LIT-B02-007_equivalencias_19315_19639.csv"
+      ],
+      "nota": "Líneas 19640–19641 estructurales. 5000 líneas físicas cubiertas según CSV históricos y equivalencias binarias verificadas; el índice canónico compacto no se ha cotejado independientemente. Alertas de cadenas numéricas/puntuación no indexadas; no prueba visual ni reinserción.",
+      "qa": {
+        "claves_unicas": 3556,
+        "lineas_textuales_unicas": 3556,
+        "registros_vacios": 0,
+        "marcadores_es_discrepantes": 0,
+        "archivos_recuperados": 6,
+        "corregidos_recontados": 1191,
+        "indice_canonico_independiente": false
+      }
     },
     "ventana_anterior": {
       "desde_linea_canonica": 14267,
