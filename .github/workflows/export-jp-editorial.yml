@@ -10,11 +10,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: 5484151846f426c12e1369f93a8ae93412bfb210
       - uses: actions/upload-artifact@v4
         with:
-          name: jp-es-editorial-migracion
+          name: jp-es-catalogo-revisiones
           path: |
-            editorial/jp_es_registros/**/*.csv
-            editorial/jp_es_registros/**/*.json
+            corpus/**/entrada.csv
+            corpus/**/revision.csv
+            data/preexistentes/509_revision_central.csv
+            data/maestros/04_MANIFIESTO_INSERCION_26258_CON_DIVISION.csv
+            parcheador/app/datos/campos_compactos_rom*.json
           retention-days: 3
           if-no-files-found: error
