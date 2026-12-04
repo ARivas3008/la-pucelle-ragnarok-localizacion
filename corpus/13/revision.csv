@@ -579,7 +579,7 @@
 728,Flecha rota,revisado,ブロゥクンアロー: Broken Arrow.,
 729,3Técnica letal que proyecta el ardiente espíritu de combate acumulado en la espada.,revisado,闘気 no es un salto de espada; prefijo 3.,
 730,Alma ardiente,revisado,バーニングソウル: Burning Soul.,
-732,Ardor de hombre,revisado,漢全燃焼: juego de palabras con 完全燃焼 («combustión total») y 漢 («hombre»).,
+732,Ardor viril,revisado,漢全燃焼: juego de palabras con 完全燃焼 («combustión total») y 漢 («hombre»). | Pasada 06: Ajuste editorial del japonés paralelo al grupo ISO 13550.,"DLC_00/magic.dat, grupo 732, offset 11046"
 733,1Ataque combinado con Yattanya.,revisado,Nombre oficial; prefijo 1.,
 734,Ruptura de Naniwa,revisado,"ナニワブレイク: nombre regional de Osaka, no «feérica».",
 735,3Ataque combinado con Papillon.,revisado,マムロン corresponde a Papillon en la localización.,
@@ -605,20 +605,20 @@
 755,1¡Asesta un golpe crítico!,revisado,Prefijo 1 intacto; el abanico consta en nombre anterior.,
 756,3Corrompe a quienes estén dentro del área.,revisado,"堕落させる: corromper, no besar.",
 757,¡Disparo conjunto!,revisado,一斉射撃: disparo simultáneo.,
-758,3Llama a sus aliados para que disparen una lluvia de flechas al mismo tiempo.,revisado,Preserva prefijo 3.,
+758,3Convoca a sus aliados para disparar flechas al unísono.,revisado,Preserva prefijo 3. | Pasada 06: Ajuste editorial del japonés paralelo al grupo ISO 13579.,"DLC_00/magic.dat, grupo 758, offset 12809"
 759,"¡Al ataque, escuadrón feérico!",revisado,"突撃! 妖精隊, orden a las hadas.",
 760,3Convoca a sus aliados y todos cargan a la vez.,revisado,Prefijo 3.,
 761,¡Disparo conjunto mejorado!,revisado,一斉射撃!改 versión mejorada.,
-762,3Llama a sus aliados para que disparen simultáneamente flechas muy potentes.,revisado,Prefijo 3.,
+762,3Convoca a sus aliados para disparar potentes flechas al unísono.,revisado,Prefijo 3. | Pasada 06: Ajuste editorial del japonés paralelo al grupo ISO 13583.,"DLC_00/magic.dat, grupo 762, offset 13041"
 763,Ataque colateral,revisado,巻き添えアタック.,
 764,Zarpa felina gigante,revisado,でっかい猫の手.,
 765,"1¡Una garra enorme golpea al enemigo directamente en la cabeza, miau!",revisado,脳天: coronilla. Tic y prefijo 1.,
 766,Zarpa felina extensible,revisado,のび~る猫の手.,
 767,"2¡Una garra extensible perfora el punto vital del enemigo, miau!",revisado,"急所: punto vital, prefijo 2.",
 768,Zarpa felina ardiente,revisado,火炎猫の手.,
-769,"1¡Cuando el ardor de un hombre se enciende, sus manos se llenan de fuego, miau!",revisado,"Humor de 熱き漢, prefijo 1.",
+769,"1¡Cuando arde un hombre de verdad, sus manos se llenan de fuego, miau!",revisado,"Humor de 熱き漢, prefijo 1. | Pasada 06: Ajuste editorial del japonés paralelo al grupo ISO 13590.","DLC_00/magic.dat, grupo 769, offset 13505"
 770,Zarpa felina meteórica,revisado,隕石猫の手.,
-771,"3¡Cuando arde de pasión un hombre de verdad, sus manos invocan meteoritos, miau!",revisado,Se mantiene el registro hiperbólico y el prefijo 3.,
+771,"3¡Cuando se enfurece un hombre de verdad, sus manos invocan meteoritos, miau!",revisado,Se mantiene el registro hiperbólico y el prefijo 3. | Pasada 06: Ajuste editorial del japonés paralelo al grupo ISO 13592.,"DLC_00/magic.dat, grupo 771, offset 13621"
 772,Zarpa felina eléctrica,revisado,電撃猫の手.,
 773,"¡Cuando ruge un hombre de verdad, sus manos se cargan de rayos, miau!",revisado,雷が宿る: imbuidas de relámpagos.,
 774,Zarpa felina espinosa,revisado,トゲトゲ猫の手.,
@@ -634,7 +634,7 @@
 784,¡Carga de Chocolat!,revisado,ショコラ突撃.,
 785,3Llama a sus compañeros de la Banda Chocolat para cargar juntos.,revisado,"ショコラ隊, prefijo 3.",
 786,División de Chocolat,revisado,ショコラ分裂.,
-787,3Se divide y lanza un ataque total con un escuadrón de mini-Chocolat.,revisado,ミニショコラ隊; prefijo 3.,
+787,3¡Se divide y ataca con toda la minibanda Chocolat!,revisado,ミニショコラ隊; prefijo 3. | Pasada 06: Ajuste editorial del japonés paralelo al grupo ISO 13607.,"DLC_00/magic.dat, grupo 787, offset 14549"
 788,Combo Chocolat,revisado,ショコラコンボ.,
 789,1¡Un combo legendario transmitido por la Banda Chocolat!,revisado,Se evita confundir con el ataque gigante siguiente.,
 790,Fusión de Chocolat,revisado,ショコラ合体.,
@@ -644,7 +644,7 @@
 794,Llamas infernales,revisado,獄炎.,
 795,3Consume en llamas infernales a quienes estén en el área.,revisado,"焼き尽くす, prefijo 3.",
 796,Juicio,revisado,"審判, no fuego.",
-797,Provoca la muerte de manera aleatoria a quienes estén en el área.,revisado,ランダムで死を与える.,
+797,Causa la muerte al azar entre quienes estén en el área.,revisado,ランダムで死を与える. | Pasada 06: Ajuste editorial del japonés paralelo al grupo ISO 13615.,"DLC_00/magic.dat, grupo 797, offset 15129"
 798,Onda oscura,revisado,闇の波動.,
 799,3Provoca estados alterados a quienes estén dentro del área.,revisado,ステータス異常 y prefijo 3.,
 800,Llamas de venganza,revisado,復讐の炎.,
@@ -670,7 +670,7 @@
 820,Invasión de setas,revisado,キノコだらけ: completamente cubierto de setas.,
 821,3Invoca innumerables setas que atacan a quienes estén en el área.,revisado,Se conserva invocación y alcance; prefijo 3.,
 822,Invocar setas,revisado,キノコ召喚: nombre literal.,
-823,3Invoca espíritus de las setas para atacar a quienes estén en el área.,revisado,キノコの精: espíritu/silfo de las setas; prefijo 3.,
+823,3Invoca al espíritu de las setas para atacar a quienes estén en el área.,revisado,キノコの精: espíritu/silfo de las setas; prefijo 3. | Pasada 06: Ajuste editorial del japonés paralelo al grupo ISO 13640.,"DLC_00/magic.dat, grupo 823, offset 16637"
 824,Corte invisible de setas,revisado,"キノコ無影斬, remite a «Corte sin sombra» de 722.",
 825,Técnica letal que despedaza a quienes están en el área.,revisado,範囲内: alcance en área; no lleva prefijo.,
 826,Kinoko Jiru,revisado,Nombre de sustancia/medicina fijado en glosario; evitar traducir como «Sopa de setas Kinoko».,
