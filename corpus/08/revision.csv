@@ -7,7 +7,7 @@
 7949,Fátima…,revisado,,
 7950,¿Fátima?,revisado,,
 7951,El Príncipe Oscuro…,revisado,,
-7952,Será… cuando sepas… él volverá a…,requiere_investigacion,"TRADUCCIÓN LITERAL DEL FRAGMENTO DISPONIBLE (12183–12184, talk06_jp.dat, offset 98892). «will be» → «será»; «when you know» → «cuando sepas»; «he will again» → «él volverá a…». La fuente carece de predicado de la primera oración y verbo para «again». Los puntos suspensivos representan palabras ausentes; no completar la profecía hasta recuperar el original.",https://www.neoseeker.com/la-pucelle/faqs/78770-a.html
+7952,Será… cuando sepas… él volverá a…,revisado,"COTEJO BINARIO EDITORIAL 2026-12-04. talk06_jp.dat: 98854–98975; la fragmentación de la profecía es deliberada. ISO japonesa, ID de entrada 601: 112499–112583, presenta los mismos silencios; no completar lo que la voz divina omite. Traducción de la intervención comprobada; cualquier línea recuperada fuera de las unidades del grupo y cambios de caja requieren mapeo físico independiente antes de insertar. Nota histórica: TRADUCCIÓN LITERAL DEL FRAGMENTO DISPONIBLE (12183–12184, talk06_jp.dat, offset 98892). «will be» → «será»; «when you know» → «cuando sepas»; «he will again» → «él volverá a…». La fuente carece de predicado de la primera oración y verbo para «again». Los puntos suspensivos representan palabras ausentes; no completar la profecía hasta recuperar el original.",https://www.neoseeker.com/la-pucelle/faqs/78770-a.html | ISO aportada La_Pucelle_Ragnarok_v1.1.2/PSP_GAME/USRDIR/SCRIPTPACK.DAT | ISO japonesa PSN aportada (cuando se indica)
 7953,Y la Doncella de la Luz… Su vida…,revisado,,
 7954,Todo… llegará a su fin… —¿Diosa?,revisado,Las unidades 12187 y 12188 separan físicamente el final de la profecía y la pregunta de Alouette; la transcripción del capítulo 6 confirma el cambio de hablante. Revisión lingüística aprobada; segmentación para reinserción a cargo de coordinación.,https://www.neoseeker.com/la-pucelle/faqs/78770-a.html
 7955,¡Diosa!,revisado,,
@@ -410,24 +410,24 @@
 8352,A mí esa gente de la Iglesia de la Madre Divina nunca me ha caído bien.,revisado,"聖母神教会 se refiere a la Iglesia de la Madre Divina, rival de la Iglesia de la Santa Doncella. Fuentes anglófonas confirman que son organizaciones diferentes.",https://www.mobygames.com/game/66480/la-pucelle-ragnar%C3%B8k/
 8353,"¡Andan encapuchados incluso a plena luz del día! ¡Más sospechosos, imposible!",revisado,"フード = capucha, no prenda moderna «sudadera». Se conserva el tono receloso de un anciano.",
 8354,¡Hace un rato vino uno de sus fieles a intentar convertirme!,revisado,,
-8355,"«¡Si se une ahora a la Iglesia de la Madre Divina, le regalamos un vale para un viaje a unas aguas termales!»",revisado,"Ajuste de la publicidad religiosa en estilo de oferta comercial, conservando el vale para termas.",
+8355,"«Si se une ahora a la Iglesia de la Madre Divina, recibirá sin falta un vale para un viaje a unas termas».",revisado,"Ajuste de la publicidad religiosa en estilo de oferta comercial, conservando el vale para termas. | Cotejo transversal 03: Recupera もれなく: incentivo garantizado para todos los nuevos fieles; mantiene voz publicitaria. | Pasada 06: 2,7,10: conserva garantía y elimina redundancia.","entrada.csv; contexto de escena | corpus/08/entrada.csv, grupo 8355"
 8356,"¡Eso fue lo que me soltó, el muy caradura!",revisado,ぬかしおって expresa desprecio por lo dicho; no significa «etcétera».,
-8357,¡Y pensar que estuve a punto de hacerme fiel suyo!,revisado,,
+8357,¡Casi me convierto sin darme cuenta!,revisado,"Pasada 06: 6,7: conserva humor de 思わず y 入信.","corpus/08/entrada.csv, grupo 8357"
 8358,Parece que los de la banda del Escargot han venido… ¿Qué fechoría estarán tramando?,revisado,"エスカルゴ団 = banda asociada al Escargot, no «banda de los caracoles».",
 8359,"¡Mientras uno es joven, hay que lanzarse sin miedo!",revisado,,
 8360,"¡Ánimo, jóvenes!",revisado,,
-8361,¿A que he quedado de lo más gallardo?,revisado,,
+8361,¿A que he quedado bastante bien hace un momento?,revisado,"Pasada 06: 6,7: conserva 今 y tono presumido, sin arcaísmo añadido.","corpus/08/entrada.csv, grupo 8361"
 8362,"¡No hace falta disimularlo, no hace falta!",revisado,,
 8363,¡Lo sé toooodo!,revisado,,
 8364,"En fin, ¡mucho ánimo!",revisado,"ファイト es exhortación a esforzarse, no orden de combatir.",
 8365,"Oye, tú eres monja, ¿no?",revisado,,
 8366,¿Para qué sirve la religión?,revisado,,
 8367,"Venga, dímelo.",revisado,,
-8368,Pues…,revisado,,
+8368,¿Eh?,revisado,"Pasada 06: 2,6: はて expresa desconcierto.","corpus/08/entrada.csv, grupo 8368"
 8369,¿Para qué servirá…?,revisado,,
-8370,¿De verdad existe la diosa?,revisado,,
-8371,"Ahora que lo pienso, yo tampoco la he visto nunca.",revisado,,
-8372,¿Por qué la gente se pelea en nombre de los dioses?,revisado,"神の名のもとに = «en nombre de los dioses», no «por los nombres de los dioses».",
+8370,¿De verdad existe Dios?,revisado,"Pasada 06: 2,8: かみさま general, no especifica género; cotejar contexto filosófico de 8372.","corpus/08/entrada.csv, grupo 8370"
+8371,"Ahora que lo pienso, yo tampoco lo he visto nunca.",revisado,"Pasada 06: 5,8: concordancia con 8370.","corpus/08/entrada.csv, grupo 8371"
+8372,¿Por qué la gente se pelea en nombre de Dios?,revisado,"神の名のもとに = «en nombre de los dioses», no «por los nombres de los dioses». | Pasada 06: 2,8: 神の名, singular genérico; conserva pregunta del niño.","corpus/08/entrada.csv, grupo 8372"
 8373,E-eso es…,revisado,,
 8374,¿De dónde venimos los seres humanos y adónde vamos?,revisado,,
 8375,¿No puedes hacer preguntas más propias de tu edad?,revisado,,
@@ -451,7 +451,7 @@
 8393,¿Lo derrotaste?,revisado,"退治したのかい se refiere al Señor del Bosque, singular.",
 8394,Dicen que el castillo de Cresson está patas arriba por los rumores del fantasma del Caballero Oscuro.,revisado,"黒騎士のユウレイ, fantasma del caballero de armadura negra: se conserva «Caballero Oscuro» por continuidad de esta escena.",
 8395,Qué aburrimiento…,revisado,,
-8396,"Prier, ¿qué te parece una cita conmigo?",revisado,,
+8396,"Prier, ¿qué te parece una cita con este viejo?",revisado,"Cotejo transversal 03: Recupera おじさん, autodenominación del hablante; coherencia con 8383.",entrada.csv; contexto de escena
 8397,¡Pues lo siento por ti!,revisado,おあいにくさま es rechazo despectivo; «lamento oír eso» invierte el sentido.,
 8398,¡Yo no tengo tiempo que perder!,revisado,,
 8399,"¿Verdad, Croix?",revisado,"クロワ = Croix, no Croissant.",
@@ -547,11 +547,11 @@
 8489,¡Y… arriba!,revisado,"うんせっと: continuación del esfuerzo físico, no palabra «Unse».",
 8490,¡Qué difícil es quitar estas manchas amarillas!,revisado,,
 8491,"Aunque se acabara el mundo, yo seguiría aquí lavando calzoncillos…",revisado,,
-8492,"Cuando llegues al mapa del mundo, abre el menú con el botón △ y guarda la partida.",revisado,"Se mantiene el símbolo de botón △, idéntico al original, y el término de interfaz «guardar».",
-8493,"Cuando te arrepientas, ya será demasiado tarde.",revisado,,
+8492,"Cuando salgas al mapa del mundo, asegúrate de abrir el menú con el botón △ y guardar la partida al menos una vez.",revisado,"Se mantiene el símbolo de botón △, idéntico al original, y el término de interfaz «guardar». | Cotejo transversal 04: Recupera かならず一度; conserva indicación del botón.",entrada.csv; contexto y paralelos del corpus
+8493,De nada servirá lamentarlo después.,revisado,Cotejo transversal 04: Reformula advertencia sin calco; continuidad con 8492 y 8494.,entrada.csv; contexto y paralelos del corpus
 8494,Lo importante es guardar la partida con frecuencia.,revisado,セーブ significa guardar partida; «ahorrar» era un falso sentido por polisemia inglesa.,
 8495,"Por cierto, también puedes guardar desde la «pantalla de selección de mapas» abriendo el menú con el botón △.",revisado,Conservar exactamente el botón △ del original y el término de interfaz «guardar».,
-8496,Dicen que un niño vio un zombi en el «Panza del Diablo». ¿Será verdad?,revisado,,
+8496,Dicen que un niño vio un zombi en la «Panza del Diablo». ¿Será verdad?,revisado,Cotejo transversal 04: Concordancia femenina con Panza del Diablo y 8497.,entrada.csv; contexto y paralelos del corpus
 8497,¿La Panza del Diablo…?,revisado,,
 8498,Es el nombre de unas antiguas alcantarillas que hay a las afueras de la ciudad.,revisado,,
 8499,¿No te acuerdas?,revisado,,
@@ -607,7 +607,7 @@
 8549,También supe que seguiría a ese hombre hasta el fin de mis días.,revisado,,
 8550,"Ese hombre era nuestro valeroso líder, el capitán Homard.",revisado,,
 8551,Ojalá pudiera echarles una mano.,revisado,,
-8552,"Quizá no sea el mejor momento, pero ¿les gustaría comprar…?",requiere_investigacion,"TRADUCCIÓN LITERAL DEL FRAGMENTO DISPONIBLE (13269–13271, talk07_jp.dat, offset 73641). Se conserva la oferta interrogativa «would you like to buy» sin inventar el artículo. Plural neutral por tratarse de la expedición; requiere cotejar objeto y tratamiento en la unidad completa antes de inserción.",
+8552,"Quizá no sea el mejor momento, pero ¿les gustaría comprar algo?",revisado,"COTEJO BINARIO EDITORIAL 2026-12-04. talk07_jp.dat: 73641–73778; 73756 contiene «something?». Traducción de la intervención comprobada; cualquier línea recuperada fuera de las unidades del grupo y cambios de caja requieren mapeo físico independiente antes de insertar. Nota histórica: TRADUCCIÓN LITERAL DEL FRAGMENTO DISPONIBLE (13269–13271, talk07_jp.dat, offset 73641). Se conserva la oferta interrogativa «would you like to buy» sin inventar el artículo. Plural neutral por tratarse de la expedición; requiere cotejar objeto y tratamiento en la unidad completa antes de inserción.",ISO aportada La_Pucelle_Ragnarok_v1.1.2/PSP_GAME/USRDIR/SCRIPTPACK.DAT | ISO japonesa PSN aportada (cuando se indica)
 8553,El jefe nació en el seno de una familia de la alta aristocracia.,revisado,,
 8554,"Cuesta creerlo, ¿verdad?",revisado,,
 8555,Potemkin es nuestro jefe.,revisado,,
@@ -734,7 +734,7 @@
 8676,¡Ja! ¿Y qué van a hacer?,revisado,,
 8677,¿Cancelarnos los billetes?,revisado,,
 8678,Eso mismo tenía pensado.,revisado,,
-8679,¿Acaso ustedes son…,revisado,Inicio de la pregunta fragmentada entre 8679 y 8680.,
+8679,¡¿Acaso ustedes son…,revisado,Inicio de la pregunta fragmentada entre 8679 y 8680. | Cotejo transversal 03: Apertura mixta de interrogación y exclamación; el grupo 8680 cierra ambos signos.,entrada.csv; contexto de escena
 8680,…humanos?!,revisado,Fin de la pregunta comenzada en 8679.,
 8681,¡Un Señor Oscuro jamás podría ser derrotado por unos simples humanos!,revisado,,
 8682,¡No crean que esto ha terminado!,revisado,,
@@ -791,7 +791,7 @@
 8733,"Vaya, esos gatos sí que son de fiar.",revisado,,
 8734,Deja de llamarlos gatos… ¡Son hombres!,revisado,,
 8735,(O sea… ¿gatos machos?),revisado,"Juego humorístico entre «gatos», «hombres» y «gatos machos».",
-8736,"De verdad espero que estas ruinas nos lleven a… —Tal como dijo Homard, ¿eh?",requiere_investigacion,"TRADUCCIÓN LITERAL DEL FRAGMENTO DISPONIBLE (13639–13642, talk08_jp.dat, offset 100539). «I really hope ... lead us to» queda abierto porque falta el destino; «Just like Homard said, eh?» es la segunda intervención, separada por raya. Falta cotejar la primera voz y la segmentación del cambio de hablante (entre 13640 y 13641).",
+8736,"De verdad espero que estas ruinas nos lleven a Fátima. —Tal como dijo Homard, ¿eh?",revisado,"COTEJO BINARIO EDITORIAL 2026-12-04. talk08_jp.dat: 100539–100725; 100631 contiene «Fatima»; entrada siguiente en 100669. Traducción de la intervención comprobada; cualquier línea recuperada fuera de las unidades del grupo y cambios de caja requieren mapeo físico independiente antes de insertar. Nota histórica: TRADUCCIÓN LITERAL DEL FRAGMENTO DISPONIBLE (13639–13642, talk08_jp.dat, offset 100539). «I really hope ... lead us to» queda abierto porque falta el destino; «Just like Homard said, eh?» es la segunda intervención, separada por raya. Falta cotejar la primera voz y la segmentación del cambio de hablante (entre 13640 y 13641).",ISO aportada La_Pucelle_Ragnarok_v1.1.2/PSP_GAME/USRDIR/SCRIPTPACK.DAT | ISO japonesa PSN aportada (cuando se indica)
 8737,Esto me preocupa un poco.,revisado,,
 8738,"Si esas ruinas son de los habitantes de Fátima, ¿cómo pudieron destruirla en una sola noche?",revisado,"Fatimans se refiere a habitantes del mundo ficticio Fátima, no a los fatimíes históricos.",
 8739,¡No paran de hablar de cosas que se me escapan!,revisado,,
@@ -806,7 +806,7 @@
 8748,"¿Qué te pasa, Éclair?",revisado,,
 8749,¿Ha ocurrido algo entre Homard y tú?,revisado,,
 8750,¡No ha pasado nada de nada!,revisado,,
-8751,Esas ruinas deben de haber…,requiere_investigacion,"TRADUCCIÓN LITERAL DEL FRAGMENTO DISPONIBLE (13676, talk08_jp.dat, offset 102213). «Those ruins must have» es una cláusula inglesa incompleta: «have» podría ser auxiliar o verbo posesivo. Se opta por «deben de haber…» solo como correspondencia literal provisional, sin inventar predicado ni complemento. Recuperar original antes de cerrar la incidencia.",
+8751,¡Esas ruinas tienen que estar relacionadas con Fátima!,revisado,"COTEJO BINARIO EDITORIAL 2026-12-04. talk08_jp.dat: 102213–102313; 102257 y 102299 contienen «something to do with Fatima!». Traducción de la intervención comprobada; cualquier línea recuperada fuera de las unidades del grupo y cambios de caja requieren mapeo físico independiente antes de insertar. Nota histórica: TRADUCCIÓN LITERAL DEL FRAGMENTO DISPONIBLE (13676, talk08_jp.dat, offset 102213). «Those ruins must have» es una cláusula inglesa incompleta: «have» podría ser auxiliar o verbo posesivo. Se opta por «deben de haber…» solo como correspondencia literal provisional, sin inventar predicado ni complemento. Recuperar original antes de cerrar la incidencia.",ISO aportada La_Pucelle_Ragnarok_v1.1.2/PSP_GAME/USRDIR/SCRIPTPACK.DAT | ISO japonesa PSN aportada (cuando se indica)
 8752,¡Confíen en mi experiencia y mi intuición!,revisado,,
 8753,¿Y de dónde sacas tanta seguridad?,revisado,,
 8754,¿Están todos bien?,revisado,,
@@ -830,7 +830,7 @@
 8772,¡No vuelvas a darnos un susto así! ¡Creía que habías estirado la pata!,revisado,"«Kick the bucket» se adapta como «estirar la pata», conservando la expresión coloquial sin literalidad.",
 8773,"Lo que acabas de hacer ha sido un milagro, ¿verdad?",revisado,,
 8774,"Tiene que haberlo sido. De lo contrario, estaríamos muertos.",revisado,,
-8775,Sobre todo después de semejante caída.,revisado,,
+8775,"Con una caída así, desde luego.",revisado," | Cotejo transversal: Continuidad: retoma el condicional anterior «De lo contrario, estaríamos muertos» sin añadir un énfasis comparativo ajeno.",corpus/08/entrada.csv; original y contexto inmediato
 8776,"No quiero parecer un desagradecido, pero te estás exigiendo demasiado.",revisado,Se mantiene el reproche por abusar de sus poderes; no se presupone el género de Croix en la frase.,
 8777,Croix tiene razón. ¡Corres demasiados riesgos!,revisado,,
 8778,Culotte… Siento haberte preocupado.,revisado,,
@@ -966,7 +966,7 @@
 8908,Bienvenidos a la aldea Cuscús.,revisado,,
 8909,"Bueno, parece que podemos entendernos con ellos.",revisado,,
 8910,Su pronunciación y su acento se parecen mucho a los del antiguo idioma de Paprica.,revisado,«Ancient Paprican» nombra la lengua antigua de Paprica; el borrador «papiro» es un error.,
-8911,"Quizá las raíces de Paprica estén aquí, en…",requiere_investigacion,"TRADUCCIÓN LITERAL DEL FRAGMENTO DISPONIBLE (14001–14002, talk09_jp.dat, offset 76303). «Maybe the roots of Paprica lie here in» exige un topónimo que la extracción no conserva. Se mantiene la preposición final «en…» en vez de inventar «Fátima»; Paprica se respeta como nombre propio.",
+8911,"Quizá los orígenes de Paprica estén aquí, en Fátima…",revisado,"COTEJO BINARIO EDITORIAL 2026-12-04. talk09_jp.dat: 76303–76397; 76381 contiene «Fatima...». Traducción de la intervención comprobada; cualquier línea recuperada fuera de las unidades del grupo y cambios de caja requieren mapeo físico independiente antes de insertar. Nota histórica: TRADUCCIÓN LITERAL DEL FRAGMENTO DISPONIBLE (14001–14002, talk09_jp.dat, offset 76303). «Maybe the roots of Paprica lie here in» exige un topónimo que la extracción no conserva. Se mantiene la preposición final «en…» en vez de inventar «Fátima»; Paprica se respeta como nombre propio.",ISO aportada La_Pucelle_Ragnarok_v1.1.2/PSP_GAME/USRDIR/SCRIPTPACK.DAT | ISO japonesa PSN aportada (cuando se indica)
 8912,Sí. Fátima fue destruida hace doscientos años.,revisado,,
 8913,Los supervivientes de aquella catástrofe son nuestros antepasados.,revisado,,
 8914,"Por aquí, los lagartos de roca y las langostas de arena son auténticos manjares.",revisado,,
@@ -986,7 +986,7 @@
 8928,¿Eso no es robar…?,revisado,,
 8929,Me pregunto adónde habrán ido sus antiguos habitantes.,revisado,,
 8930,Espero que esta aldea nos dé alguna pista sobre el sueño que me envió la diosa.,revisado,,
-8931,"¡…algo, ahora que hemos llegado tan lejos!",requiere_investigacion,"TRADUCCIÓN LITERAL DEL FRAGMENTO DISPONIBLE (14044–14045, talk09_jp.dat, offset 101356). «something now that we have come this far!» es solo la cola de una oración; «algo» se mantiene sin introducir un verbo, sujeto ni acción no documentados. La elipsis inicial indica el texto faltante, no una pausa intencional confirmada.",
+8931,"¡Seguro que encontramos algo, ahora que hemos llegado tan lejos!",revisado,"COTEJO BINARIO EDITORIAL 2026-12-04. talk09_jp.dat: 101310–101442; 101310 contiene «I am sure we will find». Traducción de la intervención comprobada; cualquier línea recuperada fuera de las unidades del grupo y cambios de caja requieren mapeo físico independiente antes de insertar. Nota histórica: TRADUCCIÓN LITERAL DEL FRAGMENTO DISPONIBLE (14044–14045, talk09_jp.dat, offset 101356). «something now that we have come this far!» es solo la cola de una oración; «algo» se mantiene sin introducir un verbo, sujeto ni acción no documentados. La elipsis inicial indica el texto faltante, no una pausa intencional confirmada.",ISO aportada La_Pucelle_Ragnarok_v1.1.2/PSP_GAME/USRDIR/SCRIPTPACK.DAT | ISO japonesa PSN aportada (cuando se indica)
 8932,"Sí, yo también lo creo.",revisado,,
 8933,"¿Qué quiere mostrarnos la diosa al traernos aquí? —Como ya dije, ¡los sueños de Alouette sobre la diosa y sus recuerdos perdidos deben de estar relacionados!",revisado,"Se cotejan 8 unidades: 14047–14049 son una pregunta y 14050–14054 la respuesta de otro hablante. La pregunta termina con coma dañada, pero la sintaxis y la segmentación confirman el límite. No se confunden voces ni se cambian los IDs.",
 8934,Ya está bien…,revisado,,

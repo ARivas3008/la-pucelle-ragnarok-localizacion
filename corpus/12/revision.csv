@@ -44,7 +44,7 @@
 12163,¡¿Entonces piensas dejar a Croix en manos de la Doncella de la Luz?!,revisado,,
 12164,¡¿Dejar a Croix en manos de la hermana Alouette…?!,revisado,,
 12165,¿Es que eso no te enfurece?,revisado,,
-12166,¡Claro que te enfurece!,revisado,No confundir interrogación retórica con respuesta afirmativa de otro personaje.,
+12166,¿¡A que sí!?,revisado,"No confundir interrogación retórica con respuesta afirmativa de otro personaje. | Cotejo transversal: Recupera la pregunta confirmatoria de does it not, preservando el tono insistente de la escena. | Cotejo transversal 03: Continuidad con 12165: pregunta retórica insistente, conserva el tono sin signos anidados.",corpus/12/entrada.csv; original y contexto inmediato; entrada.csv; contexto de escena
 12167,¿Pero de qué va todo esto?,revisado,Se restituye interrogación implícita en inglés sin añadir información argumental.,
 12168,¡Esta conversación es una estupidez!,revisado,,
 12169,"¡Prier, no hagas caso de lo que dice!",revisado,,
@@ -113,7 +113,7 @@
 12232,¡Aaaah! ¡Un demonio!,revisado,,
 12233,¡Qué miedo!,revisado,,
 12234,"¡Socorro, hermanas!",revisado,,
-12235,¿Tú eres una hermana de la Iglesia?,revisado,"En el contexto «Sister» se usa para una integrante religiosa, no como parentesco.",
+12235,¿Eres una hermana de la Iglesia?,revisado,"En el contexto «Sister» se usa para una integrante religiosa, no como parentesco. | Pasada 06: 7: pregunta natural.","corpus/12/entrada.csv, grupo 12235"
 12236,La Iglesia de la Santa Doncella es impresionante…,revisado,"En la misma intervención se habla de una hermana de la Iglesia («You are a Sister?»). El término «Maiden» está truncado en el nombre de la institución, identificada por el canon como 聖女会. No se atribuye el elogio a la Doncella de la Luz como persona.",corpus/12/entrada.csv (12235–12237); glosario/terminos_investigados.csv (聖女会); https://nippon1.jp/consumer/lapucelle_ragnarok/index.html
 12237,Quizá debería unirme a la Iglesia… / ¡¿Pero qué te pasa por la cabeza?!,revisado,El personaje que acaba de elogiar a la Iglesia de la Santa Doncella expresa «Maybe I should join»; se completa la institución por el mismo contexto y se separa la réplica del otro personaje («What is with your thought process»).,corpus/12/entrada.csv (12235–12238); data/maestros/04_MANIFIESTO_INSERCION_26258_CON_DIVISION.csv (21078–21080)
 12238,¡No quiero saber nada de los demonios!,revisado,,
@@ -125,7 +125,7 @@
 12244,¿Es verdad que estás de nuestro lado?,revisado,,
 12245,Estoy de parte de cualquiera que no sea mala persona.,revisado,,
 12246,"Con razón me parecía que la ciudad estaba más alborotada de lo habitual… ¡Así que todo esto es culpa tuya, eh!",revisado,"La construcción inglesa «noisier than» implica un término comparativo que el contexto y la expresión idiomática identifican como «usual». Se separan la observación y la acusación, sin inventar un personaje.",corpus/12/entrada.csv (12245–12247); data/maestros/04_MANIFIESTO_INSERCION_26258_CON_DIVISION.csv (21099–21102)
-12247,"Pero tampoco doy tanto miedo, ¿no?",revisado,,
+12247,"Pero tampoco doy tanto miedo, ¿verdad?",revisado,"Pasada 06: 6,7: conserva búsqueda de confirmación.","corpus/12/entrada.csv, grupo 12247"
 12248,"Bueno, mientras no hagas nada malo…",revisado,,
 12249,"Me enteré de la noticia por… ¡Menudo aspecto nuevo, hermana Prier!",revisado,"Traducción literal aprobada del fragmento conservado; no equivale a restauración del original incompleto. «I heard the news from» no conserva informante. La siguiente oración «Your new look is quite something, Sister Prier» se traduce completa y separada.","corpus/12/entrada.csv (grupo 12249, unidades 21108,21109,21110)"
 12250,Rezo de todo corazón para que consigas impedir el regreso del Príncipe Oscuro.,revisado,"La campaña gira en torno al regreso del Príncipe Oscuro Croix y el hablante pide seguidamente que Prier lo encuentre (12252). El título ausente tras «revival of» se recupera de esa finalidad y de la premisa oficial «闇の王子蘇る時». Se deja explícita esta inferencia contextual, no se afirma que el inglés incluya el título.",corpus/12/entrada.csv (12249–12252); https://nippon1.jp/consumer/lapucelle_ragnarok/index.html
@@ -220,7 +220,7 @@
 12339,…es bastante fuerte…,revisado,Continuación del grupo anterior.,
 12340,¡¿Un demonio?!,revisado,,
 12341,¿Te refieres a esas criaturas que te rodean?,revisado,,
-12342,¿O estás hablando de ti mismo?!,revisado,,
+12342,¡¿O estás hablando de ti mismo?!,revisado," | Cotejo transversal: Signos dobles de apertura y cierre, de acuerdo con la exclamación interrogativa del original.",corpus/12/entrada.csv; original y contexto inmediato
 12343,"…¿de qué, padre?",revisado,"Traducción literal aprobada del fragmento conservado; no equivale a restauración del original incompleto. El fragmento empieza por «about, Father?» y no permite reconstruir la pregunta completa. Se conserva el tratamiento al padre.","corpus/12/entrada.csv (grupo 12343, unidades 21309)"
 12344,…para bromear…,revisado,"Traducción literal aprobada del fragmento conservado; no equivale a restauración del original incompleto. Traducción literal del complemento final «to joke around…», sin oración principal.","corpus/12/entrada.csv (grupo 12344, unidades 21310)"
 12345,"¡Cuidado, todos!",revisado,,
@@ -544,7 +544,7 @@
 12663,"Pero, una vez que Calamity sea invocado, toda la humanidad será aniquilada de un solo golpe.",revisado,Calamity se trata como nombre propio masculino del ángel caído.,glosario/terminos_investigados.csv (魔王プリエ); corpus/12/entrada.csv (contexto)
 12664,"En otras palabras, se cumplirá tu deseo de librar al mundo de los humanos.",revisado,,
 12665,No es un mal trato… / Librar al mundo de los humanos…,revisado,El manifiesto revela una frase independiente en 22042 y una reflexión en 22043–22044. Se conserva el carácter fragmentario de la segunda sin inventar hablantes.,data/maestros/04_MANIFIESTO_INSERCION_26258_CON_DIVISION.csv (22042–22044)
-12666,Sí… No suena nada mal…,revisado,,
+12666,Sí… Eso es algo que disfrutaría…,revisado, | Cotejo transversal: Recupera el disfrute explícito del personaje ante la perspectiva de eliminar a los humanos; no suavizarlo a una aceptación neutra.,corpus/12/entrada.csv; original y contexto inmediato
 12667,Esta jovencita ha venido para entrometerse en nuestros planes.,revisado,,
 12668,Así que quiero que te deshagas de ella.,revisado,,
 12669,¿Me estás pidiendo que luche contra Prier?,revisado,,
@@ -733,7 +733,7 @@
 14731,Los portales oscuros y las corrientes de energía que emanan de ellos perjudican a tus personajes.,revisado,,
 14732,"Si purificas los portales oscuros, evitarás que aparezcan más enemigos.",revisado,,glosario/terminos_investigados.csv (不浄点; 浄化)
 14733,Intenta purificar todos los portales oscuros del mapa.,revisado,,
-14734,"Los portales y las corrientes de energía oscura perjudican a tus personajes, pero también puedes usarlos contra los enemigos.",revisado,,
+14734,"Los portales oscuros y las corrientes de energía oscura perjudican a tus personajes, pero también puedes usarlos contra los enemigos.",revisado, | Consolidación 2026-12-04: Restituye Dark portals y distingue portal de corriente.,glosario/terminos_investigados.csv; cotejo de entrada y contexto
 14735,"Al purificar un portal, la energía sagrada recorrerá la trayectoria de su corriente.",revisado,Se recupera la condición inicial antes de «portal» con la mecánica explicada en los grupos 14729–14734. Consecuencia corroborada en 14736.,corpus/12/entrada.csv (14729–14736); data/maestros/04_MANIFIESTO_INSERCION_26258_CON_DIVISION.csv (24379–24381)
 14736,Esta energía sagrada dañará a todos los enemigos que se encuentren en su recorrido.,revisado,,
 14737,Así puedes aprovechar la energía oscura para tenderles trampas.,revisado,,
@@ -744,7 +744,7 @@
 14742,"Una vez colocado, no puedes moverlo, pero sí cambiar su orientación con la cruceta y □.",revisado,Se conserva el símbolo □ del botón PSP y se adapta D-pad a «cruceta».,
 14743,Incluso puedes colocar un Cambio de rumbo donde haya un enemigo para obligar a la corriente a cambiar de dirección.,revisado,,glosario/terminos_investigados.csv (ムキカエール)
 14744,"Los Cambios de rumbo son muy útiles, pero desaparecen al completar el mapa de la zona. ¡Colócalos con cabeza!",revisado,,glosario/terminos_investigados.csv (ムキカエール)
-14745,La clave para tender trampas con energía oscura está en la orientación y la posición de las unidades. ¡Practica con los portales y las corrientes de energía hasta dominarlos!,revisado,"La versión japonesa paralela explica literalmente que lo importante para la trampa es «向きと配置» (orientación y posición), y a continuación recomienda practicar. Recupera el complemento ausente tras «facing of» sin inventar una mecánica.","data/maestros/10_SEGMENTOS_PROPUESTOS_DIALOGOS.csv (grupos 1922–1924, unit_ids 2011–2017, japonés)"
+14745,La clave para tender trampas de purificación está en la orientación y la posición. ¡Practica con los portales oscuros y sus corrientes hasta dominar las trampas!,revisado,"La versión japonesa paralela explica literalmente que lo importante para la trampa es «向きと配置» (orientación y posición), y a continuación recomienda practicar. Recupera el complemento ausente tras «facing of» sin inventar una mecánica. | Consolidación 2026-12-04: El japonés paralelo 1922–1924, unidades 2011–2017, no especifica «unidades»: この浄化のトラップを張るときに一番大事なのは『向きと配置』だ。 Se conserva la instrucción sin introducir un referente no demostrado. Mantiene portales oscuros y corrientes del inglés; resegmentar al insertar.","data/maestros/10_SEGMENTOS_PROPUESTOS_DIALOGOS.csv (grupos 1922–1924, unit_ids 2011–2017, japonés) | glosario/terminos_investigados.csv; cotejo de entrada y contexto"
 14746,Vale la pena.,revisado,,
 14747,¡Pruébalo!,revisado,,
 14748,"Si purificas a un enemigo y luego lo derrotas en combate, a veces se unirá a tu equipo.",revisado,,

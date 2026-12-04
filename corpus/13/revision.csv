@@ -450,7 +450,7 @@
 593,Añade atributo amarillo,revisado,«黄属性追加».,
 595,Añade atributo azul,revisado,«青属性追加».,
 597,Añade atributo morado,revisado,"紫属性追加: añade, no aumenta.",
-599,Añade atributo agua,revisado,"水属性追加 significa agua, no azul claro.",
+599,Añade atributo de agua,revisado,"水属性追加 significa agua, no azul claro. | Consolidación de habilidades: pareja JP 599 / EN 13408, magic.dat offset 1557; cotejo de secuencia y descripción. Se adopta denominación española común, priorizando japonés y coherencia de mecánicas; Señor del Bosque conserva nombre establecido. Inserción y ancho pendientes.",corpus/13/entrada.csv; corpus/14/entrada.csv; pareja por offset y contexto de habilidad
 601,Añade atributo blanco,revisado,,
 602,Permite moverse 1 casilla más.,revisado,La cantidad 1歩 se mantiene en español.,
 603,Permite moverse 2 casillas más.,revisado,,
@@ -462,14 +462,14 @@
 610,Estallido purificador,revisado,悪霊退散・爆裂砕: expulsión de espíritus mediante estallido.,
 612,Golpe del Rey Dragón,revisado,妖魔粉砕・竜王撃: ataque del Rey Dragón.,
 613,1¡Dos patadas que sacuden la tierra y destrozan al enemigo!,revisado,二段蹴り: patada doble. Prefijo 1 intacto.,
-614,Bastón: Golpe redentor,revisado,改心撃: golpe que provoca arrepentimiento.,
+614,Golpe redentor,revisado,"改心撃: golpe que provoca arrepentimiento. | Consolidación de habilidades: pareja JP 614 / EN 13423, magic.dat offset 2694; cotejo de secuencia y descripción. Se adopta denominación española común, priorizando japonés y coherencia de mecánicas; Señor del Bosque conserva nombre establecido. Inserción y ancho pendientes.",corpus/13/entrada.csv; corpus/14/entrada.csv; pareja por offset y contexto de habilidad
 615,1¡Un golpe tan fuerte que hasta un demonio se arrepiente!,revisado,Prefijo 1 intacto.,
-616,Bastón: Gran vendaval,revisado,大戦風: técnica de giro de bastón de tipo viento.,
+616,Gran vendaval,revisado,"大戦風: técnica de giro de bastón de tipo viento. | Consolidación de habilidades: pareja JP 616 / EN 13425, magic.dat offset 2810; cotejo de secuencia y descripción. Se adopta denominación española común, priorizando japonés y coherencia de mecánicas; Señor del Bosque conserva nombre establecido. Inserción y ancho pendientes.",corpus/13/entrada.csv; corpus/14/entrada.csv; pareja por offset y contexto de habilidad
 617,3Hace girar el bastón sagrado a toda velocidad y golpea al enemigo.,revisado,Prefijo 3 preservado.,
-618,Bastón: Corte de ciruelo,revisado,"華斬梅 combina flores, corte y ciruelo; adaptación semántica abreviada.",
+618,Corte de ciruelo,revisado,"華斬梅 combina flores, corte y ciruelo; adaptación semántica abreviada. | Consolidación de habilidades: pareja JP 618 / EN 13427, magic.dat offset 2926; cotejo de secuencia y descripción. Se adopta denominación española común, priorizando japonés y coherencia de mecánicas; Señor del Bosque conserva nombre establecido. Inserción y ancho pendientes.",corpus/13/entrada.csv; corpus/14/entrada.csv; pareja por offset y contexto de habilidad
 619,3Un golpe a plena potencia con el bastón sagrado que causa un daño enorme.,revisado,フルスイング: golpe de bateo. Prefijo 3 intacto.,
-620,Invocar al Nushi,revisado,ヌシ es designación de criatura conservada en el nombre.,
-621,3Invoca a una cría del Nushi para atacar a quienes estén en el área.,revisado,ヌシの子: cría del Nushi. Prefijo 3.,
+620,Señor del Bosque,revisado,"ヌシ es designación de criatura conservada en el nombre. | Consolidación de habilidades: pareja JP 620 / EN 13429, magic.dat offset 3042; cotejo de secuencia y descripción. Se adopta denominación española común, priorizando japonés y coherencia de mecánicas; Señor del Bosque conserva nombre establecido. Inserción y ancho pendientes.",corpus/13/entrada.csv; corpus/14/entrada.csv; pareja por offset y contexto de habilidad
+621,3Invoca a la cría del Señor del Bosque para atacar a quienes estén en el área.,revisado,"ヌシの子: cría del Nushi. Prefijo 3. | Consolidación de habilidades: pareja JP 621 / EN 13430, magic.dat offset 3065; cotejo de secuencia y descripción. Se adopta denominación española común, priorizando japonés y coherencia de mecánicas; Señor del Bosque conserva nombre establecido. Inserción y ancho pendientes.",corpus/13/entrada.csv; corpus/14/entrada.csv; pareja por offset y contexto de habilidad
 622,Aniquilación a golpes,revisado,El nombre 一猛打刃 es un juego homófono con 一網打尽 («acabar con todos de una vez»). Confirmado como técnica conjunta de Prier y Culotte; adaptación que conserva la idea de golpes contundentes.,https://www.namu.moe/w/%ED%94%84%EB%A6%AC%EC%97%90%28%EB%9D%BC%20%ED%93%A8%EC%85%80%3A%20%EB%B9%9B%EC%9D%98%20%EC%84%B1%EB%85%80%20%EC%A0%84%EC%84%A4%29
 623,3Ataque combinado con Culotte.,revisado,Prefijo 3 intacto.,
 624,Retribución explosiva,revisado,隠牙殴砲 es un juego fonético con 因果応報 («retribución»); 4Gamer confirma que la combinación Prier-Croix destroza al enemigo con una explosión. Se fusionan ambas ideas sin inventar efecto.,https://document.4gamer.net/games/097/G009756/20091028052/
@@ -519,10 +519,10 @@
 668,Juicio de los dioses,revisado,"神々の審判 expresa pluralidad divina, a diferencia de la MTL.",
 669,3Ataque de luz de las diosas. Milagro supremo de Alouette.,revisado,女神たち: diosas; 究極: supremo o definitivo; prefijo 3.,
 670,Choque sagrado,revisado,ホーリークラッシュ: préstamo inglés adaptado.,
-671,1Ataque combinado con Prier.,revisado,Prefijo 1 conservado.,
+671,"Ataque combinado con Prier.","revisado","Prefijo normalizado 1 conservado. Pasada 09: comprobado en ISO japonesa y DLC_00–03, offset 6429: ① (CP932 87 40), no dígito ASCII. El parcheador restaura el símbolo desde la fuente; no se añade a la versión occidental. Equivalencia verbal confirmada. | Pasada 10: texto editorial sin icono; ① CP932 87 40 se restaura desde bytes originales por ambas rutas de parcheo; no añadir si no existe. Informe 09.","ISO japonesa y cuatro DLC originales; parcheador/app/scripts/campos_revisados.py"
 672,Corte cruzado,revisado,クロススラッシュ: corte cruzado.,
 673,Puño de la diosa,revisado,"女神の拳, conserva femenino y arma.",
-674,1Ataque combinado con el padre Salade.,revisado,Nombre y tratamiento del glosario; prefijo 1.,
+674,1Ataque combinado con el Padre Salade.,revisado,Nombre y tratamiento del glosario; prefijo 1. | Pasada 05: Ajuste editorial del japonés paralelo al grupo ISO 13486; conserva significado y controles.,"DLC_00/magic.dat, grupo 674, offset 6661"
 675,Bala de fuego,revisado,炎の弾丸: denominación del disparo.,
 676,2Dispara una bala de fuego contra el enemigo.,revisado,Prefijo 2 y descripción explícita.,
 677,Bala de hielo,revisado,氷の弾丸: paralelismo con Bala de fuego.,
@@ -550,9 +550,9 @@
 699,3Se transforma en Éclair Oscura.,revisado,ダークエクレール: transformación a la forma oscura. Prefijo 3.,
 700,Danza de luz y sombra,revisado,光影乱舞: danza frenética de luz y sombra.,
 701,1Ataque simultáneo con un doble de Éclair Oscura.,revisado,"分身同時攻撃 implica ataque simultáneo con un doble, no solo coordinación.",
-702,Mariposas de fuego y luna sellada,revisado,"火蝶封月 emplea los kanjis fuego, mariposa, sello y luna; el nombre hace un juego poético con 花鳥風月. El repertorio del personaje confirma que corresponde a su combinación con Homard.",https://www.readonly.wiki/w/%EB%9D%BC%20%ED%93%A8%EC%85%80%3A%20%EB%B9%9B%EC%9D%98%20%EC%84%B1%EB%85%80%20%EC%A0%84%EC%84%A4
+702,Mariposas de fuego: Luna sellada,revisado,"火蝶封月 emplea los kanjis fuego, mariposa, sello y luna; el nombre hace un juego poético con 花鳥風月. El repertorio del personaje confirma que corresponde a su combinación con Homard. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13516.","https://www.readonly.wiki/w/%EB%9D%BC%20%ED%93%A8%EC%85%80%3A%20%EB%B9%9B%EC%9D%98%20%EC%84%B1%EB%85%80%20%EC%A0%84%EC%84%A4 | DLC_00/magic.dat, grupo 702, offset 8610"
 703,3Ataque combinado con Homard.,revisado,Prefijo 3 y nombre oficial.,
-704,¡Poder de hermanas!,revisado,"電華宝闘 es el nombre de la técnica conjunta de Éclair con Prier. Se prefiere una adaptación de sentido en la escena, respaldada por repertorio de técnicas («Sister Power!»), frente a la MTL infundada «Bastón del rayo».",https://www.readonly.wiki/w/%EB%9D%BC%20%ED%93%A8%EC%85%80%3A%20%EB%B9%9B%EC%9D%98%20%EC%84%B1%EB%85%80%20%EC%A0%84%20%EC%84%A4
+704,Combate del tesoro del rayo,revisado,"電華宝闘 es el nombre de la técnica conjunta de Éclair con Prier. Se prefiere una adaptación de sentido en la escena, respaldada por repertorio de técnicas («Sister Power!»), frente a la MTL infundada «Bastón del rayo». | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13518.","https://www.readonly.wiki/w/%EB%9D%BC%20%ED%93%A8%EC%85%80%3A%20%EB%B9%9B%EC%9D%98%20%EC%84%B1%EB%85%80%20%EC%A0%84%20%EC%84%A4 | DLC_00/magic.dat, grupo 704, offset 8726"
 705,3Ataque combinado con Prier.,revisado,Prefijo 3.,
 706,Arte secreto real: Sombra del rayo,revisado,王秘・雷影: secreto de la realeza y sombra del relámpago.,
 707,"1Técnica de espada heredada de la familia real, capaz de destruir hasta a un Señor Demonio.",revisado,魔王 no equivale a una espada demoníaca; prefijo 1.,
@@ -569,17 +569,17 @@
 718,Prisión omega,revisado,オメガプリズン.,
 719,1Técnica letal en la que una espada de aura atrapa al objetivo.,revisado,Se conserva el efecto de inmovilización y prefijo 1.,
 720,Espada del dios del trueno,revisado,"雷神剣: 雷神 es deidad del trueno, no simplemente hoja eléctrica.",
-721,1Espada letal imbuida de relámpagos que somete a los demonios.,revisado,調伏: subyugar; prefijo 1.,
+721,1Técnica de espada imbuida de rayos que somete a los demonios.,revisado,調伏: subyugar; prefijo 1. | Pasada 05: Ajuste editorial del japonés paralelo al grupo ISO 13539; conserva significado y controles.,"DLC_00/magic.dat, grupo 721, offset 10373"
 722,Arte secreto: Corte sin sombra,revisado,"秘技・無影斬: técnica secreta, corte sin sombra; la MTL «carrera sombría» cambia el sentido.",
-723,1Espada letal que despedaza a quienes están dentro del área de ataque.,revisado,Se conserva corte repetido y prefijo 1.,
+723,1Técnica de espada que despedaza a todos los que están en el área de ataque.,revisado,Se conserva corte repetido y prefijo 1. | Pasada 05: Ajuste editorial del japonés paralelo al grupo ISO 13541; conserva significado y controles.,"DLC_00/magic.dat, grupo 723, offset 10489"
 724,Tajo del rey,revisado,キングスラッシュ.,
-725,"1Espada letal que, según cuentan, ideó el rey de cierto reino.",revisado,"さる王国: un reino indeterminado, no necesariamente antiguo.",
+725,"1Técnica de espada que, según cuentan, ideó el rey de cierto reino.",revisado,"さる王国: un reino indeterminado, no necesariamente antiguo. | Pasada 05: Ajuste editorial del japonés paralelo al grupo ISO 13543; conserva significado y controles.","DLC_00/magic.dat, grupo 725, offset 10605"
 726,Espada demoníaca Astaroth,revisado,魔剣あしゅたろす: denominación propia Astaroth; se evita omitirla.,
 727,"1Se combate el veneno con veneno: ¡contra demonios, técnicas demoníacas de espada!",revisado,Se conserva el proverbio 毒をもって毒を制す y prefijo 1.,
 728,Flecha rota,revisado,ブロゥクンアロー: Broken Arrow.,
 729,3Técnica letal que proyecta el ardiente espíritu de combate acumulado en la espada.,revisado,闘気 no es un salto de espada; prefijo 3.,
 730,Alma ardiente,revisado,バーニングソウル: Burning Soul.,
-732,Ardor de hombre,revisado,漢全燃焼: juego de palabras con 完全燃焼 («combustión total») y 漢 («hombre»).,
+732,Ardor viril,revisado,漢全燃焼: juego de palabras con 完全燃焼 («combustión total») y 漢 («hombre»). | Pasada 06: Ajuste editorial del japonés paralelo al grupo ISO 13550.,"DLC_00/magic.dat, grupo 732, offset 11046"
 733,1Ataque combinado con Yattanya.,revisado,Nombre oficial; prefijo 1.,
 734,Ruptura de Naniwa,revisado,"ナニワブレイク: nombre regional de Osaka, no «feérica».",
 735,3Ataque combinado con Papillon.,revisado,マムロン corresponde a Papillon en la localización.,
@@ -605,20 +605,20 @@
 755,1¡Asesta un golpe crítico!,revisado,Prefijo 1 intacto; el abanico consta en nombre anterior.,
 756,3Corrompe a quienes estén dentro del área.,revisado,"堕落させる: corromper, no besar.",
 757,¡Disparo conjunto!,revisado,一斉射撃: disparo simultáneo.,
-758,3Llama a sus aliados para que disparen una lluvia de flechas al mismo tiempo.,revisado,Preserva prefijo 3.,
+758,3Convoca a sus aliados para disparar flechas al unísono.,revisado,Preserva prefijo 3. | Pasada 06: Ajuste editorial del japonés paralelo al grupo ISO 13579.,"DLC_00/magic.dat, grupo 758, offset 12809"
 759,"¡Al ataque, escuadrón feérico!",revisado,"突撃! 妖精隊, orden a las hadas.",
 760,3Convoca a sus aliados y todos cargan a la vez.,revisado,Prefijo 3.,
 761,¡Disparo conjunto mejorado!,revisado,一斉射撃!改 versión mejorada.,
-762,3Llama a sus aliados para que disparen simultáneamente flechas muy potentes.,revisado,Prefijo 3.,
+762,3Convoca a sus aliados para disparar potentes flechas al unísono.,revisado,Prefijo 3. | Pasada 06: Ajuste editorial del japonés paralelo al grupo ISO 13583.,"DLC_00/magic.dat, grupo 762, offset 13041"
 763,Ataque colateral,revisado,巻き添えアタック.,
 764,Zarpa felina gigante,revisado,でっかい猫の手.,
 765,"1¡Una garra enorme golpea al enemigo directamente en la cabeza, miau!",revisado,脳天: coronilla. Tic y prefijo 1.,
 766,Zarpa felina extensible,revisado,のび~る猫の手.,
 767,"2¡Una garra extensible perfora el punto vital del enemigo, miau!",revisado,"急所: punto vital, prefijo 2.",
 768,Zarpa felina ardiente,revisado,火炎猫の手.,
-769,"1¡Cuando el ardor de un hombre se enciende, sus manos se llenan de fuego, miau!",revisado,"Humor de 熱き漢, prefijo 1.",
+769,"1¡Cuando arde un hombre de verdad, sus manos se llenan de fuego, miau!",revisado,"Humor de 熱き漢, prefijo 1. | Pasada 06: Ajuste editorial del japonés paralelo al grupo ISO 13590.","DLC_00/magic.dat, grupo 769, offset 13505"
 770,Zarpa felina meteórica,revisado,隕石猫の手.,
-771,"3¡Cuando arde de pasión un hombre de verdad, sus manos invocan meteoritos, miau!",revisado,Se mantiene el registro hiperbólico y el prefijo 3.,
+771,"3¡Cuando se enfurece un hombre de verdad, sus manos invocan meteoritos, miau!",revisado,Se mantiene el registro hiperbólico y el prefijo 3. | Pasada 06: Ajuste editorial del japonés paralelo al grupo ISO 13592.,"DLC_00/magic.dat, grupo 771, offset 13621"
 772,Zarpa felina eléctrica,revisado,電撃猫の手.,
 773,"¡Cuando ruge un hombre de verdad, sus manos se cargan de rayos, miau!",revisado,雷が宿る: imbuidas de relámpagos.,
 774,Zarpa felina espinosa,revisado,トゲトゲ猫の手.,
@@ -634,7 +634,7 @@
 784,¡Carga de Chocolat!,revisado,ショコラ突撃.,
 785,3Llama a sus compañeros de la Banda Chocolat para cargar juntos.,revisado,"ショコラ隊, prefijo 3.",
 786,División de Chocolat,revisado,ショコラ分裂.,
-787,3Se divide y lanza un ataque total con un escuadrón de mini-Chocolat.,revisado,ミニショコラ隊; prefijo 3.,
+787,3¡Se divide y ataca con toda la minibanda Chocolat!,revisado,ミニショコラ隊; prefijo 3. | Pasada 06: Ajuste editorial del japonés paralelo al grupo ISO 13607.,"DLC_00/magic.dat, grupo 787, offset 14549"
 788,Combo Chocolat,revisado,ショコラコンボ.,
 789,1¡Un combo legendario transmitido por la Banda Chocolat!,revisado,Se evita confundir con el ataque gigante siguiente.,
 790,Fusión de Chocolat,revisado,ショコラ合体.,
@@ -644,7 +644,7 @@
 794,Llamas infernales,revisado,獄炎.,
 795,3Consume en llamas infernales a quienes estén en el área.,revisado,"焼き尽くす, prefijo 3.",
 796,Juicio,revisado,"審判, no fuego.",
-797,Provoca la muerte de manera aleatoria a quienes estén en el área.,revisado,ランダムで死を与える.,
+797,Causa la muerte al azar entre quienes estén en el área.,revisado,ランダムで死を与える. | Pasada 06: Ajuste editorial del japonés paralelo al grupo ISO 13615.,"DLC_00/magic.dat, grupo 797, offset 15129"
 798,Onda oscura,revisado,闇の波動.,
 799,3Provoca estados alterados a quienes estén dentro del área.,revisado,ステータス異常 y prefijo 3.,
 800,Llamas de venganza,revisado,復讐の炎.,
@@ -670,7 +670,7 @@
 820,Invasión de setas,revisado,キノコだらけ: completamente cubierto de setas.,
 821,3Invoca innumerables setas que atacan a quienes estén en el área.,revisado,Se conserva invocación y alcance; prefijo 3.,
 822,Invocar setas,revisado,キノコ召喚: nombre literal.,
-823,3Invoca espíritus de las setas para atacar a quienes estén en el área.,revisado,キノコの精: espíritu/silfo de las setas; prefijo 3.,
+823,3Invoca al espíritu de las setas para atacar a quienes estén en el área.,revisado,キノコの精: espíritu/silfo de las setas; prefijo 3. | Pasada 06: Ajuste editorial del japonés paralelo al grupo ISO 13640.,"DLC_00/magic.dat, grupo 823, offset 16637"
 824,Corte invisible de setas,revisado,"キノコ無影斬, remite a «Corte sin sombra» de 722.",
 825,Técnica letal que despedaza a quienes están en el área.,revisado,範囲内: alcance en área; no lleva prefijo.,
 826,Kinoko Jiru,revisado,Nombre de sustancia/medicina fijado en glosario; evitar traducir como «Sopa de setas Kinoko».,
@@ -687,12 +687,12 @@
 838,3Una danza seductora transforma al enemigo en un Keukegen.,revisado,"「けうけげん」 es el yōkai 毛羽毛現, una criatura cubierta de pelo; se mantiene el nombre en lugar de inventar «bola de pelo».",https://mizuki.sakaiminato.net/road/road_pages/yokai_home/
 839,Multiplicación,revisado,"増殖: reproducción numérica, no trasplante.",
 840,Se divide para aumentar el número de aliados.,revisado,分裂 para crear compañeros.,
-841,Invocación del dios del pelo,revisado,"髪の神召喚: juego japonés 髪/神, pelo/dios.",
+841,Invocación del dios del cabello,revisado,"髪の神召喚: juego japonés 髪/神, pelo/dios. | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13659.","DLC_00/magic.dat, grupo 841, offset 17774"
 842,3Invoca al dios del cabello para atacar a quienes estén dentro del área.,revisado,Prefijo 3 y alcance.,
-843,Aullido somnífero,revisado,眠りの雄叫び.,
+843,Rugido soporífero,revisado,眠りの雄叫び. | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13661.,"DLC_00/magic.dat, grupo 843, offset 17890"
 844,Grito de guerra,revisado,いくさの雄叫び.,
 845,3Aumenta el ataque de quienes estén dentro del área.,revisado,Se recupera el plural y el prefijo 3.,
-846,Aullido bestial,revisado,ケモノの雄叫び: bramido de una bestia.,
+846,Rugido bestial,revisado,ケモノの雄叫び: bramido de una bestia. | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13665.,"DLC_00/magic.dat, grupo 846, offset 18122"
 847,2Corrompe y daña al enemigo.,revisado,堕落&ダメージ: doble efecto en un objetivo; la MTL inventó el área.,
 848,Golpe de oso,revisado,くまクラッシュ.,
 849,1Un golpe con todas las fuerzas y el peso del cuerpo.,revisado,"全体重: peso corporal, prefijo 1.",
@@ -702,26 +702,26 @@
 853,3Paraliza a quienes estén dentro del área mediante hipnosis.,revisado,"La hipnosis en esta habilidad produce parálisis, no sueño. Prefijo 3.",
 854,Láser de calabaza,revisado,"かぼちゃレーザー, no láser genérico.",
 855,3Ataca a quienes estén dentro del área con un láser de calabaza.,revisado,Prefijo 3.,
-856,¡Bú!,revisado,"わっ!, exclamación para asustar.",
+856,¡Bu!,revisado,"わっ!, exclamación para asustar. | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13675.","DLC_00/magic.dat, grupo 856, offset 18702"
 857,Impide que el enemigo se mueva durante el siguiente turno.,revisado,"次のターン: siguiente turno, no necesariamente el actual.",
-858,¡¡Bú!!,revisado,"Segundo nivel de la exclamación, más enfático.",
-859,¡¡¡Bú!!!,revisado,"Tercer nivel de la exclamación, enfático.",
+858,¡Bu!!,revisado,"Segundo nivel de la exclamación, más enfático. | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13677.","DLC_00/magic.dat, grupo 858, offset 18818"
+859,¡Bu!!!,revisado,"Tercer nivel de la exclamación, enfático. | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13679.","DLC_00/magic.dat, grupo 859, offset 18934"
 860,Un grito aterrador que provoca la muerte del enemigo.,revisado,"死を与える: causa muerte, no únicamente miedo.",
 861,Burbujas de agua,revisado,水の泡.,
 862,3Ataca al enemigo con burbujas de agua.,revisado,Prefijo 3.,
 863,Chorro salino,revisado,"しおふき: rociado de agua salada; en el contexto de la ballena, no un ataque de fuego.",
 864,3Rocía agua salada para curar a quienes estén dentro del área.,revisado,しお: sal/agua salada; cura y prefijo 3.,
-865,Gran maremoto,revisado,"大津波, mayor intensidad respecto de «maremoto».",
-866,Ataca a quienes estén dentro del área con un enorme maremoto.,revisado,大津波: gran ola de tsunami.,
+865,Gran tsunami,revisado,"大津波, mayor intensidad respecto de «maremoto». | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13685.","DLC_00/magic.dat, grupo 865, offset 19282"
+866,Ataca a quienes estén dentro del área con un enorme tsunami.,revisado,大津波: gran ola de tsunami. | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13686.,"DLC_00/magic.dat, grupo 866, offset 19305"
 867,Furia de la tierra,revisado,"大地の怒り, no «estrépito».",
-868,Canción francesa,revisado,"シャンソン: chanson, canción de estilo francés; el efecto duerme.",
+868,Chanson,revisado,"シャンソン: chanson, canción de estilo francés; el efecto duerme. | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13689.","DLC_00/magic.dat, grupo 868, offset 19514"
 869,3Una hermosa voz adormece a quienes estén dentro del área.,revisado,"Se conserva efecto, alcance y prefijo 3.",
 870,Disparo demoledor,revisado,ブレイクショット: ataque de disparo dirigido a puntos vitales.,
 871,3¡Dispara a los puntos vitales de quienes estén dentro del área!,revisado,"急所: puntos vitales, prefijo 3.",
 872,Carambola,revisado,"玉突き: jugada de billar, título conciso.",
 873,¡Dispara a un punto vital del enemigo!,revisado,"急所: punto vital, no solo golpe genérico.",
 874,Canto de la muerte,revisado,死の歌声.,
-875,Una voz hermosa que atrae al enemigo hacia la muerte.,revisado,"誘う: seducir o atraer, no necesariamente arrastrar.",
+875,Una hermosa voz que conduce al enemigo a la muerte.,revisado,"誘う: seducir o atraer, no necesariamente arrastrar. | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13696.","DLC_00/magic.dat, grupo 875, offset 19885"
 876,Beso francés,revisado,フレンチキッス.,
 877,3Un beso encantador que corrompe al enemigo.,revisado,"堕落: corromper, no solo embelesar. Prefijo 3.",
 878,Helicóptero floral,revisado,"花コプター, compuesto de flor y helicóptero.",
@@ -733,12 +733,12 @@
 884,3Cura a quienes estén dentro del área.,revisado,Se conserva alcance y prefijo 3.,
 885,Aliento de setas,revisado,キノコブレス.,
 886,3Un aliento de setas inflige daño y envenena a quienes estén dentro del área.,revisado,"毒&ダメージ: veneno y daño, prefijo 3.",
-887,Invoca espíritus de las setas para atacar a quienes estén dentro del área.,revisado,"キノコの精: espíritus, no setas comunes.",
+887,Invoca al espíritu de las setas para atacar a quienes estén dentro del área.,revisado,"キノコの精: espíritus, no setas comunes. | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13711.","DLC_00/magic.dat, grupo 887, offset 20813"
 888,¿Kiuuu?,revisado,"キュ~?: chillido interrogativo de la criatura, no el adjetivo «adorable».",
 889,3Es tan adorable que corrompe a quienes estén dentro del área.,revisado,El efecto 堕落 es corrupción; prefijo 3.,
 890,Amigos del bosque,revisado,森の仲間たち.,
 891,3Invoca a los amigos del bosque para atacar a quienes estén dentro del área.,revisado,Se conserva alcance y prefijo 3.,
-892,Rugido del Nushi,revisado,ヌシ: nombre fijado en otra habilidad; no «Señor» genérico.,
+892,Rugido del guardián,revisado,ヌシ: nombre fijado en otra habilidad; no «Señor» genérico. | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13716.,"DLC_00/magic.dat, grupo 892, offset 21138"
 893,3Paraliza a quienes estén dentro del área.,revisado,Prefijo 3; efecto explícito.,
 894,Furia del bosque,revisado,森の怒り.,
 895,Plegaria oscura,revisado,闇の祈り.,
@@ -756,8 +756,8 @@
 907,"1Un ataque elegante, como la reverencia de un caballero.",revisado,"礼をするような: gesto de reverencia, prefijo 1.",
 908,Atadura de espuma,revisado,泡しばり: burbujas que inmovilizan.,
 909,Impide que quienes estén dentro del área se muevan durante el siguiente turno.,revisado,Se conserva siguiente turno y área.,
-910,Bombardero musculoso,revisado,マッスゥボンバー: juego cómico de Muscle Bomber.,
-911,1Ataca al enemigo lanzando contra él su musculoso cuerpo.,revisado,Se conserva prefijo 1 y orgullo físico.,
+910,Bombazo muscular,revisado,マッスゥボンバー: juego cómico de Muscle Bomber. | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13739.,"DLC_00/magic.dat, grupo 910, offset 22530"
+911,1Embiste al enemigo con el cuerpo del que tanto presume.,revisado,Se conserva prefijo 1 y orgullo físico. | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13740.,"DLC_00/magic.dat, grupo 911, offset 22553"
 912,Cañón de ondas espirituales,revisado,"波霊砲: cañón de energía espiritual, no simple ola.",
 913,3Ataca a quienes estén dentro del área con energía espiritual.,revisado,Prefijo 3 y alcance.,
 914,Puño furioso del dios demoníaco,revisado,魔神怒轟拳: golpe estruendoso y colérico de una deidad demoníaca.,
@@ -804,8 +804,8 @@
 956,Festín de demonios,revisado,悪魔の狂宴: juerga o festín caótico de demonios.,
 957,1Los demonios reunidos bajo un Señor Demonio se desatan.,revisado,魔王の元に集う: congregación ante un Señor Demonio; prefijo 1.,
 958,Cañón oscuro,revisado,"ダークブラスター: Dark Blaster, disparo concentrado de energía oscura.",
-959,3El poder del Señor Demonio aniquila toda forma de vida en la tierra.,revisado,Se corrige la alusión inventada a Saturno. Prefijo 3.,
-960,¡Cambio de bastón!,revisado,"バトンチェンジ: relevo de bastón, exclamación.",
+959,3El poder del Señor Demonio aniquila toda forma de vida sobre la tierra.,revisado,Se corrige la alusión inventada a Saturno. Prefijo 3. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13793.,"DLC_00/magic.dat, grupo 959, offset 26265"
+960,¡Relevo!,revisado,"バトンチェンジ: relevo de bastón, exclamación. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13794.","DLC_00/magic.dat, grupo 960, offset 26358"
 961,Luz y oscuridad,revisado,光と闇: se conserva el orden.,
 962,Impacto de trueno,revisado,サンダークラッシュ: Thunder Crash.,
 963,Puño del Señor Demonio,revisado,"魔王拳, no paliza genérica.",
@@ -852,17 +852,17 @@
 1004,3Duerme al objetivo.,revisado,"眠らせます: efecto de sueño, prefijo 3.",
 1005,Veneno,revisado,ポイズン.,
 1006,3Inflige daño y envenena al enemigo.,revisado,Se conserva el doble efecto y el prefijo 3.,
-1007,Sagrado,revisado,"セイント: magia ofensiva del elemento luz, no curación.",https://www.neoseeker.com/la-pucelle/faqs/78770-a.html
+1007,Sacro,revisado,"セイント: magia ofensiva del elemento luz, no curación. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13841.","https://www.neoseeker.com/la-pucelle/faqs/78770-a.html | DLC_00/magic.dat, grupo 1007, offset 30302"
 1008,3Inflige daño con el poder de la luz.,revisado,"光の力: daño de luz, prefijo 3.",
-1009,Megasagrado,revisado,メガセイント: grado Mega de Sagrado.,https://www.neoseeker.com/la-pucelle/faqs/78770-a.html
-1010,Gigasagrado,revisado,ギガセイント: grado Giga.,https://www.neoseeker.com/la-pucelle/faqs/78770-a.html
-1011,Omegasagrado,revisado,オメガセイント: grado Omega.,https://www.neoseeker.com/la-pucelle/faqs/78770-a.html
+1009,Megasacro,revisado,メガセイント: grado Mega de Sagrado. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13843.,"https://www.neoseeker.com/la-pucelle/faqs/78770-a.html | DLC_00/magic.dat, grupo 1009, offset 30418"
+1010,Gigasacro,revisado,ギガセイント: grado Giga. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13844.,"https://www.neoseeker.com/la-pucelle/faqs/78770-a.html | DLC_00/magic.dat, grupo 1010, offset 30534"
+1011,Omegasacro,revisado,オメガセイント: grado Omega. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13845.,"https://www.neoseeker.com/la-pucelle/faqs/78770-a.html | DLC_00/magic.dat, grupo 1011, offset 30650"
 1012,Curación,revisado,ヒール: nombre de la familia de hechizos curativos.,
 1013,3Recupera PV.,revisado,HP se expresa como PV; prefijo 3 conservado.,
 1014,Megacuración,revisado,メガヒール: nivel Mega de Curación.,
 1015,Gigacuración,revisado,ギガヒール: nivel Giga de Curación.,
 1016,Omegacuración,revisado,オメガヒール: nivel Omega de Curación.,
-1017,Espoir,revisado,エスポワール: nombre de hechizo de curación de estados en La Pucelle; conviene conservar denominación reconocible.,https://www.neoseeker.com/la-pucelle/faqs/78770-a.html
+1017,Esperanza,revisado,エスポワール: nombre de hechizo de curación de estados en La Pucelle; conviene conservar denominación reconocible. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13851.,"https://www.neoseeker.com/la-pucelle/faqs/78770-a.html | DLC_00/magic.dat, grupo 1017, offset 31230"
 1018,Prueba 1,revisado,"テスト1: cadena interna de prueba que el original muestra literalmente, no habilidad inferida.",
 1019,1Prueba 1,revisado,1テスト1: marcador numérico 1 seguido de texto de prueba; no inventar una descripción.,
 1020,Prueba 2,revisado,テスト2: cadena de prueba del original.,
@@ -875,13 +875,13 @@
 1027,1Prueba 5,revisado,1テスト5: prefijo 1 y texto literal.,
 1028,Prueba 6,revisado,テスト6: cadena de prueba del original.,
 1029,1Prueba 6,revisado,1テスト6: prefijo 1 y texto literal.,
-1030,Corte cruzado del Señor Demonio auténtico,revisado,真魔王十字斬: verdadera versión de 魔王十字斬; nombre diferenciado.,
-1031,1Es un poco distinto del Supercorte cruzado del Señor Demonio.,revisado,超魔王十字斬とは、すこし違います: contraste cómico con la técnica superior.,
+1030,Auténtico corte cruzado del Señor Demonio,revisado,真魔王十字斬: verdadera versión de 魔王十字斬; nombre diferenciado. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13855.,"DLC_00/magic.dat, grupo 1030, offset 32390"
+1031,1Difiere un poco del Supercorte cruzado del Señor Demonio.,revisado,超魔王十字斬とは、すこし違います: contraste cómico con la técnica superior. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13856.,"DLC_00/magic.dat, grupo 1031, offset 32413"
 1032,Esfera del Señor Demonio,revisado,"魔王玉: esfera/bola de energía demoníaca, no «Maldito».",
 1033,3Técnica letal de Laharl que lanza energía de nivel Señor Demonio.,revisado,"Conserva el lanzador Laharl y el grado 魔王級, prefijo 3.",
 1034,Gran corte dimensional mejorado,revisado,大次元断・改: mejora de una gran técnica dimensional.,
-1035,2Técnica suprema de espada que parte en dos hasta el propio espacio.,revisado,空間ごと一刀両断: espacio se corta de un golpe. Prefijo 2.,
-1036,Espada tornado,revisado,竜巻破裏剣: nombre estilizado de una técnica de espada asociada a torbellino.,
+1035,2Técnica suprema de espada que parte en dos hasta el espacio.,revisado,空間ごと一刀両断: espacio se corta de un golpe. Prefijo 2. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13860.,"DLC_00/magic.dat, grupo 1035, offset 32645"
+1036,Espada torbellino,revisado,竜巻破裏剣: nombre estilizado de una técnica de espada asociada a torbellino. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13861.,"DLC_00/magic.dat, grupo 1036, offset 32738"
 1037,2Ataque combinado con Etna.,revisado,Prefijo 2 y nombre oficial.,
 1038,¡A volar!,revisado,"飛ぶがよい!!: imperativo desafiante, no «¡Colega!».",
 1039,1Ataque combinado con Prinny.,revisado,Prefijo 1 y nombre de criatura.,
@@ -890,7 +890,7 @@
 1042,Lanza meteórica rompefirmamentos,revisado,流星破天槍: lanza meteórica que rasga el cielo; sin perder 破天.,
 1043,2¡Sal volando!,revisado,"飛んでけー!!!: mandato enfático, no deseo de quien habla.",
 1044,Erupción oscura,revisado,ダークイラプション: Dark Eruption.,
-1045,2P-pero ¿no es demasiada explosión?,revisado,Se conserva el tartamudeo «ば、» y el prefijo 2.,
+1045,2¿N-no ha explotado demasiado?,revisado,Se conserva el tartamudeo «ば、» y el prefijo 2. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13870.,"DLC_00/magic.dat, grupo 1045, offset 33225"
 1046,Impacto amoroso,revisado,らぶらぶインパクト: ataque exuberante de amor.,
 1047,1Ataque combinado con Flonne.,revisado,Prefijo 1; フロン = Flonne.,
 1048,Caída de Prinnies,revisado,"プリニー落とし: se dejan caer/lanzan Prinnies, no «Prinny caído».",
@@ -909,19 +909,19 @@
 1061,"1¡Lanzamos un montón de bombas, tío!",revisado,大量の爆弾; ッス indica muletilla Prinny. Prefijo 1.,
 1062,Torre de Prinnies,revisado,プリニータワー.,
 1063,"2¡Atacamos formando una torre, tío!",revisado,"タワーで攻撃ッス, prefijo 2.",
-1064,Baile Prinny,revisado,プリニー踊り.,
-1065,Especial 9 de Flonne,revisado,"フロン特殊9: rótulo técnico provisional, sin inventar efecto.",
-1066,Especial 10 de Flonne,revisado,フロン特殊10: rótulo técnico provisional.,
-1067,Especial 1 de Prinny,revisado,プリニー特殊1: texto literal del recurso.,
-1068,Especial 2 de Prinny,revisado,プリニー特殊2.,
-1069,Especial 3 de Prinny,revisado,プリニー特殊3.,
-1070,Especial 4 de Prinny,revisado,プリニー特殊4.,
-1071,Especial 5 de Prinny,revisado,プリニー特殊5.,
-1072,Especial 6 de Prinny,revisado,プリニー特殊6.,
-1073,Especial 7 de Prinny,revisado,プリニー特殊7.,
-1074,Especial 8 de Prinny,revisado,プリニー特殊8.,
-1075,Especial 9 de Prinny,revisado,プリニー特殊9.,
-1076,Especial 10 de Prinny,revisado,プリニー特殊10.,
+1064,Baile de Prinnies,revisado,プリニー踊り. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13889.,"DLC_00/magic.dat, grupo 1064, offset 34362"
+1065,Especial de Flonne 9,revisado,"フロン特殊9: rótulo técnico provisional, sin inventar efecto. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13906.","DLC_00/magic.dat, grupo 1065, offset 35406"
+1066,Especial de Flonne 10,revisado,フロン特殊10: rótulo técnico provisional. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13907.,"DLC_00/magic.dat, grupo 1066, offset 35522"
+1067,Especial de Prinny 1,revisado,プリニー特殊1: texto literal del recurso. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13909.,"DLC_00/magic.dat, grupo 1067, offset 35638"
+1068,Especial de Prinny 2,revisado,プリニー特殊2. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13911.,"DLC_00/magic.dat, grupo 1068, offset 35754"
+1069,Especial de Prinny 3,revisado,プリニー特殊3. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13913.,"DLC_00/magic.dat, grupo 1069, offset 35870"
+1070,Especial de Prinny 4,revisado,プリニー特殊4. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13915.,"DLC_00/magic.dat, grupo 1070, offset 35986"
+1071,Especial de Prinny 5,revisado,プリニー特殊5. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13916.,"DLC_00/magic.dat, grupo 1071, offset 36102"
+1072,Especial de Prinny 6,revisado,プリニー特殊6. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13918.,"DLC_00/magic.dat, grupo 1072, offset 36218"
+1073,Especial de Prinny 7,revisado,プリニー特殊7. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13920.,"DLC_00/magic.dat, grupo 1073, offset 36334"
+1074,Especial de Prinny 8,revisado,プリニー特殊8. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13922.,"DLC_00/magic.dat, grupo 1074, offset 36450"
+1075,Especial de Prinny 9,revisado,プリニー特殊9. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13923.,"DLC_00/magic.dat, grupo 1075, offset 36566"
+1076,Especial de Prinny 10,revisado,プリニー特殊10. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13924.,"DLC_00/magic.dat, grupo 1076, offset 36682"
 2802,¡Ataque de trasero!,revisado,ヒップアタック: juego cómico.,
 2803,"2¡Contempla mi elegante técnica de trasero, tío!",revisado,Se mantiene prefijo 2 y ッス.,
 2804,¡Ráfaga Prinny!,revisado,プリニー連射!: nombre exclamativo.,

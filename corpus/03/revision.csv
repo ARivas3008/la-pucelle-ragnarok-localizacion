@@ -101,22 +101,22 @@
 2242,"¡Cállate, cállate, cállateeeee!",revisado,El original reitera tres imperativos y culmina en un alarido; corregido carácter espurio final del MTL.,
 2243,¡Croix!,revisado,"Cotejado directamente con el japonés y ambos grupos vecinos; revisados sentido, tono y signos de puntuación. Se comprobó el original japonés y se mantuvo la opción ya acertada, sin depender de la MTL.",
 2244,¡Recuerda quién eres en realidad!,revisado,"本当の姿 refiere a su verdadera naturaleza o identidad, no su aspecto físico.",
-2245,¡Tú no eres ningún príncipe de las tinieblas!,revisado,闇の王子 corresponde al título «príncipe de las tinieblas»; no confundir con 魔王. AVISO: RESEGMENTAR_2; cotejar distribución de cajas en la reinserción.,https://nisamerica.com/nis-classics/vol-3/la-pucelle
+2245,¡El verdadero Croix no es ningún príncipe de las tinieblas!,revisado,"闇の王子 corresponde al título «príncipe de las tinieblas»; no confundir con 魔王. AVISO: RESEGMENTAR_2; cotejar distribución de cajas en la reinserción. | Pasada 06: 2,8: recupera 本当のあなた, identidad real en paralelo con la línea anterior.","https://nisamerica.com/nis-classics/vol-3/la-pucelle | corpus/03/entrada.csv, grupo 2245"
 2246,¡No te dejes vencer por el poder de la oscuridad!,revisado,闇のちから se conserva como poder de la oscuridad; coherente con 2239.,
 2247,Cincuenta años.,revisado,"Cotejado directamente con el japonés y ambos grupos vecinos; revisados sentido, tono y signos de puntuación.",
 2248,Llevo todo ese tiempo esperando este día…,revisado,"Cotejado directamente con el japonés y ambos grupos vecinos; revisados sentido, tono y signos de puntuación.",
 2249,¡Siente el peso de cincuenta años concentrado en mi puño!,revisado,"我が拳: puño singular; «cincuenta años» refiere al tiempo acumulado, no experiencia genérica. AVISO: RESEGMENTAR_2; cotejar distribución de cajas en la reinserción.",
 2250,Prier…,revisado,"プリエ es Prier, no «Plié», según glosario y edición oficial.",https://nisamerica.com/nis-classics/vol-3/la-pucelle
-2251,Ese poder de la justicia en el que crees…,revisado,El objeto de 見せてもらおう (2252) es la fuerza de la justicia en la que Prier cree.,
+2251,El poder de la justicia en la que crees…,revisado,"El objeto de 見せてもらおう (2252) es la fuerza de la justicia en la que Prier cree. | Pasada 06: 2,7: la justicia es el objeto de la fe; no el poder.","corpus/03/entrada.csv, grupo 2251"
 2252,¡Muéstramelo!,revisado,"Cotejado directamente con el japonés y ambos grupos vecinos; revisados sentido, tono y signos de puntuación.",
 2253,¡No hace falta que me lo digas!,revisado,"Cotejado directamente con el japonés y ambos grupos vecinos; revisados sentido, tono y signos de puntuación.",
 2254,No es por nadie más…,revisado,Fragmento que se completa con 2255; no inventar referente del «nadie».,
 2255,¡Te derrotaré por aquello en lo que creo!,revisado,"Cotejado directamente con el japonés y ambos grupos vecinos; revisados sentido, tono y signos de puntuación. AVISO: RESEGMENTAR_2; cotejar distribución de cajas en la reinserción. Se comprobó el original japonés y se mantuvo la opción ya acertada, sin depender de la MTL.",
 2256,Hay una última cosa que quiero preguntarte…,revisado,"Cotejado directamente con el japonés y ambos grupos vecinos; revisados sentido, tono y signos de puntuación.",
-2257,¿Por qué luchas?,revisado,"Cotejado directamente con el japonés y ambos grupos vecinos; revisados sentido, tono y signos de puntuación.",
+2257,¿Para qué luchas?,revisado,"Cotejado directamente con el japonés y ambos grupos vecinos; revisados sentido, tono y signos de puntuación. | Pasada 06: 2: なんのため pregunta por la finalidad, no por la causa.","corpus/03/entrada.csv, grupo 2257"
 2258,¡Para proteger a quien amo!,revisado,愛する人 es singular o colectivo ambiguo; «quien amo» evita forzar el plural del MTL.,
 2259,Muy bien…,revisado,"Cotejado directamente con el japonés y ambos grupos vecinos; revisados sentido, tono y signos de puntuación.",
-2260,Entonces yo también lucharé con todas mis fuerzas para estar a la altura.,revisado,死力を尽くす significa luchar hasta el límite de las fuerzas; evita el calco «hacer todo lo posible». AVISO: RESEGMENTAR_2; cotejar distribución de cajas en la reinserción.,
+2260,Entonces yo también lucharé con todas mis fuerzas para responder a tu determinación.,revisado,"死力を尽くす significa luchar hasta el límite de las fuerzas; evita el calco «hacer todo lo posible». AVISO: RESEGMENTAR_2; cotejar distribución de cajas en la reinserción. | Pasada 06: 2,6: それに応える responde a la declaración previa, no a una comparación de capacidad.","corpus/03/entrada.csv, grupo 2260"
 2261,¡Para cumplir mi misión como Doncella de la Luz!,revisado,Consistencia del título 光の聖女 («Doncella de la Luz»).,https://nisamerica.com/nis-classics/vol-3/la-pucelle
 2262,¡Para protegerme a mí misma…,revisado,Inicio de respuesta que termina en 2263; se conserva una estructura sintáctica abierta.,
 2263,y también al Sacro Reino de Paprica!,revisado,聖パプリカ王国: sacralidad del reino expresada y nombre Paprica conservado; cotejar toponimia en interfaz.,https://nippon1.jp/consumer/lapucelle_ragnarok/
@@ -212,7 +212,7 @@
 2353,¿Será posible que ella sea…?,revisado,Suspensión deliberada sin inventar la identidad.,
 2354,Diosa Poitreene…,revisado,"Nombre cotejado en la localización inglesa; difiere de Poiturine en un grupo previamente aprobado, pendiente de armonización global.",https://www.neoseeker.com/la-pucelle/faqs/78770-a.html
 2355,"Por favor, concédenos tu protección…",revisado,Invocación directa a la diosa de 2354.,
-2356,"Si esa chiquilla tiene a un demonio como este a su servicio, es que es más fuerte que todos esos tipos…",revisado,Registro coloquial y relación amo-sirviente preservados.,
+2356,"Si esa chiquilla tiene a un demonio como este a su servicio, es que, como mínimo, es más fuerte que esos tipos…",revisado,"Registro coloquial y relación amo-sirviente preservados. | Cotejo transversal 03: Recupera 少なくとも (como mínimo), que limita la inferencia del hablante.",entrada.csv; contexto de escena
 2357,Pero ¿qué demonios está pasando aquí…?,revisado,まったく expresa exasperación.,
 2358,Así que esa niña es quien manda sobre ese demonio…,revisado,"親玉 significa cabecilla o jefatura, no un mal abstracto.",
 2359,No cabe duda de que está pasando algo muy gordo.,revisado,ヤバい conserva tono alarmado y popular.,
@@ -369,14 +369,14 @@
 2510,¡¿Qué voy a hacer?!,revisado,"Revisión contextual frente al japonés; naturalidad, tono y sintaxis cotejados.",
 2511,¡Uuuh…! ¡Los demonios sí que dan miedo!,revisado,"Revisión contextual frente al japonés; naturalidad, tono y sintaxis cotejados.",
 2512,Pero… ¡yo también soy un hombre!,revisado,Culotte se infunde valor.,
-2513,¡Voy a conseguirlo!,revisado,やってやるぞ: exclamación de determinación sin acción específica.,
-2514,¡E-este demonio me da una vergüenza…!,revisado,"Vergüenza por el aspecto sugestivo, no porque el demonio sienta vergüenza.",
+2513,¡Ya verás de lo que soy capaz!,revisado,"やってやるぞ: exclamación de determinación sin acción específica. | Pasada 05: やってやるぞ expresa determinación desafiante, no éxito asegurado.","corpus/03/entrada.csv, grupo 2513"
+2514,¡Este demonio me da un poco de vergüenza…!,revisado,"Vergüenza por el aspecto sugestivo, no porque el demonio sienta vergüenza. | Pasada 05: ちょっと gradúa la vergüenza; no añade tartamudeo.","corpus/03/entrada.csv, grupo 2514"
 2515,"En momentos así, basta con pensar en mi hermana…",revisado,Autocontrol de Culotte al pensar en Prier.,
 2516,¡Eso es! ¡Calma!,revisado,平常心 es mantener la serenidad.,
 2517,Este ambiente…,revisado,"Revisión contextual frente al japonés; naturalidad, tono y sintaxis cotejados.",
 2518,"Me da muchísimo miedo, la verdad, pero…",revisado,"Revisión contextual frente al japonés; naturalidad, tono y sintaxis cotejados.",
 2519,¡No pienso perder!,revisado,"Revisión contextual frente al japonés; naturalidad, tono y sintaxis cotejados.",
-2520,"¡No sé ni qué clase de monstruo es, pero no voy a dejar que me gane alguien con semejante cara de despreocupado!",revisado,Acento en la incongruencia entre apariencia bobalicona y amenaza.,
+2520,"¡No sé qué clase de monstruo es, pero no pienso perder contra alguien con esa cara tan despreocupada!",revisado,Acento en la incongruencia entre apariencia bobalicona y amenaza. | Cotejo transversal 04: Naturalidad de ノンキな顔; conserva negación enfática y tono desafiante.,entrada.csv; contexto y paralelos del corpus
 2521,"Por lo visto, algunos son venenosos.",revisado,Inicio de serie de observaciones tácticas de Alouette.,
 2522,Tengamos cuidado.,revisado,気をつけましょう es exhortación inclusiva.,
 2523,Parece que algunos también chupan sangre.,revisado,Alerta táctica; sujeto elíptico.,
@@ -385,7 +385,7 @@
 2526,"¡Mucho cuidado, todos!",revisado,Se evita el regionalismo «tened» y se mantiene la exhortación colectiva.,
 2527,Es un enemigo complicado: ataca con magia.,revisado,No atribuir plural a un solo monstruo.,
 2528,¡Un descuido y podríamos acabar mucho peor que con unas simples quemaduras!,revisado,"Revisión contextual frente al japonés; naturalidad, tono y sintaxis cotejados.",
-2529,Ese sombrero parece capaz de manejar magia muy poderosa.,revisado,"Se conserva あの帽子 como sujeto, sin atribuir sin pruebas el poder a quien lo lleva.",
+2529,Ese sombrero parece capaz de lanzar hechizos muy potentes.,revisado,"Se conserva あの帽子 como sujeto, sin atribuir sin pruebas el poder a quien lo lleva. | Cotejo transversal 04: あつかえる: emplear magia, no manejarla literalmente.",entrada.csv; contexto y paralelos del corpus
 2530,¡No podemos bajar la guardia!,revisado,"Revisión contextual frente al japonés; naturalidad, tono y sintaxis cotejados.",
 2531,Sus garras afiladas causan mucho daño. Hay que tener cuidado…,revisado,"Revisión contextual frente al japonés; naturalidad, tono y sintaxis cotejados.",
 2532,¡Pero qué bonito es…!,revisado,Admiración sincera de Alouette pese al peligro.,
@@ -395,7 +395,7 @@
 2536,"Me gustaría verlo, aunque solo fuera un poquito…",revisado,"Revisión contextual frente al japonés; naturalidad, tono y sintaxis cotejados.",
 2537,"Como está metido en esa caja, parece tener una defensa considerable.",revisado,Mecánica defensiva sin inventar cifras.,
 2538,Vayamos sin precipitarnos.,revisado,"Revisión contextual frente al japonés; naturalidad, tono y sintaxis cotejados.",
-2539,"Tiene un aspecto muy divertido, pero parece que sus ataques cubren un área enorme.",revisado,"攻撃範囲 se refiere al alcance/área, no al atuendo.",
+2539,"Tiene un aspecto muy divertido, pero parece que sus ataques abarcan una zona muy amplia.",revisado,"攻撃範囲 se refiere al alcance/área, no al atuendo. | Cotejo transversal 04: 広い indica amplitud, no necesariamente una extensión enorme.",entrada.csv; contexto y paralelos del corpus
 2540,¡No conviene confiarse!,revisado,"Revisión contextual frente al japonés; naturalidad, tono y sintaxis cotejados.",
 2541,"Como es una ballena, parece que tiene técnicas para controlar el agua.",revisado,"Evita calco «las ballenas, al ser ballenas».",
 2542,El agua salada se queda pegada a todo… Qué fastidio.,revisado,ベタベタ describe sensación pegajosa; humor de Alouette.,
@@ -415,7 +415,7 @@
 2556,¡Voy a purificarte!,revisado,Cotejo con el japonés y contexto inmediato; texto y registro revisados.,
 2557,"Oh, malvado ser de las tinieblas…",revisado,Cotejo con el japonés y contexto inmediato; texto y registro revisados.,
 2558,¡Voy a purificarte!,revisado,浄化 se ajusta al glosario de Purificación.,
-2559,"Con esa cara, ¡cualquiera sabe de qué será capaz!",revisado,"Se conserva la advertencia, no se inventan ataques específicos.",
+2559,"Con esa cara, ¡vete a saber qué será capaz de hacer!",revisado,"Se conserva la advertencia, no se inventan ataques específicos. | Cotejo transversal 03: わかりません expresa incertidumbre; se elimina la ambigüedad de cualquiera sabe.",entrada.csv; contexto de escena
 2560,¡Más vale tener aún más cuidado de lo normal!,revisado,Cotejo con el japonés y contexto inmediato; texto y registro revisados.,
 2561,¡H-her-hermana!,revisado,Se conserva el tartamudeo alarmado de Culotte.,
 2562,¿¡Q-q-qué hacemos!?,revisado,Cotejo con el japonés y contexto inmediato; texto y registro revisados.,
@@ -546,7 +546,7 @@
 2687,¿¡Q-qué demonios eres!?,revisado,Cotejado con el japonés y el contexto de la escena.,
 2688,Soy Etna.,revisado,Cotejado con el japonés y el contexto de la escena.,
 2689,"Vaya, no está mal para una humana. Has sido capaz de percibir mi poder.",revisado,Etna reconoce a quien notó su fuerza.,
-2690,Justo me estaba aburriendo de machacar a los demonios de por aquí. ¡Me viene de perlas!,revisado,La hablante es Etna; no masculino MTL.,
+2690,Justo me estaba aburriendo de machacar a los demonios del Mundo Oscuro de por aquí. ¡Me viene de perlas!,revisado,La hablante es Etna; no masculino MTL. | Consolidación 2026-12-04: Restituye 魔界 y conserva el tono de Etna.,glosario/terminos_investigados.csv; cotejo de entrada y contexto
 2691,¿Qué tal si me ayudas a matar el aburrimiento?,revisado,Cotejado con el japonés y el contexto de la escena.,
 2692,¡E-espera un momento!,revisado,Cotejado con el japonés y el contexto de la escena.,
 2693,¡No tienes ningún motivo para luchar contra nosotros!,revisado,Revisión individual frente al japonés y el contexto del episodio.,
@@ -864,12 +864,12 @@
 3793,Supongo que lo llaman «mooboo» porque es lo que dice.,revisado,Cotejado con el texto fuente y el diálogo cercano; se corrigieron naturalidad y registro.,
 3794,Qué curioso.,revisado,Cotejado con el texto fuente y el diálogo cercano; se corrigieron naturalidad y registro.,
 3795,Si tú lo dices…,revisado,Cotejado con el texto fuente y el diálogo cercano; se corrigieron naturalidad y registro.,
-3796,Esta mañana fui a rezar a la Iglesia de la Divina Madre.,revisado,Cotejado con el texto fuente y el diálogo cercano; se corrigieron naturalidad y registro.,
+3796,Esta mañana fui a rezar a la Iglesia de la Madre Divina.,revisado,Cotejado con el texto fuente y el diálogo cercano; se corrigieron naturalidad y registro. | Cotejo transversal 03: unificación del nombre de 聖母神教会/Church of the Divine Mother con la forma mayoritaria Iglesia de la Madre Divina (38 apariciones previas).,entrada.csv; cotejo terminológico transversal
 3797,"Gracias a esa iglesia, hoy disfruto de buena salud.",revisado,Cotejado con el texto fuente y el diálogo cercano; se corrigieron naturalidad y registro.,
 3798,¡Bendita sea la Divina Madre!,revisado,Cotejado con el texto fuente y el diálogo cercano; se corrigieron naturalidad y registro.,
 3799,¿Tú no eres una hermana de la Iglesia de la Santa Doncella?,revisado,Cotejado con el texto fuente y el diálogo cercano; se corrigieron naturalidad y registro.,
 3800,"Esa iglesia es bastante pequeña y lúgubre, ¿no?",revisado,Cotejado con el texto fuente y el diálogo cercano; se corrigieron naturalidad y registro.,
-3801,A mí me gusta mucho más la Iglesia de la Divina Madre.,revisado,Cotejado con el texto fuente y el diálogo cercano; se corrigieron naturalidad y registro.,
+3801,A mí me gusta mucho más la Iglesia de la Madre Divina.,revisado,Cotejado con el texto fuente y el diálogo cercano; se corrigieron naturalidad y registro. | Cotejo transversal 03: unificación del nombre de 聖母神教会/Church of the Divine Mother con la forma mayoritaria Iglesia de la Madre Divina (38 apariciones previas).,entrada.csv; cotejo terminológico transversal
 3802,"¡Es grande y rica, ya sabes!",revisado,Cotejado con el texto fuente y el diálogo cercano; se corrigieron naturalidad y registro.,
 3803,(¡Voy a matar a esta mujer!),revisado,Conserva el paréntesis de pensamiento y el tono hiperbólico.,
 3804,¿No estarás pensando en matar a esa mujer?,revisado,Pregunta retórica y preventiva; se acorta el calco inglés sin cambiar el sentido.,
