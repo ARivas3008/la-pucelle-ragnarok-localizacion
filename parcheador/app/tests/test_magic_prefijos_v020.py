@@ -4,7 +4,7 @@ import unittest
 import unicodedata
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
-from construir_parche import match_source
+from construir_parche import match_source, conservar_icono as conservar_icono_cli, safe_encoding
 from campos_revisados import conservar_icono
 from campos_fijos import capacidad_verificada, ampliar_campo
 from fuentes_es import encode_script_text
@@ -27,6 +27,19 @@ class TestPrefijosMagicV020(unittest.TestCase):
                 src=source.encode('cp932')
                 self.assertEqual(conservar_icono(src,'Inflige daño.'),'Inflige daño.')
         # La política de prefijos del contenido no se adivina sin su EDAT original.
+
+    def test_prier_texto_literal_unificado_sin_perder_icono(self):
+        text='Ataque combinado con Prier.'
+        jp='①プリエとの連携技'.encode('cp932')
+        west=b'A combination attack with Prier'
+        for source,expected in [(jp,b'\x87\x40'),(west,b'At')]:
+            self.assertIs(conservar_icono,conservar_icono_cli)
+            target=conservar_icono_cli(source,text)
+            data=encode_script_text(target)
+            self.assertTrue(data.startswith(expected))
+            self.assertLessEqual(len(data)+1,57)
+            self.assertEqual(target,('①' if source==jp else '')+text)
+        self.assertEqual(safe_encoding(text,'normal',len(west)),text.encode('cp932').ljust(len(west),b' '))
 
     def test_reserva_descripcion_conserva_resto_de_registro(self):
         stride=116

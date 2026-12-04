@@ -1,17 +1,9 @@
 """Aplica revisiones completas en las reservas verificadas de tablas fijas."""
 from pathlib import Path
-import json,unicodedata
+import json
 from campos_fijos import capacidad_verificada,PERFILES
 from fuentes_es import encode_script_text,decode_es,missing_render_glyphs
-from construir_parche import match_source,ROOT
-def conservar_icono(source,text):
- decoded=source.decode('cp932')
- if decoded and decoded[0] in '①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳':
-  marker=decoded[0];number=unicodedata.normalize('NFKC',marker)
-  if text.startswith(marker):return text
-  if text.startswith(number):text=text[len(number):].lstrip()
-  return marker+text
- return text
+from construir_parche import match_source,ROOT,conservar_icono
 def aplicar(key,original,current,manifest,reviews):
  extra=ROOT/'datos/campos_revisados_adicionales.json'
  overrides={r['unit_id']:r for r in json.loads(extra.read_text(encoding='utf8'))} if extra.exists() else {}

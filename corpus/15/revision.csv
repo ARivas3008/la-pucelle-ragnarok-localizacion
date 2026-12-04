@@ -413,7 +413,7 @@
 13007,Bebes hasta el amanecer.,revisado,"Pasada 05: cotejo com.dat con japonés paralelo, grupo 208, offset 2331; recupera el significado original.","DLC_00/com.dat, grupo 208, offset 2331"
 13008,Escuchar sus quejas,revisado,"Rant es una diatriba o desahogo verbal; la descripción deja claro que quien se queja es el personaje. | Pasada 05: cotejo com.dat con japonés paralelo, grupo 209, offset 2400; recupera el significado original.","DLC_00/com.dat, grupo 209, offset 2400"
 13009,Escuchas sus quejas cotidianas.,revisado,"La acción corresponde a atender su desahogo. | Pasada 06: Cotejo com.dat con japonés paralelo, grupo 210, offset 2423; significado y controles.","DLC_00/com.dat, grupo 210, offset 2423"
-13010,Darle al personaje una revista para adultos.,revisado,"XXX magazine: material adulto, no «libro erótico» del glosario.",
+13010,"Regala un libro erótico al personaje.","revisado","XXX magazine: material adulto, no «libro erótico» del glosario. | Pasada 10: Hな本 es libro erótico, no revista.",""
 13011,Cuidar,revisado,,
 13012,Atiendes al personaje en todo lo que necesita.,revisado,"Pasada 06: Cotejo com.dat con japonés paralelo, grupo 214, offset 2607; significado y controles.","DLC_00/com.dat, grupo 214, offset 2607"
 13013,Estrechar la amistad,revisado,"Bond como acción en el menú de entrenamiento afectivo. | Pasada 06: Cotejo com.dat con japonés paralelo, grupo 215, offset 2676; significado y controles.","DLC_00/com.dat, grupo 215, offset 2676"
@@ -467,7 +467,7 @@
 13061,Escribir «centro» en la frente,revisado,"Pasada 07: Cotejo del japonés paralelo, grupo 263, offset 4884; significado y controles.","DLC_00/com.dat, grupo 263, offset 4884"
 13062,Le escribes el carácter de «centro» (中) en la frente.,revisado,"Pasada 07: Cotejo del japonés paralelo, grupo 264, offset 4907; significado y controles.","DLC_00/com.dat, grupo 264, offset 4907"
 13063,Retiro en la montaña,revisado,"Detention es un castigo escolar, como aclara la descripción; no es detención policial. | Pasada 07: Cotejo del japonés paralelo, grupo 265, offset 4976; significado y controles.","DLC_00/com.dat, grupo 265, offset 4976"
-13064,Hacer que el personaje se quede castigado después de clase.,revisado,,
+13064,"Lo manda a entrenar a la montaña.","revisado","Pasada 10: 山ごもりして修行させます: retiro para entrenamiento, no castigo escolar.",""
 13065,Estimular puntos vitales,revisado,"Give homework dentro de la serie de bromas escolares. | Pasada 07: Cotejo del japonés paralelo, grupo 267, offset 5068; significado y controles.","DLC_00/com.dat, grupo 267, offset 5068"
 13066,Presionas puntos vitales para despertar su potencial.,revisado,"Pasada 07: Cotejo del japonés paralelo, grupo 268, offset 5091; significado y controles.","DLC_00/com.dat, grupo 268, offset 5091"
 13067,Organizar un secuestro,revisado,"Pasada 07: Cotejo del japonés paralelo, grupo 269, offset 5160; significado y controles.","DLC_00/com.dat, grupo 269, offset 5160"
@@ -740,31 +740,31 @@
 13340,Estimula el cerebro y despierta el potencial oculto.,revisado,"Brings out the potential of the brain; no implica aumento específico de INT. | Pasada 08: Cotejo del japonés paralelo, grupo 541, offset 18233; significado y controles.","DLC_00/kis.dat, grupo 541, offset 18233"
 13341,Insignia del Señor Demonio Supremo,revisado,"Devils Crest: conserva la imagen de la divinidad infernal en la versión inglesa. | Pasada 08: Cotejo del japonés paralelo, grupo 542, offset 18360; significado y controles.","DLC_00/kis.dat, grupo 542, offset 18360"
 13342,Prueba de ser el Señor Demonio más poderoso del Mundo Oscuro.,revisado,"Strongest devil, no precisa «Mundo Oscuro» que aparece en japonés. | Pasada 08: Cotejo del japonés paralelo, grupo 543, offset 18381; significado y controles.","DLC_00/kis.dat, grupo 543, offset 18381"
-13343,Aumento de HP,revisado,Raise HP; se mantiene etiqueta HP del texto inglés y se distingue de Elevate HP.,https://www.neoseeker.com/la-pucelle/faqs/78770-a.html
+13343,"Crecimiento de HP","revisado","Raise HP; se mantiene etiqueta HP del texto inglés y se distingue de Elevate HP. | Pasada 10: ソダーツ = crecimiento, distinto de アガール = aumento; siglas de descripciones armonizadas. HUD pendiente.","https://www.neoseeker.com/la-pucelle/faqs/78770-a.html"
 13344,Facilita el aumento del nivel de HP.,revisado,"El original no precisa «nivel», por lo que no se introduce concepto extra. | Pasada 08: Cotejo del japonés paralelo, grupo 545, offset 18529; significado y controles. | Pasada 08: Coherencia con el rótulo Aumento de HP del mismo objeto; no mezclar abreviaturas en nombre y descripción.","DLC_00/kis.dat, grupo 545, offset 18529"
-13345,Aumento de SP,revisado,"Raises SP, nombre paralelo a Aumento de HP.",
+13345,"Crecimiento de SP","revisado","Raises SP, nombre paralelo a Aumento de HP. | Pasada 10: ソダーツ = crecimiento, distinto de アガール = aumento; siglas de descripciones armonizadas. HUD pendiente.",""
 13346,Facilita el aumento del nivel de SP.,revisado,"Conserva sigla del HUD inglés. | Pasada 08: Cotejo del japonés paralelo, grupo 547, offset 18677; significado y controles. | Pasada 08: Coherencia con el rótulo Aumento de SP del mismo objeto; no mezclar abreviaturas en nombre y descripción.","DLC_00/kis.dat, grupo 547, offset 18677"
-13347,Aumento de ATK,revisado,Raise ATK.,
+13347,"Crecimiento de ATK","revisado","Raise ATK. | Pasada 10: ソダーツ = crecimiento, distinto de アガール = aumento; siglas de descripciones armonizadas. HUD pendiente.",""
 13348,Facilita el aumento del nivel de ATK.,revisado,"Conserva etiqueta original. | Pasada 08: Cotejo del japonés paralelo, grupo 549, offset 18825; significado y controles. | Pasada 08: Coherencia con el rótulo Aumento de ATK del mismo objeto; no mezclar abreviaturas en nombre y descripción.","DLC_00/kis.dat, grupo 549, offset 18825"
-13349,Aumento de DEF,revisado,Raise DEF.,
+13349,"Crecimiento de DEF","revisado","Raise DEF. | Pasada 10: ソダーツ = crecimiento, distinto de アガール = aumento; siglas de descripciones armonizadas. HUD pendiente.",""
 13350,Facilita el aumento del nivel de DEF.,revisado,"Conserva etiqueta original. | Pasada 08: Cotejo del japonés paralelo, grupo 551, offset 18973; significado y controles.","DLC_00/kis.dat, grupo 551, offset 18973"
-13351,Aumento de INT,revisado,Raise INT.,
+13351,"Crecimiento de INT","revisado","Raise INT. | Pasada 10: ソダーツ = crecimiento, distinto de アガール = aumento; siglas de descripciones armonizadas. HUD pendiente.",""
 13352,Facilita el aumento del nivel de INT.,revisado,"El original no especifica «nivel de atributo». | Pasada 08: Cotejo del japonés paralelo, grupo 553, offset 19121; significado y controles.","DLC_00/kis.dat, grupo 553, offset 19121"
-13353,Aumento de SPD,revisado,"Raise SPD; etiqueta original del juego, no se sustituye por VEL sin prueba de HUD.",
+13353,"Crecimiento de SPD","revisado","Raise SPD; etiqueta original del juego, no se sustituye por VEL sin prueba de HUD. | Pasada 10: ソダーツ = crecimiento, distinto de アガール = aumento; siglas de descripciones armonizadas. HUD pendiente.",""
 13354,Facilita el aumento del nivel de SPD.,revisado,"Se preserva sigla. | Pasada 08: Cotejo del japonés paralelo, grupo 555, offset 19269; significado y controles. | Pasada 08: Coherencia con el rótulo Aumento de SPD del mismo objeto; no mezclar abreviaturas en nombre y descripción.","DLC_00/kis.dat, grupo 555, offset 19269"
-13355,Aumento de HIT,revisado,"Raise HIT, denominación original del atributo de puntería.",
+13355,"Crecimiento de HIT","revisado","Raise HIT, denominación original del atributo de puntería. | Pasada 10: ソダーツ = crecimiento, distinto de アガール = aumento; siglas de descripciones armonizadas. HUD pendiente.",""
 13356,Facilita el aumento del nivel de HIT.,revisado,"No confundir con una garantía de acierto. | Pasada 08: Cotejo del japonés paralelo, grupo 557, offset 19417; significado y controles. | Pasada 08: Coherencia con el rótulo Aumento de HIT del mismo objeto; no mezclar abreviaturas en nombre y descripción.","DLC_00/kis.dat, grupo 557, offset 19417"
-13357,Aumento de RES,revisado,Raise RES.,
+13357,"Crecimiento de RES","revisado","Raise RES. | Pasada 10: ソダーツ = crecimiento, distinto de アガール = aumento; siglas de descripciones armonizadas. HUD pendiente.",""
 13358,Facilita el aumento del nivel de RES.,revisado,"Conserva sigla. | Pasada 08: Cotejo del japonés paralelo, grupo 559, offset 19565; significado y controles.","DLC_00/kis.dat, grupo 559, offset 19565"
-13359,Elevación de HP,revisado,"Elevate HP: se diferencia nominalmente de Raise HP, sin atribuir mecánica distinta no documentada.",
+13359,"Aumento de HP","revisado","Elevate HP: se diferencia nominalmente de Raise HP, sin atribuir mecánica distinta no documentada. | Pasada 10: ソダーツ = crecimiento, distinto de アガール = aumento; siglas de descripciones armonizadas. HUD pendiente.",""
 13360,Facilita el aumento de HP.,revisado,Descripción compartida con Raise HP en el original; no inventar diferencia funcional.,
-13361,Elevación de SP,revisado,"Elevates SP, se distingue de Aumento de SP.",
-13362,Elevación de ATK,revisado,Elevate ATK.,
-13363,Elevación de DEF,revisado,Elevate DEF.,
-13364,Elevación de INT,revisado,Elevates INT.,
-13365,Elevación de SPD,revisado,Elevate SPD.,
-13366,Elevación de HIT,revisado,Elevate HIT.,
-13367,Elevación de RES,revisado,Elevate RES.,
+13361,"Aumento de SP","revisado","Elevates SP, se distingue de Aumento de SP. | Pasada 10: ソダーツ = crecimiento, distinto de アガール = aumento; siglas de descripciones armonizadas. HUD pendiente.",""
+13362,"Aumento de ATK","revisado","Elevate ATK. | Pasada 10: ソダーツ = crecimiento, distinto de アガール = aumento; siglas de descripciones armonizadas. HUD pendiente.",""
+13363,"Aumento de DEF","revisado","Elevate DEF. | Pasada 10: ソダーツ = crecimiento, distinto de アガール = aumento; siglas de descripciones armonizadas. HUD pendiente.",""
+13364,"Aumento de INT","revisado","Elevates INT. | Pasada 10: ソダーツ = crecimiento, distinto de アガール = aumento; siglas de descripciones armonizadas. HUD pendiente.",""
+13365,"Aumento de SPD","revisado","Elevate SPD. | Pasada 10: ソダーツ = crecimiento, distinto de アガール = aumento; siglas de descripciones armonizadas. HUD pendiente.",""
+13366,"Aumento de HIT","revisado","Elevate HIT. | Pasada 10: ソダーツ = crecimiento, distinto de アガール = aumento; siglas de descripciones armonizadas. HUD pendiente.",""
+13367,"Aumento de RES","revisado","Elevate RES. | Pasada 10: ソダーツ = crecimiento, distinto de アガール = aumento; siglas de descripciones armonizadas. HUD pendiente.",""
 13368,Caramelo curativo,revisado,"Cough Drop en el inglés; en japonés el equivalente se llamó «Caramelo curativo», se conservan diferencias de fuente. | Pasada 08: Cotejo del japonés paralelo, grupo 568, offset 20876; significado y controles.","DLC_00/kis.dat, grupo 568, offset 20876"
 13369,Recupera HP.,revisado,Se respeta abreviatura original y descripción mínima.,
 13370,Caramelo medicinal,revisado,"Lozenge: pastilla para chupar, tipo pastilla medicinal. | Pasada 08: Cotejo del japonés paralelo, grupo 570, offset 21024; significado y controles.","DLC_00/kis.dat, grupo 570, offset 21024"

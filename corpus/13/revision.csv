@@ -519,7 +519,7 @@
 668,Juicio de los dioses,revisado,"神々の審判 expresa pluralidad divina, a diferencia de la MTL.",
 669,3Ataque de luz de las diosas. Milagro supremo de Alouette.,revisado,女神たち: diosas; 究極: supremo o definitivo; prefijo 3.,
 670,Choque sagrado,revisado,ホーリークラッシュ: préstamo inglés adaptado.,
-671,"1Ataque combinado con Prier.",revisado,"Prefijo normalizado 1 conservado. Pasada 09: comprobado en ISO japonesa y DLC_00–03, offset 6429: ① (CP932 87 40), no dígito ASCII. El parcheador restaura el símbolo desde la fuente; no se añade a la versión occidental. Equivalencia verbal confirmada.","ISO japonesa y cuatro DLC originales; parcheador/app/scripts/campos_revisados.py"
+671,"Ataque combinado con Prier.","revisado","Prefijo normalizado 1 conservado. Pasada 09: comprobado en ISO japonesa y DLC_00–03, offset 6429: ① (CP932 87 40), no dígito ASCII. El parcheador restaura el símbolo desde la fuente; no se añade a la versión occidental. Equivalencia verbal confirmada. | Pasada 10: texto editorial sin icono; ① CP932 87 40 se restaura desde bytes originales por ambas rutas de parcheo; no añadir si no existe. Informe 09.","ISO japonesa y cuatro DLC originales; parcheador/app/scripts/campos_revisados.py"
 672,Corte cruzado,revisado,クロススラッシュ: corte cruzado.,
 673,Puño de la diosa,revisado,"女神の拳, conserva femenino y arma.",
 674,1Ataque combinado con el Padre Salade.,revisado,Nombre y tratamiento del glosario; prefijo 1. | Pasada 05: Ajuste editorial del japonés paralelo al grupo ISO 13486; conserva significado y controles.,"DLC_00/magic.dat, grupo 674, offset 6661"

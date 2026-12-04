@@ -132,6 +132,15 @@ def match_source(buf,off,orig):
  style='ancho' if wide_alnum and not alnum else 'normal'
  return style,raw
 
+def conservar_icono(source,text):
+ decoded=source.decode('cp932')
+ if decoded and decoded[0] in '①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳':
+  marker=decoded[0];number=unicodedata.normalize('NFKC',marker)
+  if text.startswith(marker):return text
+  if text.startswith(number):text=text[len(number):].lstrip()
+  return marker+text
+ return text
+
 def safe_encoding(text,style,length,drop_accents=False,fuentes_es=False):
  if '\r' in text or '\n' in text or '\x00' in text:raise Fail('saltos de línea o NUL: requieren controlador de cajas')
  if re.search(r'\{[^}]*\}|%[sd]|<[^>]+>',text):raise Fail('contiene controles no validados')
@@ -674,6 +683,9 @@ def patch(args):
     status='NO_COINCIDE_FUENTE';reason='Bytes origen no verificables en offset exacto o sin NUL inmediatamente después'
    else:
     try:
+     # El texto editorial puede excluir el icono: conservarlo desde bytes verificados.
+     if res.rsplit('/',1)[-1]=='magic.dat':
+      newtext=conservar_icono(src,newtext)
      if not args.sin_fuentes_es and (missing:=missing_render_glyphs(texto_destino(newtext,style),packs[res.split('/')[0] if not res.startswith('ISO/') else 'ISO_START']['inner'])):raise Fail('fontB no cubre: '+repr(missing))
      # Tablas de ancho fijo: nombres/descripciones pueden usar su padding cero.
      # Nunca se desplaza el resto del registro ni se modifican offsets.
