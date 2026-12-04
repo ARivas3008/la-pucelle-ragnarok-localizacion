@@ -234,11 +234,11 @@
   "revision_literaria": {
     "estado": "en_curso",
     "universo_provisional_propuestas_es": 46999,
-    "registros_cotejados_en_lotes_literarios": 8116,
-    "registros_corregidos": 2745,
-    "registros_conservados": 5371,
-    "porcentaje": 17.26845252026639,
-    "pendientes": 38883,
+    "registros_cotejados_en_lotes_literarios": 10047,
+    "registros_corregidos": 3379,
+    "registros_conservados": 6668,
+    "porcentaje": 21.37705057554416,
+    "pendientes": 36952,
     "criterio": "Cotejo de escena completa JP y propuesta ES, sentido, continuidad, registro, ortografía y terminología. No certifica hablantes, visibilidad ni reinserción.",
     "lotes": [
       {
@@ -484,6 +484,33 @@
         "desde_linea_canonica": 10469,
         "hasta_linea_canonica": 10752,
         "estado": "cotejo_literario_provisional_no_insertar"
+      },
+      {
+        "id": "LIT-B01-019",
+        "archivo": "revision_literaria/LIT-B01-019_equivalencias_11102_14142.csv",
+        "commit": "b1b6ad8c19ea85fd69b5840aabb0505810d33ec0",
+        "blob_sha": "1e5b7bcd43d764e5861aaf327e1b5499ea261be4",
+        "registros": 1931,
+        "corregidos": 634,
+        "conservados": 1297,
+        "desde_linea_canonica": 11102,
+        "hasta_linea_canonica": 14142,
+        "estado": "equivalencia_evento_jp_verificada_no_insertar",
+        "qa": {
+          "claves_unicas": 1931,
+          "registros_fuente_equivalente": 1931,
+          "ids_evento_coincidentes": true,
+          "desplazamiento_offset_hex": "0xA0",
+          "desplazamiento_linea": 8404,
+          "entradas_cabecera_binaria_identicas": 1009,
+          "bytes_datos_identicos": 78827,
+          "sha256_tramo_datos": "71202cac099b76559d54cecf3a7fac0274ca3bcc2fc7c5010e141823052518ff",
+          "marcadores_es_sin_diferencias": true,
+          "propuestas_vacias": 0,
+          "csv_remoto_identico": true,
+          "indice_canonico_archivo_leido": false,
+          "nota": "Índice compacto devolvió contenido vacío por el conector; numeración verificada por correspondencia exacta de los 1931 registros literarios fuente 2698–5738, offset y evento, anclada a línea 11102 de progreso. Equivalencia de cabecera y datos CP932 desde ISO original; no prueba visual ni atribución de hablantes."
+        }
       }
     ],
     "pendiente_terminologia": "Soberano/a de los Demonios para 魔王, provisional hasta normalización global y comprobación de espacio; no sustituir ciegamente títulos distintos.",
@@ -495,23 +522,55 @@
       "registros_ordinales_hasta": 10000,
       "linea_canonica_inicio": 7,
       "linea_canonica_fin": 14444,
-      "registros_cotejados": 7773,
-      "registros_pendientes": 2227,
+      "registros_cotejados": 9704,
+      "registros_pendientes": 296,
       "estado": "en_revision",
       "grupos_contiguos_fuente": 2211,
       "secuencias_evento_distintas": 966,
       "registros_en_secuencias_distintas": 5712,
       "nota": "Las cifras de repetición son análisis del índice japonés, no revisiones literarias. LIT-001 es independiente del bloque 1.",
-      "porcentaje": 77.73
+      "porcentaje": 97.04
     },
     "siguiente": {
-      "ordinal": 7774,
-      "linea_canonica": 11102,
+      "ordinal": 9705,
+      "linea_canonica": 14145,
       "recurso": "ISO/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk03_jp.dat",
-      "evento": "201607",
-      "offset_hex": "0000A18B"
+      "evento": "301",
+      "offset_hex": "0001B7CD",
+      "nota": "Líneas 14143–14144 estructurales; primer evento distinto, cotejo directo necesario."
     },
     "ultima_ventana": {
+      "desde_linea_canonica": 11102,
+      "hasta_linea_canonica": 16101,
+      "ultima_linea_textual_revisada": 14142,
+      "lineas_fisicas_tramo": 3041,
+      "registros": 1931,
+      "corregidos": 634,
+      "conservados": 1297,
+      "cotejo_directo": 0,
+      "equivalencias_verificadas": 1931,
+      "estado": "parcial_no_insertar",
+      "archivos": [
+        "revision_literaria/LIT-B01-019_equivalencias_11102_14142.csv"
+      ],
+      "qa": {
+        "claves_unicas": 1931,
+        "registros_fuente_equivalente": 1931,
+        "ids_evento_coincidentes": true,
+        "desplazamiento_offset_hex": "0xA0",
+        "desplazamiento_linea": 8404,
+        "entradas_cabecera_binaria_identicas": 1009,
+        "bytes_datos_identicos": 78827,
+        "sha256_tramo_datos": "71202cac099b76559d54cecf3a7fac0274ca3bcc2fc7c5010e141823052518ff",
+        "marcadores_es_sin_diferencias": true,
+        "propuestas_vacias": 0,
+        "csv_remoto_identico": true,
+        "indice_canonico_archivo_leido": false,
+        "nota": "Índice compacto devolvió contenido vacío por el conector; numeración verificada por correspondencia exacta de los 1931 registros literarios fuente 2698–5738, offset y evento, anclada a línea 11102 de progreso. Equivalencia de cabecera y datos CP932 desde ISO original; no prueba visual ni atribución de hablantes."
+      },
+      "nota": "Se detiene al terminar evento 130. No se computa el evento 301 ni el resto de la ventana."
+    },
+    "ventana_anterior": {
       "desde_linea_canonica": 6102,
       "hasta_linea_canonica": 11101,
       "lineas_fisicas": 5000,
