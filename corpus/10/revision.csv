@@ -834,7 +834,7 @@
 10952,"¡Ah! ¡¿Pero qué te ha pasado, hermana Prier?!",revisado,,
 10953,¡Estás supergenial!,revisado,"めちゃめちゃカッケェ es expresión entusiasta de admiración, no «eso es genial» impersonal.",
 10954,¡Por cierto! El padre Salade dijo que el niño fantasma que vimos podría ser el corazón luminoso de la hermana Prier.,revisado,光の心 es metafórico; se evita dar por probado lo que dice el personaje.,
-10955,Anda... Conque era eso...,revisado,,
+10955,Anda… Conque era eso…,revisado,Pasada 05: Normaliza la elipsis sin cambiar el sentido.,"corpus/10/entrada.csv, grupo 10955"
 10956,¡El padre Salade dijo que el niño fantasma que vimos podría ser el corazón luminoso de Prier!,revisado,"COTEJO BINARIO EDITORIAL 2026-12-04. talk15_jp.dat: 46763–46867; 46797 y 46839 recuperan el predicado y la atribución. Traducción de la intervención comprobada; cualquier línea recuperada fuera de las unidades del grupo y cambios de caja requieren mapeo físico independiente antes de insertar. Nota histórica: El original termina en «おいらたちが見たオバケの子供は,» sin predicado; no es posible confirmar la continuación. Manifiesto de unidades comprobado: U18177 aislada («おいらたちが見たオバケの子供は、»); falta el predicado en japonés. Necesita recurso original o registro contiguo que dé cierre a la oración. Auditoría adicional: U18177 (talk15_jp.dat; offset 46763; VOL05 fila 197) solo conserva «おいらたちが見たオバケの子供は、» («El niño fantasma que vimos...»). El grupo 10954 menciona en una frase completa que el padre Salade cree que el fantasma podría ser el corazón luminoso de Prier. Es un paralelo contextual, pero U18177 puede formar parte de una variante condicional distinta; no se incorpora el predicado sin fuente. TRADUCCIÓN LITERAL DEL FRAGMENTO DISPONIBLE: Traducción literal del japonés «おいらたちが見たオバケの子供は、». Se retiene el tema de la oración con puntos suspensivos porque el predicado no se conserva. El hablante usa un registro juvenil, pero no se inventa continuación.",ISO aportada La_Pucelle_Ragnarok_v1.1.2/PSP_GAME/USRDIR/SCRIPTPACK.DAT | ISO japonesa PSN aportada (cuando se indica)
 10957,¡Prier!,revisado,,
 10958,¿Has oído hablar del fantasma?,revisado,"Cotejo contextual: el borrador previo ya expresa fielmente el original y se conserva por decisión editorial, no por aprobación automática.",
@@ -844,7 +844,7 @@
 10962,¿Pero eso tiene sentido?,revisado,,
 10963,"¿Sabes? Dicen que, si dejas escapar al niño fantasma aunque sea una vez, ya no vuelve a aparecer.",revisado,見逃す implica dejar pasar la oportunidad de encontrarlo; no «dejar de verlo».,
 10964,"¿Sabes? Aunque la hermana Prier tenga aspecto de demonio, siempre será de nuestra familia.",revisado,Cotejo transversal 04: 悪魔の姿 distingue apariencia de transformación ontológica; conserva voz infantil y vínculo familiar.,entrada.csv; contexto y paralelos del corpus
-10965,A-ah... ¡Gracias...!,revisado,,
+10965,A-ah… ¡Gracias…!,revisado,Pasada 05: Conserva titubeo y normaliza la elipsis.,"corpus/10/entrada.csv, grupo 10965"
 10966,¡Hip!,revisado,Hiccup es una onomatopeya de hipo.,
 10967,¡Priiiier!,revisado,,
 10968,¡Hemos vuelto a ver al fantasma!,revisado,,
