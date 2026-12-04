@@ -234,11 +234,11 @@
   "revision_literaria": {
     "estado": "en_curso",
     "universo_provisional_propuestas_es": 46999,
-    "registros_cotejados_en_lotes_literarios": 10167,
-    "registros_corregidos": 3412,
-    "registros_conservados": 6755,
-    "porcentaje": 21.632375156918233,
-    "pendientes": 36832,
+    "registros_cotejados_en_lotes_literarios": 10357,
+    "registros_corregidos": 3451,
+    "registros_conservados": 6906,
+    "porcentaje": 22.03663907742718,
+    "pendientes": 36642,
     "criterio": "Cotejo de escena completa JP y propuesta ES, sentido, continuidad, registro, ortografía y terminología. No certifica hablantes, visibilidad ni reinserción.",
     "lotes": [
       {
@@ -542,35 +542,74 @@
           ],
           "nota": "120 propuestas de fuente cotejadas con el evento completo de la ISO; no validación visual ni reinserción. Numeración histórica alineada con ancla anterior; pendiente cotejo del índice compacto."
         }
+      },
+      {
+        "id": "LIT-B01-021",
+        "archivo": "revision_literaria/LIT-B01-021_14267_14458.csv",
+        "commit": "eb00969b051ce11bad22f949a3bb5352d0c47011",
+        "blob_sha": "c307011a787bf0a06eba32e95efc0fa1bc0f7cb5",
+        "registros": 190,
+        "corregidos": 39,
+        "conservados": 151,
+        "desde_linea_canonica": 14267,
+        "hasta_linea_canonica": 14458,
+        "estado": "cotejo_literario_provisional_no_insertar",
+        "qa": {
+          "claves_unicas": 190,
+          "propuestas_vacias": 0,
+          "marcadores_es_sin_diferencias": true,
+          "csv_remoto_identico": true,
+          "eventos_cp932_leidos": [
+            302,
+            303
+          ],
+          "alertas": [
+            {
+              "offset_hex": "0001CBA7",
+              "evento": 302,
+              "nota": "Pausa de puntuación japonesa no incluida en CSV histórico; conservar bytes y auditar visibilidad."
+            }
+          ],
+          "nota": "Índice compacto pendiente de comprobación independiente; no reinserción ni prueba visual."
+        }
       }
     ],
     "pendiente_terminologia": "Soberano/a de los Demonios para 魔王, provisional hasta normalización global y comprobación de espacio; no sustituir ciegamente títulos distintos.",
     "nota": "Se conserva el corpus base y se crea una capa de revisión por clave recurso/offset; prevalece solo tras consolidación explícita. Numeración canónica = histórica -4 para los eventos de este lote.",
     "tamano_bloque_objetivo": 10000,
     "bloque_actual": {
-      "numero": 1,
-      "registros_ordinales_desde": 1,
-      "registros_ordinales_hasta": 10000,
-      "linea_canonica_inicio": 7,
-      "linea_canonica_fin": 14444,
-      "registros_cotejados": 9824,
-      "registros_pendientes": 176,
-      "estado": "en_revision",
-      "grupos_contiguos_fuente": 2211,
-      "secuencias_evento_distintas": 966,
-      "registros_en_secuencias_distintas": 5712,
-      "nota": "Las cifras de repetición son análisis del índice japonés, no revisiones literarias. LIT-001 es independiente del bloque 1.",
-      "porcentaje": 98.24
+      "numero": 2,
+      "registros_ordinales_desde": 10001,
+      "registros_ordinales_hasta": 20000,
+      "linea_canonica_inicio": 14445,
+      "registros_cotejados": 14,
+      "registros_pendientes": 9986,
+      "porcentaje": 0.14,
+      "estado": "en_revision"
     },
     "siguiente": {
-      "ordinal": 9825,
-      "linea_canonica": 14267,
+      "ordinal": 10015,
+      "linea_canonica": 14461,
       "recurso": "ISO/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk03_jp.dat",
-      "evento": "302",
-      "offset_hex": "0001C725",
-      "nota": "Líneas 14265–14266 estructurales; continuar evento 302."
+      "evento": "304",
+      "offset_hex": "0001DE4F"
     },
     "ultima_ventana": {
+      "desde_linea_canonica": 14267,
+      "hasta_linea_canonica": 19266,
+      "ultima_linea_textual_revisada": 14458,
+      "lineas_fisicas_tramo": 192,
+      "registros": 190,
+      "corregidos": 39,
+      "conservados": 151,
+      "cotejo_directo": 190,
+      "equivalencias_verificadas": 0,
+      "estado": "parcial_no_insertar",
+      "archivos": [
+        "revision_literaria/LIT-B01-021_14267_14458.csv"
+      ]
+    },
+    "ventana_anterior": {
       "desde_linea_canonica": 11102,
       "hasta_linea_canonica": 16101,
       "ultima_linea_textual_revisada": 14264,
@@ -621,36 +660,22 @@
         "nota": "120 propuestas de fuente cotejadas con el evento completo de la ISO; no validación visual ni reinserción. Numeración histórica alineada con ancla anterior; pendiente cotejo del índice compacto."
       }
     },
-    "ventana_anterior": {
-      "desde_linea_canonica": 6102,
-      "hasta_linea_canonica": 11101,
-      "lineas_fisicas": 5000,
-      "registros": 3574,
-      "corregidos": 1264,
-      "conservados": 2310,
-      "cotejo_directo": 1146,
-      "equivalencias_verificadas": 2428,
-      "grupos_contiguos": 708,
-      "estado": "cotejada_no_insertar",
-      "archivos": [
-        "revision_literaria/LIT-B01-014_06102_06533.csv",
-        "revision_literaria/LIT-B01-015a_equivalencias_06540_9884.csv",
-        "revision_literaria/LIT-B01-015b_equivalencias_09905_9923.csv",
-        "revision_literaria/LIT-B01-015c_equivalencias_10759_11101.csv",
-        "revision_literaria/LIT-B01-016_09887_10162.csv",
-        "revision_literaria/LIT-B01-017_10165_10466.csv",
-        "revision_literaria/LIT-B01-018_10469_10752.csv"
-      ],
-      "qa": {
-        "claves_unicas": 3574,
-        "hash_claves_uint32": 337274215,
-        "hash_marcadores_por_linea_uint32": 161161347,
-        "coincidencia_indice_jp": true,
-        "coincidencia_marcadores_jp": true,
-        "reinsercion": false,
-        "ppsspp": false
-      },
-      "nota": "2337 registros reutilizados de eventos JP idénticos con número de evento coincidente; 91 de variantes narrativas y reconciliación idénticas dentro de la ventana. Última intervención continúa en 11102, contexto comprobado sin contarla. Glosario provisional, hablantes y visibilidad pendientes."
-    }
+    "bloques_cerrados": [
+      {
+        "numero": 1,
+        "registros_ordinales_desde": 1,
+        "registros_ordinales_hasta": 10000,
+        "linea_canonica_inicio": 7,
+        "linea_canonica_fin": 14444,
+        "registros_cotejados": 10000,
+        "registros_pendientes": 0,
+        "estado": "cobertura_literaria_completa_pendiente_qa_independiente",
+        "grupos_contiguos_fuente": 2211,
+        "secuencias_evento_distintas": 966,
+        "registros_en_secuencias_distintas": 5712,
+        "nota": "Las cifras de repetición son análisis del índice japonés, no revisiones literarias. LIT-001 es independiente del bloque 1.",
+        "porcentaje": 100
+      }
+    ]
   }
 }
