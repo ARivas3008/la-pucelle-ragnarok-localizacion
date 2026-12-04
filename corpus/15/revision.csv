@@ -140,7 +140,7 @@
 1518,Corriente,revisado,ふつうの: de tipo normal o común.,
 1519,De lo más normal.,revisado,"標準的な: estándar, sin propiedades especiales.",
 1520,Sexi,revisado,"Grafía adaptada de せくしぃ, escritura informal y juguetona de «sexy».",
-1521,Te pone de un humor picante.,revisado,"えっちな気分になる: despierta una disposición erótica, no atractivo personal.",
+1521,Te pone en un estado de ánimo picante.,revisado,"えっちな気分になる: despierta una disposición erótica, no atractivo personal. | Pasada 06: Ajuste editorial del japonés paralelo al grupo ISO 14369.","DLC_00/ritem.dat, grupo 1521, offset 2417"
 1522,Tono de móvil,revisado,着メロ: melodía usada como tono de llamada del teléfono móvil.,
 1523,Incluye función de tonos de llamada.,revisado,"着メロ機能付きの: función de melodías de llamada, no altavoces estéreo.",
 1524,Natural,revisado,天然: natural; el matiz alimentario se concreta en su descripción.,
@@ -160,7 +160,7 @@
 1538,Con garra,revisado,"気合の expresa espíritu, entrega y determinación; adaptado a un modificador.",
 1539,Te llena de determinación.,revisado,"気合が入る: anima o motiva, no necesariamente altera un atributo de combate.",
 1540,Ajo,revisado,"にんにく: ajo, sin alusión no presente a vampiros.",
-1541,"Aunque huela, finge que no lo notas.",revisado,におっても気づかないフリをする: el humor se basa en fingir que no se percibe el olor.,
+1541,"Aunque notes el olor, finges no darte cuenta.",revisado,におっても気づかないフリをする: el humor se basa en fingir que no se percibe el olor. | Pasada 06: Ajuste editorial del japonés paralelo al grupo ISO 14388.,"DLC_00/ritem.dat, grupo 1541, offset 3337"
 1542,Palpitante,revisado,"ときめき: emoción que acelera el corazón, con posible matiz romántico.",
 1543,"Sin saber por qué, se te acelera el corazón.",revisado,"なぜか、ときめく: palpitación emocionada inexplicable, no emoción genérica.",
 1544,De hierro,revisado,鉄の: indica material de fabricación.,
@@ -412,39 +412,39 @@
 13006,Beber hasta el amanecer,revisado,"Pasada 05: cotejo com.dat con japonés paralelo, grupo 207, offset 2308; recupera el significado original.","DLC_00/com.dat, grupo 207, offset 2308"
 13007,Bebes hasta el amanecer.,revisado,"Pasada 05: cotejo com.dat con japonés paralelo, grupo 208, offset 2331; recupera el significado original.","DLC_00/com.dat, grupo 208, offset 2331"
 13008,Escuchar sus quejas,revisado,"Rant es una diatriba o desahogo verbal; la descripción deja claro que quien se queja es el personaje. | Pasada 05: cotejo com.dat con japonés paralelo, grupo 209, offset 2400; recupera el significado original.","DLC_00/com.dat, grupo 209, offset 2400"
-13009,Escuchar las quejas del personaje.,revisado,La acción corresponde a atender su desahogo.,
+13009,Escuchas sus quejas cotidianas.,revisado,"La acción corresponde a atender su desahogo. | Pasada 06: Cotejo com.dat con japonés paralelo, grupo 210, offset 2423; significado y controles.","DLC_00/com.dat, grupo 210, offset 2423"
 13010,Darle al personaje una revista para adultos.,revisado,"XXX magazine: material adulto, no «libro erótico» del glosario.",
 13011,Cuidar,revisado,,
-13012,Atender las necesidades del personaje.,revisado,,
-13013,Estrechar lazos,revisado,Bond como acción en el menú de entrenamiento afectivo.,
-13014,Fortalecer la amistad con el personaje.,revisado,,
-13015,Contacto visual,revisado,,
-13016,Estrechar lazos con el personaje mediante la mirada.,revisado,Bond se refiere a la relación y no a un efecto de combate.,
-13017,Engatusar,revisado,Blandish implica intentar ganarse a alguien mediante halagos; distinto de Elogiar y Adular.,
-13018,Colmar al personaje de halagos sin parar.,revisado,Compliment to death es hipérbole; se evita una traducción literal.,
-13019,Educar,revisado,"Se conserva Educate; el original describe una visita recreativa, aparente humor o incoherencia del texto de origen.",
-13020,Ir a un lugar con diversas atracciones.,revisado,Go to place of various amusements: no se añade una ubicación ni un parque concreto.,
-13021,Harakiri,revisado,Referencia cultural japonesa; no se transforma en una habilidad de combate.,
-13022,Hacerse el harakiri para pedir perdón.,revisado,Commit suicide to apologize: expresión asociada al nombre del comando.,
-13023,Invitar a cenar,revisado,,
-13024,Invitar al personaje a una cena de lujo.,revisado,"Fancy dinner sugiere cena especial, no simplemente cenar fuera.",
+13012,Atiendes al personaje en todo lo que necesita.,revisado,"Pasada 06: Cotejo com.dat con japonés paralelo, grupo 214, offset 2607; significado y controles.","DLC_00/com.dat, grupo 214, offset 2607"
+13013,Estrechar la amistad,revisado,"Bond como acción en el menú de entrenamiento afectivo. | Pasada 06: Cotejo com.dat con japonés paralelo, grupo 215, offset 2676; significado y controles.","DLC_00/com.dat, grupo 215, offset 2676"
+13014,Estrechas la amistad... en todos los sentidos.,revisado,"Pasada 06: Cotejo com.dat con japonés paralelo, grupo 216, offset 2699; significado y controles.","DLC_00/com.dat, grupo 216, offset 2699"
+13015,Entenderse con la mirada,revisado,"Pasada 06: Cotejo com.dat con japonés paralelo, grupo 217, offset 2768; significado y controles.","DLC_00/com.dat, grupo 217, offset 2768"
+13016,Os entendéis con la mirada.,revisado,"Bond se refiere a la relación y no a un efecto de combate. | Pasada 06: Cotejo com.dat con japonés paralelo, grupo 218, offset 2791; significado y controles.","DLC_00/com.dat, grupo 218, offset 2791"
+13017,Matar a halagos,revisado,"Blandish implica intentar ganarse a alguien mediante halagos; distinto de Elogiar y Adular. | Pasada 06: Cotejo com.dat con japonés paralelo, grupo 219, offset 2860; significado y controles.","DLC_00/com.dat, grupo 219, offset 2860"
+13018,"Lo elogias sin parar, hasta matarlo a halagos.",revisado,"Compliment to death es hipérbole; se evita una traducción literal. | Pasada 06: Cotejo com.dat con japonés paralelo, grupo 220, offset 2883; significado y controles.","DLC_00/com.dat, grupo 220, offset 2883"
+13019,Llevar a una taberna,revisado,"Se conserva Educate; el original describe una visita recreativa, aparente humor o incoherencia del texto de origen. | Pasada 06: Cotejo com.dat con japonés paralelo, grupo 221, offset 2952; significado y controles.","DLC_00/com.dat, grupo 221, offset 2952"
+13020,Bebes en la taberna hasta el amanecer.,revisado,"Go to place of various amusements: no se añade una ubicación ni un parque concreto. | Pasada 06: Cotejo com.dat con japonés paralelo, grupo 222, offset 2975; significado y controles.","DLC_00/com.dat, grupo 222, offset 2975"
+13021,Hacerse el harakiri,revisado,"Referencia cultural japonesa; no se transforma en una habilidad de combate. | Pasada 06: Cotejo com.dat con japonés paralelo, grupo 223, offset 3044; significado y controles.","DLC_00/com.dat, grupo 223, offset 3044"
+13022,Te haces el harakiri para pedir disculpas.,revisado,"Commit suicide to apologize: expresión asociada al nombre del comando. | Pasada 06: Cotejo com.dat con japonés paralelo, grupo 224, offset 3067; significado y controles.","DLC_00/com.dat, grupo 224, offset 3067"
+13023,Llevar a un restaurante de lujo,revisado,"Pasada 06: Cotejo com.dat con japonés paralelo, grupo 225, offset 3136; significado y controles.","DLC_00/com.dat, grupo 225, offset 3136"
+13024,Lo agasajas en un restaurante japonés de lujo.,revisado,"Fancy dinner sugiere cena especial, no simplemente cenar fuera. | Pasada 06: Cotejo com.dat con japonés paralelo, grupo 226, offset 3159; significado y controles.","DLC_00/com.dat, grupo 226, offset 3159"
 13025,Agasajar,revisado,"Entertain aquí equivale a tratar como invitado de honor, distinto de Amuse del menú anterior.",
-13026,Tratar al personaje como a un VIP.,revisado,Like a VIP es literalmente como un invitado de gran importancia.,
-13027,Lluvia de dinero,revisado,,
-13028,Cubrir al personaje de dinero.,revisado,"Shower character with money expresa exageración, no una paga normal.",
-13029,Terapia,revisado,,
-13030,Dejar que el personaje se exprese libremente.,revisado,Let character talk freely se refiere a hablar sin restricciones.,
+13026,Lo agasajas como si fuera el presidente de una empresa.,revisado,"Like a VIP es literalmente como un invitado de gran importancia. | Pasada 06: Cotejo com.dat con japonés paralelo, grupo 228, offset 3251; significado y controles.","DLC_00/com.dat, grupo 228, offset 3251"
+13027,Apalear con fajos de billetes,revisado,"Pasada 06: Cotejo com.dat con japonés paralelo, grupo 229, offset 3320; significado y controles.","DLC_00/com.dat, grupo 229, offset 3320"
+13028,Lo apaleas con fajos de billetes.,revisado,"Shower character with money expresa exageración, no una paga normal. | Pasada 06: Cotejo com.dat con japonés paralelo, grupo 230, offset 3343; significado y controles.","DLC_00/com.dat, grupo 230, offset 3343"
+13029,Cumplir todos sus deseos,revisado,"Pasada 06: Cotejo com.dat con japonés paralelo, grupo 231, offset 3412; significado y controles.","DLC_00/com.dat, grupo 231, offset 3412"
+13030,Accedes a todo lo que te pide.,revisado,"Let character talk freely se refiere a hablar sin restricciones. | Pasada 06: Cotejo com.dat con japonés paralelo, grupo 232, offset 3435; significado y controles.","DLC_00/com.dat, grupo 232, offset 3435"
 13031,Fortalecer el amor,revisado,Se conserva el objeto «amor» frente a «amistad» de Bond.,
-13032,Profundizar en tu amor por el personaje.,revisado,Deepen your love for character; no exige reciprocidad.,
+13032,Profundizas el vínculo amoroso... en todos los sentidos.,revisado,"Deepen your love for character; no exige reciprocidad. | Pasada 06: Cotejo com.dat con japonés paralelo, grupo 234, offset 3527; significado y controles.","DLC_00/com.dat, grupo 234, offset 3527"
 13033,Casarse,revisado,,
-13034,Casarse con el personaje.,revisado,,
-13035,Cambiar el nombre,revisado,,
-13036,Ponerle un nombre nuevo al personaje.,revisado,,
-13037,Regalar un libro,revisado,,
-13038,Regalarle al personaje un libro serio.,revisado,,
+13034,Te casas con el personaje.,revisado,"Pasada 06: Cotejo com.dat con japonés paralelo, grupo 236, offset 3619; significado y controles.","DLC_00/com.dat, grupo 236, offset 3619"
+13035,Cambiarle el nombre,revisado,"Pasada 06: Cotejo com.dat con japonés paralelo, grupo 237, offset 3688; significado y controles.","DLC_00/com.dat, grupo 237, offset 3688"
+13036,Le cambias el nombre para estrechar lazos.,revisado,"Pasada 06: Cotejo com.dat con japonés paralelo, grupo 238, offset 3711; significado y controles.","DLC_00/com.dat, grupo 238, offset 3711"
+13037,Regalar un libro serio,revisado,"Pasada 06: Cotejo com.dat con japonés paralelo, grupo 239, offset 3780; significado y controles.","DLC_00/com.dat, grupo 239, offset 3780"
+13038,Le regalas un libro serio.,revisado,"Pasada 06: Cotejo com.dat con japonés paralelo, grupo 240, offset 3803; significado y controles.","DLC_00/com.dat, grupo 240, offset 3803"
 13039,Regañar,revisado,,
-13040,Reprender severamente al personaje.,revisado,"Stern scolding expresa severidad, no violencia física.",
-13041,Dar un sermón,revisado,Lecture se entiende como sermonear por la descripción siguiente.,
+13040,Lo reprendes con dureza.,revisado,"Stern scolding expresa severidad, no violencia física. | Pasada 06: Cotejo com.dat con japonés paralelo, grupo 242, offset 3895; significado y controles.","DLC_00/com.dat, grupo 242, offset 3895"
+13041,Echar un sermón,revisado,"Lecture se entiende como sermonear por la descripción siguiente. | Pasada 06: Cotejo com.dat con japonés paralelo, grupo 243, offset 3964; significado y controles.","DLC_00/com.dat, grupo 243, offset 3964"
 13042,Sermonear al personaje.,revisado,,
 13043,Flexiones,revisado,,
 13044,Hacer que el personaje haga flexiones.,revisado,,
@@ -569,60 +569,60 @@
 13169,Stormbringer,revisado,Nombre propio de espada; se conserva para evitar perder referencia al arma literaria.,
 13170,Una espada que empuñó cierto príncipe.,revisado,"Se mantiene la vaguedad del original, incluso su alternativa curiosa. | Pasada 05: cotejo kis.dat con japonés paralelo, grupo 365, offset 4321; recupera el significado original.","DLC_00/kis.dat, grupo 365, offset 4321"
 13171,Eringa tormentoso,revisado,"Nombre cómico que juega con Stormbringer y los Eringa, sin confundir Eringa con objeto común.",
-13172,Una espada legendaria forjada por los Eringa.,revisado,La descripción despeja que es arma fabricada por el pueblo Eringa.,
+13172,Espada legendaria transmitida entre los Eringa.,revisado,"La descripción despeja que es arma fabricada por el pueblo Eringa. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 367, offset 4469; significado y controles.","DLC_00/kis.dat, grupo 367, offset 4469"
 13173,Muramasa,revisado,"Nombre histórico asociado a espadas japonesas, se conserva.",
-13174,Una espada samurái maldita llegada de Oriente.,revisado,Evita sustituir «Orient» por país concreto.,
+13174,Una espada samurái maldita de tierras orientales.,revisado,"Evita sustituir «Orient» por país concreto. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 369, offset 4617; significado y controles.","DLC_00/kis.dat, grupo 369, offset 4617"
 13175,Alondite,revisado,"Nombre propio de espada de tradición artúrica, se conserva.",
-13176,La espada que empuñó un héroe famoso.,revisado,No se especifica el héroe.,
+13176,Una espada que perteneció a alguien extraordinario.,revisado,"No se especifica el héroe. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 371, offset 4765; significado y controles.","DLC_00/kis.dat, grupo 371, offset 4765"
 13177,Gloriosa,revisado,"Glorious: adjetivo femenino al entenderse como denominación de espada; nombre sin descripción, no inventar efectos.",
 13178,Mano divina,revisado,Godhand; se traduce la unión descriptiva sin inventar conexión con habilidades.,
-13179,Puede derrotar incluso a los dragones.,revisado,"Vanquish: derrotar, no matar necesariamente.",
-13180,Año luz,revisado,"Light Year, nombre de arma con broma de distancia.",
-13181,Aumenta extraordinariamente tu alcance.,revisado,"Reach: alcance físico, sin cuantificar.",
+13179,Dicen que este puño puede abatir hasta dragones…,revisado,"Vanquish: derrotar, no matar necesariamente. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 374, offset 5061; significado y controles.","DLC_00/kis.dat, grupo 374, offset 5061"
+13180,Cañón de mil millones de años luz,revisado,"Light Year, nombre de arma con broma de distancia. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 375, offset 5188; significado y controles.","DLC_00/kis.dat, grupo 375, offset 5188"
+13181,El arma definitiva: ¡alcanza hasta mil millones de años luz!,revisado,"Reach: alcance físico, sin cuantificar. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 376, offset 5209; significado y controles.","DLC_00/kis.dat, grupo 376, offset 5209"
 13182,Bastón de fuego,revisado,Elemento de fuego.,
-13183,Posee poder elemental de fuego.,revisado,Mantiene la terminología «elemental».,
+13183,Un bastón de elemento fuego.,revisado,"Mantiene la terminología «elemental». | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 378, offset 5357; significado y controles.","DLC_00/kis.dat, grupo 378, offset 5357"
 13184,Bastón de viento,revisado,Elemento de viento.,
-13185,Posee poder elemental de viento.,revisado,Se conserva la correspondencia de elemento.,
+13185,Un bastón de elemento viento.,revisado,"Se conserva la correspondencia de elemento. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 380, offset 5505; significado y controles.","DLC_00/kis.dat, grupo 380, offset 5505"
 13186,Bastón de hielo,revisado,Elemento de hielo.,
-13187,Posee poder elemental de hielo.,revisado,No se confunde con agua.,
+13187,Un bastón de elemento hielo.,revisado,"No se confunde con agua. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 382, offset 5653; significado y controles.","DLC_00/kis.dat, grupo 382, offset 5653"
 13188,Bastón de trueno,revisado,Elemento de trueno.,
-13189,Posee poder elemental de trueno.,revisado,Se conserva nombre del elemento del original.,
-13190,Bastón de auxilio,revisado,"Aid, categoría de apoyo.",
-13191,Posee poder elemental de auxilio.,revisado,«Aid» aparece como elemento en el original; no se redefine como curación.,
+13189,Un bastón de elemento rayo.,revisado,"Se conserva nombre del elemento del original. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 384, offset 5801; significado y controles.","DLC_00/kis.dat, grupo 384, offset 5801"
+13190,Bastón de apoyo,revisado,"Aid, categoría de apoyo. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 385, offset 5928; significado y controles.","DLC_00/kis.dat, grupo 385, offset 5928"
+13191,Un bastón con afinidad de apoyo.,revisado,"«Aid» aparece como elemento en el original; no se redefine como curación. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 386, offset 5949; significado y controles.","DLC_00/kis.dat, grupo 386, offset 5949"
 13192,Bastón curativo,revisado,"Healing Staff, distinto de Aid Staff.",
-13193,Posee poder elemental de curación.,revisado,Se mantiene distinción Aid/Healing.,
+13193,Un bastón con afinidad curativa.,revisado,"Se mantiene distinción Aid/Healing. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 388, offset 6097; significado y controles.","DLC_00/kis.dat, grupo 388, offset 6097"
 13194,Bastón sagrado,revisado,"Holy Staff, distinto de Light Staff.",
-13195,Posee poder elemental sagrado.,revisado,Se mantiene la denominación de categoría.,
+13195,Un bastón con afinidad sagrada.,revisado,"Se mantiene la denominación de categoría. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 390, offset 6245; significado y controles.","DLC_00/kis.dat, grupo 390, offset 6245"
 13196,Bastón corriente,revisado,"Normal Staff, denominación sin efectos.",
-13197,Un bastón de lo más común.,revisado,Plain old staff: objeto corriente.,
+13197,Un bastón de lo más normal.,revisado,"Plain old staff: objeto corriente. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 392, offset 6393; significado y controles.","DLC_00/kis.dat, grupo 392, offset 6393"
 13198,Bastón de roble,revisado,Oak Staff.,
-13199,Un resistente bastón de madera de roble.,revisado,"Oak material, sturdy resistencia.",
+13199,Un bastón robusto hecho de roble.,revisado,"Oak material, sturdy resistencia. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 394, offset 6541; significado y controles.","DLC_00/kis.dat, grupo 394, offset 6541"
 13200,Bastón de mago,revisado,El inglés omite apóstrofo; es un bastón asociado a magos.,
-13201,Dicen que lo utilizó un mago.,revisado,"Said to have been used by a wizard, rumor sin nombre propio.",
-13202,Bastón de ogro,revisado,Ogre Staff: arma evocadora de un ogro.,
-13203,Un bastón realmente enorme.,revisado,Se describe el tamaño y no se presupone que pertenezca a un ogro.,
-13204,Bastón de sabiduría,revisado,"Wisdom Staff, distinto de Wise Staff.",
-13205,"Con solo sostenerlo, te sientes más sabio.",revisado,Se enfatiza que «feel wise» no confiere necesariamente inteligencia.,
-13206,Bastón secreto,revisado,"Secret Staff, objeto con ocultación.",
-13207,Este bastón esconde una espada en su interior.,revisado,Se conserva la revelación de una hoja oculta.,
+13201,Dicen que es el bastón favorito de los magos.,revisado,"Said to have been used by a wizard, rumor sin nombre propio. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 396, offset 6689; significado y controles.","DLC_00/kis.dat, grupo 396, offset 6689"
+13202,Bastón macizo,revisado,"Ogre Staff: arma evocadora de un ogro. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 397, offset 6816; significado y controles.","DLC_00/kis.dat, grupo 397, offset 6816"
+13203,Un bastón de tamaño descomunal.,revisado,"Se describe el tamaño y no se presupone que pertenezca a un ogro. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 398, offset 6837; significado y controles.","DLC_00/kis.dat, grupo 398, offset 6837"
+13204,Bastón del sabio,revisado,"Wisdom Staff, distinto de Wise Staff. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 399, offset 6964; significado y controles.","DLC_00/kis.dat, grupo 399, offset 6964"
+13205,Con este bastón te sientes todo un sabio.,revisado,"Se enfatiza que «feel wise» no confiere necesariamente inteligencia. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 400, offset 6985; significado y controles.","DLC_00/kis.dat, grupo 400, offset 6985"
+13206,Bastón-espada,revisado,"Secret Staff, objeto con ocultación. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 401, offset 7112; significado y controles.","DLC_00/kis.dat, grupo 401, offset 7112"
+13207,Oculta una espada en su interior.,revisado,"Se conserva la revelación de una hoja oculta. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 402, offset 7133; significado y controles.","DLC_00/kis.dat, grupo 402, offset 7133"
 13208,Bastón mágico,revisado,Magic Staff.,
-13209,Un bastón rebosante de poderosa magia.,revisado,Filled with powerful magic; no cuantificar.,
+13209,Un bastón que encierra una magia poderosa.,revisado,"Filled with powerful magic; no cuantificar. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 404, offset 7281; significado y controles.","DLC_00/kis.dat, grupo 404, offset 7281"
 13210,Bastón de setas,revisado,"Shroom Staff, «shroom» abreviatura informal de mushroom.",
 13211,Un extraño bastón hecho de setas.,revisado,Sin cambiar el material original.,
-13212,Bastón del sabio,revisado,Wise Staff; distinción respecto de Wisdom Staff.,
-13213,Lo utilizó el gran Polyansky.,revisado,Se conserva el nombre propio; no añadir identidad ni historia.,
+13212,Bastón del gran sabio,revisado,"Wise Staff; distinción respecto de Wisdom Staff. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 407, offset 7556; significado y controles.","DLC_00/kis.dat, grupo 407, offset 7556"
+13213,El bastón favorito del gran sabio Polyansky.,revisado,"Se conserva el nombre propio; no añadir identidad ni historia. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 408, offset 7577; significado y controles.","DLC_00/kis.dat, grupo 408, offset 7577"
 13214,Bastón de Odín,revisado,Odins Staff: normalizar tilde española.,
-13215,Un bastón impregnado del poder de Odín.,revisado,No inventar atributo de rayos.,
+13215,Contiene el poder del dios del viento. ¡Y vaya si es fuerte!,revisado,"No inventar atributo de rayos. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 410, offset 7725; significado y controles.","DLC_00/kis.dat, grupo 410, offset 7725"
 13216,Bastón de Thor,revisado,Nombre del dios conservado.,
-13217,Un bastón impregnado del poder de Thor.,revisado,No inventar propiedad numérica.,
+13217,Contiene el poder del dios del trueno. ¡Y vaya si es fuerte!,revisado,"No inventar propiedad numérica. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 412, offset 7873; significado y controles.","DLC_00/kis.dat, grupo 412, offset 7873"
 13218,Bastón de cactus,revisado,Nombre de equipo.,
-13219,Un bastón hecho de cactus.,revisado,Material indicado literalmente.,
+13219,Un bastón hecho de cactus. ¡Pincha!,revisado,"Material indicado literalmente. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 414, offset 8021; significado y controles.","DLC_00/kis.dat, grupo 414, offset 8021"
 13220,Bastón de la Doncella,revisado,Maiden Staff; se relaciona con Maiden of Light.,
-13221,Lo utilizó la Doncella de la Luz.,revisado,Se conserva el título que aparece en el inglés.,
-13222,Bastón oscuro,revisado,Dark Staff.,
-13223,Imbuido del poder de Calamity.,revisado,Nombre propio del referente del texto inglés; no se sustituye por «Señor Demonio».,
-13224,Bastón de luz,revisado,"Light Staff, se distingue de Holy Staff.",
-13225,Imbuido del poder de Poitreene.,revisado,"Nombre propio del texto inglés mantenido provisionalmente, sin atribuirle un título.",
+13221,Dicen que lo usaba la Doncella de la Luz.,revisado,"Se conserva el título que aparece en el inglés. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 416, offset 8169; significado y controles.","DLC_00/kis.dat, grupo 416, offset 8169"
+13222,Bastón del ángel caído,revisado,"Dark Staff. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 417, offset 8296; significado y controles.","DLC_00/kis.dat, grupo 417, offset 8296"
+13223,Bastón que contiene el poder del ángel caído Calamity.,revisado,"Nombre propio del referente del texto inglés; no se sustituye por «Señor Demonio». | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 418, offset 8317; significado y controles.","DLC_00/kis.dat, grupo 418, offset 8317"
+13224,Bastón de la Diosa,revisado,"Light Staff, se distingue de Holy Staff. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 419, offset 8444; significado y controles.","DLC_00/kis.dat, grupo 419, offset 8444"
+13225,Bastón imbuido del poder de la diosa Poitreene.,revisado,"Nombre propio del texto inglés mantenido provisionalmente, sin atribuirle un título. | Pasada 06: Cotejo kis.dat con japonés paralelo, grupo 420, offset 8465; significado y controles.","DLC_00/kis.dat, grupo 420, offset 8465"
 13226,Bastón divino,revisado,God Staff.,
 13227,Un bastón omnipotente y omnisciente.,revisado,Se conservan los dos atributos divinos del original.,
 13228,Vara de fuego,revisado,Rod en contraste con Staff.,
@@ -836,48 +836,48 @@
 14364,Venta agresiva,revisado,"Peddler: vendedor ambulante, versión inglesa distinta de 押し売り. | Pasada 05: cotejo ritem.dat con japonés paralelo, grupo 1516, offset 2220; recupera el significado original.","DLC_00/ritem.dat, grupo 1516, offset 2220"
 14365,Es una molestia para los demás.,revisado,"Makes user annoying, no «incómodo» físicamente. | Pasada 05: cotejo ritem.dat con japonés paralelo, grupo 1517, offset 2233; recupera el significado original.","DLC_00/ritem.dat, grupo 1517, offset 2233"
 14366,Corriente,revisado,"Ordinary, objeto común sin calidad sobresaliente.",
-14367,No tiene nada de especial.,revisado,Nothing special about it; frase autónoma.,
+14367,De lo más normal.,revisado,"Nothing special about it; frase autónoma. | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1519, offset 2325; significado y controles.","DLC_00/ritem.dat, grupo 1519, offset 2325"
 14368,Sexi,revisado,"Sexy, adjetivo adaptado por la RAE, en coherencia con tono del objeto.",
-14369,Hace que quien lo usa se sienta sexi.,revisado,Makes user feel sexy: percepción subjetiva; no mejora carisma.,
-14370,Musical,revisado,Music como modificador de equipo; descripción de altavoces concreta la función.,
-14371,Incluye altavoces estéreo.,revisado,"Complete with stereo speakers, sin confundir con el japonés 着メロ.",
+14369,Te pone en un estado de ánimo picante.,revisado,"Makes user feel sexy: percepción subjetiva; no mejora carisma. | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1521, offset 2417; significado y controles.","DLC_00/ritem.dat, grupo 1521, offset 2417"
+14370,Tono de móvil,revisado,"Music como modificador de equipo; descripción de altavoces concreta la función. | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1522, offset 2496; significado y controles.","DLC_00/ritem.dat, grupo 1522, offset 2496"
+14371,Incluye función de tonos de llamada.,revisado,"Complete with stereo speakers, sin confundir con el japonés 着メロ. | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1523, offset 2509; significado y controles.","DLC_00/ritem.dat, grupo 1523, offset 2509"
 14372,Natural,revisado,Natural como atributo de ingredientes.,
-14373,Se elabora solo con ingredientes naturales.,revisado,"Use all natural ingredients, convertido a descripción comercial sin perder exclusividad.",
+14373,Conserva todo su sabor natural.,revisado,"Use all natural ingredients, convertido a descripción comercial sin perder exclusividad. | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1525, offset 2601; significado y controles.","DLC_00/ritem.dat, grupo 1525, offset 2601"
 14374,De piedra,revisado,Stone funciona como calificativo material.,
 14375,Está hecho de piedra.,revisado,"Made of stone, sin inferir bonificaciones defensivas.",
-14376,Especial,revisado,"Special, adjetivo general; no confundir con recomendación en japonés.",
-14377,Recomendado por el encargado de la tienda.,revisado,"Recommended by store manager, sin suponer valoración del jugador.",
-14378,Bastante útil,revisado,"Pretty usable: funcional de forma razonable, no sobresaliente.",
-14379,Resistente,revisado,"Sturdy: firme o robusto, sin cuantificar defensa.",
-14380,Está bien hecho.,revisado,"Well made se refiere a calidad de fabricación, no a nivel técnico.",
-14381,Combativo,revisado,Combat como modificador que provoca deseos de pelea.,
-14382,Da ganas de pelear.,revisado,"Makes the user want to fight: incita al combate, no aumenta automáticamente ATK.",
+14376,Recomendado,revisado,"Special, adjetivo general; no confundir con recomendación en japonés. | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1528, offset 2772; significado y controles.","DLC_00/ritem.dat, grupo 1528, offset 2772"
+14377,Lo recomienda el encargado de la tienda.,revisado,"Recommended by store manager, sin suponer valoración del jugador. | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1529, offset 2785; significado y controles.","DLC_00/ritem.dat, grupo 1529, offset 2785"
+14378,Resulta bastante útil.,revisado,"Pretty usable: funcional de forma razonable, no sobresaliente. | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1531, offset 2877; significado y controles.","DLC_00/ritem.dat, grupo 1531, offset 2877"
+14379,Robusto,revisado,"Sturdy: firme o robusto, sin cuantificar defensa. | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1532, offset 2956; significado y controles.","DLC_00/ritem.dat, grupo 1532, offset 2956"
+14380,Está bien construido.,revisado,"Well made se refiere a calidad de fabricación, no a nivel técnico. | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1533, offset 2969; significado y controles.","DLC_00/ritem.dat, grupo 1533, offset 2969"
+14381,Buscapleitos,revisado,"Combat como modificador que provoca deseos de pelea. | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1534, offset 3048; significado y controles.","DLC_00/ritem.dat, grupo 1534, offset 3048"
+14382,"Por alguna razón, te entran ganas de pelear.",revisado,"Makes the user want to fight: incita al combate, no aumenta automáticamente ATK. | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1535, offset 3061; significado y controles.","DLC_00/ritem.dat, grupo 1535, offset 3061"
 14383,Con volantes,revisado,Frilled describe una prenda adornada con volantes.,
-14384,Adornado con bonitos volantes.,revisado,Comes with pretty frills; se evita el literalismo «viene».,
-14385,Espíritu de lucha,revisado,"Spirit vinculado en la descripción a fighting spirit, no espíritu sobrenatural.",
-14386,Infunde espíritu de lucha a quien lo usa.,revisado,"Gives the user a fighting spirit, sin cifra de atributo.",
+14384,Adornado con volantes.,revisado,"Comes with pretty frills; se evita el literalismo «viene». | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1537, offset 3153; significado y controles.","DLC_00/ritem.dat, grupo 1537, offset 3153"
+14385,Con garra,revisado,"Spirit vinculado en la descripción a fighting spirit, no espíritu sobrenatural. | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1538, offset 3232; significado y controles.","DLC_00/ritem.dat, grupo 1538, offset 3232"
+14386,Te llena de determinación.,revisado,"Gives the user a fighting spirit, sin cifra de atributo. | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1539, offset 3245; significado y controles.","DLC_00/ritem.dat, grupo 1539, offset 3245"
 14387,Ajo,revisado,Garlic: nombre de material u objeto humorístico.,
-14388,Sirve para acabar con vampiros.,revisado,El inglés atribuye propiedad antivampiros; no se sustituye por la broma japonesa del olor.,
-14389,Emocionante,revisado,"Exciting, descriptor de sensación agradable e intensa.",
-14390,Emociona sin que sepas por qué.,revisado,"Somehow exciting, preservada la causa inexplicada.",
+14388,"Aunque notes el olor, finges no darte cuenta.",revisado,"El inglés atribuye propiedad antivampiros; no se sustituye por la broma japonesa del olor. | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1541, offset 3337; significado y controles.","DLC_00/ritem.dat, grupo 1541, offset 3337"
+14389,Palpitante,revisado,"Exciting, descriptor de sensación agradable e intensa. | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1542, offset 3416; significado y controles.","DLC_00/ritem.dat, grupo 1542, offset 3416"
+14390,"Sin saber por qué, se te acelera el corazón.",revisado,"Somehow exciting, preservada la causa inexplicada. | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1543, offset 3429; significado y controles.","DLC_00/ritem.dat, grupo 1543, offset 3429"
 14391,De hierro,revisado,"Iron utilizado como adjetivo de fabricación, consistente con otros materiales.",
 14392,Está hecho de hierro.,revisado,"Made out of iron, sin efecto supuesto.",
-14393,Cómico,revisado,"Comedy como calificativo del objeto, no categoría de género del juego.",
-14394,Convierte a quien lo usa en humorista.,revisado,"Standup comic: comediante, mantiene la hipérbole.",
-14395,Pescado,revisado,"Fish aparece seguido de «Smells fishy», olor a pescado, no a «pez vivo».",
+14393,De humorista,revisado,"Comedy como calificativo del objeto, no categoría de género del juego. | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1546, offset 3600; significado y controles.","DLC_00/ritem.dat, grupo 1546, offset 3600"
+14394,Quien lo lleve se convertirá en humorista.,revisado,"Standup comic: comediante, mantiene la hipérbole. | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1547, offset 3613; significado y controles.","DLC_00/ritem.dat, grupo 1547, offset 3613"
+14395,Pescadito,revisado,"Fish aparece seguido de «Smells fishy», olor a pescado, no a «pez vivo». | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1548, offset 3692; significado y controles.","DLC_00/ritem.dat, grupo 1548, offset 3692"
 14396,Huele a pescado.,revisado,"Aquí fishy es olor literal por el nombre anterior, a diferencia del modismo del 14355.",
 14397,Vitamina,revisado,"Vitamin, denominación singular del inglés.",
-14398,Hace que quien lo usa esté más sano.,revisado,"Makes the user healthy: estado de salud, sin curación inmediata confirmada.",
-14399,Seguro,revisado,"Safety, sentido del objeto sin bordes peligrosos, se evita el abstracto «seguridad».",
-14400,Tiene todos los bordes redondeados.,revisado,Has all rounded edges: detalle literal de seguridad.,
+14398,Mejora tu salud.,revisado,"Makes the user healthy: estado de salud, sin curación inmediata confirmada. | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1551, offset 3797; significado y controles.","DLC_00/ritem.dat, grupo 1551, offset 3797"
+14399,De confianza,revisado,"Safety, sentido del objeto sin bordes peligrosos, se evita el abstracto «seguridad». | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1552, offset 3876; significado y controles.","DLC_00/ritem.dat, grupo 1552, offset 3876"
+14400,Puedes usarlo con toda tranquilidad.,revisado,"Has all rounded edges: detalle literal de seguridad. | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1553, offset 3889; significado y controles.","DLC_00/ritem.dat, grupo 1553, offset 3889"
 14401,De alta tecnología,revisado,High-tech como modificador de artículo.,
 14402,Fabricado con tecnología de última generación.,revisado,Made with the latest technology; español comercial fluido.,
-14403,Para expertos,revisado,"Expert, calificador de equipo destinado a expertos.",
-14404,Solo para los mejores guerreros.,revisado,For only the best warriors: se mantiene restricción.,
+14403,Grandes Ligas,revisado,"Expert, calificador de equipo destinado a expertos. | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1556, offset 4060; significado y controles.","DLC_00/ritem.dat, grupo 1556, offset 4060"
+14404,Para jugadores de élite.,revisado,"For only the best warriors: se mantiene restricción. | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1557, offset 4073; significado y controles.","DLC_00/ritem.dat, grupo 1557, offset 4073"
 14405,De plata,revisado,Silver como material del equipo.,
 14406,Está hecho de plata.,revisado,"Made of silver, sin bonificaciones imaginadas.",
 14407,Estelar,revisado,"Star, valor adjetivo acorde con categoría elemental/cosmológica.",
-14408,Debilita la magia con el poder de las estrellas.,revisado,"Weakens magic with star power, sin atribuir daño.",
+14408,El brillo de las estrellas debilita la magia.,revisado,"Weakens magic with star power, sin atribuir daño. | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1561, offset 4257; significado y controles.","DLC_00/ritem.dat, grupo 1561, offset 4257"
 14409,Adorable,revisado,"Cute, adjetivo de la escala humorística.",
 14410,¡Adorable a más no poder!,revisado,"Super cute: superlativo juguetón, no nombre técnico.",
 14411,De las tinieblas,revisado,"Dark como calificativo de poderes oscuros, emparejado con Light.",
