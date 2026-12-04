@@ -361,43 +361,43 @@
 1739,. Clase A,revisado,Rango técnico A conservado sin sustitución.,
 1740,. Clase B,revisado,Rango técnico B conservado sin sustitución.,
 12957,Disculparse,revisado,Acción de entrenamiento de monstruos; se usa infinitivo.,https://www.neoseeker.com/la-pucelle/faqs/78770-a.html
-12958,Pedirle disculpas al personaje.,revisado,Descripción de Apologize; coherente con el infinitivo del comando.,
+12958,Pides disculpas.,revisado,"Descripción de Apologize; coherente con el infinitivo del comando. | Cotejo transversal 04: paralelo japonés 158, DLC_00/com.dat, offset 31; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
 12959,Acariciar,revisado,Acción Pet en menú de entrenamiento.,
-12960,Acariciar suavemente al personaje.,revisado,Gently describe la delicadeza de la caricia.,
+12960,Acaricias al personaje con delicadeza.,revisado,"Gently describe la delicadeza de la caricia. | Cotejo transversal 04: paralelo japonés 160, DLC_00/com.dat, offset 123; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
 12961,Hablar,revisado,Comando Talk.,
-12962,Hablar con el personaje.,revisado,Descripción asociada a Talk.,
+12962,Hablas con el personaje.,revisado,"Descripción asociada a Talk. | Cotejo transversal 04: paralelo japonés 162, DLC_00/com.dat, offset 215; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
 12963,Entrometerse,revisado,Meddle implica inmiscuirse en asuntos ajenos.,
-12964,Meterse en los asuntos del personaje.,revisado,Se completa el complemento characters affairs sin introducir otros personajes.,
+12964,Te metes en asuntos ajenos.,revisado,"Se completa el complemento characters affairs sin introducir otros personajes. | Cotejo transversal 04: paralelo japonés 164, DLC_00/com.dat, offset 307; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
 12965,Elogiar,revisado,Se diferencia Compliment de Flatter/ Brownnose presentes en el mismo menú.,
-12966,Elogiar amablemente al personaje.,revisado,"Gently compliment: elogio amable, sin intensificarlo.",
-12967,Dar de comer,revisado,Feed es la acción general; el detalle de las golosinas queda en la descripción.,
-12968,Darle golosinas al personaje para ponerlo de buen humor.,revisado,Use snacks to put character in a good mood; no se inventa aumento de estadísticas.,
-12969,Dar dinero,revisado,Pay se contextualiza con la descripción Give character some spending money.,
-12970,Darle algo de dinero para sus gastos al personaje.,revisado,"Spending money indica dinero de bolsillo, no un salario.",
-12971,Cantar,revisado,Comando Sing.,
-12972,Cantarle una canción al personaje.,revisado,Sing a song to character.,
-12973,Demostrar amor,revisado,Love se adapta a comando de acción en infinitivo por Show character your love.,
-12974,Demostrarle tu amor al personaje.,revisado,Sin confundir amor con una estadística o vínculo numérico.,
-12975,Jugar,revisado,Comando Play.,
-12976,Jugar con el personaje.,revisado,Play with character.,
-12977,Dejarse golpear,revisado,Be hit es recibir un golpe voluntariamente; el objetivo se explica en la descripción.,
-12978,Dejar que el personaje te golpee para desahogarse.,revisado,Se corrige el error inglés «blow of steam» interpretándolo como blow off steam.,
+12966,Lo elogias con amabilidad.,revisado,"Gently compliment: elogio amable, sin intensificarlo. | Cotejo transversal 04: paralelo japonés 166, DLC_00/com.dat, offset 399; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+12967,Dar una golosina,revisado,"Feed es la acción general; el detalle de las golosinas queda en la descripción. | Cotejo transversal 04: paralelo japonés 167, DLC_00/com.dat, offset 468; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+12968,Le das una golosina para levantarle el ánimo.,revisado,"Use snacks to put character in a good mood; no se inventa aumento de estadísticas. | Cotejo transversal 04: paralelo japonés 168, DLC_00/com.dat, offset 491; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+12969,Dar unas monedas,revisado,"Pay se contextualiza con la descripción Give character some spending money. | Cotejo transversal 04: paralelo japonés 169, DLC_00/com.dat, offset 560; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+12970,Le das algo de dinero.,revisado,"Spending money indica dinero de bolsillo, no un salario. | Cotejo transversal 04: paralelo japonés 170, DLC_00/com.dat, offset 583; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+12971,Cantarle una canción,revisado,"Comando Sing. | Cotejo transversal 04: paralelo japonés 171, DLC_00/com.dat, offset 652; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+12972,Le cantas una canción.,revisado,"Sing a song to character. | Cotejo transversal 04: paralelo japonés 172, DLC_00/com.dat, offset 675; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+12973,Tratar con cariño,revisado,"Love se adapta a comando de acción en infinitivo por Show character your love. | Cotejo transversal 04: paralelo japonés 173, DLC_00/com.dat, offset 744; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+12974,Le demuestras cariño... en todos los sentidos.,revisado,"Sin confundir amor con una estadística o vínculo numérico. | Cotejo transversal 04: paralelo japonés 174, DLC_00/com.dat, offset 767; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+12975,Jugar juntos,revisado,"Comando Play. | Cotejo transversal 04: paralelo japonés 175, DLC_00/com.dat, offset 836; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+12976,Juegas con el personaje.,revisado,"Play with character. | Cotejo transversal 04: paralelo japonés 176, DLC_00/com.dat, offset 859; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+12977,Recibir un puñetazo,revisado,"Be hit es recibir un golpe voluntariamente; el objetivo se explica en la descripción. | Cotejo transversal 04: paralelo japonés 177, DLC_00/com.dat, offset 928; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+12978,Dejas que te dé un puñetazo con todo lo que lleva dentro.,revisado,"Se corrige el error inglés «blow of steam» interpretándolo como blow off steam. | Cotejo transversal 04: paralelo japonés 178, DLC_00/com.dat, offset 951; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
 12979,Adular,revisado,Flatter es elogiar de forma interesada; distinto de Elogiar.,
-12980,Adular al personaje.,revisado,Flatter character; descripción breve.,
-12981,Entretener,revisado,"Amuse: divertir o entretener, opuesto a forzar entrenamiento.",
-12982,Hacer reír al personaje.,revisado,Make character laugh.,
+12980,Lo adulas con halagos que ni tú te crees.,revisado,"Flatter character; descripción breve. | Cotejo transversal 04: paralelo japonés 180, DLC_00/com.dat, offset 1043; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+12981,Hacer reír,revisado,"Amuse: divertir o entretener, opuesto a forzar entrenamiento. | Cotejo transversal 04: paralelo japonés 181, DLC_00/com.dat, offset 1112; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+12982,Recurres a cualquier truco para hacerlo reír.,revisado,"Make character laugh. | Cotejo transversal 04: paralelo japonés 182, DLC_00/com.dat, offset 1135; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
 12983,Dar un masaje,revisado,"Massage como acción, no efecto de curación garantizado.",
-12984,Revitalizar al personaje con un masaje.,revisado,"Se interpreta la errata Invigotate como invigorate, sin introducir cifras.",
-12985,Dejarse apalear,revisado,"Be beaten up: sufrir una paliza, más intenso que Be hit.",
-12986,Dejar que el personaje te dé una paliza.,revisado,Let character beat you up.,
-12987,Mimar,revisado,Spoil se contextualiza como consentir en exceso.,
-12988,Consentir al personaje.,revisado,"Spoil character, no «perjudicar» como podría indicar otro sentido de spoil.",
-12989,Escuchar,revisado,Comando Listen.,
-12990,Escuchar los problemas del personaje.,revisado,Listen to characters problems; la puntuación inglesa omite apóstrofo posesivo.,
-12991,Hacer la pelota,revisado,Brownnose es adular servilmente; diferenciado de Flatter y Compliment.,
-12992,Colmar de halagos al personaje.,revisado,"Pile compliments indica acumulación, no un solo elogio.",
-12993,Nana,revisado,Lullaby es una canción de cuna; el texto descriptivo habla de dormir en el regazo sin mencionar canto.,
-12994,Dejar que el personaje duerma en tu regazo.,revisado,"Conserva la descripción tal como aparece, sin inventar que se cante.",
+12984,Le alivias el cansancio con un masaje.,revisado,"Se interpreta la errata Invigotate como invigorate, sin introducir cifras. | Cotejo transversal 04: paralelo japonés 184, DLC_00/com.dat, offset 1227; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+12985,Recibir una paliza,revisado,"Be beaten up: sufrir una paliza, más intenso que Be hit. | Cotejo transversal 04: paralelo japonés 185, DLC_00/com.dat, offset 1296; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+12986,Dejas que te dé una paliza con todo lo que lleva dentro.,revisado,"Let character beat you up. | Cotejo transversal 04: paralelo japonés 186, DLC_00/com.dat, offset 1319; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+12987,Consentir,revisado,"Spoil se contextualiza como consentir en exceso. | Cotejo transversal 04: paralelo japonés 187, DLC_00/com.dat, offset 1388; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+12988,Consientes al personaje.,revisado,"Spoil character, no «perjudicar» como podría indicar otro sentido de spoil. | Cotejo transversal 04: paralelo japonés 188, DLC_00/com.dat, offset 1411; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+12989,Escuchar sus problemas,revisado,"Comando Listen. | Cotejo transversal 04: paralelo japonés 189, DLC_00/com.dat, offset 1480; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+12990,Escuchas sus preocupaciones.,revisado,"Listen to characters problems; la puntuación inglesa omite apóstrofo posesivo. | Cotejo transversal 04: paralelo japonés 190, DLC_00/com.dat, offset 1503; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+12991,Colmar de elogios,revisado,"Brownnose es adular servilmente; diferenciado de Flatter y Compliment. | Cotejo transversal 04: paralelo japonés 191, DLC_00/com.dat, offset 1572; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+12992,Lo colmas de elogios una y otra vez.,revisado,"Pile compliments indica acumulación, no un solo elogio. | Cotejo transversal 04: paralelo japonés 192, DLC_00/com.dat, offset 1595; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+12993,Ofrecer el regazo,revisado,"Lullaby es una canción de cuna; el texto descriptivo habla de dormir en el regazo sin mencionar canto. | Cotejo transversal 04: paralelo japonés 193, DLC_00/com.dat, offset 1664; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+12994,Dejas que repose en tu regazo para reconfortarlo.,revisado,"Conserva la descripción tal como aparece, sin inventar que se cante. | Cotejo transversal 04: paralelo japonés 194, DLC_00/com.dat, offset 1687; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
 12995,Lavar la espalda,revisado,Wash back: lavar la espalda de otro; la explicación concreta que sucede en una bañera.,
 12996,Lavarle la espalda al personaje en la bañera.,revisado,,https://www.neoseeker.com/la-pucelle/faqs/78770-a.html
 12997,Dar un regalo,revisado,,
@@ -509,47 +509,47 @@
 13103,Apuñalar al personaje.,revisado,Se conserva la literalidad del comando agresivo.,
 13104,Dispararle al personaje.,revisado,Shoot character; se incluye el pronombre correcto.,
 13111,Muñequera,revisado,Accesorio deportivo; normalización de mayúscula inicial.,
-13112,Aumenta la fuerza de ataque y te da un aire más molón.,revisado,"Coolness significa aspecto atractivo o estilo, no necesariamente carisma como estadística.",
-13113,Puño viril,revisado,"Manly Fist, nombre de equipo deliberadamente cómico.",
-13114,Solo con llevarlo te sientes más viril.,revisado,"Se respeta «feel», sensación, no cambio real de atributo.",
-13115,Guantes musculosos,revisado,Plural y denominación humorística del objeto.,
-13116,Un guante cubierto de músculos.,revisado,"Bristling with muscles: imagen absurda concreta, no simple «fuerza muscular».",
-13117,Martillo somnífero,revisado,Sleepy Hammer: martillo que duerme a enemigos.,
-13118,Este martillo puede dormir a los enemigos.,revisado,Se conserva el carácter potencial «can».,
-13119,Garras de hierro,revisado,Iron Claws: nombre del arma.,
-13120,Te proporciona un agarre de hierro.,revisado,Iron grip: modismo de fuerza en la prensión.,
-13121,Apretón de manos,revisado,Nombre irónico de arma.,
-13122,Te permite dar apretones de manos firmes.,revisado,Gives you a firm handshake.,
-13123,Nudilleras hiperpotentes,revisado,Hyper Knuckles: arma de puño; «hiper» mantiene exageración.,
-13124,Unas nudilleras hiperpotentes.,revisado,Descripción escueta del inglés «A hyper knuckles»; corrige discordancia inglesa.,
-13125,Tijeras largas,revisado,Long Scissors.,
-13126,Con estas tijeras puedes alcanzar lugares elevados.,revisado,No se afirma capacidad de volar.,
-13127,Joyas de la corona,revisado,«Family jewels» es un eufemismo de los genitales masculinos; se usa equivalente idiomático en español.,
-13128,Asesta un golpe crítico donde más duele.,revisado,Se conserva la alusión del nombre sin explicitar anatomía.,
-13129,Puñetazo gatuno,revisado,Kitty Punch es una técnica tierna con efecto humorístico.,
-13130,¡Cuidado con el puñetazo gatuno!,revisado,Se preserva advertencia y exclamación.,
+13112,"Aumenta el ataque y, supuestamente, te hace parecer más guay.",revisado,"Coolness significa aspecto atractivo o estilo, no necesariamente carisma como estadística. | Cotejo transversal 04: paralelo japonés 308, DLC_00/kis.dat, offset 29; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+13113,Puño cerrado,revisado,"Manly Fist, nombre de equipo deliberadamente cómico. | Cotejo transversal 04: paralelo japonés 309, DLC_00/kis.dat, offset 156; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+13114,¡Un puño cerrado es el sueño de todo hombre!,revisado,"Se respeta «feel», sensación, no cambio real de atributo. | Cotejo transversal 04: paralelo japonés 310, DLC_00/kis.dat, offset 177; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+13115,Guantes de patitas,revisado,"Plural y denominación humorística del objeto. | Cotejo transversal 04: paralelo japonés 311, DLC_00/kis.dat, offset 304; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+13116,Suaves y mullidas almohadillas felinas.,revisado,"Bristling with muscles: imagen absurda concreta, no simple «fuerza muscular». | Cotejo transversal 04: paralelo japonés 312, DLC_00/kis.dat, offset 325; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses. 肉球 son almohadillas de patas, no músculos.",corpus/14/entrada.csv; registro japonés paralelo
+13117,Martillo de juguete,revisado,"Sleepy Hammer: martillo que duerme a enemigos. | Cotejo transversal 04: paralelo japonés 313, DLC_00/kis.dat, offset 452; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+13118,Un martillo con efecto somnífero.,revisado,"Se conserva el carácter potencial «can». | Cotejo transversal 04: paralelo japonés 314, DLC_00/kis.dat, offset 473; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses. 安眠効果 se adapta como efecto somnífero sin imponer destinatario.",corpus/14/entrada.csv; registro japonés paralelo
+13119,Garra de hierro,revisado,"Iron Claws: nombre del arma. | Cotejo transversal 04: paralelo japonés 315, DLC_00/kis.dat, offset 600; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+13120,¡Ahora aprieta con todavía más fuerza!,revisado,"Iron grip: modismo de fuerza en la prensión. | Cotejo transversal 04: paralelo japonés 316, DLC_00/kis.dat, offset 621; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+13121,Poder de la mano,revisado,"Nombre irónico de arma. | Cotejo transversal 04: paralelo japonés 317, DLC_00/kis.dat, offset 748; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+13122,Emite una energía de lo más sospechosa con las manos.,revisado,"Gives you a firm handshake. | Cotejo transversal 04: paralelo japonés 318, DLC_00/kis.dat, offset 769; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+13123,Hipernudilleras,revisado,"Hyper Knuckles: arma de puño; «hiper» mantiene exageración. | Cotejo transversal 04: paralelo japonés 319, DLC_00/kis.dat, offset 896; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+13124,Unas nudilleras... ¡hiperpoderosas!,revisado,"Descripción escueta del inglés «A hyper knuckles»; corrige discordancia inglesa. | Cotejo transversal 04: paralelo japonés 320, DLC_00/kis.dat, offset 917; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+13125,Tijeras telescópicas,revisado,"Long Scissors. | Cotejo transversal 04: paralelo japonés 321, DLC_00/kis.dat, offset 1044; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+13126,Útiles para alcanzar las ramas más altas.,revisado,"No se afirma capacidad de volar. | Cotejo transversal 04: paralelo japonés 322, DLC_00/kis.dat, offset 1065; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+13127,Golpe a las joyas,revisado,"«Family jewels» es un eufemismo de los genitales masculinos; se usa equivalente idiomático en español. | Cotejo transversal 04: paralelo japonés 323, DLC_00/kis.dat, offset 1192; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+13128,¡Un golpe crítico donde a los hombres más les duele!,revisado,"Se conserva la alusión del nombre sin explicitar anatomía. | Cotejo transversal 04: paralelo japonés 324, DLC_00/kis.dat, offset 1213; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+13129,Puñetazo felino,revisado,"Kitty Punch es una técnica tierna con efecto humorístico. | Cotejo transversal 04: paralelo japonés 325, DLC_00/kis.dat, offset 1340; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+13130,Un puñetazo de gato.,revisado,"Se preserva advertencia y exclamación. | Cotejo transversal 04: paralelo japonés 326, DLC_00/kis.dat, offset 1361; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
 13131,Contragolpe cruzado,revisado,Cross Counter: golpe de respuesta característico del boxeo.,
-13132,Asesta un contragolpe cruzado.,revisado,Descripción en imperativo.,
+13132,¿¡Un contragolpe cruzado que duplica la potencia!?,revisado,"Descripción en imperativo. | Cotejo transversal 04: paralelo japonés 328, DLC_00/kis.dat, offset 1509; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
 13133,Mano venenosa,revisado,"Poison Hand, singular.",
-13134,¡Procura no hurgarte la nariz!,revisado,Broma sobre tener veneno en la mano.,
-13135,Flecha de nudilleras,revisado,"Knuckles Arrow: nombre de arma inusual, sin reinterpretación mecánica.",
-13136,Permite atacar con toda la fuerza del cuerpo.,revisado,Full-body full-power: potencia corporal completa.,
-13137,Jabalina perezosa,revisado,Lazy Javelin: atributo humorístico.,
-13138,"Es muy poderosa, pero vuelve perezoso a quien la usa.",revisado,"Concordancia con «jabalina», evita asignar género al usuario.",
+13134,Un arma prohibida: ¡más vale que no te hurgues la nariz!,revisado,"Broma sobre tener veneno en la mano. | Cotejo transversal 04: paralelo japonés 330, DLC_00/kis.dat, offset 1657; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+13135,Flecha de nudillos,revisado,"Knuckles Arrow: nombre de arma inusual, sin reinterpretación mecánica. | Cotejo transversal 04: paralelo japonés 331, DLC_00/kis.dat, offset 1784; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+13136,Lanza un golpe con toda la fuerza del cuerpo y el alma.,revisado,"Full-body full-power: potencia corporal completa. | Cotejo transversal 04: paralelo japonés 332, DLC_00/kis.dat, offset 1805; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+13137,Lanza desganada,revisado,"Lazy Javelin: atributo humorístico. | Cotejo transversal 04: paralelo japonés 333, DLC_00/kis.dat, offset 1932; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+13138,"Es potente, pero te quita las ganas de hacer nada.",revisado,"Concordancia con «jabalina», evita asignar género al usuario. | Cotejo transversal 04: paralelo japonés 334, DLC_00/kis.dat, offset 1953; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
 13139,Mano mágica,revisado,Magic Hand.,
-13140,No concede poderes extrasensoriales a quien la usa.,revisado,Se conserva negación; ESP es percepción extrasensorial.,
-13141,Guantes malolientes,revisado,Smelly Gloves.,
-13142,Desprenden un hedor insoportable.,revisado,"Very powerful stench; intensidad olfativa, no poder mágico.",
-13143,Hachazo explosivo,revisado,Axe Bomber: denominación con efecto espectacular; evitar atribuir explosión real.,
-13144,Un hacha afiladísima.,revisado,"Razor-sharp: extremadamente afilada, no una navaja literal.",
+13140,"Aunque la equipes, no podrás usar poderes paranormales.",revisado,"Se conserva negación; ESP es percepción extrasensorial. | Cotejo transversal 04: paralelo japonés 336, DLC_00/kis.dat, offset 2101; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+13141,Guantes apestosos,revisado,"Smelly Gloves. | Cotejo transversal 04: paralelo japonés 337, DLC_00/kis.dat, offset 2228; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+13142,El olor a sudor aumenta el poder de ataque.,revisado,"Very powerful stench; intensidad olfativa, no poder mágico. | Cotejo transversal 04: paralelo japonés 338, DLC_00/kis.dat, offset 2249; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+13143,Hacha explosiva,revisado,"Axe Bomber: denominación con efecto espectacular; evitar atribuir explosión real. | Cotejo transversal 04: paralelo japonés 339, DLC_00/kis.dat, offset 2376; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+13144,Un hacha de filo extraordinario.,revisado,"Razor-sharp: extremadamente afilada, no una navaja literal. | Cotejo transversal 04: paralelo japonés 340, DLC_00/kis.dat, offset 2397; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
 13145,Golpe de kárate,revisado,Karate Chop.,
-13146,¡GOLPE DE KÁRATE!,revisado,Se conserva énfasis en mayúsculas del original «Karate CHOP».,
+13146,¡El espíritu de un legendario fanático del kárate mora en tu mano!,revisado,"Se conserva énfasis en mayúsculas del original «Karate CHOP». | Cotejo transversal 04: paralelo japonés 342, DLC_00/kis.dat, offset 2545; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
 13147,Puñetazo megatón,revisado,Megaton Punch: tono exagerado.,
-13148,Un puñetazo como una bomba atómica.,revisado,"Comparación hiperbólica, no daño cuantificado.",
+13148,Un puñetazo de fuerza megatónica.,revisado,"Comparación hiperbólica, no daño cuantificado. | Cotejo transversal 04: paralelo japonés 344, DLC_00/kis.dat, offset 2693; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
 13149,Látigo del amor,revisado,Whip of Love.,
-13150,Aumenta la magia y el poder de ataque.,revisado,Se nombran dos atributos tal como indica el original.,
-13151,Abanicazo,revisado,"Fan Chop: golpe propinado con abanico, nombre compacto y natural.",
-13152,Golpea con este abanico de papel gigante.,revisado,Se concreta el material y tamaño del arma; pareja de Abanicazo.,
+13150,Una joya para entendidos: aumenta el ataque y la magia.,revisado,"Se nombran dos atributos tal como indica el original. | Cotejo transversal 04: paralelo japonés 345, DLC_00/kis.dat, offset 2841; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+13151,Golpe de abanico,revisado,"Fan Chop: golpe propinado con abanico, nombre compacto y natural. | Cotejo transversal 04: paralelo japonés 346, DLC_00/kis.dat, offset 2968; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
+13152,Un artículo típico de cierta región.,revisado,"Se concreta el material y tamaño del arma; pareja de Abanicazo. | Cotejo transversal 04: paralelo japonés 347, DLC_00/kis.dat, offset 2989; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
 13153,Puño machote,revisado,Macho Fist: evita duplicar «Puño viril» del 13113; conserva matiz exagerado.,
 13154,Rebosa poder viril.,revisado,Manly power: humor del objeto.,
 13155,Navaja,revisado,Razor: herramienta de afeitar con filo.,
@@ -785,42 +785,42 @@
 13385,Lo restaura todo.,revisado,Recovers everything: redacción deliberadamente breve.,
 13386,Regalo,revisado,"Present: versión inglesa usa nombre genérico, distinto de 自分プレゼント japonés.",
 13387,Date un regalo.,revisado,Treat yourself to a present: exhortación reflexiva.,
-14316,Arriesgado,revisado,Risky como modificador peyorativo de equipamiento.,
-14317,Siempre mete en apuros a quien lo usa.,revisado,Se conserva «always» y el objeto de los problemas.,
-14318,Maldito,revisado,"Cursed, adjetivo del modificador.",
-14319,Quien lo usa fracasa en todo.,revisado,"The user will fail at everything, sin atenuar alcance absoluto.",
-14320,Horrible,revisado,"Terrible, diferencia de gradación frente a Bad.",
-14321,Sencillamente horrible.,revisado,Just terrible: repetición despectiva cómica.,
-14322,Malo,revisado,"Bad, sencillo adjetivo de calidad.",
-14323,Simplemente malo.,revisado,Just plain bad.,
-14324,Mediocre,revisado,"Mediocre, denominación de calidad baja.",
+14316,Por los pelos,revisado,"Risky como modificador peyorativo de equipamiento. | Cotejo transversal 04: paralelo japonés 1469, DLC_00/ritem.dat, offset 12; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
+14317,Siempre te mete en apuros.,revisado,"Se conserva «always» y el objeto de los problemas. | Cotejo transversal 04: paralelo japonés 1470, DLC_00/ritem.dat, offset 25; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
+14318,Fracaso estrepitoso,revisado,"Cursed, adjetivo del modificador. | Cotejo transversal 04: paralelo japonés 1471, DLC_00/ritem.dat, offset 104; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
+14319,Fracasarás hagas lo que hagas.,revisado,"The user will fail at everything, sin atenuar alcance absoluto. | Cotejo transversal 04: paralelo japonés 1472, DLC_00/ritem.dat, offset 117; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
+14320,Un desastre,revisado,"Terrible, diferencia de gradación frente a Bad. | Cotejo transversal 04: paralelo japonés 1473, DLC_00/ritem.dat, offset 196; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
+14321,No vale para nada.,revisado,"Just terrible: repetición despectiva cómica. | Cotejo transversal 04: paralelo japonés 1474, DLC_00/ritem.dat, offset 209; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
+14322,Inútil,revisado,"Bad, sencillo adjetivo de calidad. | Cotejo transversal 04: paralelo japonés 1475, DLC_00/ritem.dat, offset 288; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
+14323,No sirve.,revisado,"Just plain bad. | Cotejo transversal 04: paralelo japonés 1476, DLC_00/ritem.dat, offset 301; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
+14324,Desafilado,revisado,"Mediocre, denominación de calidad baja. | Cotejo transversal 04: paralelo japonés 1477, DLC_00/ritem.dat, offset 380; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
 14325,No es muy bueno.,revisado,Se corrige errata «No very good» del inglés de partida.,
-14326,Torpe,revisado,"Clumsy, modificador que dificulta la precisión.",
-14327,Aumenta las posibilidades de fallar.,revisado,Makes it easier to miss: efecto negativo claro.,
+14326,¡No pasa nada!,revisado,"Clumsy, modificador que dificulta la precisión. | Cotejo transversal 04: paralelo japonés 1479, DLC_00/ritem.dat, offset 472; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
+14327,Aumenta la probabilidad de fallar.,revisado,"Makes it easier to miss: efecto negativo claro. | Cotejo transversal 04: paralelo japonés 1480, DLC_00/ritem.dat, offset 485; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
 14328,Sucio,revisado,"Dirty, condición del objeto.",
 14329,Le vendría bien una buena limpieza.,revisado,Could use a good cleaning: recomendación jocosa.,
-14330,Raído,revisado,Ratty describe el estado deteriorado del equipo; «raído» es más preciso que «roído».,
-14331,Ha conocido tiempos mejores.,revisado,«Seen better days» es una expresión de desgaste; se conserva la ironía.,
+14330,Hecho polvo,revisado,"Ratty describe el estado deteriorado del equipo; «raído» es más preciso que «roído». | Cotejo transversal 04: paralelo japonés 1482, DLC_00/ritem.dat, offset 656; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
+14331,Está hecho trizas.,revisado,"«Seen better days» es una expresión de desgaste; se conserva la ironía. | Cotejo transversal 04: paralelo japonés 1483, DLC_00/ritem.dat, offset 669; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
 14332,Chatarra,revisado,"Junk: objeto prácticamente inservible, sin agregar maldición.",
-14333,Es prácticamente chatarra.,revisado,Se repone el verbo para que la descripción funcione por sí sola.,
-14334,Imitación,revisado,"Fake, producto falso; «imitación» enlaza con la siguiente descripción.",
-14335,Una imitación barata.,revisado,Se respeta cheap imitation y su tono despectivo.,
-14336,Utilizable,revisado,Usable: nivel modesto pero funcional; no «bueno».,
-14337,Apenas se puede utilizar.,revisado,Just barely usable transmite que todavía funciona por poco.,
-14338,Inútil,revisado,"Useless: objeto sin utilidad, distinto de usable.",
-14339,Al borde de la inutilidad.,revisado,Borderline useless: todavía no del todo inútil; matiz recuperado.,
-14340,Pésimo,revisado,Crappy es registro informal despectivo; se evita vulgaridad innecesaria.,
-14341,Un auténtico desastre.,revisado,Downright crappy intensifica el insulto respecto al anterior.,
+14333,No es mucho más que chatarra.,revisado,"Se repone el verbo para que la descripción funcione por sí sola. | Cotejo transversal 04: paralelo japonés 1485, DLC_00/ritem.dat, offset 761; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
+14334,Chapucero,revisado,"Fake, producto falso; «imitación» enlaza con la siguiente descripción. | Cotejo transversal 04: paralelo japonés 1486, DLC_00/ritem.dat, offset 840; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
+14335,De fabricación chapucera.,revisado,"Se respeta cheap imitation y su tono despectivo. | Cotejo transversal 04: paralelo japonés 1487, DLC_00/ritem.dat, offset 853; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
+14336,Por muy poco,revisado,"Usable: nivel modesto pero funcional; no «bueno». | Cotejo transversal 04: paralelo japonés 1488, DLC_00/ritem.dat, offset 932; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
+14337,"Por poco, pero no sirve.",revisado,"Just barely usable transmite que todavía funciona por poco. | Cotejo transversal 04: paralelo japonés 1489, DLC_00/ritem.dat, offset 945; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses. ギリギリ使えない expresa que no se puede usar, contrario al inglés usable.",corpus/15/entrada.csv; registro japonés paralelo
+14338,Trasto viejo,revisado,"Useless: objeto sin utilidad, distinto de usable. | Cotejo transversal 04: paralelo japonés 1490, DLC_00/ritem.dat, offset 1024; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
+14339,No sirve para nada.,revisado,"Borderline useless: todavía no del todo inútil; matiz recuperado. | Cotejo transversal 04: paralelo japonés 1491, DLC_00/ritem.dat, offset 1037; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
+14340,Regular,revisado,"Crappy es registro informal despectivo; se evita vulgaridad innecesaria. | Cotejo transversal 04: paralelo japonés 1492, DLC_00/ritem.dat, offset 1116; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
+14341,No acaba de convencer.,revisado,"Downright crappy intensifica el insulto respecto al anterior. | Cotejo transversal 04: paralelo japonés 1493, DLC_00/ritem.dat, offset 1129; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
 14342,Suave,revisado,Smooth: textura suave; la descripción aclara sentido gastronómico.,
-14343,Suave y lleno de sabor.,revisado,Se preserva la broma gastronómica de «full of flavor».,
-14344,Infantil,revisado,"Kiddie: pensado para niños, no califica tamaño necesariamente.",
-14345,Pequeño y adorable.,revisado,"Cute and tiny: ambas cualidades presentes, conserva tono tierno.",
-14346,Para principiantes,revisado,Beginner funciona como modificador de equipo para principiantes.,
+14343,De sabor suave y con cuerpo.,revisado,"Se preserva la broma gastronómica de «full of flavor». | Cotejo transversal 04: paralelo japonés 1495, DLC_00/ritem.dat, offset 1221; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
+14344,Para niños,revisado,"Kiddie: pensado para niños, no califica tamaño necesariamente. | Cotejo transversal 04: paralelo japonés 1496, DLC_00/ritem.dat, offset 1300; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
+14345,Bonito y pensado para niños.,revisado,"Cute and tiny: ambas cualidades presentes, conserva tono tierno. | Cotejo transversal 04: paralelo japonés 1497, DLC_00/ritem.dat, offset 1313; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
+14346,De iniciación,revisado,"Beginner funciona como modificador de equipo para principiantes. | Cotejo transversal 04: paralelo japonés 1498, DLC_00/ritem.dat, offset 1392; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
 14347,Pensado para principiantes.,revisado,For beginners: adecuación al nivel de usuario.,
-14348,Basto,revisado,"Rough, en pareja con «Not quite finished»: acabado tosco, no textura meramente áspera.",
-14349,Todavía no está del todo terminado.,revisado,"Not quite finished: objeto sin rematar, no totalmente inutilizable.",
-14350,Habitual,revisado,"Usual, objeto de lo acostumbrado.",
-14351,Lo de siempre.,revisado,Just the usual: mantiene la expresión coloquial.,
+14348,A medio hacer,revisado,"Rough, en pareja con «Not quite finished»: acabado tosco, no textura meramente áspera. | Cotejo transversal 04: paralelo japonés 1500, DLC_00/ritem.dat, offset 1484; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
+14349,Está a medio hacer y cuesta utilizarlo.,revisado,"Not quite finished: objeto sin rematar, no totalmente inutilizable. | Cotejo transversal 04: paralelo japonés 1501, DLC_00/ritem.dat, offset 1497; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
+14350,El de siempre,revisado,"Usual, objeto de lo acostumbrado. | Cotejo transversal 04: paralelo japonés 1502, DLC_00/ritem.dat, offset 1576; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
+14351,El clásico de siempre.,revisado,"Just the usual: mantiene la expresión coloquial. | Cotejo transversal 04: paralelo japonés 1503, DLC_00/ritem.dat, offset 1589; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
 14352,De entrenamiento,revisado,"Training, como calificativo de equipo, consistente con serie japonesa.",
 14353,Aumenta la experiencia obtenida.,revisado,"Gives more experience points: bonifica la experiencia ganada, no entrega puntos inmediatos.",
 14354,Sospechoso,revisado,"Shifty: algo que inspira desconfianza, no necesariamente fraudulento.",
