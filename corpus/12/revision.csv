@@ -733,7 +733,7 @@
 14731,Los portales oscuros y las corrientes de energía que emanan de ellos perjudican a tus personajes.,revisado,,
 14732,"Si purificas los portales oscuros, evitarás que aparezcan más enemigos.",revisado,,glosario/terminos_investigados.csv (不浄点; 浄化)
 14733,Intenta purificar todos los portales oscuros del mapa.,revisado,,
-14734,"Los portales y las corrientes de energía oscura perjudican a tus personajes, pero también puedes usarlos contra los enemigos.",revisado,,
+14734,"Los portales oscuros y las corrientes de energía oscura perjudican a tus personajes, pero también puedes usarlos contra los enemigos.",revisado, | Consolidación 2026-12-04: Restituye Dark portals y distingue portal de corriente.,glosario/terminos_investigados.csv; cotejo de entrada y contexto
 14735,"Al purificar un portal, la energía sagrada recorrerá la trayectoria de su corriente.",revisado,Se recupera la condición inicial antes de «portal» con la mecánica explicada en los grupos 14729–14734. Consecuencia corroborada en 14736.,corpus/12/entrada.csv (14729–14736); data/maestros/04_MANIFIESTO_INSERCION_26258_CON_DIVISION.csv (24379–24381)
 14736,Esta energía sagrada dañará a todos los enemigos que se encuentren en su recorrido.,revisado,,
 14737,Así puedes aprovechar la energía oscura para tenderles trampas.,revisado,,
@@ -744,7 +744,7 @@
 14742,"Una vez colocado, no puedes moverlo, pero sí cambiar su orientación con la cruceta y □.",revisado,Se conserva el símbolo □ del botón PSP y se adapta D-pad a «cruceta».,
 14743,Incluso puedes colocar un Cambio de rumbo donde haya un enemigo para obligar a la corriente a cambiar de dirección.,revisado,,glosario/terminos_investigados.csv (ムキカエール)
 14744,"Los Cambios de rumbo son muy útiles, pero desaparecen al completar el mapa de la zona. ¡Colócalos con cabeza!",revisado,,glosario/terminos_investigados.csv (ムキカエール)
-14745,La clave para tender trampas con energía oscura está en la orientación y la posición de las unidades. ¡Practica con los portales y las corrientes de energía hasta dominarlos!,revisado,"La versión japonesa paralela explica literalmente que lo importante para la trampa es «向きと配置» (orientación y posición), y a continuación recomienda practicar. Recupera el complemento ausente tras «facing of» sin inventar una mecánica.","data/maestros/10_SEGMENTOS_PROPUESTOS_DIALOGOS.csv (grupos 1922–1924, unit_ids 2011–2017, japonés)"
+14745,La clave para tender trampas de purificación está en la orientación y la posición. ¡Practica con los portales oscuros y sus corrientes hasta dominar las trampas!,revisado,"La versión japonesa paralela explica literalmente que lo importante para la trampa es «向きと配置» (orientación y posición), y a continuación recomienda practicar. Recupera el complemento ausente tras «facing of» sin inventar una mecánica. | Consolidación 2026-12-04: El japonés paralelo 1922–1924, unidades 2011–2017, no especifica «unidades»: この浄化のトラップを張るときに一番大事なのは『向きと配置』だ。 Se conserva la instrucción sin introducir un referente no demostrado. Mantiene portales oscuros y corrientes del inglés; resegmentar al insertar.","data/maestros/10_SEGMENTOS_PROPUESTOS_DIALOGOS.csv (grupos 1922–1924, unit_ids 2011–2017, japonés) | glosario/terminos_investigados.csv; cotejo de entrada y contexto"
 14746,Vale la pena.,revisado,,
 14747,¡Pruébalo!,revisado,,
 14748,"Si purificas a un enemigo y luego lo derrotas en combate, a veces se unirá a tu equipo.",revisado,,
