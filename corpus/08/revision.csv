@@ -547,11 +547,11 @@
 8489,¡Y… arriba!,revisado,"うんせっと: continuación del esfuerzo físico, no palabra «Unse».",
 8490,¡Qué difícil es quitar estas manchas amarillas!,revisado,,
 8491,"Aunque se acabara el mundo, yo seguiría aquí lavando calzoncillos…",revisado,,
-8492,"Cuando llegues al mapa del mundo, abre el menú con el botón △ y guarda la partida.",revisado,"Se mantiene el símbolo de botón △, idéntico al original, y el término de interfaz «guardar».",
-8493,"Cuando te arrepientas, ya será demasiado tarde.",revisado,,
+8492,"Cuando salgas al mapa del mundo, asegúrate de abrir el menú con el botón △ y guardar la partida al menos una vez.",revisado,"Se mantiene el símbolo de botón △, idéntico al original, y el término de interfaz «guardar». | Cotejo transversal 04: Recupera かならず一度; conserva indicación del botón.",entrada.csv; contexto y paralelos del corpus
+8493,De nada servirá lamentarlo después.,revisado,Cotejo transversal 04: Reformula advertencia sin calco; continuidad con 8492 y 8494.,entrada.csv; contexto y paralelos del corpus
 8494,Lo importante es guardar la partida con frecuencia.,revisado,セーブ significa guardar partida; «ahorrar» era un falso sentido por polisemia inglesa.,
 8495,"Por cierto, también puedes guardar desde la «pantalla de selección de mapas» abriendo el menú con el botón △.",revisado,Conservar exactamente el botón △ del original y el término de interfaz «guardar».,
-8496,Dicen que un niño vio un zombi en el «Panza del Diablo». ¿Será verdad?,revisado,,
+8496,Dicen que un niño vio un zombi en la «Panza del Diablo». ¿Será verdad?,revisado,Cotejo transversal 04: Concordancia femenina con Panza del Diablo y 8497.,entrada.csv; contexto y paralelos del corpus
 8497,¿La Panza del Diablo…?,revisado,,
 8498,Es el nombre de unas antiguas alcantarillas que hay a las afueras de la ciudad.,revisado,,
 8499,¿No te acuerdas?,revisado,,
