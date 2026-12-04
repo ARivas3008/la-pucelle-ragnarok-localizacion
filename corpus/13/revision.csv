@@ -550,9 +550,9 @@
 699,3Se transforma en Éclair Oscura.,revisado,ダークエクレール: transformación a la forma oscura. Prefijo 3.,
 700,Danza de luz y sombra,revisado,光影乱舞: danza frenética de luz y sombra.,
 701,1Ataque simultáneo con un doble de Éclair Oscura.,revisado,"分身同時攻撃 implica ataque simultáneo con un doble, no solo coordinación.",
-702,Mariposas de fuego y luna sellada,revisado,"火蝶封月 emplea los kanjis fuego, mariposa, sello y luna; el nombre hace un juego poético con 花鳥風月. El repertorio del personaje confirma que corresponde a su combinación con Homard.",https://www.readonly.wiki/w/%EB%9D%BC%20%ED%93%A8%EC%85%80%3A%20%EB%B9%9B%EC%9D%98%20%EC%84%B1%EB%85%80%20%EC%A0%84%EC%84%A4
+702,Mariposas de fuego: Luna sellada,revisado,"火蝶封月 emplea los kanjis fuego, mariposa, sello y luna; el nombre hace un juego poético con 花鳥風月. El repertorio del personaje confirma que corresponde a su combinación con Homard. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13516.","https://www.readonly.wiki/w/%EB%9D%BC%20%ED%93%A8%EC%85%80%3A%20%EB%B9%9B%EC%9D%98%20%EC%84%B1%EB%85%80%20%EC%A0%84%EC%84%A4 | DLC_00/magic.dat, grupo 702, offset 8610"
 703,3Ataque combinado con Homard.,revisado,Prefijo 3 y nombre oficial.,
-704,¡Poder de hermanas!,revisado,"電華宝闘 es el nombre de la técnica conjunta de Éclair con Prier. Se prefiere una adaptación de sentido en la escena, respaldada por repertorio de técnicas («Sister Power!»), frente a la MTL infundada «Bastón del rayo».",https://www.readonly.wiki/w/%EB%9D%BC%20%ED%93%A8%EC%85%80%3A%20%EB%B9%9B%EC%9D%98%20%EC%84%B1%EB%85%80%20%EC%A0%84%20%EC%84%A4
+704,Combate del tesoro del rayo,revisado,"電華宝闘 es el nombre de la técnica conjunta de Éclair con Prier. Se prefiere una adaptación de sentido en la escena, respaldada por repertorio de técnicas («Sister Power!»), frente a la MTL infundada «Bastón del rayo». | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13518.","https://www.readonly.wiki/w/%EB%9D%BC%20%ED%93%A8%EC%85%80%3A%20%EB%B9%9B%EC%9D%98%20%EC%84%B1%EB%85%80%20%EC%A0%84%20%EC%84%A4 | DLC_00/magic.dat, grupo 704, offset 8726"
 705,3Ataque combinado con Prier.,revisado,Prefijo 3.,
 706,Arte secreto real: Sombra del rayo,revisado,王秘・雷影: secreto de la realeza y sombra del relámpago.,
 707,"1Técnica de espada heredada de la familia real, capaz de destruir hasta a un Señor Demonio.",revisado,魔王 no equivale a una espada demoníaca; prefijo 1.,
@@ -804,8 +804,8 @@
 956,Festín de demonios,revisado,悪魔の狂宴: juerga o festín caótico de demonios.,
 957,1Los demonios reunidos bajo un Señor Demonio se desatan.,revisado,魔王の元に集う: congregación ante un Señor Demonio; prefijo 1.,
 958,Cañón oscuro,revisado,"ダークブラスター: Dark Blaster, disparo concentrado de energía oscura.",
-959,3El poder del Señor Demonio aniquila toda forma de vida en la tierra.,revisado,Se corrige la alusión inventada a Saturno. Prefijo 3.,
-960,¡Cambio de bastón!,revisado,"バトンチェンジ: relevo de bastón, exclamación.",
+959,3El poder del Señor Demonio aniquila toda forma de vida sobre la tierra.,revisado,Se corrige la alusión inventada a Saturno. Prefijo 3. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13793.,"DLC_00/magic.dat, grupo 959, offset 26265"
+960,¡Relevo!,revisado,"バトンチェンジ: relevo de bastón, exclamación. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13794.","DLC_00/magic.dat, grupo 960, offset 26358"
 961,Luz y oscuridad,revisado,光と闇: se conserva el orden.,
 962,Impacto de trueno,revisado,サンダークラッシュ: Thunder Crash.,
 963,Puño del Señor Demonio,revisado,"魔王拳, no paliza genérica.",
@@ -852,17 +852,17 @@
 1004,3Duerme al objetivo.,revisado,"眠らせます: efecto de sueño, prefijo 3.",
 1005,Veneno,revisado,ポイズン.,
 1006,3Inflige daño y envenena al enemigo.,revisado,Se conserva el doble efecto y el prefijo 3.,
-1007,Sagrado,revisado,"セイント: magia ofensiva del elemento luz, no curación.",https://www.neoseeker.com/la-pucelle/faqs/78770-a.html
+1007,Sacro,revisado,"セイント: magia ofensiva del elemento luz, no curación. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13841.","https://www.neoseeker.com/la-pucelle/faqs/78770-a.html | DLC_00/magic.dat, grupo 1007, offset 30302"
 1008,3Inflige daño con el poder de la luz.,revisado,"光の力: daño de luz, prefijo 3.",
-1009,Megasagrado,revisado,メガセイント: grado Mega de Sagrado.,https://www.neoseeker.com/la-pucelle/faqs/78770-a.html
-1010,Gigasagrado,revisado,ギガセイント: grado Giga.,https://www.neoseeker.com/la-pucelle/faqs/78770-a.html
-1011,Omegasagrado,revisado,オメガセイント: grado Omega.,https://www.neoseeker.com/la-pucelle/faqs/78770-a.html
+1009,Megasacro,revisado,メガセイント: grado Mega de Sagrado. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13843.,"https://www.neoseeker.com/la-pucelle/faqs/78770-a.html | DLC_00/magic.dat, grupo 1009, offset 30418"
+1010,Gigasacro,revisado,ギガセイント: grado Giga. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13844.,"https://www.neoseeker.com/la-pucelle/faqs/78770-a.html | DLC_00/magic.dat, grupo 1010, offset 30534"
+1011,Omegasacro,revisado,オメガセイント: grado Omega. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13845.,"https://www.neoseeker.com/la-pucelle/faqs/78770-a.html | DLC_00/magic.dat, grupo 1011, offset 30650"
 1012,Curación,revisado,ヒール: nombre de la familia de hechizos curativos.,
 1013,3Recupera PV.,revisado,HP se expresa como PV; prefijo 3 conservado.,
 1014,Megacuración,revisado,メガヒール: nivel Mega de Curación.,
 1015,Gigacuración,revisado,ギガヒール: nivel Giga de Curación.,
 1016,Omegacuración,revisado,オメガヒール: nivel Omega de Curación.,
-1017,Espoir,revisado,エスポワール: nombre de hechizo de curación de estados en La Pucelle; conviene conservar denominación reconocible.,https://www.neoseeker.com/la-pucelle/faqs/78770-a.html
+1017,Esperanza,revisado,エスポワール: nombre de hechizo de curación de estados en La Pucelle; conviene conservar denominación reconocible. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13851.,"https://www.neoseeker.com/la-pucelle/faqs/78770-a.html | DLC_00/magic.dat, grupo 1017, offset 31230"
 1018,Prueba 1,revisado,"テスト1: cadena interna de prueba que el original muestra literalmente, no habilidad inferida.",
 1019,1Prueba 1,revisado,1テスト1: marcador numérico 1 seguido de texto de prueba; no inventar una descripción.,
 1020,Prueba 2,revisado,テスト2: cadena de prueba del original.,
@@ -875,13 +875,13 @@
 1027,1Prueba 5,revisado,1テスト5: prefijo 1 y texto literal.,
 1028,Prueba 6,revisado,テスト6: cadena de prueba del original.,
 1029,1Prueba 6,revisado,1テスト6: prefijo 1 y texto literal.,
-1030,Corte cruzado del Señor Demonio auténtico,revisado,真魔王十字斬: verdadera versión de 魔王十字斬; nombre diferenciado.,
-1031,1Es un poco distinto del Supercorte cruzado del Señor Demonio.,revisado,超魔王十字斬とは、すこし違います: contraste cómico con la técnica superior.,
+1030,Auténtico corte cruzado del Señor Demonio,revisado,真魔王十字斬: verdadera versión de 魔王十字斬; nombre diferenciado. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13855.,"DLC_00/magic.dat, grupo 1030, offset 32390"
+1031,1Difiere un poco del Supercorte cruzado del Señor Demonio.,revisado,超魔王十字斬とは、すこし違います: contraste cómico con la técnica superior. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13856.,"DLC_00/magic.dat, grupo 1031, offset 32413"
 1032,Esfera del Señor Demonio,revisado,"魔王玉: esfera/bola de energía demoníaca, no «Maldito».",
 1033,3Técnica letal de Laharl que lanza energía de nivel Señor Demonio.,revisado,"Conserva el lanzador Laharl y el grado 魔王級, prefijo 3.",
 1034,Gran corte dimensional mejorado,revisado,大次元断・改: mejora de una gran técnica dimensional.,
-1035,2Técnica suprema de espada que parte en dos hasta el propio espacio.,revisado,空間ごと一刀両断: espacio se corta de un golpe. Prefijo 2.,
-1036,Espada tornado,revisado,竜巻破裏剣: nombre estilizado de una técnica de espada asociada a torbellino.,
+1035,2Técnica suprema de espada que parte en dos hasta el espacio.,revisado,空間ごと一刀両断: espacio se corta de un golpe. Prefijo 2. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13860.,"DLC_00/magic.dat, grupo 1035, offset 32645"
+1036,Espada torbellino,revisado,竜巻破裏剣: nombre estilizado de una técnica de espada asociada a torbellino. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13861.,"DLC_00/magic.dat, grupo 1036, offset 32738"
 1037,2Ataque combinado con Etna.,revisado,Prefijo 2 y nombre oficial.,
 1038,¡A volar!,revisado,"飛ぶがよい!!: imperativo desafiante, no «¡Colega!».",
 1039,1Ataque combinado con Prinny.,revisado,Prefijo 1 y nombre de criatura.,
@@ -890,7 +890,7 @@
 1042,Lanza meteórica rompefirmamentos,revisado,流星破天槍: lanza meteórica que rasga el cielo; sin perder 破天.,
 1043,2¡Sal volando!,revisado,"飛んでけー!!!: mandato enfático, no deseo de quien habla.",
 1044,Erupción oscura,revisado,ダークイラプション: Dark Eruption.,
-1045,2P-pero ¿no es demasiada explosión?,revisado,Se conserva el tartamudeo «ば、» y el prefijo 2.,
+1045,2¿N-no ha explotado demasiado?,revisado,Se conserva el tartamudeo «ば、» y el prefijo 2. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13870.,"DLC_00/magic.dat, grupo 1045, offset 33225"
 1046,Impacto amoroso,revisado,らぶらぶインパクト: ataque exuberante de amor.,
 1047,1Ataque combinado con Flonne.,revisado,Prefijo 1; フロン = Flonne.,
 1048,Caída de Prinnies,revisado,"プリニー落とし: se dejan caer/lanzan Prinnies, no «Prinny caído».",
@@ -909,19 +909,19 @@
 1061,"1¡Lanzamos un montón de bombas, tío!",revisado,大量の爆弾; ッス indica muletilla Prinny. Prefijo 1.,
 1062,Torre de Prinnies,revisado,プリニータワー.,
 1063,"2¡Atacamos formando una torre, tío!",revisado,"タワーで攻撃ッス, prefijo 2.",
-1064,Baile Prinny,revisado,プリニー踊り.,
-1065,Especial 9 de Flonne,revisado,"フロン特殊9: rótulo técnico provisional, sin inventar efecto.",
-1066,Especial 10 de Flonne,revisado,フロン特殊10: rótulo técnico provisional.,
-1067,Especial 1 de Prinny,revisado,プリニー特殊1: texto literal del recurso.,
-1068,Especial 2 de Prinny,revisado,プリニー特殊2.,
-1069,Especial 3 de Prinny,revisado,プリニー特殊3.,
-1070,Especial 4 de Prinny,revisado,プリニー特殊4.,
-1071,Especial 5 de Prinny,revisado,プリニー特殊5.,
-1072,Especial 6 de Prinny,revisado,プリニー特殊6.,
-1073,Especial 7 de Prinny,revisado,プリニー特殊7.,
-1074,Especial 8 de Prinny,revisado,プリニー特殊8.,
-1075,Especial 9 de Prinny,revisado,プリニー特殊9.,
-1076,Especial 10 de Prinny,revisado,プリニー特殊10.,
+1064,Baile de Prinnies,revisado,プリニー踊り. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13889.,"DLC_00/magic.dat, grupo 1064, offset 34362"
+1065,Especial de Flonne 9,revisado,"フロン特殊9: rótulo técnico provisional, sin inventar efecto. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13906.","DLC_00/magic.dat, grupo 1065, offset 35406"
+1066,Especial de Flonne 10,revisado,フロン特殊10: rótulo técnico provisional. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13907.,"DLC_00/magic.dat, grupo 1066, offset 35522"
+1067,Especial de Prinny 1,revisado,プリニー特殊1: texto literal del recurso. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13909.,"DLC_00/magic.dat, grupo 1067, offset 35638"
+1068,Especial de Prinny 2,revisado,プリニー特殊2. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13911.,"DLC_00/magic.dat, grupo 1068, offset 35754"
+1069,Especial de Prinny 3,revisado,プリニー特殊3. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13913.,"DLC_00/magic.dat, grupo 1069, offset 35870"
+1070,Especial de Prinny 4,revisado,プリニー特殊4. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13915.,"DLC_00/magic.dat, grupo 1070, offset 35986"
+1071,Especial de Prinny 5,revisado,プリニー特殊5. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13916.,"DLC_00/magic.dat, grupo 1071, offset 36102"
+1072,Especial de Prinny 6,revisado,プリニー特殊6. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13918.,"DLC_00/magic.dat, grupo 1072, offset 36218"
+1073,Especial de Prinny 7,revisado,プリニー特殊7. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13920.,"DLC_00/magic.dat, grupo 1073, offset 36334"
+1074,Especial de Prinny 8,revisado,プリニー特殊8. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13922.,"DLC_00/magic.dat, grupo 1074, offset 36450"
+1075,Especial de Prinny 9,revisado,プリニー特殊9. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13923.,"DLC_00/magic.dat, grupo 1075, offset 36566"
+1076,Especial de Prinny 10,revisado,プリニー特殊10. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13924.,"DLC_00/magic.dat, grupo 1076, offset 36682"
 2802,¡Ataque de trasero!,revisado,ヒップアタック: juego cómico.,
 2803,"2¡Contempla mi elegante técnica de trasero, tío!",revisado,Se mantiene prefijo 2 y ッス.,
 2804,¡Ráfaga Prinny!,revisado,プリニー連射!: nombre exclamativo.,
