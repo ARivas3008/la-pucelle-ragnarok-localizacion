@@ -822,8 +822,8 @@
 10940,¡Saca pecho y sigue haciendo tu trabajo!,revisado,,
 10941,"¡Sí, señor director!",revisado,"院長先生 es el director o responsable de la institución, no un médico por defecto.",
 10942,"¡Oye, Prier! ¡Escucha! ¡Hemos visto aparecer a ese fantasma!",revisado,,
-10943,"Como podía ser peligroso, ¡los integrantes del grupo de detectives de Common Veil decidimos investigarlo!",revisado,Common Veil se conserva como nombre propio del grupo.,
-10944,¿Ha vuelto a aparecer el fantasma de aquella niña...?,revisado,,
+10943,¡Podría ser un fantasma peligroso! ¡Así que todos los del Club de Detectives Camembert decidimos investigarlo!,revisado,Common Veil se conserva como nombre propio del grupo. | Cotejo transversal 04: El paralelo japonés 11568–11571 confirma カマンベール少年探偵団 y la secuencia del fantasma; Common Veil es variante inglesa del nombre.,entrada.csv; contexto y paralelos del corpus
+10944,¿Ha vuelto a aparecer el fantasma de aquella niña…?,revisado,"Cotejo transversal 04: Unificación de puntos suspensivos; se mantiene género explícito de fuente inglesa, pendiente cotejo binario japonés.",entrada.csv; contexto y paralelos del corpus
 10945,"No sé qué estará pasando, pero ten cuidado.",revisado,,
 10946,¡Dicen que el niño fantasma está ahora en alguna cueva!,revisado,,
 10947,¡Pero no pude averiguar de cuál se trata!,revisado,,
@@ -843,7 +843,7 @@
 10961,¿Un fantasma tímido?,revisado,"Cotejo contextual: el borrador previo ya expresa fielmente el original y se conserva por decisión editorial, no por aprobación automática.",
 10962,¿Pero eso tiene sentido?,revisado,,
 10963,"¿Sabes? Dicen que, si dejas escapar al niño fantasma aunque sea una vez, ya no vuelve a aparecer.",revisado,見逃す implica dejar pasar la oportunidad de encontrarlo; no «dejar de verlo».,
-10964,"¿Sabes? Aunque la hermana Prier se haya convertido en demonio, siempre será de nuestra familia.",revisado,,
+10964,"¿Sabes? Aunque la hermana Prier tenga aspecto de demonio, siempre será de nuestra familia.",revisado,Cotejo transversal 04: 悪魔の姿 distingue apariencia de transformación ontológica; conserva voz infantil y vínculo familiar.,entrada.csv; contexto y paralelos del corpus
 10965,A-ah... ¡Gracias...!,revisado,,
 10966,¡Hip!,revisado,Hiccup es una onomatopeya de hipo.,
 10967,¡Priiiier!,revisado,,
