@@ -398,20 +398,20 @@
 12992,Lo colmas de elogios una y otra vez.,revisado,"Pile compliments indica acumulación, no un solo elogio. | Cotejo transversal 04: paralelo japonés 192, DLC_00/com.dat, offset 1595; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
 12993,Ofrecer el regazo,revisado,"Lullaby es una canción de cuna; el texto descriptivo habla de dormir en el regazo sin mencionar canto. | Cotejo transversal 04: paralelo japonés 193, DLC_00/com.dat, offset 1664; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
 12994,Dejas que repose en tu regazo para reconfortarlo.,revisado,"Conserva la descripción tal como aparece, sin inventar que se cante. | Cotejo transversal 04: paralelo japonés 194, DLC_00/com.dat, offset 1687; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
-12995,Lavar la espalda,revisado,Wash back: lavar la espalda de otro; la explicación concreta que sucede en una bañera.,
-12996,Lavarle la espalda al personaje en la bañera.,revisado,,https://www.neoseeker.com/la-pucelle/faqs/78770-a.html
+12995,Lavarle la espalda,revisado,"Wash back: lavar la espalda de otro; la explicación concreta que sucede en una bañera. | Pasada 05: cotejo com.dat con japonés paralelo, grupo 195, offset 1756; recupera el significado original.","DLC_00/com.dat, grupo 195, offset 1756"
+12996,Le lavas la espalda en el baño.,revisado,"Pasada 05: cotejo com.dat con japonés paralelo, grupo 196, offset 1779; recupera el significado original.","https://www.neoseeker.com/la-pucelle/faqs/78770-a.html | DLC_00/com.dat, grupo 196, offset 1779"
 12997,Dar un regalo,revisado,,
-12998,Animar al personaje con un regalo.,revisado,,
-12999,Suplicar de rodillas,revisado,Grovel implica humillarse al suplicar; el personaje de la descripción recibe disculpas.,
-13000,Pedirle perdón al personaje de rodillas.,revisado,Se conserva on your knees; el acto es pedir disculpas.,
-13001,Confesar,revisado,,
+12998,Le haces un regalo para levantarle el ánimo.,revisado,"Pasada 05: cotejo com.dat con japonés paralelo, grupo 198, offset 1871; recupera el significado original.","DLC_00/com.dat, grupo 198, offset 1871"
+12999,Postrarse,revisado,"Grovel implica humillarse al suplicar; el personaje de la descripción recibe disculpas. | Pasada 05: cotejo com.dat con japonés paralelo, grupo 199, offset 1940; recupera el significado original.","DLC_00/com.dat, grupo 199, offset 1940"
+13000,Te postras de rodillas para pedir disculpas.,revisado,"Se conserva on your knees; el acto es pedir disculpas. | Pasada 05: cotejo com.dat con japonés paralelo, grupo 200, offset 1963; recupera el significado original.","DLC_00/com.dat, grupo 200, offset 1963"
+13001,Confesar las faltas,revisado,"Pasada 05: cotejo com.dat con japonés paralelo, grupo 201, offset 2032; recupera el significado original.","DLC_00/com.dat, grupo 201, offset 2032"
 13002,Arrepentirse,revisado,"Repent es arrepentimiento, distinto de la acción Confess anterior.",
-13003,Arrepentirse de tus pecados ante el personaje.,revisado,Repent to character your sins: no confundir el arrepentimiento con una nueva confesión.,
-13004,Charla larga,revisado,"Long talk es una conversación prolongada, no una charla casual.",
-13005,Hablar con el personaje hasta el amanecer.,revisado,,
-13006,Fiesta,revisado,,
-13007,Irse de fiesta toda la noche.,revisado,,
-13008,Desahogo,revisado,Rant es una diatriba o desahogo verbal; la descripción deja claro que quien se queja es el personaje.,
+13003,Te arrepientes de tus actos pasados.,revisado,"Repent to character your sins: no confundir el arrepentimiento con una nueva confesión. | Pasada 05: cotejo com.dat con japonés paralelo, grupo 204, offset 2147; recupera el significado original.","DLC_00/com.dat, grupo 204, offset 2147"
+13004,Hablar hasta el amanecer,revisado,"Long talk es una conversación prolongada, no una charla casual. | Pasada 05: cotejo com.dat con japonés paralelo, grupo 205, offset 2216; recupera el significado original.","DLC_00/com.dat, grupo 205, offset 2216"
+13005,Conversas hasta el amanecer.,revisado,"Pasada 05: cotejo com.dat con japonés paralelo, grupo 206, offset 2239; recupera el significado original.","DLC_00/com.dat, grupo 206, offset 2239"
+13006,Beber hasta el amanecer,revisado,"Pasada 05: cotejo com.dat con japonés paralelo, grupo 207, offset 2308; recupera el significado original.","DLC_00/com.dat, grupo 207, offset 2308"
+13007,Bebes hasta el amanecer.,revisado,"Pasada 05: cotejo com.dat con japonés paralelo, grupo 208, offset 2331; recupera el significado original.","DLC_00/com.dat, grupo 208, offset 2331"
+13008,Escuchar sus quejas,revisado,"Rant es una diatriba o desahogo verbal; la descripción deja claro que quien se queja es el personaje. | Pasada 05: cotejo com.dat con japonés paralelo, grupo 209, offset 2400; recupera el significado original.","DLC_00/com.dat, grupo 209, offset 2400"
 13009,Escuchar las quejas del personaje.,revisado,La acción corresponde a atender su desahogo.,
 13010,Darle al personaje una revista para adultos.,revisado,"XXX magazine: material adulto, no «libro erótico» del glosario.",
 13011,Cuidar,revisado,,
@@ -550,24 +550,24 @@
 13150,Una joya para entendidos: aumenta el ataque y la magia.,revisado,"Se nombran dos atributos tal como indica el original. | Cotejo transversal 04: paralelo japonés 345, DLC_00/kis.dat, offset 2841; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
 13151,Golpe de abanico,revisado,"Fan Chop: golpe propinado con abanico, nombre compacto y natural. | Cotejo transversal 04: paralelo japonés 346, DLC_00/kis.dat, offset 2968; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
 13152,Un artículo típico de cierta región.,revisado,"Se concreta el material y tamaño del arma; pareja de Abanicazo. | Cotejo transversal 04: paralelo japonés 347, DLC_00/kis.dat, offset 2989; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
-13153,Puño machote,revisado,Macho Fist: evita duplicar «Puño viril» del 13113; conserva matiz exagerado.,
-13154,Rebosa poder viril.,revisado,Manly power: humor del objeto.,
+13153,Puño ardiente,revisado,"Macho Fist: evita duplicar «Puño viril» del 13113; conserva matiz exagerado. | Pasada 05: cotejo kis.dat con japonés paralelo, grupo 348, offset 3116; recupera el significado original.","DLC_00/kis.dat, grupo 348, offset 3116"
+13154,Su puño alberga llamas y aumenta el ataque.,revisado,"Manly power: humor del objeto. | Pasada 05: cotejo kis.dat con japonés paralelo, grupo 349, offset 3137; recupera el significado original.","DLC_00/kis.dat, grupo 349, offset 3137"
 13155,Navaja,revisado,Razor: herramienta de afeitar con filo.,
-13156,Es potente y también te deja bien afeitado.,revisado,Se conserva el doble uso absurdo del arma.,
+13156,Una espada maldita tan horrenda que da miedo hablar de ella.,revisado,"Se conserva el doble uso absurdo del arma. | Pasada 05: cotejo kis.dat con japonés paralelo, grupo 351, offset 3285; recupera el significado original.","DLC_00/kis.dat, grupo 351, offset 3285"
 13157,Espada de Odín,revisado,"Acento del dios nórdico en español, fuente inglesa sin apóstrofo.",
-13158,Una espada con el poder de Odín.,revisado,Mantener nombre Odín.,
+13158,Imbuida del poder del dios del viento. ¡Menuda espada!,revisado,"Mantener nombre Odín. | Pasada 05: cotejo kis.dat con japonés paralelo, grupo 353, offset 3433; recupera el significado original.","DLC_00/kis.dat, grupo 353, offset 3433"
 13159,Espada de Thor,revisado,Nombre del dios propio sin alteración.,
-13160,Una espada con el poder de Thor.,revisado,Sin atribuir poder de rayo no descrito.,
+13160,Imbuida del poder del dios del trueno. ¡Menuda espada!,revisado,"Sin atribuir poder de rayo no descrito. | Pasada 05: cotejo kis.dat con japonés paralelo, grupo 355, offset 3581; recupera el significado original.","DLC_00/kis.dat, grupo 355, offset 3581"
 13161,Espada de cactus,revisado,Nombre deliberadamente absurdo.,
-13162,Un ejemplar de flora desértica.,revisado,"A piece of desert flora, no se afirma que sea una espada convencional.",
+13162,Artesanía del desierto hecha de cactus.,revisado,"A piece of desert flora, no se afirma que sea una espada convencional. | Pasada 05: cotejo kis.dat con japonés paralelo, grupo 357, offset 3729; recupera el significado original.","DLC_00/kis.dat, grupo 357, offset 3729"
 13163,Beowulf,revisado,"Nombre de héroe del poema épico, se respeta nombre propio.",
-13164,"Vuelve a quien la usa muy poderoso, pero también muy tonto.",revisado,"Errata inglesa «butstupid»; se recupera la contraposición explícita, sin suavizar stupid a torpe.",
+13164,"Una espada mágica potentísima, pero quien la empuña se vuelve tonto.",revisado,"Errata inglesa «butstupid»; se recupera la contraposición explícita, sin suavizar stupid a torpe. | Pasada 05: cotejo kis.dat con japonés paralelo, grupo 359, offset 3877; recupera el significado original.","DLC_00/kis.dat, grupo 359, offset 3877"
 13165,Cruzada,revisado,"Crusade, nombre de arma.",
-13166,Aumenta muchísimo el poder de quien la usa.,revisado,No especifica atributos.,
+13166,Una pieza legendaria que mejora mucho los atributos.,revisado,"No especifica atributos. | Pasada 05: cotejo kis.dat con japonés paralelo, grupo 361, offset 4025; recupera el significado original.","DLC_00/kis.dat, grupo 361, offset 4025"
 13167,Excálibur,revisado,Adaptación asentada del nombre de la espada legendaria.,
-13168,Una espada que empuñó alguien importante.,revisado,"Conserva vaguedad de somebody important, sin identificar persona.",
+13168,Una espada que perteneció a alguien muy importante.,revisado,"Conserva vaguedad de somebody important, sin identificar persona. | Pasada 05: cotejo kis.dat con japonés paralelo, grupo 363, offset 4173; recupera el significado original.","DLC_00/kis.dat, grupo 363, offset 4173"
 13169,Stormbringer,revisado,Nombre propio de espada; se conserva para evitar perder referencia al arma literaria.,
-13170,Una espada que utilizó cierto príncipe o arquero.,revisado,"Se mantiene la vaguedad del original, incluso su alternativa curiosa.",
+13170,Una espada que empuñó cierto príncipe.,revisado,"Se mantiene la vaguedad del original, incluso su alternativa curiosa. | Pasada 05: cotejo kis.dat con japonés paralelo, grupo 365, offset 4321; recupera el significado original.","DLC_00/kis.dat, grupo 365, offset 4321"
 13171,Eringa tormentoso,revisado,"Nombre cómico que juega con Stormbringer y los Eringa, sin confundir Eringa con objeto común.",
 13172,Una espada legendaria forjada por los Eringa.,revisado,La descripción despeja que es arma fabricada por el pueblo Eringa.,
 13173,Muramasa,revisado,"Nombre histórico asociado a espadas japonesas, se conserva.",
@@ -823,18 +823,18 @@
 14351,El clásico de siempre.,revisado,"Just the usual: mantiene la expresión coloquial. | Cotejo transversal 04: paralelo japonés 1503, DLC_00/ritem.dat, offset 1589; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
 14352,De entrenamiento,revisado,"Training, como calificativo de equipo, consistente con serie japonesa.",
 14353,Aumenta la experiencia obtenida.,revisado,"Gives more experience points: bonifica la experiencia ganada, no entrega puntos inmediatos.",
-14354,Sospechoso,revisado,"Shifty: algo que inspira desconfianza, no necesariamente fraudulento.",
-14355,Aquí hay algo raro.,revisado,"Something fishy, modismo de sospecha; no significa olor a pescado.",
-14356,De oferta,revisado,"Bargain, calidad comercial del artículo; evita «ganga» si su precio real se desconoce.",
-14357,¡Como lo anuncian en televisión!,revisado,"As seen on TV es eslogan publicitario, no observación literal.",
-14358,Barato,revisado,"Cheap en sentido de precio bajo, no necesariamente mala factura.",
-14359,¿Una ganga?,revisado,A bargain? mantiene interrogación y escepticismo.,
-14360,Desvelador,revisado,Wakey sugiere espabilarse; enlaza con cafeína de la descripción.,
-14361,Está cargado de cafeína.,revisado,"Filled with caffeine: contenido, no aumento estadístico.",
-14362,Somnífero,revisado,"Sleepy: cualidad que da sueño, concretada por su efecto en enemigos.",
-14363,Adormece a los enemigos.,revisado,"Put enemies to sleep: efecto sobre enemigos, sin garantizar duración.",
-14364,Buhonero,revisado,"Peddler: vendedor ambulante, versión inglesa distinta de 押し売り.",
-14365,Vuelve molesto a quien lo usa.,revisado,"Makes user annoying, no «incómodo» físicamente.",
+14354,Crecepelo,revisado,"Shifty: algo que inspira desconfianza, no necesariamente fraudulento. | Pasada 05: cotejo ritem.dat con japonés paralelo, grupo 1506, offset 1760; recupera el significado original.","DLC_00/ritem.dat, grupo 1506, offset 1760"
+14355,Huele a timo.,revisado,"Something fishy, modismo de sospecha; no significa olor a pescado. | Pasada 05: cotejo ritem.dat con japonés paralelo, grupo 1507, offset 1773; recupera el significado original.","DLC_00/ritem.dat, grupo 1507, offset 1773"
+14356,De venta por catálogo,revisado,"Bargain, calidad comercial del artículo; evita «ganga» si su precio real se desconoce. | Pasada 05: cotejo ritem.dat con japonés paralelo, grupo 1508, offset 1852; recupera el significado original.","DLC_00/ritem.dat, grupo 1508, offset 1852"
+14357,Suele venderse por catálogo.,revisado,"As seen on TV es eslogan publicitario, no observación literal. | Pasada 05: cotejo ritem.dat con japonés paralelo, grupo 1509, offset 1865; recupera el significado original.","DLC_00/ritem.dat, grupo 1509, offset 1865"
+14358,Económico,revisado,"Cheap en sentido de precio bajo, no necesariamente mala factura. | Pasada 05: cotejo ritem.dat con japonés paralelo, grupo 1510, offset 1944; recupera el significado original.","DLC_00/ritem.dat, grupo 1510, offset 1944"
+14359,Es bastante barato.,revisado,"A bargain? mantiene interrogación y escepticismo. | Pasada 05: cotejo ritem.dat con japonés paralelo, grupo 1511, offset 1957; recupera el significado original.","DLC_00/ritem.dat, grupo 1511, offset 1957"
+14360,Buenos días,revisado,"Wakey sugiere espabilarse; enlaza con cafeína de la descripción. | Pasada 05: cotejo ritem.dat con japonés paralelo, grupo 1512, offset 2036; recupera el significado original.","DLC_00/ritem.dat, grupo 1512, offset 2036"
+14361,No te deja dormir.,revisado,"Filled with caffeine: contenido, no aumento estadístico. | Pasada 05: cotejo ritem.dat con japonés paralelo, grupo 1513, offset 2049; recupera el significado original.","DLC_00/ritem.dat, grupo 1513, offset 2049"
+14362,Buenas noches,revisado,"Sleepy: cualidad que da sueño, concretada por su efecto en enemigos. | Pasada 05: cotejo ritem.dat con japonés paralelo, grupo 1514, offset 2128; recupera el significado original.","DLC_00/ritem.dat, grupo 1514, offset 2128"
+14363,Te entra sueño.,revisado,"Put enemies to sleep: efecto sobre enemigos, sin garantizar duración. | Pasada 05: cotejo ritem.dat con japonés paralelo, grupo 1515, offset 2141; recupera el significado original.","DLC_00/ritem.dat, grupo 1515, offset 2141"
+14364,Venta agresiva,revisado,"Peddler: vendedor ambulante, versión inglesa distinta de 押し売り. | Pasada 05: cotejo ritem.dat con japonés paralelo, grupo 1516, offset 2220; recupera el significado original.","DLC_00/ritem.dat, grupo 1516, offset 2220"
+14365,Es una molestia para los demás.,revisado,"Makes user annoying, no «incómodo» físicamente. | Pasada 05: cotejo ritem.dat con japonés paralelo, grupo 1517, offset 2233; recupera el significado original.","DLC_00/ritem.dat, grupo 1517, offset 2233"
 14366,Corriente,revisado,"Ordinary, objeto común sin calidad sobresaliente.",
 14367,No tiene nada de especial.,revisado,Nothing special about it; frase autónoma.,
 14368,Sexi,revisado,"Sexy, adjetivo adaptado por la RAE, en coherencia con tono del objeto.",
