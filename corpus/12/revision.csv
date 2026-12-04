@@ -44,7 +44,7 @@
 12163,¡¿Entonces piensas dejar a Croix en manos de la Doncella de la Luz?!,revisado,,
 12164,¡¿Dejar a Croix en manos de la hermana Alouette…?!,revisado,,
 12165,¿Es que eso no te enfurece?,revisado,,
-12166,"¡Te enfurece, ¿verdad?!",revisado,"No confundir interrogación retórica con respuesta afirmativa de otro personaje. | Cotejo transversal: Recupera la pregunta confirmatoria de does it not, preservando el tono insistente de la escena.",corpus/12/entrada.csv; original y contexto inmediato
+12166,¿¡A que sí!?,revisado,"No confundir interrogación retórica con respuesta afirmativa de otro personaje. | Cotejo transversal: Recupera la pregunta confirmatoria de does it not, preservando el tono insistente de la escena. | Cotejo transversal 03: Continuidad con 12165: pregunta retórica insistente, conserva el tono sin signos anidados.",corpus/12/entrada.csv; original y contexto inmediato; entrada.csv; contexto de escena
 12167,¿Pero de qué va todo esto?,revisado,Se restituye interrogación implícita en inglés sin añadir información argumental.,
 12168,¡Esta conversación es una estupidez!,revisado,,
 12169,"¡Prier, no hagas caso de lo que dice!",revisado,,
