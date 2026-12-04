@@ -44,7 +44,7 @@
 12163,¡¿Entonces piensas dejar a Croix en manos de la Doncella de la Luz?!,revisado,,
 12164,¡¿Dejar a Croix en manos de la hermana Alouette…?!,revisado,,
 12165,¿Es que eso no te enfurece?,revisado,,
-12166,¡Claro que te enfurece!,revisado,No confundir interrogación retórica con respuesta afirmativa de otro personaje.,
+12166,"¡Te enfurece, ¿verdad?!",revisado,"No confundir interrogación retórica con respuesta afirmativa de otro personaje. | Cotejo transversal: Recupera la pregunta confirmatoria de does it not, preservando el tono insistente de la escena.",corpus/12/entrada.csv; original y contexto inmediato
 12167,¿Pero de qué va todo esto?,revisado,Se restituye interrogación implícita en inglés sin añadir información argumental.,
 12168,¡Esta conversación es una estupidez!,revisado,,
 12169,"¡Prier, no hagas caso de lo que dice!",revisado,,
@@ -220,7 +220,7 @@
 12339,…es bastante fuerte…,revisado,Continuación del grupo anterior.,
 12340,¡¿Un demonio?!,revisado,,
 12341,¿Te refieres a esas criaturas que te rodean?,revisado,,
-12342,¿O estás hablando de ti mismo?!,revisado,,
+12342,¡¿O estás hablando de ti mismo?!,revisado," | Cotejo transversal: Signos dobles de apertura y cierre, de acuerdo con la exclamación interrogativa del original.",corpus/12/entrada.csv; original y contexto inmediato
 12343,"…¿de qué, padre?",revisado,"Traducción literal aprobada del fragmento conservado; no equivale a restauración del original incompleto. El fragmento empieza por «about, Father?» y no permite reconstruir la pregunta completa. Se conserva el tratamiento al padre.","corpus/12/entrada.csv (grupo 12343, unidades 21309)"
 12344,…para bromear…,revisado,"Traducción literal aprobada del fragmento conservado; no equivale a restauración del original incompleto. Traducción literal del complemento final «to joke around…», sin oración principal.","corpus/12/entrada.csv (grupo 12344, unidades 21310)"
 12345,"¡Cuidado, todos!",revisado,,
@@ -544,7 +544,7 @@
 12663,"Pero, una vez que Calamity sea invocado, toda la humanidad será aniquilada de un solo golpe.",revisado,Calamity se trata como nombre propio masculino del ángel caído.,glosario/terminos_investigados.csv (魔王プリエ); corpus/12/entrada.csv (contexto)
 12664,"En otras palabras, se cumplirá tu deseo de librar al mundo de los humanos.",revisado,,
 12665,No es un mal trato… / Librar al mundo de los humanos…,revisado,El manifiesto revela una frase independiente en 22042 y una reflexión en 22043–22044. Se conserva el carácter fragmentario de la segunda sin inventar hablantes.,data/maestros/04_MANIFIESTO_INSERCION_26258_CON_DIVISION.csv (22042–22044)
-12666,Sí… No suena nada mal…,revisado,,
+12666,Sí… Eso es algo que disfrutaría…,revisado, | Cotejo transversal: Recupera el disfrute explícito del personaje ante la perspectiva de eliminar a los humanos; no suavizarlo a una aceptación neutra.,corpus/12/entrada.csv; original y contexto inmediato
 12667,Esta jovencita ha venido para entrometerse en nuestros planes.,revisado,,
 12668,Así que quiero que te deshagas de ella.,revisado,,
 12669,¿Me estás pidiendo que luche contra Prier?,revisado,,
