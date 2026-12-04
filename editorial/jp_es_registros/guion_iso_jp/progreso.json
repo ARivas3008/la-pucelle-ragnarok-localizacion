@@ -234,11 +234,11 @@
   "revision_literaria": {
     "estado": "en_curso",
     "universo_provisional_propuestas_es": 46999,
-    "registros_cotejados_en_lotes_literarios": 16027,
-    "registros_corregidos": 5306,
-    "registros_conservados": 10721,
-    "porcentaje": 34.10072554735207,
-    "pendientes": 30972,
+    "registros_cotejados_en_lotes_literarios": 16239,
+    "registros_corregidos": 5365,
+    "registros_conservados": 10874,
+    "porcentaje": 34.551798974446264,
+    "pendientes": 30760,
     "criterio": "Cotejo de escena completa JP y propuesta ES, sentido, continuidad, registro, ortografía y terminología. No certifica hablantes, visibilidad ni reinserción.",
     "lotes": [
       {
@@ -774,6 +774,25 @@
           "desplazamiento_linea": 16960,
           "nota": "Comparación de cabeceras y datos talk05/talk01 de los recursos originales montados; tramo común limitado por inicio del siguiente evento. Sin prueba visual ni verificación independiente del índice compacto."
         }
+      },
+      {
+        "id": "LIT-B02-009",
+        "archivo": "revision_literaria/LIT-B02-009_22701_22920.csv",
+        "commit": "6ddefd727e79194dc22d3842d06618057dc020d5",
+        "blob_sha": "a9ce8f648ba7e8bc1f44d6de10be1330d7ab4bfe",
+        "registros": 212,
+        "corregidos": 59,
+        "conservados": 153,
+        "desde_linea_canonica": 22701,
+        "hasta_linea_canonica": 22920,
+        "estado": "cotejo_literario_provisional_no_insertar",
+        "qa": {
+          "claves_unicas": 212,
+          "propuestas_vacias": 0,
+          "marcadores_es_sin_diferencias": true,
+          "csv_remoto_identico": true,
+          "nota": "Lectura CP932 de eventos 501,502,0,504,0; conservar título Crecepelo Z, Balsam y entidades espirituales sujetos a consolidación. Sin prueba visual."
+        }
       }
     ],
     "pendiente_terminologia": "Soberano/a de los Demonios para 魔王, provisional hasta normalización global y comprobación de espacio; no sustituir ciegamente títulos distintos.",
@@ -784,31 +803,32 @@
       "registros_ordinales_desde": 10001,
       "registros_ordinales_hasta": 20000,
       "linea_canonica_inicio": 14445,
-      "registros_cotejados": 5684,
-      "registros_pendientes": 4316,
-      "porcentaje": 56.84,
+      "registros_cotejados": 5896,
+      "registros_pendientes": 4104,
+      "porcentaje": 58.96,
       "estado": "en_revision"
     },
     "siguiente": {
-      "ordinal": 15685,
-      "linea_canonica": 22701,
+      "ordinal": 15897,
+      "linea_canonica": 22923,
       "recurso": "ISO/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk05_jp.dat",
-      "evento": "501",
-      "offset_hex": "0001B6B0"
+      "evento": "506",
+      "offset_hex": "0001D229"
     },
     "ultima_ventana": {
       "desde_linea_canonica": 19642,
       "hasta_linea_canonica": 24641,
-      "ultima_linea_textual_revisada": 22698,
-      "lineas_fisicas_tramo": 3057,
-      "registros": 1941,
-      "corregidos": 636,
-      "conservados": 1305,
-      "cotejo_directo": 0,
+      "ultima_linea_textual_revisada": 22920,
+      "lineas_fisicas_tramo": 3279,
+      "registros": 2153,
+      "corregidos": 695,
+      "conservados": 1458,
+      "cotejo_directo": 212,
       "equivalencias_verificadas": 1941,
       "estado": "parcial_no_insertar",
       "archivos": [
-        "revision_literaria/LIT-B02-008_equivalencias_19642_22698.csv"
+        "revision_literaria/LIT-B02-008_equivalencias_19642_22698.csv",
+        "revision_literaria/LIT-B02-009_22701_22920.csv"
       ]
     },
     "ventana_anterior": {
