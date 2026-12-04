@@ -1,0 +1,36 @@
+{
+  "version": "JP→ES Noto RC041",
+  "fecha": "2026-12-04",
+  "sustituye": "ROM038 como maestro de apertura",
+  "fuente_tipografica": "Noto Serif Condensed Bold",
+  "recurso": "ANMPACK.DAT/anm3000.dat",
+  "lineas": [
+    "He aquí una leyenda transmitida desde tiempos remotos...",
+    "«Cuando renazca el Príncipe de las Tinieblas, surgirá una doncella sagrada»",
+    "El Príncipe de las Tinieblas...",
+    "Amado por el ángel caído Calamity, rebelde contra la humanidad.",
+    "Su poder traerá oscuridad al mundo.",
+    "Donde hay tinieblas, hay luz.",
+    "Cuando despierte aquel príncipe, aparecerá una joven",
+    "que salvará al mundo.",
+    "Ella es la Doncella de la Luz,",
+    "mensajera de la diosa Poitreene",
+    "y obradora de sus milagros."
+  ],
+  "referencias": [
+    {
+      "archivo": "comparacion_tres_versiones.webp",
+      "sha256": "e0a64c4ded124cfe7464bac7300bc1131f36f9ef27d67a97ac6584b010ef4af8"
+    },
+    {
+      "archivo": "vista_nativa.webp",
+      "sha256": "d0ff995d93054c8b5b22e01fc4152a8b3d27d593cd3be257e8e978d6a931bbbb"
+    }
+  ],
+  "entregas_historicas_referidas": [
+    "LaPucelle_Prologo_ES_NotoSerif_RC041.zip",
+    "LaPucelle_GFX_Titulos_Prologo_Acumulativo.zip"
+  ],
+  "estado": "referencia y texto recuperados; ANM editado y deltas no recuperados; no integrado",
+  "nota": "Transcripción visual; no certifica codificación binaria original. La edición ROM038 conservada en P06 es solo histórica y queda excluida como donante de la última edición."
+}
