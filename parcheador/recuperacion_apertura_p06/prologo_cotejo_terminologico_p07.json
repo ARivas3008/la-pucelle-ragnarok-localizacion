@@ -1,0 +1,54 @@
+{
+  "version": "P07 — cotejo terminológico del prólogo JP→ES",
+  "estado": "propuesta_revisada_no_insertada",
+  "criterio": "Conservar las once líneas exactas aportadas por el usuario; única sustitución terminológica: Poitrine → Poitreene. No reemplazar automáticamente gráficos ni canon aprobado.",
+  "lineas": [
+    "Esta es una leyenda transmitida desde tiempos inmemoriales...",
+    "Cuando resucite el Príncipe de las Tinieblas, aparecerá una doncella sagrada.",
+    "El Príncipe de las Tinieblas...",
+    "Rebelde contra la humanidad, amado por el ángel caído Calamity.",
+    "Su poder traerá la oscuridad al mundo.",
+    "Donde hay tinieblas, hay luz.",
+    "Cuando aquel príncipe despierte, aparecerá una joven",
+    "que salvará al mundo.",
+    "Ella es la Santa de la Luz.",
+    "Enviada de la diosa Poitreene",
+    "y ejecutora de milagros."
+  ],
+  "fuente_editorial": {
+    "commit": "1fc1da2f8c544e7f8393eb8ae8a50411e9915ccd",
+    "base": "editorial/jp_es_registros/guion_iso_jp/revision_literaria/",
+    "evidencias": [
+      {
+        "archivo": "LIT-B02-003_14822_15227.csv",
+        "lineas_canonicas": [
+          14855,
+          14907,
+          14908,
+          14940
+        ],
+        "nota": "Poitrine → Poitreene; 乙女 distinta del título Santa de la Luz; Doncella de la Luz → Santa de la Luz."
+      },
+      {
+        "archivo": "LIT-B02-005_18620_18856.csv",
+        "lineas_canonicas": [
+          18674,
+          18675,
+          18677
+        ],
+        "nota": "光の聖女 → Santa de la Luz; grafía Poitreene."
+      },
+      {
+        "archivo": "LIT-B02-009_22701_22920.csv",
+        "lineas_canonicas": [
+          22717,
+          22719,
+          22759,
+          22760
+        ],
+        "nota": "ángel caído Calamity; Príncipe de las Tinieblas; resurrección."
+      }
+    ]
+  },
+  "nota": "奇跡代行者: conservar ejecutora de milagros del texto del usuario; no se halló regla terminológica independiente definitiva. No se alteró el maestro Noto histórico ni los binarios."
+}
