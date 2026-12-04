@@ -450,7 +450,7 @@
 593,Añade atributo amarillo,revisado,«黄属性追加».,
 595,Añade atributo azul,revisado,«青属性追加».,
 597,Añade atributo morado,revisado,"紫属性追加: añade, no aumenta.",
-599,Añade atributo agua,revisado,"水属性追加 significa agua, no azul claro.",
+599,Añade atributo de agua,revisado,"水属性追加 significa agua, no azul claro. | Consolidación de habilidades: pareja JP 599 / EN 13408, magic.dat offset 1557; cotejo de secuencia y descripción. Se adopta denominación española común, priorizando japonés y coherencia de mecánicas; Señor del Bosque conserva nombre establecido. Inserción y ancho pendientes.",corpus/13/entrada.csv; corpus/14/entrada.csv; pareja por offset y contexto de habilidad
 601,Añade atributo blanco,revisado,,
 602,Permite moverse 1 casilla más.,revisado,La cantidad 1歩 se mantiene en español.,
 603,Permite moverse 2 casillas más.,revisado,,
@@ -462,14 +462,14 @@
 610,Estallido purificador,revisado,悪霊退散・爆裂砕: expulsión de espíritus mediante estallido.,
 612,Golpe del Rey Dragón,revisado,妖魔粉砕・竜王撃: ataque del Rey Dragón.,
 613,1¡Dos patadas que sacuden la tierra y destrozan al enemigo!,revisado,二段蹴り: patada doble. Prefijo 1 intacto.,
-614,Bastón: Golpe redentor,revisado,改心撃: golpe que provoca arrepentimiento.,
+614,Golpe redentor,revisado,"改心撃: golpe que provoca arrepentimiento. | Consolidación de habilidades: pareja JP 614 / EN 13423, magic.dat offset 2694; cotejo de secuencia y descripción. Se adopta denominación española común, priorizando japonés y coherencia de mecánicas; Señor del Bosque conserva nombre establecido. Inserción y ancho pendientes.",corpus/13/entrada.csv; corpus/14/entrada.csv; pareja por offset y contexto de habilidad
 615,1¡Un golpe tan fuerte que hasta un demonio se arrepiente!,revisado,Prefijo 1 intacto.,
-616,Bastón: Gran vendaval,revisado,大戦風: técnica de giro de bastón de tipo viento.,
+616,Gran vendaval,revisado,"大戦風: técnica de giro de bastón de tipo viento. | Consolidación de habilidades: pareja JP 616 / EN 13425, magic.dat offset 2810; cotejo de secuencia y descripción. Se adopta denominación española común, priorizando japonés y coherencia de mecánicas; Señor del Bosque conserva nombre establecido. Inserción y ancho pendientes.",corpus/13/entrada.csv; corpus/14/entrada.csv; pareja por offset y contexto de habilidad
 617,3Hace girar el bastón sagrado a toda velocidad y golpea al enemigo.,revisado,Prefijo 3 preservado.,
-618,Bastón: Corte de ciruelo,revisado,"華斬梅 combina flores, corte y ciruelo; adaptación semántica abreviada.",
+618,Corte de ciruelo,revisado,"華斬梅 combina flores, corte y ciruelo; adaptación semántica abreviada. | Consolidación de habilidades: pareja JP 618 / EN 13427, magic.dat offset 2926; cotejo de secuencia y descripción. Se adopta denominación española común, priorizando japonés y coherencia de mecánicas; Señor del Bosque conserva nombre establecido. Inserción y ancho pendientes.",corpus/13/entrada.csv; corpus/14/entrada.csv; pareja por offset y contexto de habilidad
 619,3Un golpe a plena potencia con el bastón sagrado que causa un daño enorme.,revisado,フルスイング: golpe de bateo. Prefijo 3 intacto.,
-620,Invocar al Nushi,revisado,ヌシ es designación de criatura conservada en el nombre.,
-621,3Invoca a una cría del Nushi para atacar a quienes estén en el área.,revisado,ヌシの子: cría del Nushi. Prefijo 3.,
+620,Señor del Bosque,revisado,"ヌシ es designación de criatura conservada en el nombre. | Consolidación de habilidades: pareja JP 620 / EN 13429, magic.dat offset 3042; cotejo de secuencia y descripción. Se adopta denominación española común, priorizando japonés y coherencia de mecánicas; Señor del Bosque conserva nombre establecido. Inserción y ancho pendientes.",corpus/13/entrada.csv; corpus/14/entrada.csv; pareja por offset y contexto de habilidad
+621,3Invoca a la cría del Señor del Bosque para atacar a quienes estén en el área.,revisado,"ヌシの子: cría del Nushi. Prefijo 3. | Consolidación de habilidades: pareja JP 621 / EN 13430, magic.dat offset 3065; cotejo de secuencia y descripción. Se adopta denominación española común, priorizando japonés y coherencia de mecánicas; Señor del Bosque conserva nombre establecido. Inserción y ancho pendientes.",corpus/13/entrada.csv; corpus/14/entrada.csv; pareja por offset y contexto de habilidad
 622,Aniquilación a golpes,revisado,El nombre 一猛打刃 es un juego homófono con 一網打尽 («acabar con todos de una vez»). Confirmado como técnica conjunta de Prier y Culotte; adaptación que conserva la idea de golpes contundentes.,https://www.namu.moe/w/%ED%94%84%EB%A6%AC%EC%97%90%28%EB%9D%BC%20%ED%93%A8%EC%85%80%3A%20%EB%B9%9B%EC%9D%98%20%EC%84%B1%EB%85%80%20%EC%A0%84%EC%84%A4%29
 623,3Ataque combinado con Culotte.,revisado,Prefijo 3 intacto.,
 624,Retribución explosiva,revisado,隠牙殴砲 es un juego fonético con 因果応報 («retribución»); 4Gamer confirma que la combinación Prier-Croix destroza al enemigo con una explosión. Se fusionan ambas ideas sin inventar efecto.,https://document.4gamer.net/games/097/G009756/20091028052/
