@@ -234,11 +234,11 @@
   "revision_literaria": {
     "estado": "en_curso",
     "universo_provisional_propuestas_es": 46999,
-    "registros_cotejados_en_lotes_literarios": 13232,
-    "registros_corregidos": 4387,
-    "registros_conservados": 8845,
-    "porcentaje": 28.153790506180982,
-    "pendientes": 33767,
+    "registros_cotejados_en_lotes_literarios": 13463,
+    "registros_corregidos": 4429,
+    "registros_conservados": 9034,
+    "porcentaje": 28.64529032532607,
+    "pendientes": 33536,
     "criterio": "Cotejo de escena completa JP y propuesta ES, sentido, continuidad, registro, ortografía y terminología. No certifica hablantes, visibilidad ni reinserción.",
     "lotes": [
       {
@@ -673,6 +673,31 @@
           "registros_fuente_equivalente": 2142,
           "nota": "ISO original, comparación byte por byte de cabeceras (incluidas condiciones) y datos talk04/talk01. Las 2142 claves y eventos coinciden con el tramo 2355–5738 ya cotejado. Sin prueba visual ni reinserción."
         }
+      },
+      {
+        "id": "LIT-B02-005",
+        "archivo": "revision_literaria/LIT-B02-005_18620_18856.csv",
+        "commit": "fb550d4c7c77d94ebbdb2dd6be6c79be6c14308e",
+        "blob_sha": "c72cfb2f353b4b9fc6ff15823a67f6711bfabc31",
+        "registros": 231,
+        "corregidos": 42,
+        "conservados": 189,
+        "desde_linea_canonica": 18620,
+        "hasta_linea_canonica": 18856,
+        "estado": "cotejo_literario_provisional_no_insertar",
+        "qa": {
+          "claves_unicas": 231,
+          "propuestas_vacias": 0,
+          "marcadores_es_sin_diferencias": true,
+          "csv_remoto_identico": true,
+          "eventos_cp932_leidos": [
+            401,
+            402,
+            403,
+            404
+          ],
+          "nota": "Nombre Papillon según glosario; rótulo de bandera de Homard y topónimos pendientes de consolidación. Sin prueba visual."
+        }
       }
     ],
     "pendiente_terminologia": "Soberano/a de los Demonios para 魔王, provisional hasta normalización global y comprobación de espacio; no sustituir ciegamente títulos distintos.",
@@ -683,33 +708,34 @@
       "registros_ordinales_desde": 10001,
       "registros_ordinales_hasta": 20000,
       "linea_canonica_inicio": 14445,
-      "registros_cotejados": 2889,
-      "registros_pendientes": 7111,
-      "porcentaje": 28.89,
+      "registros_cotejados": 3120,
+      "registros_pendientes": 6880,
+      "porcentaje": 31.2,
       "estado": "en_revision"
     },
     "siguiente": {
-      "ordinal": 12890,
-      "linea_canonica": 18620,
+      "ordinal": 13121,
+      "linea_canonica": 18859,
       "recurso": "ISO/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk04_jp.dat",
-      "evento": "401",
-      "offset_hex": "0001B650"
+      "evento": "405",
+      "offset_hex": "0001D449"
     },
     "ultima_ventana": {
       "desde_linea_canonica": 14642,
       "hasta_linea_canonica": 19641,
-      "ultima_linea_textual_revisada": 18617,
-      "lineas_fisicas_tramo": 3976,
-      "registros": 2702,
-      "corregidos": 908,
-      "conservados": 1794,
-      "cotejo_directo": 560,
+      "ultima_linea_textual_revisada": 18856,
+      "lineas_fisicas_tramo": 4215,
+      "registros": 2933,
+      "corregidos": 950,
+      "conservados": 1983,
+      "cotejo_directo": 791,
       "equivalencias_verificadas": 2142,
       "estado": "parcial_no_insertar",
       "archivos": [
         "revision_literaria/LIT-B02-002_14642_14819.csv",
         "revision_literaria/LIT-B02-003_14822_15227.csv",
-        "revision_literaria/LIT-B02-004_equivalencias_15234_18617.csv"
+        "revision_literaria/LIT-B02-004_equivalencias_15234_18617.csv",
+        "revision_literaria/LIT-B02-005_18620_18856.csv"
       ]
     },
     "ventana_anterior": {
