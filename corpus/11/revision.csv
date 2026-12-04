@@ -293,14 +293,14 @@
 11411,"¡Ja, ja, ja, ja, ja!",revisado,,
 11412,Pero ¿qué demonios…?,revisado,,
 11413,¿¡Qué está pasando aquí!?,revisado,COTEJO BINARIO EDITORIAL 2026-12-04. talk15_jp.dat 94780: What is going on. Traducción de la intervención comprobada; las líneas recuperadas fuera de las unidades del grupo requieren mapeo físico independiente antes de insertar. Nota histórica: Traducción literal de todas las palabras disponibles; las elipsis representan cortes de la extracción. La fuente es un fragmento aislado o incompleto. Traducción realizada; pendiente cotejo de la segmentación o la fuente antes de aprobar para inserción. Diagnóstico previo: Fragmento aislado «here!!?»; falta el referente o el inicio que permita fijar la expresión. Cotejo adicional: «here!!?» carece de referente y verbo; su conexión con «What in the world…» no basta para una frase íntegra.,ISO aportada La_Pucelle_Ragnarok_v1.1.2/PSP_GAME/USRDIR/SCRIPTPACK.DAT | ISO japonesa PSN aportada (cuando se indica)
-11414,Mi madre ha lavado tanta ropa que ya no tengo nada que ponerme…,revisado,El japonés しすぎ expresa que la madre lavó demasiada ropa: todo está en la colada.,https://nippon1.jp/consumer/lapucelle_ragnarok/
-11415,"No sé por qué, pero ver a Mooboo me tranquiliza.",revisado,モーブー se conserva como Mooboo según otra intervención inglesa del mismo corpus.,https://nippon1.jp/consumer/lapucelle_ragnarok/
+11414,Mamá ha lavado tanta ropa que ya no tengo nada que ponerme…,revisado,"El japonés しすぎ expresa que la madre lavó demasiada ropa: todo está en la colada. | Pasada 06: 6,8: 母ちゃん es mamá, como 10671/10672.","https://nippon1.jp/consumer/lapucelle_ragnarok/ | corpus/11/entrada.csv, grupo 11414"
+11415,"No sé por qué, pero ver a un Mooboo me tranquiliza.",revisado,"モーブー se conserva como Mooboo según otra intervención inglesa del mismo corpus. | Pasada 06: 2,8: especie, no necesariamente individuo, como 10675/10678.","https://nippon1.jp/consumer/lapucelle_ragnarok/ | corpus/11/entrada.csv, grupo 11415"
 11416,Ahh…,revisado,,
 11417,"Tú sí que llevas una vida tranquila, Mooboo…",revisado,,
 11418,"Dicen que, si vas de compras a Rosenqueen, se te acerca una mujer con muy mala suerte en el amor.",revisado,"El rumor de Rosenqueen trata de la mala suerte amorosa, no de «mujeres» en plural.",
 11419,"¡Y que, si esa mujer te habla, tú también pierdes la suerte con los hombres!",revisado,El singular その女 señala a esa mujer del rumor.,
 11420,Así que tú también ten cuidado.,revisado,,
-11421,¿¡Cómo!? ¿¡Corre ese rumor!?,revisado,,
+11421,¡¿En serio?! ¡¿Corre ese rumor?!,revisado,"Pasada 06: 6,10: signos de sorpresa uniformes.","corpus/11/entrada.csv, grupo 11421"
 11422,¡Pues tendré que andar con mucho ojo!,revisado,,
 11423,Esa mujer con mala suerte en el amor… ¿No será…?,revisado,Se conserva la insinuación «もしかして» sin revelar a quién identifican.,
 11424,¡Dicen que la chica sin suerte con los hombres que merodea por Rosenqueen también es un demonio!,revisado,No se presenta como hecho confirmado un rumor de la población.,
@@ -309,7 +309,7 @@
 11427,Parece que en la Iglesia de la Santa Doncella hay una hermana que da miedo…,revisado,,
 11428,Será mejor no meterse con ella…,revisado,,
 11429,¿Una hermana que da miedo? ¿Te refieres a Alouette?,revisado,La broma de Prier sugiere Alouette a partir del rumor.,
-11430,¿¡P-Prier!?,revisado,,
+11430,¡¿P-Prier?!,revisado,"Pasada 06: 6,10: conserva sorpresa y titubeo.","corpus/11/entrada.csv, grupo 11430"
 11431,"Por lo visto, hay una hermana de la Iglesia de la Santa Doncella que anda con piratas…",revisado,«Church of the Holy Maiden» se traduce de forma consistente como Iglesia de la Santa Doncella.,https://www.neoseeker.com/la-pucelle/faqs/78770-a.html
 11432,Da escalofríos…,revisado,,
 11433,Parece que su tripulación tiene bastante mala fama.,revisado,El pronombre inglés incompleto se conserva sin inventar el sujeto masculino.,

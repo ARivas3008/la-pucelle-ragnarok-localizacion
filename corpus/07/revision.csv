@@ -879,21 +879,21 @@
 7846,Ah…,revisado,Traducción directa del japonés ああ (exclamación de aflicción).,
 7847,Pobrecito Rocini…,revisado,"ロッシーニ se normaliza como Rocini, nombre del personaje establecido en la localización.",
 7848,Diosa mía…,revisado,女神さま es tratamiento reverencial a la Diosa.,
-7849,¿Por qué ha tenido que sufrir ese niño una enfermedad tan terrible…?,revisado,"Traducción del japonés: あの子 («ese niño»), no se presupone relación de parentesco en esa frase.",
+7849,¿Por qué tiene que sufrir ese niño una enfermedad así…?,revisado,"Traducción del japonés: あの子 («ese niño»), no se presupone relación de parentesco en esa frase. | Pasada 06: 2,6: なくてはならない expresa necesidad injusta; conserva angustia.","corpus/07/entrada.csv, grupo 7849"
 7850,Rocini y su madre ya se han marchado a casa.,revisado,,
 7851,Te estaban muy agradecidos por tu ayuda.,revisado,,
 7852,He oído que el gerente de la tienda Rosenqueen de la ciudad de Pot-au-Feu es un Eringa.,revisado,"COTEJO BINARIO EDITORIAL 2026-12-04. talk06_jp.dat 47290–47449; recuperado el comienzo de la oración. Traducción de la intervención comprobada; las líneas recuperadas fuera de las unidades del grupo requieren mapeo físico independiente antes de insertar. Nota histórica: Traducción literal del fragmento efectivamente extraído; faltan palabras o límites de intervención en la fuente y no se completan por conjetura. La frase inicia en «in Pot au Feu City is an Eringa»; falta qué persona u objeto de la ciudad se compara con un Eringa. Pendiente: cotejar las unidades [11946,11947] en talk06_jp.dat (offset 47385) con el volcado binario y, si corresponde, la voz/caja de diálogo. | Para la reinserción, comprobar unidades [11946,11947] y offset 47385 de talk06_jp.dat.",ISO aportada La_Pucelle_Ragnarok_v1.1.2/PSP_GAME/USRDIR/SCRIPTPACK.DAT
-7854,¡Formemos todos un círculo de amistad entre eringas!,revisado,,
+7854,¡Formemos todos un círculo de amistad entre Eringa!,revisado,Pasada 06: 8: nombre de habitantes conforme a glosario.,"corpus/07/entrada.csv, grupo 7854"
 7855,Lección dos: «Adiós».,revisado,El «Two» de esta lección se entiende por la lección uno de eringés aparecida anteriormente.,
 7856,"En eringés, «adiós» se dice «asafaianvaoraemoeri».",revisado,,
 7857,"Como gran anciano del monte Champignon, permítanme decirles algo…",revisado,,
-7858,¡Deberían convertirse en eringas!,revisado,,
-7859,Los eringas pueden adaptarse a cualquier entorno.,revisado,,
+7858,¡Deberían convertirse en Eringa!,revisado,Pasada 06: 8: nombre de habitantes conforme a glosario.,"corpus/07/entrada.csv, grupo 7858"
+7859,Los Eringa pueden adaptarse a cualquier entorno.,revisado,Pasada 06: 8: nombre de habitantes conforme a glosario.,"corpus/07/entrada.csv, grupo 7859"
 7860,Por eso suelen instalarse en aldeas que otros han abandonado.,revisado,,
 7861,¿Te gustaría comprar algo?,revisado,"COTEJO BINARIO EDITORIAL 2026-12-04. talk06_jp.dat 53038–53102; recuperado something. Traducción de la intervención comprobada; las líneas recuperadas fuera de las unidades del grupo requieren mapeo físico independiente antes de insertar. Nota histórica: Traducción literal del fragmento efectivamente extraído; faltan palabras o límites de intervención en la fuente y no se completan por conjetura. Pregunta comercial «Would you like to buy» termina sin objeto ni opciones; falta información de pantalla/menú. Pendiente: cotejar las unidades [11966] en talk06_jp.dat (offset 53038) con el volcado binario y, si corresponde, la voz/caja de diálogo. | Para la reinserción, comprobar unidades [11966] y offset 53038 de talk06_jp.dat.",ISO aportada La_Pucelle_Ragnarok_v1.1.2/PSP_GAME/USRDIR/SCRIPTPACK.DAT
 7862,"Para seguir investigando el caso de Fátima, necesitamos consultar la biblioteca de la familia real.",revisado,,
 7863,Tenemos que ir al castillo Cresson. —Sí. Tenemos que investigarlo todo a fondo para entender a qué se refería la diosa.,revisado,"COTEJO BINARIO EDITORIAL 2026-12-04. talk06_jp.dat 73868–74157; 73906 recupera Cresson Castle. Traducción de la intervención comprobada; las líneas recuperadas fuera de las unidades del grupo requieren mapeo físico independiente antes de insertar. Nota histórica: Traducción literal del fragmento efectivamente extraído; faltan palabras o límites de intervención en la fuente y no se completan por conjetura. Dos voces, una propone desplazarse a un destino borrado y otra pide investigar las palabras de la Diosa; verificar la separación. Pendiente: cotejar las unidades [11973,11974,11975,11976,11977,11978] en talk06_jp.dat (offset 73868) con el volcado binario y, si corresponde, la voz/caja de diálogo. | Para la reinserción, comprobar unidades [11973,11974,11975,11976,11977,11978] y offset 73868 de talk06_jp.dat.",ISO aportada La_Pucelle_Ragnarok_v1.1.2/PSP_GAME/USRDIR/SCRIPTPACK.DAT
-7864,¿Puedes escuchar a la mismísima Diosa?,revisado,,
+7864,¿Puedes oír a la mismísima diosa?,revisado,"Pasada 06: 7,10: naturalidad y minúscula de sustantivo, como 7863.","corpus/07/entrada.csv, grupo 7864"
 7865,"¡Eres increíble, Alouette!",revisado,,
 7866,¡Eso no fue ningún mensaje de la Diosa!,revisado,,
 7867,¡No fue más que un sueño!,revisado,,

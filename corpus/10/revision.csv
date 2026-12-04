@@ -550,14 +550,14 @@
 10668,"O sea, que debajo de esos pantalones llevas...",revisado,,
 10669,¡No deberías imaginarte esas cosas!,revisado,,
 10670,¡Aaah! ¡Un demonio!,revisado,,
-10671,¡Mamáaaaa!,revisado,,
-10672,¡H-hoy llevo bien puestos los calzoncillos que me lavó mamá!,revisado,El niño intenta tranquilizarse con su ropa interior; se mantiene el absurdo de la escena.,
+10671,¡Mamaaaaaá!,revisado,Pasada 06: 6: conserva llamada prolongada.,"corpus/10/entrada.csv, grupo 10671"
+10672,¡H-hoy sí llevo puestos los calzoncillos que me lavó mamá!,revisado,"El niño intenta tranquilizarse con su ropa interior; se mantiene el absurdo de la escena. | Pasada 06: 6,7: conserva tartamudeo y ちゃんと.","corpus/10/entrada.csv, grupo 10672"
 10673,¡N-no pasa nada!,revisado,,
 10674,¿Cómo que no pasa nada?,revisado,,
 10675,Ver un Mooboo siempre me deja una sensación de paz.,revisado,"Mooboo es el nombre de una criatura, no se traduce.",
 10676,¿De verdad...?,revisado,,
-10677,(Ay...),revisado,"Suspiro «はあ», no una intervención verbal explícita.",
-10678,Los Mooboo sí que viven despreocupados...,revisado,,
+10677,Ay…,revisado,"Suspiro «はあ», no una intervención verbal explícita. | Pasada 06: 3,10: elimina paréntesis no presentes en original.","corpus/10/entrada.csv, grupo 10677"
+10678,Los Mooboo sí que viven despreocupados…,revisado,Pasada 06: 10: elipsis uniforme.,"corpus/10/entrada.csv, grupo 10678"
 10679,¡Mooobooo!,revisado,"Onomatopeya del Mooboo, no significa «multitud».",
 10680,¡Mooobooo!,revisado,"Onomatopeya del Mooboo, no significa «multitud».",
 10681,Tranquilo.,revisado,,
@@ -565,8 +565,8 @@
 10683,Se rumorea que una chica con muy mala suerte en el amor anda abordando a los clientes de Rosenqueen.,revisado,,
 10684,"Por lo visto, si te habla, ¡también perderás toda tu suerte con los hombres! ¡Ten cuidado!",revisado,,
 10685,¡¿En serio?! Pues más vale que no se me acerque.,revisado,,
-10686,"Un momento, esa chica...",revisado,,
-10687,Ya me lo imaginaba...,revisado,,
+10686,"Un momento, esa chica…",revisado,Pasada 06: 10: elipsis uniforme.,"corpus/10/entrada.csv, grupo 10686"
+10687,Ya me lo imaginaba…,revisado,Pasada 06: 10: elipsis uniforme.,"corpus/10/entrada.csv, grupo 10687"
 10688,"¡Dicen que la mujer que merodea por Rosenqueen, esa que parece tener tan mala suerte con los hombres, es en realidad una secuaz de los demonios!",revisado,«悪魔の手先» significa esbirro de los demonios; se conserva la insinuación humorística sobre la protagonista.,
 10689,¡¿Cómo dices?!,revisado,,
 10690,"¡En cuanto la encuentre, voy a darle su merecido!",revisado,"El japonés 見つけ次第 se refiere a encontrar a esa mujer, no «ellos».",
