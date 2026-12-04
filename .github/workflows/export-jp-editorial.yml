@@ -1,0 +1,20 @@
+name: Export editorial JP ES
+on:
+  push:
+    branches: [integracion/jp-migracion-masiva-20261204]
+    paths: ['.github/workflows/export-jp-editorial.yml']
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: jp-es-editorial-migracion
+          path: |
+            editorial/jp_es_registros/**/*.csv
+            editorial/jp_es_registros/**/*.json
+          retention-days: 3
+          if-no-files-found: error
