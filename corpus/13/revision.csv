@@ -522,7 +522,7 @@
 671,1Ataque combinado con Prier.,revisado,Prefijo 1 conservado.,
 672,Corte cruzado,revisado,クロススラッシュ: corte cruzado.,
 673,Puño de la diosa,revisado,"女神の拳, conserva femenino y arma.",
-674,1Ataque combinado con el padre Salade.,revisado,Nombre y tratamiento del glosario; prefijo 1.,
+674,1Ataque combinado con el Padre Salade.,revisado,Nombre y tratamiento del glosario; prefijo 1. | Pasada 05: Ajuste editorial del japonés paralelo al grupo ISO 13486; conserva significado y controles.,"DLC_00/magic.dat, grupo 674, offset 6661"
 675,Bala de fuego,revisado,炎の弾丸: denominación del disparo.,
 676,2Dispara una bala de fuego contra el enemigo.,revisado,Prefijo 2 y descripción explícita.,
 677,Bala de hielo,revisado,氷の弾丸: paralelismo con Bala de fuego.,
@@ -569,11 +569,11 @@
 718,Prisión omega,revisado,オメガプリズン.,
 719,1Técnica letal en la que una espada de aura atrapa al objetivo.,revisado,Se conserva el efecto de inmovilización y prefijo 1.,
 720,Espada del dios del trueno,revisado,"雷神剣: 雷神 es deidad del trueno, no simplemente hoja eléctrica.",
-721,1Espada letal imbuida de relámpagos que somete a los demonios.,revisado,調伏: subyugar; prefijo 1.,
+721,1Técnica de espada imbuida de rayos que somete a los demonios.,revisado,調伏: subyugar; prefijo 1. | Pasada 05: Ajuste editorial del japonés paralelo al grupo ISO 13539; conserva significado y controles.,"DLC_00/magic.dat, grupo 721, offset 10373"
 722,Arte secreto: Corte sin sombra,revisado,"秘技・無影斬: técnica secreta, corte sin sombra; la MTL «carrera sombría» cambia el sentido.",
-723,1Espada letal que despedaza a quienes están dentro del área de ataque.,revisado,Se conserva corte repetido y prefijo 1.,
+723,1Técnica de espada que despedaza a todos los que están en el área de ataque.,revisado,Se conserva corte repetido y prefijo 1. | Pasada 05: Ajuste editorial del japonés paralelo al grupo ISO 13541; conserva significado y controles.,"DLC_00/magic.dat, grupo 723, offset 10489"
 724,Tajo del rey,revisado,キングスラッシュ.,
-725,"1Espada letal que, según cuentan, ideó el rey de cierto reino.",revisado,"さる王国: un reino indeterminado, no necesariamente antiguo.",
+725,"1Técnica de espada que, según cuentan, ideó el rey de cierto reino.",revisado,"さる王国: un reino indeterminado, no necesariamente antiguo. | Pasada 05: Ajuste editorial del japonés paralelo al grupo ISO 13543; conserva significado y controles.","DLC_00/magic.dat, grupo 725, offset 10605"
 726,Espada demoníaca Astaroth,revisado,魔剣あしゅたろす: denominación propia Astaroth; se evita omitirla.,
 727,"1Se combate el veneno con veneno: ¡contra demonios, técnicas demoníacas de espada!",revisado,Se conserva el proverbio 毒をもって毒を制す y prefijo 1.,
 728,Flecha rota,revisado,ブロゥクンアロー: Broken Arrow.,
