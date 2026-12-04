@@ -234,11 +234,11 @@
   "revision_literaria": {
     "estado": "en_curso",
     "universo_provisional_propuestas_es": 46999,
-    "registros_cotejados_en_lotes_literarios": 16870,
-    "registros_corregidos": 5521,
-    "registros_conservados": 11349,
-    "porcentaje": 35.894380731504924,
-    "pendientes": 30129,
+    "registros_cotejados_en_lotes_literarios": 17029,
+    "registros_corregidos": 5612,
+    "registros_conservados": 11417,
+    "porcentaje": 36.23268580182557,
+    "pendientes": 29970,
     "criterio": "Cotejo de escena completa JP y propuesta ES, sentido, continuidad, registro, ortografía y terminología. No certifica hablantes, visibilidad ni reinserción.",
     "lotes": [
       {
@@ -841,6 +841,32 @@
           "csv_remoto_identico": true,
           "nota": "Cotejo de eventos 510,511,514; 285 intervenciones de secuencias comunes comprobadas en bytes JP y contexto alternativo, sin equiparar eventos completos. Mantener juego calvicie/brillo y segmentación variante 514. Sin prueba visual."
         }
+      },
+      {
+        "id": "LIT-B02-012",
+        "archivo": "revision_literaria/LIT-B02-012_23566_23734.csv",
+        "commit": "f7b981b7158e2f16ebb411f85798d2c93ff32736",
+        "blob_sha": "245d217dffb73fbed367f5cc357b34a02f306bb9",
+        "registros": 159,
+        "corregidos": 91,
+        "conservados": 68,
+        "desde_linea_canonica": 23566,
+        "hasta_linea_canonica": 23734,
+        "estado": "cotejo_literario_provisional_no_insertar",
+        "qa": {
+          "claves_unicas": 159,
+          "propuestas_vacias": 0,
+          "marcadores_es_sin_diferencias": true,
+          "csv_remoto_identico": true,
+          "nota": "Lectura CP932 del cierre talk05 y script05; comprobación de 96 intervenciones idénticas con talk04/talk03 y diez repeticiones narrativas; contadas como cotejo contextual, no equivalencia de evento completo. Sin prueba visual.",
+          "alertas": [
+            {
+              "offset_hex": "000235B7",
+              "recurso": "talk05_jp.dat",
+              "nota": "Pausa de puntuación no indexada; conservar original."
+            }
+          ]
+        }
       }
     ],
     "pendiente_terminologia": "Soberano/a de los Demonios para 魔王, provisional hasta normalización global y comprobación de espacio; no sustituir ciegamente títulos distintos.",
@@ -851,34 +877,35 @@
       "registros_ordinales_desde": 10001,
       "registros_ordinales_hasta": 20000,
       "linea_canonica_inicio": 14445,
-      "registros_cotejados": 6527,
-      "registros_pendientes": 3473,
-      "porcentaje": 65.27,
+      "registros_cotejados": 6686,
+      "registros_pendientes": 3314,
+      "porcentaje": 66.86,
       "estado": "en_revision"
     },
     "siguiente": {
-      "ordinal": 16528,
-      "linea_canonica": 23566,
-      "recurso": "ISO/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk05_jp.dat",
-      "evento": "0",
-      "offset_hex": "000226A1"
+      "ordinal": 16687,
+      "linea_canonica": 23741,
+      "recurso": "ISO/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk06_jp.dat",
+      "evento": "201101",
+      "offset_hex": "000082A9"
     },
     "ultima_ventana": {
       "desde_linea_canonica": 19642,
       "hasta_linea_canonica": 24641,
-      "ultima_linea_textual_revisada": 23563,
-      "lineas_fisicas_tramo": 3922,
-      "registros": 2784,
-      "corregidos": 851,
-      "conservados": 1933,
-      "cotejo_directo": 843,
+      "ultima_linea_textual_revisada": 23734,
+      "lineas_fisicas_tramo": 4093,
+      "registros": 2943,
+      "corregidos": 942,
+      "conservados": 2001,
+      "cotejo_directo": 1002,
       "equivalencias_verificadas": 1941,
       "estado": "parcial_no_insertar",
       "archivos": [
         "revision_literaria/LIT-B02-008_equivalencias_19642_22698.csv",
         "revision_literaria/LIT-B02-009_22701_22920.csv",
         "revision_literaria/LIT-B02-010_22923_23181.csv",
-        "revision_literaria/LIT-B02-011_23184_23563.csv"
+        "revision_literaria/LIT-B02-011_23184_23563.csv",
+        "revision_literaria/LIT-B02-012_23566_23734.csv"
       ]
     },
     "ventana_anterior": {
