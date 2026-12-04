@@ -234,11 +234,11 @@
   "revision_literaria": {
     "estado": "en_curso",
     "universo_provisional_propuestas_es": 46999,
-    "registros_cotejados_en_lotes_literarios": 16239,
-    "registros_corregidos": 5365,
-    "registros_conservados": 10874,
-    "porcentaje": 34.551798974446264,
-    "pendientes": 30760,
+    "registros_cotejados_en_lotes_literarios": 16494,
+    "registros_corregidos": 5431,
+    "registros_conservados": 11063,
+    "porcentaje": 35.094363709866165,
+    "pendientes": 30505,
     "criterio": "Cotejo de escena completa JP y propuesta ES, sentido, continuidad, registro, ortografía y terminología. No certifica hablantes, visibilidad ni reinserción.",
     "lotes": [
       {
@@ -793,6 +793,35 @@
           "csv_remoto_identico": true,
           "nota": "Lectura CP932 de eventos 501,502,0,504,0; conservar título Crecepelo Z, Balsam y entidades espirituales sujetos a consolidación. Sin prueba visual."
         }
+      },
+      {
+        "id": "LIT-B02-010",
+        "archivo": "revision_literaria/LIT-B02-010_22923_23181.csv",
+        "commit": "89d347b4f3a513f5ed45e89252fa2998e0b9c864",
+        "blob_sha": "2b2b07e39c7a8dbc123fd0d79f65012560aa64a4",
+        "registros": 255,
+        "corregidos": 66,
+        "conservados": 189,
+        "desde_linea_canonica": 22923,
+        "hasta_linea_canonica": 23181,
+        "estado": "cotejo_literario_provisional_no_insertar",
+        "qa": {
+          "claves_unicas": 255,
+          "propuestas_vacias": 0,
+          "marcadores_es_sin_diferencias": true,
+          "csv_remoto_identico": true,
+          "nota": "Lectura CP932 eventos 506,0,0,509; variantes revisadas directamente. 教主: líder religioso; 魔神: dios demonio provisional; distinguir 恋/愛/好き. Sin prueba visual.",
+          "alertas": [
+            {
+              "offset_hex": "0001F076",
+              "nota": "Pausa monólogo no indexada."
+            },
+            {
+              "offset_hex": "0001F235",
+              "nota": "Pausa monólogo no indexada."
+            }
+          ]
+        }
       }
     ],
     "pendiente_terminologia": "Soberano/a de los Demonios para 魔王, provisional hasta normalización global y comprobación de espacio; no sustituir ciegamente títulos distintos.",
@@ -803,32 +832,33 @@
       "registros_ordinales_desde": 10001,
       "registros_ordinales_hasta": 20000,
       "linea_canonica_inicio": 14445,
-      "registros_cotejados": 5896,
-      "registros_pendientes": 4104,
-      "porcentaje": 58.96,
+      "registros_cotejados": 6151,
+      "registros_pendientes": 3849,
+      "porcentaje": 61.51,
       "estado": "en_revision"
     },
     "siguiente": {
-      "ordinal": 15897,
-      "linea_canonica": 22923,
+      "ordinal": 16152,
+      "linea_canonica": 23184,
       "recurso": "ISO/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk05_jp.dat",
-      "evento": "506",
-      "offset_hex": "0001D229"
+      "evento": "510",
+      "offset_hex": "0001F413"
     },
     "ultima_ventana": {
       "desde_linea_canonica": 19642,
       "hasta_linea_canonica": 24641,
-      "ultima_linea_textual_revisada": 22920,
-      "lineas_fisicas_tramo": 3279,
-      "registros": 2153,
-      "corregidos": 695,
-      "conservados": 1458,
-      "cotejo_directo": 212,
+      "ultima_linea_textual_revisada": 23181,
+      "lineas_fisicas_tramo": 3540,
+      "registros": 2408,
+      "corregidos": 761,
+      "conservados": 1647,
+      "cotejo_directo": 467,
       "equivalencias_verificadas": 1941,
       "estado": "parcial_no_insertar",
       "archivos": [
         "revision_literaria/LIT-B02-008_equivalencias_19642_22698.csv",
-        "revision_literaria/LIT-B02-009_22701_22920.csv"
+        "revision_literaria/LIT-B02-009_22701_22920.csv",
+        "revision_literaria/LIT-B02-010_22923_23181.csv"
       ]
     },
     "ventana_anterior": {
