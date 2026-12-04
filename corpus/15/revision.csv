@@ -13,7 +13,7 @@
 494,"Puedes mirar cuanto quieras incluso de noche... Je, je.",revisado,Se recupera el sentido de visibilidad nocturna y la risa pícara うひひ.,
 495,Gafas de concentración,revisado,"集中 es concentración, no bifocalidad.",
 496,Con ellas estudiarás mucho mejor.,revisado,勉強がはかどる indica que el estudio cunde más.,
-497,Noctovisión,revisado,Adaptación del nombre ノクトビジョン; se mantiene como nombre de accesorio.,
+497,Visión nocturna,revisado,Adaptación del nombre ノクトビジョン; se mantiene como nombre de accesorio. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13301.,"DLC_00/kis.dat, grupo 497, offset 14956"
 498,Puedes ver por dónde vas incluso a oscuras. ¡Qué alivio!,revisado,Se restituye el sentido de 真っ暗 y el comentario 安心.,
 499,Ojo de francotirador,revisado,アイ es ojo; no スコープ (mira).,
 500,Pero eso no significa que siempre vayas a acertar.,revisado,Se conserva la advertencia que contradice el supuesto tiro infalible.,
@@ -35,20 +35,20 @@
 516,Un instrumento tradicional de entrenamiento.,revisado,鍛錬用具 indica equipo de ejercitación.,
 517,Zapatos de ángel,revisado,"天使のくつ: denominación fiel, sin atribuir carácter mágico no indicado.",https://xn--1-td6bm19b.com/lapyuseru-tengoku/item.html
 518,"No te convierten en ángel, pero sí te hacen más rápido.",revisado,Se conserva el contraste humorístico entre ángel y velocidad.,
-519,Motor hiperespaciotemporal,revisado,超時空 refiere a espacio-tiempo extraordinario; no solamente teletransporte.,https://xn--1-td6bm19b.com/lapyuseru-tengoku/item.html
+519,Motor espaciotemporal,revisado,超時空 refiere a espacio-tiempo extraordinario; no solamente teletransporte. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13319.,"https://xn--1-td6bm19b.com/lapyuseru-tengoku/item.html | DLC_00/kis.dat, grupo 519, offset 16584"
 520,Con él podrás volar hasta el confín del universo.,revisado,宇宙のはて: extremo del universo; se restituye 飛ぶ (volar).,
 521,Libro de las hadas,revisado,Se distingue 妖精 de 精霊 y 聖霊 en la secuencia de libros.,
 522,Libro que alberga un hada.,revisado,"宿す significa albergar a un ser, no solo su poder.",
 523,Libro de los espíritus,revisado,Se distingue 精霊 (espíritu) de 聖霊 (espíritu sagrado).,
 524,Libro que alberga un espíritu.,revisado,宿した expresa que el espíritu reside en el libro.,
-525,Libro de los espíritus sagrados,revisado,Se evita confundir 聖霊 con 精霊 o imponer una interpretación trinitaria.,
+525,Libro del espíritu sagrado,revisado,Se evita confundir 聖霊 con 精霊 o imponer una interpretación trinitaria. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13325.,"DLC_00/kis.dat, grupo 525, offset 17028"
 526,Libro que alberga un espíritu sagrado.,revisado,"Se mantiene el paralelismo con los otros libros, sin inventar energía.",
-527,Anillo de poder mágico,revisado,"魔力: poder mágico, matiz omitido en el borrador.",
+527,Anillo mágico,revisado,"魔力: poder mágico, matiz omitido en el borrador. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13327.","DLC_00/kis.dat, grupo 527, offset 17176"
 528,Anillo que encierra un gran poder mágico.,revisado,Se mantiene 秘めた: poder latente que guarda el anillo.,
 529,Orbe angelical,revisado,Se conserva la referencia a los ángeles.,
-530,Esfera mágica bendecida por ángeles.,revisado,祝福を受けた: recibió una bendición; el objeto sigue siendo una esfera mágica.,
+530,Orbe mágico bendecido por los ángeles.,revisado,祝福を受けた: recibió una bendición; el objeto sigue siendo una esfera mágica. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13330.,"DLC_00/kis.dat, grupo 530, offset 17345"
 531,Orbe del dios demoníaco,revisado,魔神 designa una deidad demoníaca; no basta demoníaco en general.,
-532,Esfera mágica que encierra a un dios demoníaco.,revisado,"封じ込めた indica que la entidad fue sellada, no solo que aporta poder.",
+532,Orbe mágico que encierra a un dios demoníaco.,revisado,"封じ込めた indica que la entidad fue sellada, no solo que aporta poder. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13332.","DLC_00/kis.dat, grupo 532, offset 17493"
 533,Vajra,revisado,"Se conserva el nombre de la vara, corroborado en el inventario japonés.",https://xn--1-td6bm19b.com/lapyuseru-tengoku/item.html
 534,"Bastón que alberga a Yeltsin, espíritu del rayo.",revisado,"雷精 = espíritu del rayo; 宿した杖 = bastón que alberga. エリツィン corresponde a la transliteración japonesa del apellido Yeltsin (Biblioteca Nacional de la Dieta de Japón y Ministerio de Exteriores de Japón). Se conserva como nombre propio del ser del juego, sin afirmar que sea el político histórico. Corrige el borrador, que elimina el nombre.",https://id.ndl.go.jp/auth/ndlna/00477605; https://www.mofa.go.jp/mofaj/gaiko/summit/denver/r_yel.html
 535,Anillo del ángel caído,revisado,堕天使 significa ángel caído; «Calamity» no aparece en el original.,https://xn--1-td6bm19b.com/lapyuseru-tengoku/item.html
@@ -60,14 +60,14 @@
 541,Estimula el cerebro y despierta el potencial oculto.,revisado,"Se recuperan las dos acciones, activación del cerebro y liberación de capacidades latentes.",
 542,Insignia del Señor Demonio Supremo,revisado,"超魔王 no equivale a diablo: se conserva el rango 魔王, conforme al glosario.",https://gamefaqs.gamespot.com/ps2/566126-la-pucelle-tactics/faqs/82620/items-and-equipment
 543,Prueba de ser el Señor Demonio más poderoso del Mundo Oscuro.,revisado,"魔界 se localiza «Mundo Oscuro»; conserva 最強, el más fuerte.",
-545,Facilita que aumente el nivel del atributo HP.,revisado,能力レベル indica nivel del atributo; se conserva HP como etiqueta técnica de la interfaz.,
-547,Facilita que aumente el nivel del atributo SP.,revisado,Se conserva SP y el matiz de facilitar el incremento del nivel.,
-549,Facilita que aumente el nivel del atributo ATK.,revisado,Se conserva ATK y se distingue nivel de atributo de valor actual.,
-551,Facilita que aumente el nivel del atributo DEF.,revisado,Se conserva DEF conforme al texto japonés.,
-553,Facilita que aumente el nivel del atributo INT.,revisado,Se conserva INT conforme al texto japonés.,
-555,Facilita que aumente el nivel del atributo SPD.,revisado,Se conserva SPD en lugar de sustituirlo por una abreviatura no confirmada.,
-557,Facilita que aumente el nivel del atributo HIT.,revisado,Se conserva HIT en lugar de introducir una etiqueta de interfaz no confirmada.,
-559,Facilita que aumente el nivel del atributo RES.,revisado,Se conserva RES y la especificación del nivel del atributo.,
+545,Facilita el aumento del nivel de PV.,revisado,能力レベル indica nivel del atributo; se conserva HP como etiqueta técnica de la interfaz. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13344.,"DLC_00/kis.dat, grupo 545, offset 18529"
+547,Facilita el aumento del nivel de PE.,revisado,Se conserva SP y el matiz de facilitar el incremento del nivel. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13346.,"DLC_00/kis.dat, grupo 547, offset 18677"
+549,Facilita el aumento del nivel de ATQ.,revisado,Se conserva ATK y se distingue nivel de atributo de valor actual. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13348.,"DLC_00/kis.dat, grupo 549, offset 18825"
+551,Facilita el aumento del nivel de DEF.,revisado,Se conserva DEF conforme al texto japonés. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13350.,"DLC_00/kis.dat, grupo 551, offset 18973"
+553,Facilita el aumento del nivel de INT.,revisado,Se conserva INT conforme al texto japonés. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13352.,"DLC_00/kis.dat, grupo 553, offset 19121"
+555,Facilita el aumento del nivel de VEL.,revisado,Se conserva SPD en lugar de sustituirlo por una abreviatura no confirmada. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13354.,"DLC_00/kis.dat, grupo 555, offset 19269"
+557,Facilita el aumento del nivel de PRE.,revisado,Se conserva HIT en lugar de introducir una etiqueta de interfaz no confirmada. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13356.,"DLC_00/kis.dat, grupo 557, offset 19417"
+559,Facilita el aumento del nivel de RES.,revisado,Se conserva RES y la especificación del nivel del atributo. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13358.,"DLC_00/kis.dat, grupo 559, offset 19565"
 568,Caramelo curativo,revisado,回復キャンディー cura; no es una pastilla para la tos.,
 569,Recupera HP.,revisado,"HP: puntos de salud, con abreviatura del original para no desalinear el HUD.",
 570,Caramelo medicinal,revisado,薬用 es medicinal; el original no restringe su efecto a la tos.,
@@ -85,8 +85,8 @@
 582,Polvo de hadas,revisado,妖精 significa hada; traducción directa de objeto consumible.,
 583,Cura los estados alterados.,revisado,状態変化: alteraciones de estado; no implica «cualquier» efecto no especificado.,
 584,Elixir,revisado,"えりくしゃー es grafía juguetona en hiragana de elixir, sin propiedad añadida.",
-585,Lo cura absolutamente todo.,revisado,"Se conserva el tono enfático なんでも、すべて, sin enumerar efectos.",
-586,Autoregalo,revisado,"自分プレゼント: regalo para uno mismo, no regalo genérico.",
+585,Lo cura todo.,revisado,"Se conserva el tono enfático なんでも、すべて, sin enumerar efectos. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13385.","DLC_00/kis.dat, grupo 585, offset 22525"
+586,Regalo para uno mismo,revisado,"自分プレゼント: regalo para uno mismo, no regalo genérico. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 13386.","DLC_00/kis.dat, grupo 586, offset 22652"
 587,Un regalo que te haces a ti mismo.,revisado,Se restablece la repetición reflexiva 自分で自分に y la idea de presente.,
 1469,Por los pelos,revisado,危機一髪: estar al borde del desastre; nombre irónico de modificador.,
 1470,Siempre te mete en apuros.,revisado,"ピンチ: momento crítico, no necesariamente problemas causados a terceros.",
@@ -230,7 +230,7 @@
 1608,Para todo,revisado,万能: versátil o apto para cualquier cosa; no «Maestro».,
 1609,Lo domina todo.,revisado,すべてを制する expresa control o dominio universal.,
 1610,Letal,revisado,"必殺 alude a un golpe mortal o decisivo, no garantiza siempre matar. | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 14457.","DLC_00/ritem.dat, grupo 1610, offset 6544"
-1611,A veces desencadena un ataque letal.,revisado,"必殺攻撃がでることもある: puede salir un ataque mortal, no necesariamente un crítico.",
+1611,A veces se produce un ataque especial.,revisado,"必殺攻撃がでることもある: puede salir un ataque mortal, no necesariamente un crítico. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 14458.","DLC_00/ritem.dat, grupo 1611, offset 6557"
 1612,Última,revisado,アルテマ: katakana del nombre «Ultima»; sin contexto no se presupone que sea hechizo oficial.,
 1613,Lo destruye todo.,revisado,すべてを滅ぼす: capacidad destructiva absoluta.,
 1614,Impresionante,revisado,"すごい: grandioso o impresionante, no un atributo cuantificable.",
@@ -246,8 +246,8 @@
 1624,El brillo del sol debilita la magia.,revisado,太陽の輝きで魔法を弱める: efecto descrito literalmente.,
 1625,Espacial,revisado,"スペース significa relativo al espacio, no necesariamente «galaxia».",
 1626,De proporciones cósmicas.,revisado,"宇宙規模の: a escala del universo, no «lo mejor de la galaxia».",
-1627,Superimpresionante,revisado,"超すごい: muy impresionante, registro intensificador lúdico.",
-1628,Calidad suprema,revisado,"最高級: de la más alta categoría, sin redundar con descripción.",
+1627,Impresionantísimo,revisado,"超すごい: muy impresionante, registro intensificador lúdico. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 14474.","DLC_00/ritem.dat, grupo 1627, offset 7372"
+1628,De máxima calidad,revisado,"最高級: de la más alta categoría, sin redundar con descripción. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 14476.","DLC_00/ritem.dat, grupo 1628, offset 7464"
 1629,De la máxima calidad.,revisado,最高級の: adjetivo de primerísima calidad.,
 1630,,requiere_investigacion,"VERIFICADO CON EVIDENCIA BINARIA (14-11-2026): DLC_00/ritem.dat en offset 7552 contiene 20 AA 44; el siguiente texto comienza en offset 7556 (奇跡の en DLC; Miracle en juego base). La misma firma 20 AA 44 se repite en los cinco paquetes. ェD es falso positivo del extractor, NO es texto traducible; excluir de reinserción y conservar bytes originales. Grupos 534 y 1562 están revisados por separado. Decisión documentada en data/control/EXCLUSIONES_TECNICAS_VERIFICADAS.md.",https://github.com/ARivas3008/la-pucelle-ragnarok-localizacion/blob/main/data/control/EXCLUSIONES_TECNICAS_VERIFICADAS.md
 1631,Milagroso,revisado,"奇跡の: cualidad de un objeto vinculado a un milagro, no el sustantivo aislado.",
@@ -259,11 +259,11 @@
 1637,Del héroe,revisado,英雄の: posesivo o atributo de héroe; se distingue del siguiente 勇者.,
 1638,Quien lo lleve se convertirá en héroe.,revisado,"持つ者は英雄になる expresa convertirse en héroe, no solo recibir valor.",
 1639,Del valiente,revisado,勇者の: de un valiente o héroe valeroso; se diferencia de 英雄.,
-1640,Quien lo lleve se convertirá en un valiente.,revisado,"持つ者は勇者になる: transformación prometida, no pregunta.",
+1640,Quien lo lleve se convertirá en un héroe.,revisado,"持つ者は勇者になる: transformación prometida, no pregunta. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 14487.","DLC_00/ritem.dat, grupo 1640, offset 7937"
 1641,De la santa doncella,revisado,聖女の: de una mujer santa; no simplemente una doncella joven.,
 1642,Era uno de los objetos favoritos de la Doncella de la Luz.,revisado,"光の聖女が愛用した: uso habitual y aprecio, no mera utilización ocasional.",
 1643,Gran Señor Demonio,revisado,大魔王: gran soberano demoníaco; se diferencia de 超魔王 y respeta «Señor Demonio» del glosario.,
-1644,Que un Gran Señor Demonio tiró porque ya no lo necesitaba.,revisado,大魔王がいらなくなって捨てた: lo desechó al dejar de necesitarlo; corrige invención del borrador.,
+1644,Desechado por un Gran Señor Demonio porque ya no lo necesitaba.,revisado,大魔王がいらなくなって捨てた: lo desechó al dejar de necesitarlo; corrige invención del borrador. | Pasada 08: Ajuste editorial del japonés paralelo al grupo ISO 14490.,"DLC_00/ritem.dat, grupo 1644, offset 8121"
 1645,Puñetazo,revisado,パンチ: golpe con el puño.,
 1646,Golpe de canto de mano,revisado,チョップ: golpe tipo karate con el canto de la mano; no un tajo de espada.,
 1647,Nudillera,revisado,ナックル: nombre de arma de combate cuerpo a cuerpo; se conserva la distinción con puñetazo.,
@@ -484,30 +484,30 @@
 13078,Aplicar una llave articular,revisado,"Stretch es el nombre breve de la acción; la descripción especifica el potro de tortura. | Pasada 07: Cotejo del japonés paralelo, grupo 280, offset 5804; significado y controles.","DLC_00/com.dat, grupo 280, offset 5804"
 13079,Le aplicas una llave a una articulación.,revisado,"Rack hace referencia al potro de tortura, no a un ejercicio de estiramiento. | Pasada 07: Cotejo del japonés paralelo, grupo 281, offset 5827; significado y controles.","DLC_00/com.dat, grupo 281, offset 5827"
 13080,Codazo sorpresa,revisado,"Pasada 07: Cotejo del japonés paralelo, grupo 282, offset 5896; significado y controles.","DLC_00/com.dat, grupo 282, offset 5896"
-13081,Darle un codazo en la cara al personaje.,revisado,,
-13082,Martinete,revisado,"Piledriver es una llave de lucha libre, no una máquina.",
-13083,Aplicarle un martinete al personaje.,revisado,La expresión corresponde a la llave de lucha libre «piledriver».,
-13084,Puñetazo,revisado,,
-13085,Darle un puñetazo en el estómago al personaje.,revisado,"Punch character in the stomach, no golpe genérico.",
-13086,Patada circular,revisado,,
-13087,Darle una patada circular al personaje.,revisado,,
-13088,Patada en la entrepierna,revisado,Kick in nuts es un golpe bajo dirigido a la entrepierna; término breve no explícitamente anatómico.,
-13089,Darle una patada al personaje donde más le duele.,revisado,,
-13090,Lazo al cuello,revisado,"«Clothsline» es errata de clothesline, llave de lucha libre; no «tendedero» doméstico.",https://dictionary.reverso.net/english-spanish/clothesline
-13091,Aplicarle un lazo al cuello al personaje.,revisado,Traducción deportiva de Clothesline character; distingue el movimiento de la cuerda de tender.,https://dictionary.reverso.net/english-spanish/clothesline
-13092,Predicar,revisado,,
-13093,Predicarle al personaje día y noche.,revisado,,
-13094,Poción,revisado,,
-13095,Darle al personaje una poción que aumente su poder.,revisado,Give character potion for extra power; no se concreta un atributo ni una cantidad que no aparecen.,
-13096,Salsa infernal,revisado,"Death sauce: nombre hiperbólico de una salsa extremadamente picante, no salsa que produzca muerte.",
-13097,Darle al personaje una salsa muy picante.,revisado,Errata del original «sause»: sauce; no inventar un efecto numérico.,
-13098,Control del dolor,revisado,Pain Control como ejercicio de resistencia al dolor.,
-13099,Enseñar al personaje a resistir el dolor.,revisado,Conserva la finalidad de aguantar cuando sufre daño.,
+13081,Le asestas un codazo por sorpresa.,revisado,"Pasada 08: Cotejo del japonés paralelo, grupo 283, offset 5919; significado y controles.","DLC_00/com.dat, grupo 283, offset 5919"
+13082,Suplex alemán por sorpresa,revisado,"Piledriver es una llave de lucha libre, no una máquina. | Pasada 08: Cotejo del japonés paralelo, grupo 284, offset 5988; significado y controles.","DLC_00/com.dat, grupo 284, offset 5988"
+13083,Le aplicas un suplex alemán sin avisar.,revisado,"La expresión corresponde a la llave de lucha libre «piledriver». | Pasada 08: Cotejo del japonés paralelo, grupo 285, offset 6011; significado y controles.","DLC_00/com.dat, grupo 285, offset 6011"
+13084,Asestar un puñetazo,revisado,"Pasada 08: Cotejo del japonés paralelo, grupo 286, offset 6080; significado y controles.","DLC_00/com.dat, grupo 286, offset 6080"
+13085,Le das un puñetazo.,revisado,"Punch character in the stomach, no golpe genérico. | Pasada 08: Cotejo del japonés paralelo, grupo 287, offset 6103; significado y controles.","DLC_00/com.dat, grupo 287, offset 6103"
+13086,Dar una patada circular,revisado,"Pasada 08: Cotejo del japonés paralelo, grupo 288, offset 6172; significado y controles.","DLC_00/com.dat, grupo 288, offset 6172"
+13087,Le asestas una patada circular.,revisado,"Pasada 08: Cotejo del japonés paralelo, grupo 289, offset 6195; significado y controles.","DLC_00/com.dat, grupo 289, offset 6195"
+13088,Patada de talón descendente,revisado,"Kick in nuts es un golpe bajo dirigido a la entrepierna; término breve no explícitamente anatómico. | Pasada 08: Cotejo del japonés paralelo, grupo 290, offset 6264; significado y controles.","DLC_00/com.dat, grupo 290, offset 6264"
+13089,Le asestas una patada de talón descendente.,revisado,"Pasada 08: Cotejo del japonés paralelo, grupo 291, offset 6287; significado y controles.","DLC_00/com.dat, grupo 291, offset 6287"
+13090,Cuatro golpes a la línea central,revisado,"«Clothsline» es errata de clothesline, llave de lucha libre; no «tendedero» doméstico. | Pasada 08: Cotejo del japonés paralelo, grupo 292, offset 6356; significado y controles.","https://dictionary.reverso.net/english-spanish/clothesline | DLC_00/com.dat, grupo 292, offset 6356"
+13091,Le aplicas una técnica secreta legendaria.,revisado,"Traducción deportiva de Clothesline character; distingue el movimiento de la cuerda de tender. | Pasada 08: Cotejo del japonés paralelo, grupo 293, offset 6379; significado y controles.","https://dictionary.reverso.net/english-spanish/clothesline | DLC_00/com.dat, grupo 293, offset 6379"
+13092,Entrenamiento con alojamiento,revisado,"Pasada 08: Cotejo del japonés paralelo, grupo 294, offset 6448; significado y controles.","DLC_00/com.dat, grupo 294, offset 6448"
+13093,Fortalece su espíritu entrenando en régimen de internado.,revisado,"Pasada 08: Cotejo del japonés paralelo, grupo 295, offset 6471; significado y controles.","DLC_00/com.dat, grupo 295, offset 6471"
+13094,Administrar dopaje,revisado,"Pasada 08: Cotejo del japonés paralelo, grupo 296, offset 6540; significado y controles.","DLC_00/com.dat, grupo 296, offset 6540"
+13095,Le administras una sustancia sospechosa para doparlo.,revisado,"Give character potion for extra power; no se concreta un atributo ni una cantidad que no aparecen. | Pasada 08: Cotejo del japonés paralelo, grupo 297, offset 6563; significado y controles.","DLC_00/com.dat, grupo 297, offset 6563"
+13096,Salsa mortal,revisado,"Death sauce: nombre hiperbólico de una salsa extremadamente picante, no salsa que produzca muerte. | Pasada 08: Cotejo del japonés paralelo, grupo 298, offset 6632; significado y controles.","DLC_00/com.dat, grupo 298, offset 6632"
+13097,Fortaleces su voluntad con una salsa extremadamente picante.,revisado,"Errata del original «sause»: sauce; no inventar un efecto numérico. | Pasada 08: Cotejo del japonés paralelo, grupo 299, offset 6655; significado y controles.","DLC_00/com.dat, grupo 299, offset 6655"
+13098,Entrenamiento de resistencia,revisado,"Pain Control como ejercicio de resistencia al dolor. | Pasada 08: Cotejo del japonés paralelo, grupo 300, offset 6724; significado y controles.","DLC_00/com.dat, grupo 300, offset 6724"
+13099,Entrena para resistir mejor los golpes.,revisado,"Conserva la finalidad de aguantar cuando sufre daño. | Pasada 08: Cotejo del japonés paralelo, grupo 301, offset 6747; significado y controles.","DLC_00/com.dat, grupo 301, offset 6747"
 13100,Atar,revisado,"Tie up en infinitivo, coherente con comandos de entrenamiento.",
-13101,Atar al personaje.,revisado,Descripción directa.,
+13101,Lo atas.,revisado,"Descripción directa. | Pasada 08: Cotejo del japonés paralelo, grupo 303, offset 6839; significado y controles.","DLC_00/com.dat, grupo 303, offset 6839"
 13102,Apuñalar,revisado,Stab: ataque con arma punzante.,
-13103,Apuñalar al personaje.,revisado,Se conserva la literalidad del comando agresivo.,
-13104,Dispararle al personaje.,revisado,Shoot character; se incluye el pronombre correcto.,
+13103,Lo apuñalas.,revisado,"Se conserva la literalidad del comando agresivo. | Pasada 08: Cotejo del japonés paralelo, grupo 305, offset 6931; significado y controles.","DLC_00/com.dat, grupo 305, offset 6931"
+13104,Lo matas a tiros.,revisado,"Shoot character; se incluye el pronombre correcto. | Pasada 08: Cotejo del japonés paralelo, grupo 306, offset 7023; significado y controles.","DLC_00/com.dat, grupo 306, offset 7023"
 13111,Muñequera,revisado,Accesorio deportivo; normalización de mayúscula inicial.,
 13112,"Aumenta el ataque y, supuestamente, te hace parecer más guay.",revisado,"Coolness significa aspecto atractivo o estilo, no necesariamente carisma como estadística. | Cotejo transversal 04: paralelo japonés 308, DLC_00/kis.dat, offset 29; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
 13113,Puño cerrado,revisado,"Manly Fist, nombre de equipo deliberadamente cómico. | Cotejo transversal 04: paralelo japonés 309, DLC_00/kis.dat, offset 156; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
@@ -552,7 +552,7 @@
 13152,Un artículo típico de cierta región.,revisado,"Se concreta el material y tamaño del arma; pareja de Abanicazo. | Cotejo transversal 04: paralelo japonés 347, DLC_00/kis.dat, offset 2989; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/14/entrada.csv; registro japonés paralelo
 13153,Puño ardiente,revisado,"Macho Fist: evita duplicar «Puño viril» del 13113; conserva matiz exagerado. | Pasada 05: cotejo kis.dat con japonés paralelo, grupo 348, offset 3116; recupera el significado original.","DLC_00/kis.dat, grupo 348, offset 3116"
 13154,Su puño alberga llamas y aumenta el ataque.,revisado,"Manly power: humor del objeto. | Pasada 05: cotejo kis.dat con japonés paralelo, grupo 349, offset 3137; recupera el significado original.","DLC_00/kis.dat, grupo 349, offset 3137"
-13155,Navaja,revisado,Razor: herramienta de afeitar con filo.,
+13155,Espada Keuke,revisado,"Razor: herramienta de afeitar con filo. | Pasada 08: Cotejo del japonés paralelo, grupo 350, offset 3264; significado y controles.","DLC_00/kis.dat, grupo 350, offset 3264"
 13156,Una espada maldita tan horrenda que da miedo hablar de ella.,revisado,"Se conserva el doble uso absurdo del arma. | Pasada 05: cotejo kis.dat con japonés paralelo, grupo 351, offset 3285; recupera el significado original.","DLC_00/kis.dat, grupo 351, offset 3285"
 13157,Espada de Odín,revisado,"Acento del dios nórdico en español, fuente inglesa sin apóstrofo.",
 13158,Imbuida del poder del dios del viento. ¡Menuda espada!,revisado,"Mantener nombre Odín. | Pasada 05: cotejo kis.dat con japonés paralelo, grupo 353, offset 3433; recupera el significado original.","DLC_00/kis.dat, grupo 353, offset 3433"
@@ -631,7 +631,7 @@
 13231,Vara de apoyo,revisado,"Aid Rod, distinto de Heal Rod. | Pasada 07: Cotejo del japonés paralelo, grupo 427, offset 9332; significado y controles.","DLC_00/kis.dat, grupo 427, offset 9332"
 13232,Vara curativa,revisado,"Heal Rod, distinto de Aid Rod.",
 13233,Vara sagrada,revisado,Holy Rod.,
-13234,Vara de Miao,revisado,Miao se conserva como nombre propio.,
+13234,Bastón de Myao,revisado,"Miao se conserva como nombre propio. | Pasada 08: Cotejo del japonés paralelo, grupo 430, offset 9776; significado y controles.","DLC_00/kis.dat, grupo 430, offset 9776"
 13235,Algo que perdió una legendaria brujita.,revisado,"Se preserva la construcción «lost witch of Miao» sin especificar lugar de desaparición. | Pasada 07: Cotejo del japonés paralelo, grupo 431, offset 9797; significado y controles.","DLC_00/kis.dat, grupo 431, offset 9797"
 13236,Amuleto,revisado,Nombre genérico del accesorio.,
 13237,"Para ti, que quieres ser aún más hermosa…",revisado,"Beautiful: se evita género fijo y se mantiene atractivo como finalidad. | Pasada 07: Cotejo del japonés paralelo, grupo 433, offset 9945; significado y controles.","DLC_00/kis.dat, grupo 433, offset 9945"
@@ -708,54 +708,54 @@
 13308,"Para hacer ejercicio, nada como estas zapatillas.",revisado,"Concordancia con zapatillas deportivas. | Pasada 07: Cotejo del japonés paralelo, grupo 508, offset 15717; significado y controles.","DLC_00/kis.dat, grupo 508, offset 15717"
 13309,Zapatos de halcón,revisado,"Falcon Shoes, coherente con objeto japonés.",
 13310,Pero los halcones no llevan zapatos.,revisado,"Se conserva el chiste de contradicción entre nombre y animal. | Pasada 07: Cotejo del japonés paralelo, grupo 510, offset 15865; significado y controles.","DLC_00/kis.dat, grupo 510, offset 15865"
-13311,Zapatillas de tenis,revisado,Tennis Shoes según original inglés; se distingue de «Zapatillas Niké» de la versión japonesa.,https://www.neoseeker.com/la-pucelle/faqs/78770-a.html
+13311,Zapatillas Niké,revisado,"Tennis Shoes según original inglés; se distingue de «Zapatillas Niké» de la versión japonesa. | Pasada 08: Cotejo del japonés paralelo, grupo 511, offset 15992; significado y controles.","https://www.neoseeker.com/la-pucelle/faqs/78770-a.html | DLC_00/kis.dat, grupo 511, offset 15992"
 13312,Calzado muy apreciado en el reino de Marl.,revisado,"Se corrige «Kingdon» por Kingdom y se mantiene Marl como topónimo del universo. | Pasada 07: Cotejo del japonés paralelo, grupo 512, offset 16013; significado y controles.","DLC_00/kis.dat, grupo 512, offset 16013"
 13313,Geta apestosas,revisado,"Smelly Shoes, equipamiento de olor desagradable. | Pasada 07: Cotejo del japonés paralelo, grupo 513, offset 16140; significado y controles.","DLC_00/kis.dat, grupo 513, offset 16140"
 13314,¡Te pueden contagiar el pie de atleta!,revisado,"Traducción natural de advertencia; se corrige errata «althletes». | Pasada 07: Cotejo del japonés paralelo, grupo 514, offset 16161; significado y controles.","DLC_00/kis.dat, grupo 514, offset 16161"
 13315,Geta de hierro,revisado,"Iron Boots, distintas de los «geta de hierro» japoneses. | Pasada 07: Cotejo del japonés paralelo, grupo 515, offset 16288; significado y controles.","DLC_00/kis.dat, grupo 515, offset 16288"
 13316,Un instrumento tradicional de entrenamiento.,revisado,"Long used for training; no se afirma cuánto. | Pasada 07: Cotejo del japonés paralelo, grupo 516, offset 16309; significado y controles.","DLC_00/kis.dat, grupo 516, offset 16309"
 13317,Zapatos de ángel,revisado,"Angel Shoes, denominación concordante con japonés.",
-13318,"Te hacen más rápido, ¡pero no te convierten en ángel!",revisado,Conserva humor de contraste y efecto de velocidad.,
-13319,Motor de teletransporte,revisado,"Warp Engine, motor para viajar a otros lugares.",
-13320,Ve adonde nadie ha llegado jamás.,revisado,Se reproduce la alusión aventurera de Go where no man has gone before sin género masculino excluyente.,
-13321,Libro de hadas,revisado,Fairy Book; coherencia con japonés.,
-13322,Un libro lleno del poder de las hadas.,revisado,"El inglés dice poder feérico, no que contenga un hada viva.",
+13318,"No te convierten en ángel, pero sí te hacen más rápido.",revisado,"Conserva humor de contraste y efecto de velocidad. | Pasada 08: Cotejo del japonés paralelo, grupo 518, offset 16457; significado y controles.","DLC_00/kis.dat, grupo 518, offset 16457"
+13319,Motor espaciotemporal,revisado,"Warp Engine, motor para viajar a otros lugares. | Pasada 08: Cotejo del japonés paralelo, grupo 519, offset 16584; significado y controles.","DLC_00/kis.dat, grupo 519, offset 16584"
+13320,Con él podrás volar hasta el confín del universo.,revisado,"Se reproduce la alusión aventurera de Go where no man has gone before sin género masculino excluyente. | Pasada 08: Cotejo del japonés paralelo, grupo 520, offset 16605; significado y controles.","DLC_00/kis.dat, grupo 520, offset 16605"
+13321,Libro de las hadas,revisado,"Fairy Book; coherencia con japonés. | Pasada 08: Cotejo del japonés paralelo, grupo 521, offset 16732; significado y controles.","DLC_00/kis.dat, grupo 521, offset 16732"
+13322,Libro que alberga un hada.,revisado,"El inglés dice poder feérico, no que contenga un hada viva. | Pasada 08: Cotejo del japonés paralelo, grupo 522, offset 16753; significado y controles.","DLC_00/kis.dat, grupo 522, offset 16753"
 13323,Libro de los espíritus,revisado,"Spirit Book, coherente con otros libros.",
-13324,Un libro lleno del poder de los espíritus.,revisado,Errata inglesa «filler» por filled; se recupera sentido.,
-13325,Libro divino,revisado,Divine Book; no se confunde con Spirit Book.,
-13326,Un libro impregnado de poder sagrado.,revisado,"Holy power, sin concretar deidad.",
+13324,Libro que alberga un espíritu.,revisado,"Errata inglesa «filler» por filled; se recupera sentido. | Pasada 08: Cotejo del japonés paralelo, grupo 524, offset 16901; significado y controles.","DLC_00/kis.dat, grupo 524, offset 16901"
+13325,Libro del espíritu sagrado,revisado,"Divine Book; no se confunde con Spirit Book. | Pasada 08: Cotejo del japonés paralelo, grupo 525, offset 17028; significado y controles.","DLC_00/kis.dat, grupo 525, offset 17028"
+13326,Libro que alberga un espíritu sagrado.,revisado,"Holy power, sin concretar deidad. | Pasada 08: Cotejo del japonés paralelo, grupo 526, offset 17049; significado y controles.","DLC_00/kis.dat, grupo 526, offset 17049"
 13327,Anillo mágico,revisado,"Magic Ring, categoría de equipo.",
-13328,Un anillo cargado de poderosa magia.,revisado,A ring filled with strong magic.,
+13328,Anillo que encierra un gran poder mágico.,revisado,"A ring filled with strong magic. | Pasada 08: Cotejo del japonés paralelo, grupo 528, offset 17197; significado y controles.","DLC_00/kis.dat, grupo 528, offset 17197"
 13329,Orbe angelical,revisado,"Angel Orb, coherente con 529.",
-13330,Un orbe mágico bendecido por ángeles.,revisado,"Errata «ord» por orb, sentido completo.",
-13331,Orbe demoníaco,revisado,Demon Orb; se respeta el inglés sin imponer «dios demoníaco» que sí figura en descripción japonesa.,
-13332,Un orbe mágico imbuido de poder demoníaco.,revisado,"El texto inglés no especifica un ser sellado, a diferencia del original japonés.",
+13330,Orbe mágico bendecido por los ángeles.,revisado,"Errata «ord» por orb, sentido completo. | Pasada 08: Cotejo del japonés paralelo, grupo 530, offset 17345; significado y controles.","DLC_00/kis.dat, grupo 530, offset 17345"
+13331,Orbe del dios demoníaco,revisado,"Demon Orb; se respeta el inglés sin imponer «dios demoníaco» que sí figura en descripción japonesa. | Pasada 08: Cotejo del japonés paralelo, grupo 531, offset 17472; significado y controles.","DLC_00/kis.dat, grupo 531, offset 17472"
+13332,Orbe mágico que encierra a un dios demoníaco.,revisado,"El texto inglés no especifica un ser sellado, a diferencia del original japonés. | Pasada 08: Cotejo del japonés paralelo, grupo 532, offset 17493; significado y controles.","DLC_00/kis.dat, grupo 532, offset 17493"
 13333,Vajra,revisado,"Nombre propio del objeto, igual que 533.",
-13334,Lo utilizó un poderoso dios del trueno.,revisado,La versión inglesa menciona a un dios del trueno; no se sustituye por Eritsin del texto japonés.,
-13335,Anillo de Calamity,revisado,Nombre propio de esta versión inglesa; distinto de «Anillo del ángel caído» del japonés.,https://www.neoseeker.com/la-pucelle/faqs/78770-a.html
+13334,"Bastón que alberga a Yeltsin, espíritu del rayo.",revisado,"La versión inglesa menciona a un dios del trueno; no se sustituye por Eritsin del texto japonés. | Pasada 08: Cotejo del japonés paralelo, grupo 534, offset 17641; significado y controles.","DLC_00/kis.dat, grupo 534, offset 17641"
+13335,Anillo del ángel caído,revisado,"Nombre propio de esta versión inglesa; distinto de «Anillo del ángel caído» del japonés. | Pasada 08: Cotejo del japonés paralelo, grupo 535, offset 17768; significado y controles.","https://www.neoseeker.com/la-pucelle/faqs/78770-a.html | DLC_00/kis.dat, grupo 535, offset 17768"
 13336,Anillo de la diosa,revisado,"Goddess Ring, versión inglesa.",
-13337,Bendecido por la propia diosa.,revisado,Texto de descripción sin repetir «anillo» si se lee a continuación del nombre.,
+13337,Anillo bendecido por la diosa.,revisado,"Texto de descripción sin repetir «anillo» si se lee a continuación del nombre. | Pasada 08: Cotejo del japonés paralelo, grupo 538, offset 17937; significado y controles.","DLC_00/kis.dat, grupo 538, offset 17937"
 13338,Delantal sin nada debajo,revisado,"Naked Apron, conserva broma de la prenda.",
 13339,Amplificador psíquico,revisado,"ESP Amplifier, poder extrasensorial; nombre concordante con 540.",
-13340,Despierta el potencial de tu cerebro.,revisado,Brings out the potential of the brain; no implica aumento específico de INT.,
-13341,Emblema del diablo,revisado,Devils Crest: conserva la imagen de la divinidad infernal en la versión inglesa.,
-13342,Prueba de ser el demonio más poderoso.,revisado,"Strongest devil, no precisa «Mundo Oscuro» que aparece en japonés.",
+13340,Estimula el cerebro y despierta el potencial oculto.,revisado,"Brings out the potential of the brain; no implica aumento específico de INT. | Pasada 08: Cotejo del japonés paralelo, grupo 541, offset 18233; significado y controles.","DLC_00/kis.dat, grupo 541, offset 18233"
+13341,Insignia del Señor Demonio Supremo,revisado,"Devils Crest: conserva la imagen de la divinidad infernal en la versión inglesa. | Pasada 08: Cotejo del japonés paralelo, grupo 542, offset 18360; significado y controles.","DLC_00/kis.dat, grupo 542, offset 18360"
+13342,Prueba de ser el Señor Demonio más poderoso del Mundo Oscuro.,revisado,"Strongest devil, no precisa «Mundo Oscuro» que aparece en japonés. | Pasada 08: Cotejo del japonés paralelo, grupo 543, offset 18381; significado y controles.","DLC_00/kis.dat, grupo 543, offset 18381"
 13343,Aumento de HP,revisado,Raise HP; se mantiene etiqueta HP del texto inglés y se distingue de Elevate HP.,https://www.neoseeker.com/la-pucelle/faqs/78770-a.html
-13344,Facilita el aumento de HP.,revisado,"El original no precisa «nivel», por lo que no se introduce concepto extra.",
+13344,Facilita el aumento del nivel de PV.,revisado,"El original no precisa «nivel», por lo que no se introduce concepto extra. | Pasada 08: Cotejo del japonés paralelo, grupo 545, offset 18529; significado y controles.","DLC_00/kis.dat, grupo 545, offset 18529"
 13345,Aumento de SP,revisado,"Raises SP, nombre paralelo a Aumento de HP.",
-13346,Facilita el aumento de SP.,revisado,Conserva sigla del HUD inglés.,
+13346,Facilita el aumento del nivel de PE.,revisado,"Conserva sigla del HUD inglés. | Pasada 08: Cotejo del japonés paralelo, grupo 547, offset 18677; significado y controles.","DLC_00/kis.dat, grupo 547, offset 18677"
 13347,Aumento de ATK,revisado,Raise ATK.,
-13348,Facilita el aumento de ATK.,revisado,Conserva etiqueta original.,
+13348,Facilita el aumento del nivel de ATQ.,revisado,"Conserva etiqueta original. | Pasada 08: Cotejo del japonés paralelo, grupo 549, offset 18825; significado y controles.","DLC_00/kis.dat, grupo 549, offset 18825"
 13349,Aumento de DEF,revisado,Raise DEF.,
-13350,Facilita el aumento de DEF.,revisado,Conserva etiqueta original.,
+13350,Facilita el aumento del nivel de DEF.,revisado,"Conserva etiqueta original. | Pasada 08: Cotejo del japonés paralelo, grupo 551, offset 18973; significado y controles.","DLC_00/kis.dat, grupo 551, offset 18973"
 13351,Aumento de INT,revisado,Raise INT.,
-13352,Facilita el aumento de INT.,revisado,El original no especifica «nivel de atributo».,
+13352,Facilita el aumento del nivel de INT.,revisado,"El original no especifica «nivel de atributo». | Pasada 08: Cotejo del japonés paralelo, grupo 553, offset 19121; significado y controles.","DLC_00/kis.dat, grupo 553, offset 19121"
 13353,Aumento de SPD,revisado,"Raise SPD; etiqueta original del juego, no se sustituye por VEL sin prueba de HUD.",
-13354,Facilita el aumento de SPD.,revisado,Se preserva sigla.,
+13354,Facilita el aumento del nivel de VEL.,revisado,"Se preserva sigla. | Pasada 08: Cotejo del japonés paralelo, grupo 555, offset 19269; significado y controles.","DLC_00/kis.dat, grupo 555, offset 19269"
 13355,Aumento de HIT,revisado,"Raise HIT, denominación original del atributo de puntería.",
-13356,Facilita el aumento de HIT.,revisado,No confundir con una garantía de acierto.,
+13356,Facilita el aumento del nivel de PRE.,revisado,"No confundir con una garantía de acierto. | Pasada 08: Cotejo del japonés paralelo, grupo 557, offset 19417; significado y controles.","DLC_00/kis.dat, grupo 557, offset 19417"
 13357,Aumento de RES,revisado,Raise RES.,
-13358,Facilita el aumento de RES.,revisado,Conserva sigla.,
+13358,Facilita el aumento del nivel de RES.,revisado,"Conserva sigla. | Pasada 08: Cotejo del japonés paralelo, grupo 559, offset 19565; significado y controles.","DLC_00/kis.dat, grupo 559, offset 19565"
 13359,Elevación de HP,revisado,"Elevate HP: se diferencia nominalmente de Raise HP, sin atribuir mecánica distinta no documentada.",
 13360,Facilita el aumento de HP.,revisado,Descripción compartida con Raise HP en el original; no inventar diferencia funcional.,
 13361,Elevación de SP,revisado,"Elevates SP, se distingue de Aumento de SP.",
@@ -765,26 +765,26 @@
 13365,Elevación de SPD,revisado,Elevate SPD.,
 13366,Elevación de HIT,revisado,Elevate HIT.,
 13367,Elevación de RES,revisado,Elevate RES.,
-13368,Pastilla para la tos,revisado,"Cough Drop en el inglés; en japonés el equivalente se llamó «Caramelo curativo», se conservan diferencias de fuente.",
+13368,Caramelo curativo,revisado,"Cough Drop en el inglés; en japonés el equivalente se llamó «Caramelo curativo», se conservan diferencias de fuente. | Pasada 08: Cotejo del japonés paralelo, grupo 568, offset 20876; significado y controles.","DLC_00/kis.dat, grupo 568, offset 20876"
 13369,Recupera HP.,revisado,Se respeta abreviatura original y descripción mínima.,
-13370,Pastilla medicinal,revisado,"Lozenge: pastilla para chupar, tipo pastilla medicinal.",
-13371,Caramelo energético,revisado,Energy Candy.,
+13370,Caramelo medicinal,revisado,"Lozenge: pastilla para chupar, tipo pastilla medicinal. | Pasada 08: Cotejo del japonés paralelo, grupo 570, offset 21024; significado y controles.","DLC_00/kis.dat, grupo 570, offset 21024"
+13371,Caramelo revitalizante,revisado,"Energy Candy. | Pasada 08: Cotejo del japonés paralelo, grupo 571, offset 21172; significado y controles.","DLC_00/kis.dat, grupo 571, offset 21172"
 13372,Caramelo de elixir,revisado,"Elixir Candy, nombre sin inventar efecto.",
 13373,Seta curativa,revisado,Healshroom combina heal + mushroom; adaptación equivalente.,
 13374,Recupera SP.,revisado,SP conservado del HUD.,
 13375,Seta medicinal,revisado,"Medishroom, contracción de medicine y mushroom.",
-13376,Seta energética,revisado,"Energy shroom, conserva familia de consumibles.",
+13376,Seta revitalizante,revisado,"Energy shroom, conserva familia de consumibles. | Pasada 08: Cotejo del japonés paralelo, grupo 576, offset 21764; significado y controles.","DLC_00/kis.dat, grupo 576, offset 21764"
 13377,Seta de elixir,revisado,"Elixshroom, contracción humorística; mismo patrón que setas anteriores.",
 13378,Cambio de rumbo,revisado,Change Up: se mantiene término fijado en el glosario para el mecanismo del juego.,https://gamefaqs.gamespot.com/ps2/566126-la-pucelle-tactics/faqs/30332
-13379,Pulsa □ para cambiar el sentido de la corriente de energía.,revisado,Se conserva literalmente el glifo de botón □; energy se contextualiza como corriente de energía.,
+13379,Colócalo y pulsa □ para cambiar el sentido de la corriente de energía.,revisado,"Se conserva literalmente el glifo de botón □; energy se contextualiza como corriente de energía. | Pasada 08: Cotejo del japonés paralelo, grupo 579, offset 22081; significado y controles.","DLC_00/kis.dat, grupo 579, offset 22081"
 13380,Kinoko Jiru,revisado,Nombre de medicina fijado por el glosario; no «Caldo Kinoko».,https://www.neoseeker.com/la-pucelle/faqs/78770-a.html
 13381,Restaura por completo HP y SP.,revisado,Recovers all HP and SP: ambos recursos se recuperan totalmente.,
 13382,Polvo de hadas,revisado,Fairy Dust.,
-13383,Cura cualquier estado alterado.,revisado,Recovers from any condition: se interpreta como estados alterados según función consumible.,
+13383,Cura los estados alterados.,revisado,"Recovers from any condition: se interpreta como estados alterados según función consumible. | Pasada 08: Cotejo del japonés paralelo, grupo 583, offset 22377; significado y controles.","DLC_00/kis.dat, grupo 583, offset 22377"
 13384,Elixir,revisado,Nombre internacional del consumible.,
-13385,Lo restaura todo.,revisado,Recovers everything: redacción deliberadamente breve.,
-13386,Regalo,revisado,"Present: versión inglesa usa nombre genérico, distinto de 自分プレゼント japonés.",
-13387,Date un regalo.,revisado,Treat yourself to a present: exhortación reflexiva.,
+13385,Lo cura todo.,revisado,"Recovers everything: redacción deliberadamente breve. | Pasada 08: Cotejo del japonés paralelo, grupo 585, offset 22525; significado y controles.","DLC_00/kis.dat, grupo 585, offset 22525"
+13386,Regalo para uno mismo,revisado,"Present: versión inglesa usa nombre genérico, distinto de 自分プレゼント japonés. | Pasada 08: Cotejo del japonés paralelo, grupo 586, offset 22652; significado y controles.","DLC_00/kis.dat, grupo 586, offset 22652"
+13387,Un regalo que te haces a ti mismo.,revisado,"Treat yourself to a present: exhortación reflexiva. | Pasada 08: Cotejo del japonés paralelo, grupo 587, offset 22673; significado y controles.","DLC_00/kis.dat, grupo 587, offset 22673"
 14316,Por los pelos,revisado,"Risky como modificador peyorativo de equipamiento. | Cotejo transversal 04: paralelo japonés 1469, DLC_00/ritem.dat, offset 12; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
 14317,Siempre te mete en apuros.,revisado,"Se conserva «always» y el objeto de los problemas. | Cotejo transversal 04: paralelo japonés 1470, DLC_00/ritem.dat, offset 25; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
 14318,Fracaso estrepitoso,revisado,"Cursed, adjetivo del modificador. | Cotejo transversal 04: paralelo japonés 1471, DLC_00/ritem.dat, offset 104; secuencia y contenido cotejados. Se prioriza sentido y tono japoneses.",corpus/15/entrada.csv; registro japonés paralelo
@@ -878,7 +878,7 @@
 14406,Está hecho de plata.,revisado,"Made of silver, sin bonificaciones imaginadas.",
 14407,Estelar,revisado,"Star, valor adjetivo acorde con categoría elemental/cosmológica.",
 14408,El brillo de las estrellas debilita la magia.,revisado,"Weakens magic with star power, sin atribuir daño. | Pasada 06: Cotejo ritem.dat con japonés paralelo, grupo 1561, offset 4257; significado y controles.","DLC_00/ritem.dat, grupo 1561, offset 4257"
-14409,Adorable,revisado,"Cute, adjetivo de la escala humorística.",
+14409,Pakkun,revisado,"Cute, adjetivo de la escala humorística. | Pasada 08: Cotejo del japonés paralelo, grupo 1562, offset 4336; significado y controles.","DLC_00/ritem.dat, grupo 1562, offset 4336"
 14410,¡Qué cosa tan adorable!,revisado,"Super cute: superlativo juguetón, no nombre técnico. | Pasada 07: Cotejo del japonés paralelo, grupo 1563, offset 4349; significado y controles.","DLC_00/ritem.dat, grupo 1563, offset 4349"
 14411,De las tinieblas,revisado,"Dark como calificativo de poderes oscuros, emparejado con Light.",
 14412,Que pretende albergar el poder de las tinieblas.,revisado,"La versión inglesa «Filled with» afirma poder real, a diferencia de japonés つもり. | Pasada 07: Cotejo del japonés paralelo, grupo 1565, offset 4441; significado y controles.","DLC_00/ritem.dat, grupo 1565, offset 4441"
@@ -927,8 +927,8 @@
 14455,Para todo,revisado,"Master según versión inglesa, distinto de 万能 del texto japonés. | Pasada 07: Cotejo del japonés paralelo, grupo 1608, offset 6452; significado y controles.","DLC_00/ritem.dat, grupo 1608, offset 6452"
 14456,Lo domina todo.,revisado,"Takes care of everything, sin sugerir control del jugador. | Pasada 07: Cotejo del japonés paralelo, grupo 1609, offset 6465; significado y controles.","DLC_00/ritem.dat, grupo 1609, offset 6465"
 14457,Letal,revisado,"Deadly, con connotación de daño mortal.",
-14458,A veces permite asestar golpes críticos.,revisado,"Sometimes da probabilidad; golpes críticos, no necesariamente letales.",
-14459,Ultima,revisado,"Nombre de fantasía «Ultima», sin tilde cuando se utiliza como nombre de equipo y no como ordinal.",
+14458,A veces se produce un ataque especial.,revisado,"Sometimes da probabilidad; golpes críticos, no necesariamente letales. | Pasada 08: Cotejo del japonés paralelo, grupo 1611, offset 6557; significado y controles.","DLC_00/ritem.dat, grupo 1611, offset 6557"
+14459,Última,revisado,"Nombre de fantasía «Ultima», sin tilde cuando se utiliza como nombre de equipo y no como ordinal. | Pasada 08: Cotejo del japonés paralelo, grupo 1612, offset 6636; significado y controles.","DLC_00/ritem.dat, grupo 1612, offset 6636"
 14460,Lo destruye todo.,revisado,"Destroys everything, hipérbole absoluta de descripción.",
 14461,Impresionante,revisado,"Terrific, para distinguirlo del siguiente Great. | Pasada 07: Cotejo del japonés paralelo, grupo 1614, offset 6728; significado y controles.","DLC_00/ritem.dat, grupo 1614, offset 6728"
 14462,Sencillamente fenomenal.,revisado,Just terrific conserva la intensificación tautológica.,
@@ -942,53 +942,53 @@
 14470,Solar,revisado,Sun como opuesto a Moon.,
 14471,El brillo del sol debilita la magia.,revisado,"Weakens magic with sun power, acorde con Lunar/Estelar. | Pasada 07: Cotejo del japonés paralelo, grupo 1624, offset 7201; significado y controles.","DLC_00/ritem.dat, grupo 1624, offset 7201"
 14472,Espacial,revisado,"Galaxy como adjetivo de la escala cósmica. | Pasada 07: Cotejo del japonés paralelo, grupo 1625, offset 7280; significado y controles.","DLC_00/ritem.dat, grupo 1625, offset 7280"
-14473,Lo mejor de toda la galaxia.,revisado,"The best in the galaxy, se conserva superlativo espacial.",
-14474,Asombroso,revisado,"Amazing, adjetivo de admiración.",
+14473,De proporciones cósmicas.,revisado,"The best in the galaxy, se conserva superlativo espacial. | Pasada 08: Cotejo del japonés paralelo, grupo 1626, offset 7293; significado y controles.","DLC_00/ritem.dat, grupo 1626, offset 7293"
+14474,Impresionantísimo,revisado,"Amazing, adjetivo de admiración. | Pasada 08: Cotejo del japonés paralelo, grupo 1627, offset 7372; significado y controles.","DLC_00/ritem.dat, grupo 1627, offset 7372"
 14475,Realmente asombroso.,revisado,"Truly amazing, eco del nombre anterior.",
-14476,De primera,revisado,"Top, categoría de máximo nivel.",
-14477,Lo mejor de su categoría.,revisado,"At the top of its class, no necesariamente del juego entero.",
+14476,De máxima calidad,revisado,"Top, categoría de máximo nivel. | Pasada 08: Cotejo del japonés paralelo, grupo 1628, offset 7464; significado y controles.","DLC_00/ritem.dat, grupo 1628, offset 7464"
+14477,De la máxima calidad.,revisado,"At the top of its class, no necesariamente del juego entero. | Pasada 08: Cotejo del japonés paralelo, grupo 1629, offset 7477; significado y controles.","DLC_00/ritem.dat, grupo 1629, offset 7477"
 14478,Milagroso,revisado,"Miracle como calificativo mágico, sin confirmar efectos.",
-14479,¿Puede obrar milagros?,revisado,Can work miracles? preserva la duda explícita.,
-14480,Divino,revisado,"Godly: cualidad semejante a la de una deidad, no confirmación de origen divino.",
-14481,Casi divino.,revisado,Mostly divine no llega a afirmar divinidad absoluta; se conserva el matiz.,
-14482,Del héroe,revisado,"Hero como modificador ligado a un héroe, no nombre propio.",
-14483,Convierte en héroe a quien lo usa.,revisado,Makes the user into a hero; se mantiene transformación descrita sin deducir mecánica.,
-14484,Valeroso,revisado,Courage es coraje; para objeto funciona mejor como calificativo.,
-14485,Infunde valor a quien lo usa.,revisado,"Makes the user courageous, concordancia natural con el modificador.",
-14486,Campeón,revisado,"Champion, rango honorífico o deportivo, sin asegurar efecto.",
-14487,Quien llegará a convertirse en héroe.,revisado,Who will become a hero: fragmento relativo declarativo; no hay interrogación en el inglés.,
-14488,Doncella,revisado,"Maiden, denominación asociada a la Doncella de la Luz.",
-14489,Utilizado por la Doncella de la Luz.,revisado,"Used by the Maiden of Light, conserva el título oficial en el contexto.",
-14490,¡Ser malvado es genial!,revisado,Evil is awesome: frase completa irónica; no borrar el registro fanfarrón.,
-14491,Tajo,revisado,"Chop: golpe cortante o de mano según contexto, etiqueta breve de ataque.",
+14479,Obra milagros.,revisado,"Can work miracles? preserva la duda explícita. | Pasada 08: Cotejo del japonés paralelo, grupo 1632, offset 7569; significado y controles.","DLC_00/ritem.dat, grupo 1632, offset 7569"
+14480,El mejor de Japón,revisado,"Godly: cualidad semejante a la de una deidad, no confirmación de origen divino. | Pasada 08: Cotejo del japonés paralelo, grupo 1633, offset 7648; significado y controles.","DLC_00/ritem.dat, grupo 1633, offset 7648"
+14481,El más impresionante de Japón.,revisado,"Mostly divine no llega a afirmar divinidad absoluta; se conserva el matiz. | Pasada 08: Cotejo del japonés paralelo, grupo 1634, offset 7661; significado y controles.","DLC_00/ritem.dat, grupo 1634, offset 7661"
+14482,Dios de la guerra,revisado,"Hero como modificador ligado a un héroe, no nombre propio. | Pasada 08: Cotejo del japonés paralelo, grupo 1635, offset 7740; significado y controles.","DLC_00/ritem.dat, grupo 1635, offset 7740"
+14483,Digno de un dios de la guerra.,revisado,"Makes the user into a hero; se mantiene transformación descrita sin deducir mecánica. | Pasada 08: Cotejo del japonés paralelo, grupo 1636, offset 7753; significado y controles.","DLC_00/ritem.dat, grupo 1636, offset 7753"
+14484,Del héroe,revisado,"Courage es coraje; para objeto funciona mejor como calificativo. | Pasada 08: Cotejo del japonés paralelo, grupo 1637, offset 7832; significado y controles.","DLC_00/ritem.dat, grupo 1637, offset 7832"
+14485,Quien lo lleve se convertirá en héroe.,revisado,"Makes the user courageous, concordancia natural con el modificador. | Pasada 08: Cotejo del japonés paralelo, grupo 1638, offset 7845; significado y controles.","DLC_00/ritem.dat, grupo 1638, offset 7845"
+14486,Del valiente,revisado,"Champion, rango honorífico o deportivo, sin asegurar efecto. | Pasada 08: Cotejo del japonés paralelo, grupo 1639, offset 7924; significado y controles.","DLC_00/ritem.dat, grupo 1639, offset 7924"
+14487,Quien lo lleve se convertirá en un héroe.,revisado,"Who will become a hero: fragmento relativo declarativo; no hay interrogación en el inglés. | Pasada 08: Cotejo del japonés paralelo, grupo 1640, offset 7937; significado y controles.","DLC_00/ritem.dat, grupo 1640, offset 7937"
+14488,De la santa doncella,revisado,"Maiden, denominación asociada a la Doncella de la Luz. | Pasada 08: Cotejo del japonés paralelo, grupo 1641, offset 8016; significado y controles.","DLC_00/ritem.dat, grupo 1641, offset 8016"
+14489,Era uno de los objetos favoritos de la Doncella de la Luz.,revisado,"Used by the Maiden of Light, conserva el título oficial en el contexto. | Pasada 08: Cotejo del japonés paralelo, grupo 1642, offset 8029; significado y controles.","DLC_00/ritem.dat, grupo 1642, offset 8029"
+14490,Desechado por un Gran Señor Demonio porque ya no lo necesitaba.,revisado,"Evil is awesome: frase completa irónica; no borrar el registro fanfarrón. | Pasada 08: Cotejo del japonés paralelo, grupo 1644, offset 8121; significado y controles.","DLC_00/ritem.dat, grupo 1644, offset 8121"
+14491,Golpe de canto de mano,revisado,"Chop: golpe cortante o de mano según contexto, etiqueta breve de ataque. | Pasada 08: Cotejo del japonés paralelo, grupo 1646, offset 8292; significado y controles.","DLC_00/ritem.dat, grupo 1646, offset 8292"
 14492,Nudillera,revisado,"Knuckle: arma para los nudillos, coherente con anteriores.",
 14493,Puños,revisado,"Fists, plural explícito.",
-14494,Gancho ascendente,revisado,Upper como abreviación boxística de uppercut; se conserva el término del juego.,
+14494,Técnica mortal,revisado,"Upper como abreviación boxística de uppercut; se conserva el término del juego. | Pasada 08: Cotejo del japonés paralelo, grupo 1648, offset 8476; significado y controles.","DLC_00/ritem.dat, grupo 1648, offset 8476"
 14495,Garra,revisado,"Claw, tipo de arma.",
-14496,Daga,revisado,"Dagger, arma corta puntiaguda; se distingue de Knife.",
+14496,Cuchillo,revisado,"Dagger, arma corta puntiaguda; se distingue de Knife. | Pasada 08: Cotejo del japonés paralelo, grupo 1651, offset 8660; significado y controles.","DLC_00/ritem.dat, grupo 1651, offset 8660"
 14497,Hoja,revisado,"Blade, hoja de arma, diferente de Leaf vegetal.",
 14498,Filo,revisado,"Edge, parte cortante de una hoja.",
 14499,Espada,revisado,"Sword, denominación general.",
 14500,Maza,revisado,"Mace en contexto de tipos de armas, no gas defensivo.",
-14501,Lanza de caballería,revisado,"Lance denota arma larga de embestida, distinguida de Spear.",
+14501,Lanza,revisado,"Lance denota arma larga de embestida, distinguida de Spear. | Pasada 08: Cotejo del japonés paralelo, grupo 1655, offset 9028; significado y controles.","DLC_00/ritem.dat, grupo 1655, offset 9028"
 14502,Lanza,revisado,"Spear, arma punzante genérica frente a lance.",
 14503,Martillo,revisado,"Hammer, herramienta empleada como arma.",
 14504,Hacha,revisado,"Axe, tipo de arma.",
-14505,Cuchillo,revisado,"Knife, se diferencia de Dagger.",
+14505,Cuchillo de hoja perforada,revisado,"Knife, se diferencia de Dagger. | Pasada 08: Cotejo del japonés paralelo, grupo 1659, offset 9304; significado y controles.","DLC_00/ritem.dat, grupo 1659, offset 9304"
 14506,Misil,revisado,"Missle contiene errata inglesa de missile, que se corrige solo en español.",
 14507,Vara,revisado,"Rod, diferenciada de bastón largo o Staff.",
 14508,Bastón corto,revisado,"Baton, implemento corto; «bastón de mando» implica función ceremonial no indicada.",
-14509,Sombrero,revisado,Hat como categoría de equipo.,
+14509,Casco,revisado,"Hat como categoría de equipo. | Pasada 08: Cotejo del japonés paralelo, grupo 1664, offset 9672; significado y controles.","DLC_00/ritem.dat, grupo 1664, offset 9672"
 14510,Botas,revisado,"Boots, nombre plural.",
 14511,Escudo,revisado,"Shield, equipo defensivo.",
 14512,Capa,revisado,"Cape, prenda de equipo.",
 14513,Armadura,revisado,"Armor, protección corporal.",
-14514,Pantalones,revisado,"Pants en inglés occidental, no ropa interior como パンツ japonés.",
+14514,Ropa interior,revisado,"Pants en inglés occidental, no ropa interior como パンツ japonés. | Pasada 08: Cotejo del japonés paralelo, grupo 1673, offset 10224; significado y controles.","DLC_00/ritem.dat, grupo 1673, offset 10224"
 14515,Hoja,revisado,"Leaf vegetal, diferente del filo de arma Blade.",
-14516,Bandana,revisado,"Bandana, prenda para la cabeza; término español reconocido.",
-14517,Traje robótico,revisado,"Robosuit, prenda con apariencia de robot.",
+14516,Cinta para la frente,revisado,"Bandana, prenda para la cabeza; término español reconocido. | Pasada 08: Cotejo del japonés paralelo, grupo 1675, offset 10408; significado y controles.","DLC_00/ritem.dat, grupo 1675, offset 10408"
+14517,Robot,revisado,"Robosuit, prenda con apariencia de robot. | Pasada 08: Cotejo del japonés paralelo, grupo 1676, offset 10500; significado y controles.","DLC_00/ritem.dat, grupo 1676, offset 10500"
 14518,Músculo,revisado,"Muscle, sustantivo, no modificador de fuerza.",
-14519,Cepillo,revisado,"Brush en inglés, más general que ハブラシ japonés.",
+14519,Cepillo de dientes,revisado,"Brush en inglés, más general que ハブラシ japonés. | Pasada 08: Cotejo del japonés paralelo, grupo 1680, offset 10684; significado y controles.","DLC_00/ritem.dat, grupo 1680, offset 10684"
 14520,Carne,revisado,"Meat, sin especificar especie.",
 14521,Joya,revisado,"Jewel, accesorio valioso.",
 14522,Libro,revisado,"Book, categoría de objeto.",
