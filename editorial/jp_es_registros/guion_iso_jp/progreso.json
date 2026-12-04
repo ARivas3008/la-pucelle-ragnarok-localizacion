@@ -234,11 +234,11 @@
   "revision_literaria": {
     "estado": "en_curso",
     "universo_provisional_propuestas_es": 46999,
-    "registros_cotejados_en_lotes_literarios": 10530,
-    "registros_corregidos": 3479,
-    "registros_conservados": 7051,
-    "porcentaje": 22.4047320155748,
-    "pendientes": 36469,
+    "registros_cotejados_en_lotes_literarios": 10702,
+    "registros_corregidos": 3528,
+    "registros_conservados": 7174,
+    "porcentaje": 22.770697248877635,
+    "pendientes": 36297,
     "criterio": "Cotejo de escena completa JP y propuesta ES, sentido, continuidad, registro, ortografía y terminología. No certifica hablantes, visibilidad ni reinserción.",
     "lotes": [
       {
@@ -600,6 +600,26 @@
             "Comprobar resegmentación de intervenciones largas; no reinserción ni PPSSPP."
           ]
         }
+      },
+      {
+        "id": "LIT-B02-002",
+        "archivo": "revision_literaria/LIT-B02-002_14642_14819.csv",
+        "commit": "c9301da6313b5fca33f4677b38e7a3b1a122e254",
+        "blob_sha": "32271c0149fa927795ef6a45d49ebfa90d725136",
+        "registros": 172,
+        "corregidos": 49,
+        "conservados": 123,
+        "desde_linea_canonica": 14642,
+        "hasta_linea_canonica": 14819,
+        "estado": "cotejo_literario_provisional_no_insertar",
+        "qa": {
+          "claves_unicas": 172,
+          "propuestas_vacias": 0,
+          "marcadores_es_sin_diferencias": true,
+          "csv_remoto_identico": true,
+          "iso_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+          "nota": "Lectura CP932 de la secuencia 0/310/311/0 de talk03; no reinserción ni prueba visual."
+        }
       }
     ],
     "pendiente_terminologia": "Soberano/a de los Demonios para 魔王, provisional hasta normalización global y comprobación de espacio; no sustituir ciegamente títulos distintos.",
@@ -610,19 +630,34 @@
       "registros_ordinales_desde": 10001,
       "registros_ordinales_hasta": 20000,
       "linea_canonica_inicio": 14445,
-      "registros_cotejados": 187,
-      "registros_pendientes": 9813,
-      "porcentaje": 1.87,
+      "registros_cotejados": 359,
+      "registros_pendientes": 9641,
+      "porcentaje": 3.59,
       "estado": "en_revision"
     },
     "siguiente": {
-      "ordinal": 10188,
-      "linea_canonica": 14642,
+      "ordinal": 10360,
+      "linea_canonica": 14822,
       "recurso": "ISO/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk03_jp.dat",
-      "evento": "0",
-      "offset_hex": "0001F4E3"
+      "evento": "313",
+      "offset_hex": "00020B69"
     },
     "ultima_ventana": {
+      "desde_linea_canonica": 14642,
+      "hasta_linea_canonica": 19641,
+      "ultima_linea_textual_revisada": 14819,
+      "lineas_fisicas_tramo": 178,
+      "registros": 172,
+      "corregidos": 49,
+      "conservados": 123,
+      "cotejo_directo": 172,
+      "equivalencias_verificadas": 0,
+      "estado": "parcial_no_insertar",
+      "archivos": [
+        "revision_literaria/LIT-B02-002_14642_14819.csv"
+      ]
+    },
+    "ventana_anterior": {
       "desde_linea_canonica": 14267,
       "hasta_linea_canonica": 19266,
       "ultima_linea_textual_revisada": 14639,
@@ -637,57 +672,6 @@
         "revision_literaria/LIT-B01-021_14267_14458.csv",
         "revision_literaria/LIT-B02-001_14461_14639.csv"
       ]
-    },
-    "ventana_anterior": {
-      "desde_linea_canonica": 11102,
-      "hasta_linea_canonica": 16101,
-      "ultima_linea_textual_revisada": 14264,
-      "lineas_fisicas_tramo": 3163,
-      "registros": 2051,
-      "corregidos": 667,
-      "conservados": 1384,
-      "cotejo_directo": 120,
-      "equivalencias_verificadas": 1931,
-      "estado": "parcial_no_insertar",
-      "archivos": [
-        "revision_literaria/LIT-B01-019_equivalencias_11102_14142.csv",
-        "revision_literaria/LIT-B01-020_14145_14264.csv"
-      ],
-      "qa": {
-        "claves_unicas": 1931,
-        "registros_fuente_equivalente": 1931,
-        "ids_evento_coincidentes": true,
-        "desplazamiento_offset_hex": "0xA0",
-        "desplazamiento_linea": 8404,
-        "entradas_cabecera_binaria_identicas": 1009,
-        "bytes_datos_identicos": 78827,
-        "sha256_tramo_datos": "71202cac099b76559d54cecf3a7fac0274ca3bcc2fc7c5010e141823052518ff",
-        "marcadores_es_sin_diferencias": true,
-        "propuestas_vacias": 0,
-        "csv_remoto_identico": true,
-        "indice_canonico_archivo_leido": false,
-        "nota": "Índice compacto devolvió contenido vacío por el conector; numeración verificada por correspondencia exacta de los 1931 registros literarios fuente 2698–5738, offset y evento, anclada a línea 11102 de progreso. Equivalencia de cabecera y datos CP932 desde ISO original; no prueba visual ni atribución de hablantes."
-      },
-      "nota": "Ventana parcial; termina al cerrar evento 301. Pendiente desde evento 302 hasta fin de ventana. No se modificó la ISO.",
-      "qa_lote_directo": {
-        "registros_indexados": 120,
-        "claves_unicas": 120,
-        "propuestas_vacias": 0,
-        "marcadores_es_sin_diferencias": true,
-        "csv_remoto_identico": true,
-        "evento_cp932_cotejado_completo": true,
-        "indice_canonico_archivo_leido": false,
-        "alertas": [
-          {
-            "recurso": "talk03_jp.dat",
-            "evento": "301",
-            "offset_hex": "0001C0B9",
-            "tipo": "cadena_puntuacion_no_indexada",
-            "nota": "Reacción de sorpresa formada exclusivamente por signos de puntuación; conservar bytes originales y comprobar visibilidad y cobertura en auditoría de extracción. No contabilizada como registro editorial."
-          }
-        ],
-        "nota": "120 propuestas de fuente cotejadas con el evento completo de la ISO; no validación visual ni reinserción. Numeración histórica alineada con ancla anterior; pendiente cotejo del índice compacto."
-      }
     },
     "bloques_cerrados": [
       {
