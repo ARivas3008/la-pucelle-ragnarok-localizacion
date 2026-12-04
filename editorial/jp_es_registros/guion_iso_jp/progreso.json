@@ -234,11 +234,11 @@
   "revision_literaria": {
     "estado": "en_curso",
     "universo_provisional_propuestas_es": 46999,
-    "registros_cotejados_en_lotes_literarios": 13463,
-    "registros_corregidos": 4429,
-    "registros_conservados": 9034,
-    "porcentaje": 28.64529032532607,
-    "pendientes": 33536,
+    "registros_cotejados_en_lotes_literarios": 13885,
+    "registros_corregidos": 4541,
+    "registros_conservados": 9344,
+    "porcentaje": 29.54318176982489,
+    "pendientes": 33114,
     "criterio": "Cotejo de escena completa JP y propuesta ES, sentido, continuidad, registro, ortografía y terminología. No certifica hablantes, visibilidad ni reinserción.",
     "lotes": [
       {
@@ -698,6 +698,35 @@
           ],
           "nota": "Nombre Papillon según glosario; rótulo de bandera de Homard y topónimos pendientes de consolidación. Sin prueba visual."
         }
+      },
+      {
+        "id": "LIT-B02-006",
+        "archivo": "revision_literaria/LIT-B02-006_18859_19308.csv",
+        "commit": "ab84c488db89ee2868a7b6336fcb0b1ea411609a",
+        "blob_sha": "66d7d32339be1158ab65a521294a47f34fcd4f26",
+        "registros": 422,
+        "corregidos": 112,
+        "conservados": 310,
+        "desde_linea_canonica": 18859,
+        "hasta_linea_canonica": 19308,
+        "estado": "cotejo_literario_provisional_no_insertar",
+        "qa": {
+          "claves_unicas": 422,
+          "propuestas_vacias": 0,
+          "marcadores_es_sin_diferencias": true,
+          "csv_remoto_identico": true,
+          "nota": "Lectura CP932 de los eventos restantes de talk04 y tres textos script04. Se conservan repeticiones narrativas cotejadas directamente; no se computan como equivalencias independientes.",
+          "alertas": [
+            {
+              "recurso": "talk04_jp.dat",
+              "evento": 406,
+              "offset_hex": "0001E645",
+              "nota": "Texto numérico original 40/50/60 no indexado; preservar y auditar junto con indicadores de potencia."
+            },
+            "Kinoko Jiru / Caldo de setas: se adopta la denominación de glosario en diálogo, pendiente concordancia con inventario.",
+            "Inochium, Jujube, Grand Champignon y Anillo de las Setas: validar rótulos y grafías."
+          ]
+        }
       }
     ],
     "pendiente_terminologia": "Soberano/a de los Demonios para 魔王, provisional hasta normalización global y comprobación de espacio; no sustituir ciegamente títulos distintos.",
@@ -708,34 +737,35 @@
       "registros_ordinales_desde": 10001,
       "registros_ordinales_hasta": 20000,
       "linea_canonica_inicio": 14445,
-      "registros_cotejados": 3120,
-      "registros_pendientes": 6880,
-      "porcentaje": 31.2,
+      "registros_cotejados": 3542,
+      "registros_pendientes": 6458,
+      "porcentaje": 35.42,
       "estado": "en_revision"
     },
     "siguiente": {
-      "ordinal": 13121,
-      "linea_canonica": 18859,
-      "recurso": "ISO/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk04_jp.dat",
-      "evento": "405",
-      "offset_hex": "0001D449"
+      "ordinal": 13543,
+      "linea_canonica": 19315,
+      "recurso": "ISO/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk05_jp.dat",
+      "evento": "201101",
+      "offset_hex": "000082E9"
     },
     "ultima_ventana": {
       "desde_linea_canonica": 14642,
       "hasta_linea_canonica": 19641,
-      "ultima_linea_textual_revisada": 18856,
-      "lineas_fisicas_tramo": 4215,
-      "registros": 2933,
-      "corregidos": 950,
-      "conservados": 1983,
-      "cotejo_directo": 791,
+      "ultima_linea_textual_revisada": 19308,
+      "lineas_fisicas_tramo": 4667,
+      "registros": 3355,
+      "corregidos": 1062,
+      "conservados": 2293,
+      "cotejo_directo": 1213,
       "equivalencias_verificadas": 2142,
       "estado": "parcial_no_insertar",
       "archivos": [
         "revision_literaria/LIT-B02-002_14642_14819.csv",
         "revision_literaria/LIT-B02-003_14822_15227.csv",
         "revision_literaria/LIT-B02-004_equivalencias_15234_18617.csv",
-        "revision_literaria/LIT-B02-005_18620_18856.csv"
+        "revision_literaria/LIT-B02-005_18620_18856.csv",
+        "revision_literaria/LIT-B02-006_18859_19308.csv"
       ]
     },
     "ventana_anterior": {
