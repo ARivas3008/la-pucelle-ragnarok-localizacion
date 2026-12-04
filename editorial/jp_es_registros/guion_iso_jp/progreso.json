@@ -2,23 +2,23 @@
   "fuente": "GAME_SCRIPT_JP.txt",
   "sha256_iso_fuente_documentado": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
   "lineas_totales_fuente": 64263,
-  "lineas_fuente_revisadas_hasta": 51508,
+  "lineas_fuente_revisadas_hasta": 54397,
   "lineas_por_bloque": 5000,
-  "registros_es_consolidados": 35586,
-  "eventos_consolidados": 7908,
+  "registros_es_consolidados": 37857,
+  "eventos_consolidados": 8211,
   "lote_anterior": {
-    "desde": 51399,
-    "hasta": 51508,
-    "archivo": "avance_51399_51508_es.csv",
-    "commit": "9b764b2a5c43d2ba56f0b303bbfd804b683aa616",
-    "ultimo_offset": "0000890A"
+    "desde": 53159,
+    "hasta": 54397,
+    "archivo": "avance_53159_54397_es.csv",
+    "commit": "f419cc034708be7f3a67f3f7a680616eb5694582",
+    "ultimo_offset": "0000C9A7"
   },
   "siguiente_bloque": {
-    "desde": 51509,
-    "hasta": 54927,
-    "primer_evento": "250010",
-    "primer_offset": "00003ED7",
-    "nota": "Completar las 3419 líneas pendientes del objetivo 49928–54927 antes de abrir el siguiente objetivo."
+    "desde": 54398,
+    "hasta": 56508,
+    "primer_evento": "1601",
+    "primer_offset": "0000C9E0",
+    "nota": "Continuar objetivo solicitado de 5000 líneas desde 51509; 2111 restantes."
   },
   "registros_historicos_no_alineados": 185,
   "alcance": "ISO japonesa; DLC pendientes de extracción/alineación",
@@ -44,16 +44,16 @@
     "numero": 11,
     "desde": 50463,
     "hasta": 55462,
-    "lineas_revisadas": 1046,
+    "lineas_revisadas": 3935,
     "estado": "en_revision"
   },
   "registros_pendientes_visibilidad_identificados": 87,
-  "registros_propuesta_editorial": 35498,
+  "registros_propuesta_editorial": 37769,
   "auditoria_acumulada": {
     "registros_anteriores_verificados": 1506,
     "duplicados_anteriores": 0,
     "registros_nuevos_desde_auditoria": 34080,
-    "rango_contiguo": "1-51508",
+    "rango_contiguo": "1-54397",
     "nota": "Identificadores únicos por recurso y offset en cada lote; comprobación global anterior hasta línea 2029."
   },
   "ventanas_completadas": [
@@ -137,6 +137,19 @@
     }
   ],
   "objetivo_solicitado": {
+    "desde": 51509,
+    "hasta": 56508,
+    "lineas": 5000,
+    "lineas_revisadas": 2889,
+    "estado": "revision_editorial_parcial",
+    "registros": 2271,
+    "registros_recuperados_de_commits_previos": 1332,
+    "reutilizaciones_explicitas_recuperadas": 247,
+    "reutilizaciones_nuevas_verificadas": 939,
+    "encabezados": 303,
+    "qa": "ISO PSN SHA-256 confirmado; 7 CSV previos cotejados por cantidad y hash ordenado de claves línea/recurso/evento/offset. Delta local +2348. 939 coincidencias completas evento/texto/orden entre talk15 y talk16, delta línea +1650, offset +0x100. Sin revisión lingüística independiente de las 939 propuestas heredadas, sin reinserción."
+  },
+  "objetivo_anterior": {
     "desde": 49928,
     "hasta": 54927,
     "lineas": 5000,
@@ -156,27 +169,6 @@
     ],
     "qa": "ISO SHA-256 confirmado, extracción CP932 directa de talk12 y script12. Ancla de la línea 49927 en offset 0x168CA; delta +2352 en la reconstrucción de este turno, frente a +2348 previamente documentado. 1275 claves únicas, 1 marcador preservado, hash 1409880541. Sin reinserción."
   },
-  "objetivo_anterior": {
-    "desde": 44928,
-    "hasta": 49927,
-    "lineas": 5000,
-    "lineas_revisadas": 5000,
-    "estado": "revision_editorial_completa",
-    "registros": 3484,
-    "traducciones_nuevas": 940,
-    "reutilizaciones_y_adaptaciones_exactas": 2544,
-    "archivos": [
-      "avance_44928_46393_es.csv",
-      "avance_46394_46628_es.csv",
-      "avance_46629_46846_es.csv",
-      "avance_46847_46951_es.csv",
-      "avance_46952_47081_es.csv",
-      "avance_47082_47289_es.csv",
-      "avance_47290_47355_es.csv",
-      "avance_47356_49927_es.csv"
-    ],
-    "qa": "ISO japonesa SHA-256 confirmado localmente; SCRIPTPACK.DAT, tabla de eventos y extracción CP932 de talk11, script11 y talk12; índice reconstruido con ancla 44925 y delta histórico +2348; igualdad de textos japoneses, IDs y diferencias de offset cotejados. 3484 claves y líneas únicas; 17 registros con marcadores preservados. Sin reinserción."
-  },
-  "reutilizacion_exacta_acumulada_identificada": 24313,
-  "nota_ultimo_lote": "Avance parcial de 1581/5000 líneas de referencia, 1275 registros (745 traducciones inéditas, 1 razón social conservada, 529 coincidencias japonesas verificadas). 151 encabezados. Terminado talk12 y script12; faltan 3419 líneas del objetivo. talk15 y talk16 contienen muchos registros inéditos; no contabilizados. Reconciliación histórica pendiente, cambio del delta local +2352 respecto al +2348 anterior registrado explícitamente. Nombres ficticios, voces y tratamientos provisionales; no reinserción ni PPSSPP."
+  "reutilizacion_exacta_acumulada_identificada": 25499,
+  "nota_ultimo_lote": "Reconciliación de 1650 líneas ya publicadas pero no reflejadas en progreso.json (1332 registros, 155 encabezados, 247 notas explícitas de repetición) y 1239 líneas nuevas de cobertura (939 reutilizaciones, 148 encabezados). No se afirma QA lingüístico global. Se conservan las propuestas existentes."
 }
