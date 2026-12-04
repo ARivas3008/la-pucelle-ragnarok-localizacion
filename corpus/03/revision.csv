@@ -376,7 +376,7 @@
 2517,Este ambiente…,revisado,"Revisión contextual frente al japonés; naturalidad, tono y sintaxis cotejados.",
 2518,"Me da muchísimo miedo, la verdad, pero…",revisado,"Revisión contextual frente al japonés; naturalidad, tono y sintaxis cotejados.",
 2519,¡No pienso perder!,revisado,"Revisión contextual frente al japonés; naturalidad, tono y sintaxis cotejados.",
-2520,"¡No sé ni qué clase de monstruo es, pero no voy a dejar que me gane alguien con semejante cara de despreocupado!",revisado,Acento en la incongruencia entre apariencia bobalicona y amenaza.,
+2520,"¡No sé qué clase de monstruo es, pero no pienso perder contra alguien con esa cara tan despreocupada!",revisado,Acento en la incongruencia entre apariencia bobalicona y amenaza. | Cotejo transversal 04: Naturalidad de ノンキな顔; conserva negación enfática y tono desafiante.,entrada.csv; contexto y paralelos del corpus
 2521,"Por lo visto, algunos son venenosos.",revisado,Inicio de serie de observaciones tácticas de Alouette.,
 2522,Tengamos cuidado.,revisado,気をつけましょう es exhortación inclusiva.,
 2523,Parece que algunos también chupan sangre.,revisado,Alerta táctica; sujeto elíptico.,
@@ -385,7 +385,7 @@
 2526,"¡Mucho cuidado, todos!",revisado,Se evita el regionalismo «tened» y se mantiene la exhortación colectiva.,
 2527,Es un enemigo complicado: ataca con magia.,revisado,No atribuir plural a un solo monstruo.,
 2528,¡Un descuido y podríamos acabar mucho peor que con unas simples quemaduras!,revisado,"Revisión contextual frente al japonés; naturalidad, tono y sintaxis cotejados.",
-2529,Ese sombrero parece capaz de manejar magia muy poderosa.,revisado,"Se conserva あの帽子 como sujeto, sin atribuir sin pruebas el poder a quien lo lleva.",
+2529,Ese sombrero parece capaz de lanzar hechizos muy potentes.,revisado,"Se conserva あの帽子 como sujeto, sin atribuir sin pruebas el poder a quien lo lleva. | Cotejo transversal 04: あつかえる: emplear magia, no manejarla literalmente.",entrada.csv; contexto y paralelos del corpus
 2530,¡No podemos bajar la guardia!,revisado,"Revisión contextual frente al japonés; naturalidad, tono y sintaxis cotejados.",
 2531,Sus garras afiladas causan mucho daño. Hay que tener cuidado…,revisado,"Revisión contextual frente al japonés; naturalidad, tono y sintaxis cotejados.",
 2532,¡Pero qué bonito es…!,revisado,Admiración sincera de Alouette pese al peligro.,
@@ -395,7 +395,7 @@
 2536,"Me gustaría verlo, aunque solo fuera un poquito…",revisado,"Revisión contextual frente al japonés; naturalidad, tono y sintaxis cotejados.",
 2537,"Como está metido en esa caja, parece tener una defensa considerable.",revisado,Mecánica defensiva sin inventar cifras.,
 2538,Vayamos sin precipitarnos.,revisado,"Revisión contextual frente al japonés; naturalidad, tono y sintaxis cotejados.",
-2539,"Tiene un aspecto muy divertido, pero parece que sus ataques cubren un área enorme.",revisado,"攻撃範囲 se refiere al alcance/área, no al atuendo.",
+2539,"Tiene un aspecto muy divertido, pero parece que sus ataques abarcan una zona muy amplia.",revisado,"攻撃範囲 se refiere al alcance/área, no al atuendo. | Cotejo transversal 04: 広い indica amplitud, no necesariamente una extensión enorme.",entrada.csv; contexto y paralelos del corpus
 2540,¡No conviene confiarse!,revisado,"Revisión contextual frente al japonés; naturalidad, tono y sintaxis cotejados.",
 2541,"Como es una ballena, parece que tiene técnicas para controlar el agua.",revisado,"Evita calco «las ballenas, al ser ballenas».",
 2542,El agua salada se queda pegada a todo… Qué fastidio.,revisado,ベタベタ describe sensación pegajosa; humor de Alouette.,
