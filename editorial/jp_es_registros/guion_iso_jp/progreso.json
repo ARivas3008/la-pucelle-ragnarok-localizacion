@@ -234,11 +234,11 @@
   "revision_literaria": {
     "estado": "en_curso",
     "universo_provisional_propuestas_es": 46999,
-    "registros_cotejados_en_lotes_literarios": 4542,
-    "registros_corregidos": 1481,
-    "registros_conservados": 3061,
-    "porcentaje": 9.664035405008617,
-    "pendientes": 42457,
+    "registros_cotejados_en_lotes_literarios": 8116,
+    "registros_corregidos": 2745,
+    "registros_conservados": 5371,
+    "porcentaje": 17.26845252026639,
+    "pendientes": 38883,
     "criterio": "Cotejo de escena completa JP y propuesta ES, sentido, continuidad, registro, ortografía y terminología. No certifica hablantes, visibilidad ni reinserción.",
     "lotes": [
       {
@@ -407,6 +407,83 @@
         "desde_linea_canonica": 5880,
         "hasta_linea_canonica": 6099,
         "estado": "cotejo_literario_provisional_no_insertar"
+      },
+      {
+        "id": "LIT-B01-014",
+        "archivo": "revision_literaria/LIT-B01-014_06102_06533.csv",
+        "blob_sha": "cdd3c5d1f5d4f44f2295ef52aedb430581425d14",
+        "registros": 414,
+        "corregidos": 175,
+        "conservados": 239,
+        "desde_linea_canonica": 6102,
+        "hasta_linea_canonica": 6533,
+        "estado": "cotejo_literario_provisional_no_insertar"
+      },
+      {
+        "id": "LIT-B01-015a",
+        "archivo": "revision_literaria/LIT-B01-015a_equivalencias_06540_9884.csv",
+        "blob_sha": "2164828130f092e5eb8d55f0173e31b1285c5d4e",
+        "registros": 2109,
+        "corregidos": 668,
+        "conservados": 1441,
+        "desde_linea_canonica": 6540,
+        "hasta_linea_canonica": 9884,
+        "estado": "equivalencia_evento_jp_verificada_no_insertar"
+      },
+      {
+        "id": "LIT-B01-015b",
+        "archivo": "revision_literaria/LIT-B01-015b_equivalencias_09905_9923.csv",
+        "blob_sha": "e54c7e9bc9ac6158946bd3a9f8b9a4464d1e57d9",
+        "registros": 17,
+        "corregidos": 7,
+        "conservados": 10,
+        "desde_linea_canonica": 9905,
+        "hasta_linea_canonica": 9923,
+        "estado": "equivalencia_evento_jp_verificada_no_insertar"
+      },
+      {
+        "id": "LIT-B01-015c",
+        "archivo": "revision_literaria/LIT-B01-015c_equivalencias_10759_11101.csv",
+        "blob_sha": "476cd6d70d5b7c5d17ac84f7d800dff4c695e5b2",
+        "registros": 211,
+        "corregidos": 49,
+        "conservados": 162,
+        "desde_linea_canonica": 10759,
+        "hasta_linea_canonica": 11101,
+        "estado": "equivalencia_evento_jp_verificada_no_insertar"
+      },
+      {
+        "id": "LIT-B01-016",
+        "archivo": "revision_literaria/LIT-B01-016_09887_10162.csv",
+        "blob_sha": "0d41bdbf4a329258ab1770f7c2ebc99498d93527",
+        "registros": 247,
+        "corregidos": 93,
+        "conservados": 154,
+        "desde_linea_canonica": 9887,
+        "hasta_linea_canonica": 10162,
+        "estado": "cotejo_literario_provisional_no_insertar"
+      },
+      {
+        "id": "LIT-B01-017",
+        "archivo": "revision_literaria/LIT-B01-017_10165_10466.csv",
+        "blob_sha": "979620963020dd4ae92de008990e1f6ad8510b47",
+        "registros": 300,
+        "corregidos": 123,
+        "conservados": 177,
+        "desde_linea_canonica": 10165,
+        "hasta_linea_canonica": 10466,
+        "estado": "cotejo_literario_provisional_no_insertar"
+      },
+      {
+        "id": "LIT-B01-018",
+        "archivo": "revision_literaria/LIT-B01-018_10469_10752.csv",
+        "blob_sha": "ca5a4c70814d48b44b7c239b9e6b3e9b34d892fc",
+        "registros": 276,
+        "corregidos": 149,
+        "conservados": 127,
+        "desde_linea_canonica": 10469,
+        "hasta_linea_canonica": 10752,
+        "estado": "cotejo_literario_provisional_no_insertar"
       }
     ],
     "pendiente_terminologia": "Soberano/a de los Demonios para 魔王, provisional hasta normalización global y comprobación de espacio; no sustituir ciegamente títulos distintos.",
@@ -418,44 +495,52 @@
       "registros_ordinales_hasta": 10000,
       "linea_canonica_inicio": 7,
       "linea_canonica_fin": 14444,
-      "registros_cotejados": 4199,
-      "registros_pendientes": 5801,
+      "registros_cotejados": 7773,
+      "registros_pendientes": 2227,
       "estado": "en_revision",
       "grupos_contiguos_fuente": 2211,
       "secuencias_evento_distintas": 966,
       "registros_en_secuencias_distintas": 5712,
       "nota": "Las cifras de repetición son análisis del índice japonés, no revisiones literarias. LIT-001 es independiente del bloque 1.",
-      "porcentaje": 41.99
+      "porcentaje": 77.73
     },
     "siguiente": {
-      "ordinal": 4200,
-      "linea_canonica": 6102,
-      "recurso": "ISO/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk01_jp.dat",
-      "evento": "103",
-      "offset_hex": "0001E4B0"
+      "ordinal": 7774,
+      "linea_canonica": 11102,
+      "recurso": "ISO/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk03_jp.dat",
+      "evento": "201607",
+      "offset_hex": "0000A18B"
     },
     "ultima_ventana": {
-      "desde_linea_canonica": 5464,
-      "hasta_linea_canonica": 6099,
-      "lineas_fisicas": 636,
-      "registros": 544,
-      "corregidos": 213,
-      "conservados": 331,
+      "desde_linea_canonica": 6102,
+      "hasta_linea_canonica": 11101,
+      "lineas_fisicas": 5000,
+      "registros": 3574,
+      "corregidos": 1264,
+      "conservados": 2310,
+      "cotejo_directo": 1146,
+      "equivalencias_verificadas": 2428,
+      "grupos_contiguos": 708,
       "estado": "cotejada_no_insertar",
       "archivos": [
-        "revision_literaria/LIT-B01-012_05464_05877.csv",
-        "revision_literaria/LIT-B01-013_05880_06099.csv"
+        "revision_literaria/LIT-B01-014_06102_06533.csv",
+        "revision_literaria/LIT-B01-015a_equivalencias_06540_9884.csv",
+        "revision_literaria/LIT-B01-015b_equivalencias_09905_9923.csv",
+        "revision_literaria/LIT-B01-015c_equivalencias_10759_11101.csv",
+        "revision_literaria/LIT-B01-016_09887_10162.csv",
+        "revision_literaria/LIT-B01-017_10165_10466.csv",
+        "revision_literaria/LIT-B01-018_10469_10752.csv"
       ],
       "qa": {
-        "claves_unicas": 544,
-        "hash_claves_uint32": 796433370,
-        "hash_marcadores_por_linea_uint32": 3267687737,
+        "claves_unicas": 3574,
+        "hash_claves_uint32": 337274215,
+        "hash_marcadores_por_linea_uint32": 161161347,
         "coincidencia_indice_jp": true,
         "coincidencia_marcadores_jp": true,
         "reinsercion": false,
         "ppsspp": false
       },
-      "nota": "Cotejo directo del JP de Fátima, Mont Blanc, presentación de protagonistas y tutoriales. Terminología provisional, pendiente de comprobación de hablantes y visibilidad."
+      "nota": "2337 registros reutilizados de eventos JP idénticos con número de evento coincidente; 91 de variantes narrativas y reconciliación idénticas dentro de la ventana. Última intervención continúa en 11102, contexto comprobado sin contarla. Glosario provisional, hablantes y visibilidad pendientes."
     }
   }
 }
