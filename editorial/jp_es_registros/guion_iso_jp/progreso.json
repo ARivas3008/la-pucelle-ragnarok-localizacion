@@ -234,11 +234,11 @@
   "revision_literaria": {
     "estado": "en_curso",
     "universo_provisional_propuestas_es": 46999,
-    "registros_cotejados_en_lotes_literarios": 10357,
-    "registros_corregidos": 3451,
-    "registros_conservados": 6906,
-    "porcentaje": 22.03663907742718,
-    "pendientes": 36642,
+    "registros_cotejados_en_lotes_literarios": 10530,
+    "registros_corregidos": 3479,
+    "registros_conservados": 7051,
+    "porcentaje": 22.4047320155748,
+    "pendientes": 36469,
     "criterio": "Cotejo de escena completa JP y propuesta ES, sentido, continuidad, registro, ortografía y terminología. No certifica hablantes, visibilidad ni reinserción.",
     "lotes": [
       {
@@ -572,6 +572,34 @@
           ],
           "nota": "Índice compacto pendiente de comprobación independiente; no reinserción ni prueba visual."
         }
+      },
+      {
+        "id": "LIT-B02-001",
+        "archivo": "revision_literaria/LIT-B02-001_14461_14639.csv",
+        "commit": "cd18b864a2fccfa81b01c5a72b10855716fc8771",
+        "blob_sha": "08d5226ecf1430ef739e4e8e14f52ee11c2c8b40",
+        "registros": 173,
+        "corregidos": 28,
+        "conservados": 145,
+        "desde_linea_canonica": 14461,
+        "hasta_linea_canonica": 14639,
+        "estado": "cotejo_literario_provisional_no_insertar",
+        "qa": {
+          "claves_unicas": 173,
+          "propuestas_vacias": 0,
+          "marcadores_es_sin_diferencias": true,
+          "csv_remoto_identico": true,
+          "eventos_cp932_leidos": [
+            304,
+            305,
+            306,
+            307
+          ],
+          "alertas": [
+            "Kinoko Jiru / Caldo de setas: cotejar denominación del objeto y mapa.",
+            "Comprobar resegmentación de intervenciones largas; no reinserción ni PPSSPP."
+          ]
+        }
       }
     ],
     "pendiente_terminologia": "Soberano/a de los Demonios para 魔王, provisional hasta normalización global y comprobación de espacio; no sustituir ciegamente títulos distintos.",
@@ -582,31 +610,32 @@
       "registros_ordinales_desde": 10001,
       "registros_ordinales_hasta": 20000,
       "linea_canonica_inicio": 14445,
-      "registros_cotejados": 14,
-      "registros_pendientes": 9986,
-      "porcentaje": 0.14,
+      "registros_cotejados": 187,
+      "registros_pendientes": 9813,
+      "porcentaje": 1.87,
       "estado": "en_revision"
     },
     "siguiente": {
-      "ordinal": 10015,
-      "linea_canonica": 14461,
+      "ordinal": 10188,
+      "linea_canonica": 14642,
       "recurso": "ISO/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk03_jp.dat",
-      "evento": "304",
-      "offset_hex": "0001DE4F"
+      "evento": "0",
+      "offset_hex": "0001F4E3"
     },
     "ultima_ventana": {
       "desde_linea_canonica": 14267,
       "hasta_linea_canonica": 19266,
-      "ultima_linea_textual_revisada": 14458,
-      "lineas_fisicas_tramo": 192,
-      "registros": 190,
-      "corregidos": 39,
-      "conservados": 151,
-      "cotejo_directo": 190,
+      "ultima_linea_textual_revisada": 14639,
+      "lineas_fisicas_tramo": 373,
+      "registros": 363,
+      "corregidos": 67,
+      "conservados": 296,
+      "cotejo_directo": 363,
       "equivalencias_verificadas": 0,
       "estado": "parcial_no_insertar",
       "archivos": [
-        "revision_literaria/LIT-B01-021_14267_14458.csv"
+        "revision_literaria/LIT-B01-021_14267_14458.csv",
+        "revision_literaria/LIT-B02-001_14461_14639.csv"
       ]
     },
     "ventana_anterior": {
