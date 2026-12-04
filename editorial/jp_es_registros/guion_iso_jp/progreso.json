@@ -2,23 +2,25 @@
   "fuente": "GAME_SCRIPT_JP.txt",
   "sha256_iso_fuente_documentado": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
   "lineas_totales_fuente": 64263,
-  "lineas_fuente_revisadas_hasta": 56508,
+  "lineas_fuente_revisadas_hasta": 61508,
   "lineas_por_bloque": 5000,
-  "registros_es_consolidados": 39630,
-  "eventos_consolidados": 8376,
+  "registros_es_consolidados": 44283,
+  "eventos_consolidados": 8541,
   "lote_anterior": {
-    "desde": 56316,
-    "hasta": 56508,
-    "archivo": "avance_56316_56508_es.csv",
-    "commit": "a61ef922cf5f0753fd737da0e721d7c4749aca9d",
-    "ultimo_offset": "0000F497"
+    "desde": 61292,
+    "hasta": 61508,
+    "archivo": "avance_61292_61508_es.csv",
+    "commit": "0e11cd3127bbba9a0a7322a9c5c52434fd195678",
+    "ultimo_offset": "0001D61B"
   },
   "siguiente_bloque": {
-    "desde": 56509,
-    "hasta": 61508,
-    "primer_evento": "1708",
-    "primer_offset": "0000F4BB",
-    "nota": "Continuar talk17_jp.dat en mitad del evento 1708; cotejar contexto anterior y posterior. Faltan 7755 líneas del guion de referencia."
+    "desde": 61509,
+    "hasta": 64263,
+    "hasta_indice_reconstruido": 64267,
+    "primer_recurso": "ISO_START/attach.dat",
+    "primer_evento": "",
+    "primer_offset": "0001D649",
+    "nota": "Completar attach y demás tablas; reconciliar diferencia de cuatro líneas con GAME_SCRIPT_JP histórico. 2755 líneas pendientes según contador histórico; 2759 según reconstrucción."
   },
   "registros_historicos_no_alineados": 185,
   "alcance": "ISO japonesa; DLC pendientes de extracción/alineación",
@@ -36,24 +38,24 @@
     "ppsspp": false,
     "hablantes_confirmados": false,
     "nota_eventos": "Número de encabezados de evento traducidos, no IDs numéricos distintos; algunos eventos se repiten en el recurso con otros offsets.",
-    "nota_visibilidad": "87 registros explícitamente marcados requiere_validacion_visibilidad en último lote; no se presupone que otros sean visibles; pendientes de cotejo técnico.",
-    "nota_unicidad_ultimo_lote": "4044 claves recurso/offset y líneas únicas, secuencia cotejada contra ISO CP932 con hash 138448676. 5 marcadores ♪ conservados. No auditoría global."
+    "nota_visibilidad": "2704 registros explícitamente marcados requieren validación de visibilidad, incluidos 2617 de attach.dat del último objetivo.",
+    "nota_unicidad_ultimo_lote": "4653 claves recurso/offset y líneas únicas; hash 1635410512; 132 ￥ y 84 ♪ conservados. No auditoría global."
   },
   "publicacion": "Solo propuestas españolas y metadatos; no se copia el guion japonés íntegro ni la ISO.",
   "ventana_actual": {
-    "numero": 12,
-    "desde": 55463,
-    "hasta": 60462,
+    "numero": 13,
+    "desde": 60463,
+    "hasta": 64263,
     "lineas_revisadas": 1046,
-    "estado": "en_revision"
+    "estado": "en_revision_indice_provisional"
   },
-  "registros_pendientes_visibilidad_identificados": 87,
-  "registros_propuesta_editorial": 39542,
+  "registros_pendientes_visibilidad_identificados": 2704,
+  "registros_propuesta_editorial": 41578,
   "auditoria_acumulada": {
     "registros_anteriores_verificados": 1506,
     "duplicados_anteriores": 0,
-    "registros_nuevos_desde_auditoria": 38124,
-    "rango_contiguo": "1-56508",
+    "registros_nuevos_desde_auditoria": 42777,
+    "rango_contiguo": "1-61508 (índice reconstruido provisional para tablas)",
     "nota": "Identificadores únicos por recurso y offset en cada lote; comprobación global anterior hasta línea 2029."
   },
   "ventanas_completadas": [
@@ -142,9 +144,46 @@
       "lineas_revisadas": 5000,
       "estado": "revision_editorial_completa",
       "nota": "Cobertura editorial provisional; QA global pendiente."
+    },
+    {
+      "numero": 12,
+      "desde": 55463,
+      "hasta": 60462,
+      "lineas_revisadas": 5000,
+      "estado": "cobertura_editorial_provisional_indice_reconstruido",
+      "nota": "Incluye frases de afinidad pendientes de visibilidad y verificación de índice."
     }
   ],
   "objetivo_solicitado": {
+    "desde": 56509,
+    "hasta": 61508,
+    "lineas": 5000,
+    "lineas_revisadas": 5000,
+    "estado": "cobertura_editorial_provisional_indice_reconstruido",
+    "registros": 4653,
+    "registros_publicados_en_este_turno": 4653,
+    "lineas_publicadas_en_este_turno": 5000,
+    "traducciones_nuevas_directas": 1297,
+    "reutilizaciones_nuevas_verificadas": 1139,
+    "adaptaciones_de_plantilla_cotejadas": 2217,
+    "encabezados": 165,
+    "registros_nuevos_pendientes_visibilidad": 2617,
+    "archivos": [
+      "avance_56509_56649_es.csv",
+      "avance_56650_57888_es.csv",
+      "avance_57889_58136_es.csv",
+      "avance_58137_58422_es.csv",
+      "avance_58423_58627_es.csv",
+      "avance_58628_58886_es.csv",
+      "avance_58887_59491_es.csv",
+      "avance_59492_60091_es.csv",
+      "avance_60092_60691_es.csv",
+      "avance_60692_61291_es.csv",
+      "avance_61292_61508_es.csv"
+    ],
+    "qa": "ISO JP CP932; 4653 claves recurso/offset y líneas únicas cotejadas en los CSV remotos contra extracción local, hash de secuencia 1635410512. Conservados 132 ￥ y 84 ♪. 2378 líneas de diálogo/epílogo y 2622 de tabla attach (2617 registros y 5 estructurales). Familias de 200 frases, igualdad exacta entre familias 1 y 2; demás variantes adaptadas, muletillas provisionales. No QA lingüístico independiente, no inserción ni PPSSPP. Índice provisional: reconstrucción termina en 64267 frente a 64263 histórico."
+  },
+  "objetivo_anterior": {
     "desde": 51509,
     "hasta": 56508,
     "lineas": 5000,
@@ -178,26 +217,13 @@
     ],
     "qa": "ISO PSN SHA-256 confirmado; 4044 registros publicados con claves recurso/offset y líneas únicas, orden exacto, hash de secuencia 138448676 cotejado con extracción CP932 local. 5 marcadores ♪ preservados. Reutilización entre talk15/talk16/talk17 por igualdad exacta de evento completo, texto y secuencia. Propuestas heredadas sin revisión lingüística independiente; traducciones directas pendientes de QA lingüístico global. Corte dentro del evento 1708; no reinserción ni PPSSPP."
   },
-  "objetivo_anterior": {
-    "desde": 49928,
-    "hasta": 54927,
-    "lineas": 5000,
-    "lineas_revisadas": 1581,
-    "estado": "revision_editorial_parcial",
-    "registros": 1275,
-    "traducciones_nuevas": 745,
-    "nombres_conservados": 1,
-    "reutilizaciones_y_adaptaciones_exactas": 529,
-    "archivos": [
-      "avance_49928_50744_es.csv",
-      "avance_50745_50894_es.csv",
-      "avance_50895_51082_es.csv",
-      "avance_51083_51244_es.csv",
-      "avance_51245_51398_es.csv",
-      "avance_51399_51508_es.csv"
-    ],
-    "qa": "ISO SHA-256 confirmado, extracción CP932 directa de talk12 y script12. Ancla de la línea 49927 en offset 0x168CA; delta +2352 en la reconstrucción de este turno, frente a +2348 previamente documentado. 1275 claves únicas, 1 marcador preservado, hash 1409880541. Sin reinserción."
-  },
-  "reutilizacion_exacta_acumulada_identificada": 26438,
-  "nota_ultimo_lote": "Objetivo 51509–56508 completo: 1650 líneas recuperadas ya publicadas, 3350 líneas nuevas publicadas (834 traducciones directas, 1878 reutilizaciones exactas de eventos completos); 468 encabezados. Total 56508/64263 líneas (87,93 %). Voces inferidas y títulos demoníacos provisionales; no reinserción ni PPSSPP."
+  "reutilizacion_exacta_acumulada_identificada": 27577,
+  "nota_ultimo_lote": "5000 líneas nuevas del índice reconstruido: 4653 registros (1297 traducciones directas, 1139 reutilizaciones exactas, 2217 adaptaciones de plantilla), 165 encabezados. Progreso provisional 61508/64263 (95,71 %); reconstrucción 61508/64267 (95,71 %).",
+  "indice_reconstruido": {
+    "lineas_totales": 64267,
+    "lineas_pendientes": 2759,
+    "delta_total_historico": 4,
+    "estado": "pendiente_reconciliacion",
+    "nota": "Conservar contador histórico de 64263 para comparación, pero no declarar cierre al 100% antes de reconciliar."
+  }
 }
