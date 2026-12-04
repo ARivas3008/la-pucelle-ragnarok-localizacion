@@ -234,11 +234,11 @@
   "revision_literaria": {
     "estado": "en_curso",
     "universo_provisional_propuestas_es": 46999,
-    "registros_cotejados_en_lotes_literarios": 10047,
-    "registros_corregidos": 3379,
-    "registros_conservados": 6668,
-    "porcentaje": 21.37705057554416,
-    "pendientes": 36952,
+    "registros_cotejados_en_lotes_literarios": 10167,
+    "registros_corregidos": 3412,
+    "registros_conservados": 6755,
+    "porcentaje": 21.632375156918233,
+    "pendientes": 36832,
     "criterio": "Cotejo de escena completa JP y propuesta ES, sentido, continuidad, registro, ortografía y terminología. No certifica hablantes, visibilidad ni reinserción.",
     "lotes": [
       {
@@ -511,6 +511,37 @@
           "indice_canonico_archivo_leido": false,
           "nota": "Índice compacto devolvió contenido vacío por el conector; numeración verificada por correspondencia exacta de los 1931 registros literarios fuente 2698–5738, offset y evento, anclada a línea 11102 de progreso. Equivalencia de cabecera y datos CP932 desde ISO original; no prueba visual ni atribución de hablantes."
         }
+      },
+      {
+        "id": "LIT-B01-020",
+        "archivo": "revision_literaria/LIT-B01-020_14145_14264.csv",
+        "commit": "7e68c6bdda8bdb7485033f6a15b5d28350451af0",
+        "blob_sha": "9d75a29b1d203c1daf9265bfa8551850d7781f29",
+        "registros": 120,
+        "corregidos": 33,
+        "conservados": 87,
+        "desde_linea_canonica": 14145,
+        "hasta_linea_canonica": 14264,
+        "estado": "cotejo_literario_provisional_no_insertar",
+        "qa": {
+          "registros_indexados": 120,
+          "claves_unicas": 120,
+          "propuestas_vacias": 0,
+          "marcadores_es_sin_diferencias": true,
+          "csv_remoto_identico": true,
+          "evento_cp932_cotejado_completo": true,
+          "indice_canonico_archivo_leido": false,
+          "alertas": [
+            {
+              "recurso": "talk03_jp.dat",
+              "evento": "301",
+              "offset_hex": "0001C0B9",
+              "tipo": "cadena_puntuacion_no_indexada",
+              "nota": "Reacción de sorpresa formada exclusivamente por signos de puntuación; conservar bytes originales y comprobar visibilidad y cobertura en auditoría de extracción. No contabilizada como registro editorial."
+            }
+          ],
+          "nota": "120 propuestas de fuente cotejadas con el evento completo de la ISO; no validación visual ni reinserción. Numeración histórica alineada con ancla anterior; pendiente cotejo del índice compacto."
+        }
       }
     ],
     "pendiente_terminologia": "Soberano/a de los Demonios para 魔王, provisional hasta normalización global y comprobación de espacio; no sustituir ciegamente títulos distintos.",
@@ -522,36 +553,37 @@
       "registros_ordinales_hasta": 10000,
       "linea_canonica_inicio": 7,
       "linea_canonica_fin": 14444,
-      "registros_cotejados": 9704,
-      "registros_pendientes": 296,
+      "registros_cotejados": 9824,
+      "registros_pendientes": 176,
       "estado": "en_revision",
       "grupos_contiguos_fuente": 2211,
       "secuencias_evento_distintas": 966,
       "registros_en_secuencias_distintas": 5712,
       "nota": "Las cifras de repetición son análisis del índice japonés, no revisiones literarias. LIT-001 es independiente del bloque 1.",
-      "porcentaje": 97.04
+      "porcentaje": 98.24
     },
     "siguiente": {
-      "ordinal": 9705,
-      "linea_canonica": 14145,
+      "ordinal": 9825,
+      "linea_canonica": 14267,
       "recurso": "ISO/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk03_jp.dat",
-      "evento": "301",
-      "offset_hex": "0001B7CD",
-      "nota": "Líneas 14143–14144 estructurales; primer evento distinto, cotejo directo necesario."
+      "evento": "302",
+      "offset_hex": "0001C725",
+      "nota": "Líneas 14265–14266 estructurales; continuar evento 302."
     },
     "ultima_ventana": {
       "desde_linea_canonica": 11102,
       "hasta_linea_canonica": 16101,
-      "ultima_linea_textual_revisada": 14142,
-      "lineas_fisicas_tramo": 3041,
-      "registros": 1931,
-      "corregidos": 634,
-      "conservados": 1297,
-      "cotejo_directo": 0,
+      "ultima_linea_textual_revisada": 14264,
+      "lineas_fisicas_tramo": 3163,
+      "registros": 2051,
+      "corregidos": 667,
+      "conservados": 1384,
+      "cotejo_directo": 120,
       "equivalencias_verificadas": 1931,
       "estado": "parcial_no_insertar",
       "archivos": [
-        "revision_literaria/LIT-B01-019_equivalencias_11102_14142.csv"
+        "revision_literaria/LIT-B01-019_equivalencias_11102_14142.csv",
+        "revision_literaria/LIT-B01-020_14145_14264.csv"
       ],
       "qa": {
         "claves_unicas": 1931,
@@ -568,7 +600,26 @@
         "indice_canonico_archivo_leido": false,
         "nota": "Índice compacto devolvió contenido vacío por el conector; numeración verificada por correspondencia exacta de los 1931 registros literarios fuente 2698–5738, offset y evento, anclada a línea 11102 de progreso. Equivalencia de cabecera y datos CP932 desde ISO original; no prueba visual ni atribución de hablantes."
       },
-      "nota": "Se detiene al terminar evento 130. No se computa el evento 301 ni el resto de la ventana."
+      "nota": "Ventana parcial; termina al cerrar evento 301. Pendiente desde evento 302 hasta fin de ventana. No se modificó la ISO.",
+      "qa_lote_directo": {
+        "registros_indexados": 120,
+        "claves_unicas": 120,
+        "propuestas_vacias": 0,
+        "marcadores_es_sin_diferencias": true,
+        "csv_remoto_identico": true,
+        "evento_cp932_cotejado_completo": true,
+        "indice_canonico_archivo_leido": false,
+        "alertas": [
+          {
+            "recurso": "talk03_jp.dat",
+            "evento": "301",
+            "offset_hex": "0001C0B9",
+            "tipo": "cadena_puntuacion_no_indexada",
+            "nota": "Reacción de sorpresa formada exclusivamente por signos de puntuación; conservar bytes originales y comprobar visibilidad y cobertura en auditoría de extracción. No contabilizada como registro editorial."
+          }
+        ],
+        "nota": "120 propuestas de fuente cotejadas con el evento completo de la ISO; no validación visual ni reinserción. Numeración histórica alineada con ancla anterior; pendiente cotejo del índice compacto."
+      }
     },
     "ventana_anterior": {
       "desde_linea_canonica": 6102,
