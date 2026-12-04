@@ -230,5 +230,33 @@
   "coincidencias_manifiesto_pendientes_validacion_contextual": {
     "exactas": 1508,
     "normalizadas": 87
+  },
+  "revision_literaria": {
+    "estado": "en_curso",
+    "universo_provisional_propuestas_es": 46999,
+    "registros_cotejados_en_lotes_literarios": 343,
+    "registros_corregidos": 139,
+    "registros_conservados": 204,
+    "porcentaje": 0.7298027617608885,
+    "pendientes": 46656,
+    "criterio": "Cotejo de escena completa JP y propuesta ES, sentido, continuidad, registro, ortografía y terminología. No certifica hablantes, visibilidad ni reinserción.",
+    "lotes": [
+      {
+        "id": "LIT-001",
+        "eventos": [
+          "talk16:1607",
+          "talk18:1811",
+          "talk18:1812"
+        ],
+        "registros": 343,
+        "corregidos": 139,
+        "conservados": 204,
+        "archivo": "revision_literaria/LIT-001_eventos_1607_1811_1812.csv",
+        "commit": "7b4627e801487b71059dde8006bfc0c60d484f68",
+        "estado": "cotejo_literario_provisional_no_insertar"
+      }
+    ],
+    "pendiente_terminologia": "Soberano/a de los Demonios para 魔王, provisional hasta normalización global y comprobación de espacio; no sustituir ciegamente títulos distintos.",
+    "nota": "Se conserva el corpus base y se crea una capa de revisión por clave recurso/offset; prevalece solo tras consolidación explícita. Numeración canónica = histórica -4 para los eventos de este lote."
   }
 }
