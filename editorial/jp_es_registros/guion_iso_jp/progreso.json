@@ -234,11 +234,11 @@
   "revision_literaria": {
     "estado": "en_curso",
     "universo_provisional_propuestas_es": 46999,
-    "registros_cotejados_en_lotes_literarios": 16494,
-    "registros_corregidos": 5431,
-    "registros_conservados": 11063,
-    "porcentaje": 35.094363709866165,
-    "pendientes": 30505,
+    "registros_cotejados_en_lotes_literarios": 16870,
+    "registros_corregidos": 5521,
+    "registros_conservados": 11349,
+    "porcentaje": 35.894380731504924,
+    "pendientes": 30129,
     "criterio": "Cotejo de escena completa JP y propuesta ES, sentido, continuidad, registro, ortografía y terminología. No certifica hablantes, visibilidad ni reinserción.",
     "lotes": [
       {
@@ -822,6 +822,25 @@
             }
           ]
         }
+      },
+      {
+        "id": "LIT-B02-011",
+        "archivo": "revision_literaria/LIT-B02-011_23184_23563.csv",
+        "commit": "48541dda5a048fe96622e415c423a6fdc028feef",
+        "blob_sha": "8c89c8aece2f2a8c6f4f76e022262f8d774fb09c",
+        "registros": 376,
+        "corregidos": 90,
+        "conservados": 286,
+        "desde_linea_canonica": 23184,
+        "hasta_linea_canonica": 23563,
+        "estado": "cotejo_literario_provisional_no_insertar",
+        "qa": {
+          "claves_unicas": 376,
+          "propuestas_vacias": 0,
+          "marcadores_es_sin_diferencias": true,
+          "csv_remoto_identico": true,
+          "nota": "Cotejo de eventos 510,511,514; 285 intervenciones de secuencias comunes comprobadas en bytes JP y contexto alternativo, sin equiparar eventos completos. Mantener juego calvicie/brillo y segmentación variante 514. Sin prueba visual."
+        }
       }
     ],
     "pendiente_terminologia": "Soberano/a de los Demonios para 魔王, provisional hasta normalización global y comprobación de espacio; no sustituir ciegamente títulos distintos.",
@@ -832,33 +851,34 @@
       "registros_ordinales_desde": 10001,
       "registros_ordinales_hasta": 20000,
       "linea_canonica_inicio": 14445,
-      "registros_cotejados": 6151,
-      "registros_pendientes": 3849,
-      "porcentaje": 61.51,
+      "registros_cotejados": 6527,
+      "registros_pendientes": 3473,
+      "porcentaje": 65.27,
       "estado": "en_revision"
     },
     "siguiente": {
-      "ordinal": 16152,
-      "linea_canonica": 23184,
+      "ordinal": 16528,
+      "linea_canonica": 23566,
       "recurso": "ISO/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk05_jp.dat",
-      "evento": "510",
-      "offset_hex": "0001F413"
+      "evento": "0",
+      "offset_hex": "000226A1"
     },
     "ultima_ventana": {
       "desde_linea_canonica": 19642,
       "hasta_linea_canonica": 24641,
-      "ultima_linea_textual_revisada": 23181,
-      "lineas_fisicas_tramo": 3540,
-      "registros": 2408,
-      "corregidos": 761,
-      "conservados": 1647,
-      "cotejo_directo": 467,
+      "ultima_linea_textual_revisada": 23563,
+      "lineas_fisicas_tramo": 3922,
+      "registros": 2784,
+      "corregidos": 851,
+      "conservados": 1933,
+      "cotejo_directo": 843,
       "equivalencias_verificadas": 1941,
       "estado": "parcial_no_insertar",
       "archivos": [
         "revision_literaria/LIT-B02-008_equivalencias_19642_22698.csv",
         "revision_literaria/LIT-B02-009_22701_22920.csv",
-        "revision_literaria/LIT-B02-010_22923_23181.csv"
+        "revision_literaria/LIT-B02-010_22923_23181.csv",
+        "revision_literaria/LIT-B02-011_23184_23563.csv"
       ]
     },
     "ventana_anterior": {
