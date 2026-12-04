@@ -234,11 +234,11 @@
   "revision_literaria": {
     "estado": "en_curso",
     "universo_provisional_propuestas_es": 46999,
-    "registros_cotejados_en_lotes_literarios": 14086,
-    "registros_corregidos": 4670,
-    "registros_conservados": 9416,
-    "porcentaje": 29.97085044362646,
-    "pendientes": 32913,
+    "registros_cotejados_en_lotes_literarios": 16027,
+    "registros_corregidos": 5306,
+    "registros_conservados": 10721,
+    "porcentaje": 34.10072554735207,
+    "pendientes": 30972,
     "criterio": "Cotejo de escena completa JP y propuesta ES, sentido, continuidad, registro, ortografía y terminología. No certifica hablantes, visibilidad ni reinserción.",
     "lotes": [
       {
@@ -750,6 +750,30 @@
           "desplazamiento_linea": 16960,
           "nota": "Comparación binaria talk05/talk01 de cabeceras y datos de la ISO; correspondencia de cada evento y offset con las 201 filas fuente 2355–2679."
         }
+      },
+      {
+        "id": "LIT-B02-008",
+        "archivo": "revision_literaria/LIT-B02-008_equivalencias_19642_22698.csv",
+        "commit": "bcfbd17e08a046d054e8d340c0dbfa32247b2dd3",
+        "blob_sha": "1613bd5fa6abdb9419b51ecacc2b02f926bd354b",
+        "registros": 1941,
+        "corregidos": 636,
+        "conservados": 1305,
+        "desde_linea_canonica": 19642,
+        "hasta_linea_canonica": 22698,
+        "estado": "equivalencia_evento_jp_verificada_no_insertar",
+        "qa": {
+          "claves_unicas": 1941,
+          "registros_fuente_equivalente": 1941,
+          "propuestas_vacias": 0,
+          "marcadores_es_sin_diferencias": true,
+          "csv_remoto_identico": true,
+          "entradas_cabecera_binaria_identicas": 1009,
+          "bytes_datos_comunes": 78827,
+          "desplazamiento_offset_fuente": "0x80",
+          "desplazamiento_linea": 16960,
+          "nota": "Comparación de cabeceras y datos talk05/talk01 de los recursos originales montados; tramo común limitado por inicio del siguiente evento. Sin prueba visual ni verificación independiente del índice compacto."
+        }
       }
     ],
     "pendiente_terminologia": "Soberano/a de los Demonios para 魔王, provisional hasta normalización global y comprobación de espacio; no sustituir ciegamente títulos distintos.",
@@ -760,19 +784,34 @@
       "registros_ordinales_desde": 10001,
       "registros_ordinales_hasta": 20000,
       "linea_canonica_inicio": 14445,
-      "registros_cotejados": 3743,
-      "registros_pendientes": 6257,
-      "porcentaje": 37.43,
+      "registros_cotejados": 5684,
+      "registros_pendientes": 4316,
+      "porcentaje": 56.84,
       "estado": "en_revision"
     },
     "siguiente": {
-      "ordinal": 13744,
-      "linea_canonica": 19642,
+      "ordinal": 15685,
+      "linea_canonica": 22701,
       "recurso": "ISO/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk05_jp.dat",
-      "evento": "201604",
-      "offset_hex": "00009EE3"
+      "evento": "501",
+      "offset_hex": "0001B6B0"
     },
     "ultima_ventana": {
+      "desde_linea_canonica": 19642,
+      "hasta_linea_canonica": 24641,
+      "ultima_linea_textual_revisada": 22698,
+      "lineas_fisicas_tramo": 3057,
+      "registros": 1941,
+      "corregidos": 636,
+      "conservados": 1305,
+      "cotejo_directo": 0,
+      "equivalencias_verificadas": 1941,
+      "estado": "parcial_no_insertar",
+      "archivos": [
+        "revision_literaria/LIT-B02-008_equivalencias_19642_22698.csv"
+      ]
+    },
+    "ventana_anterior": {
       "desde_linea_canonica": 14642,
       "hasta_linea_canonica": 19641,
       "ultima_linea_textual_revisada": 19639,
@@ -801,22 +840,6 @@
         "corregidos_recontados": 1191,
         "indice_canonico_independiente": false
       }
-    },
-    "ventana_anterior": {
-      "desde_linea_canonica": 14267,
-      "hasta_linea_canonica": 19266,
-      "ultima_linea_textual_revisada": 14639,
-      "lineas_fisicas_tramo": 373,
-      "registros": 363,
-      "corregidos": 67,
-      "conservados": 296,
-      "cotejo_directo": 363,
-      "equivalencias_verificadas": 0,
-      "estado": "parcial_no_insertar",
-      "archivos": [
-        "revision_literaria/LIT-B01-021_14267_14458.csv",
-        "revision_literaria/LIT-B02-001_14461_14639.csv"
-      ]
     },
     "bloques_cerrados": [
       {
