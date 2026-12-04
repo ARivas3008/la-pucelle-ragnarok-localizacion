@@ -234,11 +234,11 @@
   "revision_literaria": {
     "estado": "en_curso",
     "universo_provisional_propuestas_es": 46999,
-    "registros_cotejados_en_lotes_literarios": 702,
-    "registros_corregidos": 238,
-    "registros_conservados": 464,
-    "porcentaje": 1.49364880103832,
-    "pendientes": 46297,
+    "registros_cotejados_en_lotes_literarios": 3998,
+    "registros_corregidos": 1268,
+    "registros_conservados": 2730,
+    "porcentaje": 8.506563969446159,
+    "pendientes": 43001,
     "criterio": "Cotejo de escena completa JP y propuesta ES, sentido, continuidad, registro, ortografía y terminología. No certifica hablantes, visibilidad ni reinserción.",
     "lotes": [
       {
@@ -275,6 +275,116 @@
           },
           "nota": "Cotejo de 359 filas con índice original extraído, sin prueba de visibilidad."
         }
+      },
+      {
+        "id": "LIT-B01-002",
+        "archivo": "revision_literaria/LIT-B01-002_00464_01034.csv",
+        "blob_sha": "b928eaa2cb8d1aa0c814a7fbc41bbf3f08a069d8",
+        "registros": 429,
+        "corregidos": 169,
+        "conservados": 260,
+        "desde_linea_canonica": 464,
+        "hasta_linea_canonica": 1034,
+        "estado": "cotejo_literario_provisional_no_insertar"
+      },
+      {
+        "id": "LIT-B01-003",
+        "archivo": "revision_literaria/LIT-B01-003_01037_01650.csv",
+        "blob_sha": "8b242859e6bc13a64029400bfa8b638c7af34d9a",
+        "registros": 424,
+        "corregidos": 133,
+        "conservados": 291,
+        "desde_linea_canonica": 1037,
+        "hasta_linea_canonica": 1650,
+        "estado": "cotejo_literario_provisional_no_insertar"
+      },
+      {
+        "id": "LIT-B01-004",
+        "archivo": "revision_literaria/LIT-B01-004_01653_02028.csv",
+        "blob_sha": "ccffbf02caa8ad338b3e7a3d9808f48add126688",
+        "registros": 294,
+        "corregidos": 93,
+        "conservados": 201,
+        "desde_linea_canonica": 1653,
+        "hasta_linea_canonica": 2028,
+        "estado": "cotejo_literario_provisional_no_insertar"
+      },
+      {
+        "id": "LIT-B01-005",
+        "archivo": "revision_literaria/LIT-B01-005_02031_02451.csv",
+        "blob_sha": "78c9491bebdb2a4d638692c94ac3aa36720d4e11",
+        "registros": 267,
+        "corregidos": 50,
+        "conservados": 217,
+        "desde_linea_canonica": 2031,
+        "hasta_linea_canonica": 2451,
+        "estado": "cotejo_literario_provisional_no_insertar"
+      },
+      {
+        "id": "LIT-B01-006",
+        "archivo": "revision_literaria/LIT-B01-006_02454_02849.csv",
+        "blob_sha": "8cc77f7db645731515aa16967612b08b952fe609",
+        "registros": 248,
+        "corregidos": 66,
+        "conservados": 182,
+        "desde_linea_canonica": 2454,
+        "hasta_linea_canonica": 2849,
+        "estado": "cotejo_literario_provisional_no_insertar"
+      },
+      {
+        "id": "LIT-B01-007",
+        "archivo": "revision_literaria/LIT-B01-007_02852_03359.csv",
+        "blob_sha": "6f96d75dcd03d74124c0af7f74840b07b25f15d8",
+        "registros": 330,
+        "corregidos": 104,
+        "conservados": 226,
+        "desde_linea_canonica": 2852,
+        "hasta_linea_canonica": 3359,
+        "estado": "cotejo_literario_provisional_no_insertar"
+      },
+      {
+        "id": "LIT-B01-008",
+        "archivo": "revision_literaria/LIT-B01-008_03362_03806.csv",
+        "blob_sha": "ba2d2dbdad15f66c387d3cc3bcc2447e3101c6a3",
+        "registros": 289,
+        "corregidos": 70,
+        "conservados": 219,
+        "desde_linea_canonica": 3362,
+        "hasta_linea_canonica": 3806,
+        "estado": "cotejo_literario_provisional_no_insertar"
+      },
+      {
+        "id": "LIT-B01-009",
+        "archivo": "revision_literaria/LIT-B01-009_03809_04292.csv",
+        "blob_sha": "d36ca367b11be531df5c36cda2f38aaf3724417a",
+        "registros": 294,
+        "corregidos": 83,
+        "conservados": 211,
+        "desde_linea_canonica": 3809,
+        "hasta_linea_canonica": 4292,
+        "estado": "cotejo_literario_provisional_no_insertar"
+      },
+      {
+        "id": "LIT-B01-010",
+        "archivo": "revision_literaria/LIT-B01-010_04295_04793.csv",
+        "blob_sha": "10ec8836bb78c2ff6e329f24b4084ead6c027f8a",
+        "registros": 317,
+        "corregidos": 98,
+        "conservados": 219,
+        "desde_linea_canonica": 4295,
+        "hasta_linea_canonica": 4793,
+        "estado": "cotejo_literario_provisional_no_insertar"
+      },
+      {
+        "id": "LIT-B01-011",
+        "archivo": "revision_literaria/LIT-B01-011_04796_05463.csv",
+        "blob_sha": "69dfdbe270be083329f73abcd79eee0a7bf7c16e",
+        "registros": 404,
+        "corregidos": 164,
+        "conservados": 240,
+        "desde_linea_canonica": 4796,
+        "hasta_linea_canonica": 5463,
+        "estado": "cotejo_literario_provisional_no_insertar"
       }
     ],
     "pendiente_terminologia": "Soberano/a de los Demonios para 魔王, provisional hasta normalización global y comprobación de espacio; no sustituir ciegamente títulos distintos.",
@@ -286,20 +396,61 @@
       "registros_ordinales_hasta": 10000,
       "linea_canonica_inicio": 7,
       "linea_canonica_fin": 14444,
-      "registros_cotejados": 359,
-      "registros_pendientes": 9641,
+      "registros_cotejados": 3655,
+      "registros_pendientes": 6345,
       "estado": "en_revision",
       "grupos_contiguos_fuente": 2211,
       "secuencias_evento_distintas": 966,
       "registros_en_secuencias_distintas": 5712,
-      "nota": "Las cifras de repetición son análisis del índice japonés, no revisiones literarias. LIT-001 es independiente del bloque 1."
+      "nota": "Las cifras de repetición son análisis del índice japonés, no revisiones literarias. LIT-001 es independiente del bloque 1.",
+      "porcentaje": 36.55
     },
     "siguiente": {
-      "ordinal": 360,
-      "linea_canonica": 464,
-      "recurso": "ISO_START/talk00.dat",
-      "evento": "298210",
-      "offset_hex": "00007D7E"
+      "ordinal": 3656,
+      "linea_canonica": 5464,
+      "recurso": "ISO/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk01_jp.dat",
+      "evento": "280301",
+      "offset_hex": "00019A2F"
+    },
+    "ultima_ventana": {
+      "desde_linea_canonica": 464,
+      "hasta_linea_canonica": 5463,
+      "lineas_fisicas": 5000,
+      "registros": 3296,
+      "corregidos": 1030,
+      "conservados": 2266,
+      "grupos_contiguos": 850,
+      "estado": "cotejada_no_insertar",
+      "archivos": [
+        "revision_literaria/LIT-B01-002_00464_01034.csv",
+        "revision_literaria/LIT-B01-003_01037_01650.csv",
+        "revision_literaria/LIT-B01-004_01653_02028.csv",
+        "revision_literaria/LIT-B01-005_02031_02451.csv",
+        "revision_literaria/LIT-B01-006_02454_02849.csv",
+        "revision_literaria/LIT-B01-007_02852_03359.csv",
+        "revision_literaria/LIT-B01-008_03362_03806.csv",
+        "revision_literaria/LIT-B01-009_03809_04292.csv",
+        "revision_literaria/LIT-B01-010_04295_04793.csv",
+        "revision_literaria/LIT-B01-011_04796_05463.csv"
+      ],
+      "qa": {
+        "claves_unicas": 3296,
+        "hash_claves_uint32": 2504316862,
+        "hash_marcadores_por_linea_uint32": 4040231101,
+        "hash_marcadores_fuente_uint32": 4040231101,
+        "marcadores_por_linea_coincidentes": true,
+        "marcadores_preservados_desde_propuesta_base": {
+          "A1": 18,
+          "￥": 10,
+          "△": 3,
+          "♪": 3,
+          "○": 2,
+          "†": 1
+        },
+        "reinsercion": false,
+        "ppsspp": false
+      },
+      "nota": "Último evento 280301 continúa en 5464; se leyó la siguiente línea como contexto, sin contarla como revisada. Títulos, grafías y etiquetas de interfaz siguen provisionales hasta normalización global."
     }
   }
 }
