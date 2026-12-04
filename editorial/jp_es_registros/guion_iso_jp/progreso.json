@@ -234,11 +234,11 @@
   "revision_literaria": {
     "estado": "en_curso",
     "universo_provisional_propuestas_es": 46999,
-    "registros_cotejados_en_lotes_literarios": 17029,
-    "registros_corregidos": 5612,
-    "registros_conservados": 11417,
-    "porcentaje": 36.23268580182557,
-    "pendientes": 29970,
+    "registros_cotejados_en_lotes_literarios": 17594,
+    "registros_corregidos": 5843,
+    "registros_conservados": 11751,
+    "porcentaje": 37.43483903912849,
+    "pendientes": 29405,
     "criterio": "Cotejo de escena completa JP y propuesta ES, sentido, continuidad, registro, ortografía y terminología. No certifica hablantes, visibilidad ni reinserción.",
     "lotes": [
       {
@@ -867,6 +867,29 @@
             }
           ]
         }
+      },
+      {
+        "id": "LIT-B02-013",
+        "archivo": "revision_literaria/LIT-B02-013_equivalencias_23741_24639.csv",
+        "commit": "3024af6008b9053c75c0757813c4d15a4451660d",
+        "blob_sha": "2bb53fe4b6e8ffb40272f35693b0ac39cdb14ae2",
+        "registros": 565,
+        "corregidos": 231,
+        "conservados": 334,
+        "desde_linea_canonica": 23741,
+        "hasta_linea_canonica": 24639,
+        "estado": "equivalencia_evento_jp_verificada_no_insertar",
+        "qa": {
+          "claves_unicas": 565,
+          "propuestas_vacias": 0,
+          "marcadores_es_sin_diferencias": true,
+          "csv_remoto_identico": true,
+          "entradas_cabecera_binaria_identicas": 1009,
+          "bytes_datos_comunes": 78827,
+          "desplazamiento_offset_fuente": "0xC0",
+          "desplazamiento_linea": 21386,
+          "nota": "Comparación local binaria talk06/talk01; 565 filas con evento, offset y línea fuente correspondientes. Límite común antes del evento exclusivo 601."
+        }
       }
     ],
     "pendiente_terminologia": "Soberano/a de los Demonios para 魔王, provisional hasta normalización global y comprobación de espacio; no sustituir ciegamente títulos distintos.",
@@ -877,36 +900,47 @@
       "registros_ordinales_desde": 10001,
       "registros_ordinales_hasta": 20000,
       "linea_canonica_inicio": 14445,
-      "registros_cotejados": 6686,
-      "registros_pendientes": 3314,
-      "porcentaje": 66.86,
+      "registros_cotejados": 7251,
+      "registros_pendientes": 2749,
+      "porcentaje": 72.51,
       "estado": "en_revision"
     },
     "siguiente": {
-      "ordinal": 16687,
-      "linea_canonica": 23741,
+      "ordinal": 17252,
+      "linea_canonica": 24642,
       "recurso": "ISO/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk06_jp.dat",
-      "evento": "201101",
-      "offset_hex": "000082A9"
+      "evento": "206104",
+      "offset_hex": "0000D427"
     },
     "ultima_ventana": {
       "desde_linea_canonica": 19642,
       "hasta_linea_canonica": 24641,
-      "ultima_linea_textual_revisada": 23734,
-      "lineas_fisicas_tramo": 4093,
-      "registros": 2943,
-      "corregidos": 942,
-      "conservados": 2001,
+      "ultima_linea_textual_revisada": 24639,
+      "lineas_fisicas_tramo": 5000,
+      "registros": 3508,
+      "corregidos": 1173,
+      "conservados": 2335,
       "cotejo_directo": 1002,
-      "equivalencias_verificadas": 1941,
-      "estado": "parcial_no_insertar",
+      "equivalencias_verificadas": 2506,
+      "estado": "cobertura_literaria_ventana_completa_pendiente_qa_independiente_no_insertar",
       "archivos": [
         "revision_literaria/LIT-B02-008_equivalencias_19642_22698.csv",
         "revision_literaria/LIT-B02-009_22701_22920.csv",
         "revision_literaria/LIT-B02-010_22923_23181.csv",
         "revision_literaria/LIT-B02-011_23184_23563.csv",
-        "revision_literaria/LIT-B02-012_23566_23734.csv"
-      ]
+        "revision_literaria/LIT-B02-012_23566_23734.csv",
+        "revision_literaria/LIT-B02-013_equivalencias_23741_24639.csv"
+      ],
+      "nota": "Líneas 24640–24641 estructurales según propuestas históricas. Cobertura de ventana 19642–24641; índice canónico independiente pendiente, no prueba visual ni reinserción.",
+      "qa": {
+        "claves_unicas": 3508,
+        "lineas_textuales_unicas": 3508,
+        "registros_vacios": 0,
+        "marcadores_es_discrepantes": 0,
+        "archivos_recuperados": 6,
+        "corregidos_recontados": 1173,
+        "indice_canonico_independiente": false
+      }
     },
     "ventana_anterior": {
       "desde_linea_canonica": 14642,
