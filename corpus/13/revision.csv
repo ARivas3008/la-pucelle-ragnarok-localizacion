@@ -687,12 +687,12 @@
 838,3Una danza seductora transforma al enemigo en un Keukegen.,revisado,"「けうけげん」 es el yōkai 毛羽毛現, una criatura cubierta de pelo; se mantiene el nombre en lugar de inventar «bola de pelo».",https://mizuki.sakaiminato.net/road/road_pages/yokai_home/
 839,Multiplicación,revisado,"増殖: reproducción numérica, no trasplante.",
 840,Se divide para aumentar el número de aliados.,revisado,分裂 para crear compañeros.,
-841,Invocación del dios del pelo,revisado,"髪の神召喚: juego japonés 髪/神, pelo/dios.",
+841,Invocación del dios del cabello,revisado,"髪の神召喚: juego japonés 髪/神, pelo/dios. | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13659.","DLC_00/magic.dat, grupo 841, offset 17774"
 842,3Invoca al dios del cabello para atacar a quienes estén dentro del área.,revisado,Prefijo 3 y alcance.,
-843,Aullido somnífero,revisado,眠りの雄叫び.,
+843,Rugido soporífero,revisado,眠りの雄叫び. | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13661.,"DLC_00/magic.dat, grupo 843, offset 17890"
 844,Grito de guerra,revisado,いくさの雄叫び.,
 845,3Aumenta el ataque de quienes estén dentro del área.,revisado,Se recupera el plural y el prefijo 3.,
-846,Aullido bestial,revisado,ケモノの雄叫び: bramido de una bestia.,
+846,Rugido bestial,revisado,ケモノの雄叫び: bramido de una bestia. | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13665.,"DLC_00/magic.dat, grupo 846, offset 18122"
 847,2Corrompe y daña al enemigo.,revisado,堕落&ダメージ: doble efecto en un objetivo; la MTL inventó el área.,
 848,Golpe de oso,revisado,くまクラッシュ.,
 849,1Un golpe con todas las fuerzas y el peso del cuerpo.,revisado,"全体重: peso corporal, prefijo 1.",
@@ -702,26 +702,26 @@
 853,3Paraliza a quienes estén dentro del área mediante hipnosis.,revisado,"La hipnosis en esta habilidad produce parálisis, no sueño. Prefijo 3.",
 854,Láser de calabaza,revisado,"かぼちゃレーザー, no láser genérico.",
 855,3Ataca a quienes estén dentro del área con un láser de calabaza.,revisado,Prefijo 3.,
-856,¡Bú!,revisado,"わっ!, exclamación para asustar.",
+856,¡Bu!,revisado,"わっ!, exclamación para asustar. | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13675.","DLC_00/magic.dat, grupo 856, offset 18702"
 857,Impide que el enemigo se mueva durante el siguiente turno.,revisado,"次のターン: siguiente turno, no necesariamente el actual.",
-858,¡¡Bú!!,revisado,"Segundo nivel de la exclamación, más enfático.",
-859,¡¡¡Bú!!!,revisado,"Tercer nivel de la exclamación, enfático.",
+858,¡Bu!!,revisado,"Segundo nivel de la exclamación, más enfático. | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13677.","DLC_00/magic.dat, grupo 858, offset 18818"
+859,¡Bu!!!,revisado,"Tercer nivel de la exclamación, enfático. | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13679.","DLC_00/magic.dat, grupo 859, offset 18934"
 860,Un grito aterrador que provoca la muerte del enemigo.,revisado,"死を与える: causa muerte, no únicamente miedo.",
 861,Burbujas de agua,revisado,水の泡.,
 862,3Ataca al enemigo con burbujas de agua.,revisado,Prefijo 3.,
 863,Chorro salino,revisado,"しおふき: rociado de agua salada; en el contexto de la ballena, no un ataque de fuego.",
 864,3Rocía agua salada para curar a quienes estén dentro del área.,revisado,しお: sal/agua salada; cura y prefijo 3.,
-865,Gran maremoto,revisado,"大津波, mayor intensidad respecto de «maremoto».",
-866,Ataca a quienes estén dentro del área con un enorme maremoto.,revisado,大津波: gran ola de tsunami.,
+865,Gran tsunami,revisado,"大津波, mayor intensidad respecto de «maremoto». | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13685.","DLC_00/magic.dat, grupo 865, offset 19282"
+866,Ataca a quienes estén dentro del área con un enorme tsunami.,revisado,大津波: gran ola de tsunami. | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13686.,"DLC_00/magic.dat, grupo 866, offset 19305"
 867,Furia de la tierra,revisado,"大地の怒り, no «estrépito».",
-868,Canción francesa,revisado,"シャンソン: chanson, canción de estilo francés; el efecto duerme.",
+868,Chanson,revisado,"シャンソン: chanson, canción de estilo francés; el efecto duerme. | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13689.","DLC_00/magic.dat, grupo 868, offset 19514"
 869,3Una hermosa voz adormece a quienes estén dentro del área.,revisado,"Se conserva efecto, alcance y prefijo 3.",
 870,Disparo demoledor,revisado,ブレイクショット: ataque de disparo dirigido a puntos vitales.,
 871,3¡Dispara a los puntos vitales de quienes estén dentro del área!,revisado,"急所: puntos vitales, prefijo 3.",
 872,Carambola,revisado,"玉突き: jugada de billar, título conciso.",
 873,¡Dispara a un punto vital del enemigo!,revisado,"急所: punto vital, no solo golpe genérico.",
 874,Canto de la muerte,revisado,死の歌声.,
-875,Una voz hermosa que atrae al enemigo hacia la muerte.,revisado,"誘う: seducir o atraer, no necesariamente arrastrar.",
+875,Una hermosa voz que conduce al enemigo a la muerte.,revisado,"誘う: seducir o atraer, no necesariamente arrastrar. | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13696.","DLC_00/magic.dat, grupo 875, offset 19885"
 876,Beso francés,revisado,フレンチキッス.,
 877,3Un beso encantador que corrompe al enemigo.,revisado,"堕落: corromper, no solo embelesar. Prefijo 3.",
 878,Helicóptero floral,revisado,"花コプター, compuesto de flor y helicóptero.",
@@ -733,12 +733,12 @@
 884,3Cura a quienes estén dentro del área.,revisado,Se conserva alcance y prefijo 3.,
 885,Aliento de setas,revisado,キノコブレス.,
 886,3Un aliento de setas inflige daño y envenena a quienes estén dentro del área.,revisado,"毒&ダメージ: veneno y daño, prefijo 3.",
-887,Invoca espíritus de las setas para atacar a quienes estén dentro del área.,revisado,"キノコの精: espíritus, no setas comunes.",
+887,Invoca al espíritu de las setas para atacar a quienes estén dentro del área.,revisado,"キノコの精: espíritus, no setas comunes. | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13711.","DLC_00/magic.dat, grupo 887, offset 20813"
 888,¿Kiuuu?,revisado,"キュ~?: chillido interrogativo de la criatura, no el adjetivo «adorable».",
 889,3Es tan adorable que corrompe a quienes estén dentro del área.,revisado,El efecto 堕落 es corrupción; prefijo 3.,
 890,Amigos del bosque,revisado,森の仲間たち.,
 891,3Invoca a los amigos del bosque para atacar a quienes estén dentro del área.,revisado,Se conserva alcance y prefijo 3.,
-892,Rugido del Nushi,revisado,ヌシ: nombre fijado en otra habilidad; no «Señor» genérico.,
+892,Rugido del guardián,revisado,ヌシ: nombre fijado en otra habilidad; no «Señor» genérico. | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13716.,"DLC_00/magic.dat, grupo 892, offset 21138"
 893,3Paraliza a quienes estén dentro del área.,revisado,Prefijo 3; efecto explícito.,
 894,Furia del bosque,revisado,森の怒り.,
 895,Plegaria oscura,revisado,闇の祈り.,
@@ -756,8 +756,8 @@
 907,"1Un ataque elegante, como la reverencia de un caballero.",revisado,"礼をするような: gesto de reverencia, prefijo 1.",
 908,Atadura de espuma,revisado,泡しばり: burbujas que inmovilizan.,
 909,Impide que quienes estén dentro del área se muevan durante el siguiente turno.,revisado,Se conserva siguiente turno y área.,
-910,Bombardero musculoso,revisado,マッスゥボンバー: juego cómico de Muscle Bomber.,
-911,1Ataca al enemigo lanzando contra él su musculoso cuerpo.,revisado,Se conserva prefijo 1 y orgullo físico.,
+910,Bombazo muscular,revisado,マッスゥボンバー: juego cómico de Muscle Bomber. | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13739.,"DLC_00/magic.dat, grupo 910, offset 22530"
+911,1Embiste al enemigo con el cuerpo del que tanto presume.,revisado,Se conserva prefijo 1 y orgullo físico. | Pasada 07: Ajuste editorial del japonés paralelo al grupo ISO 13740.,"DLC_00/magic.dat, grupo 911, offset 22553"
 912,Cañón de ondas espirituales,revisado,"波霊砲: cañón de energía espiritual, no simple ola.",
 913,3Ataca a quienes estén dentro del área con energía espiritual.,revisado,Prefijo 3 y alcance.,
 914,Puño furioso del dios demoníaco,revisado,魔神怒轟拳: golpe estruendoso y colérico de una deidad demoníaca.,
