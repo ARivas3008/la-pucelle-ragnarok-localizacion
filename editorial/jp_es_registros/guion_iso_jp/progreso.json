@@ -234,11 +234,11 @@
   "revision_literaria": {
     "estado": "en_curso",
     "universo_provisional_propuestas_es": 46999,
-    "registros_cotejados_en_lotes_literarios": 10702,
-    "registros_corregidos": 3528,
-    "registros_conservados": 7174,
-    "porcentaje": 22.770697248877635,
-    "pendientes": 36297,
+    "registros_cotejados_en_lotes_literarios": 11090,
+    "registros_corregidos": 3622,
+    "registros_conservados": 7468,
+    "porcentaje": 23.596246728653803,
+    "pendientes": 35909,
     "criterio": "Cotejo de escena completa JP y propuesta ES, sentido, continuidad, registro, ortografía y terminología. No certifica hablantes, visibilidad ni reinserción.",
     "lotes": [
       {
@@ -620,6 +620,34 @@
           "iso_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
           "nota": "Lectura CP932 de la secuencia 0/310/311/0 de talk03; no reinserción ni prueba visual."
         }
+      },
+      {
+        "id": "LIT-B02-003",
+        "archivo": "revision_literaria/LIT-B02-003_14822_15227.csv",
+        "commit": "a30a610bd236d8c038bc303f1b4c7562fd07ae34",
+        "blob_sha": "f858d674f4d4e10f7bc8d844882032f9e67536f5",
+        "registros": 388,
+        "corregidos": 94,
+        "conservados": 294,
+        "desde_linea_canonica": 14822,
+        "hasta_linea_canonica": 15227,
+        "estado": "cotejo_literario_provisional_no_insertar",
+        "qa": {
+          "claves_unicas": 388,
+          "propuestas_vacias": 0,
+          "marcadores_es_sin_diferencias": true,
+          "csv_remoto_identico": true,
+          "nota": "Lectura directa CP932 de las rutas 313 y 314, restantes eventos talk03 y 14 textos script03. Repeticiones revisadas en contexto; no contadas aparte como equivalencias. Se tomó avance_14820_15231_es.csv como base más amplia; existen lotes históricos solapados que deben reconciliarse en consolidación.",
+          "alertas": [
+            {
+              "recurso": "talk03_jp.dat",
+              "evento": 314,
+              "offset_hex": "00021D5B",
+              "nota": "Reacción de puntuación original sin registro español; conservar y auditar."
+            },
+            "聖援隊: denominación provisional; verificar glosario y script01."
+          ]
+        }
       }
     ],
     "pendiente_terminologia": "Soberano/a de los Demonios para 魔王, provisional hasta normalización global y comprobación de espacio; no sustituir ciegamente títulos distintos.",
@@ -630,31 +658,32 @@
       "registros_ordinales_desde": 10001,
       "registros_ordinales_hasta": 20000,
       "linea_canonica_inicio": 14445,
-      "registros_cotejados": 359,
-      "registros_pendientes": 9641,
-      "porcentaje": 3.59,
+      "registros_cotejados": 747,
+      "registros_pendientes": 9253,
+      "porcentaje": 7.47,
       "estado": "en_revision"
     },
     "siguiente": {
-      "ordinal": 10360,
-      "linea_canonica": 14822,
-      "recurso": "ISO/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk03_jp.dat",
-      "evento": "313",
-      "offset_hex": "00020B69"
+      "ordinal": 10748,
+      "linea_canonica": 15234,
+      "recurso": "ISO/PSP_GAME/USRDIR/SCRIPTPACK.DAT/talk04_jp.dat",
+      "evento": "201101",
+      "offset_hex": "00008289"
     },
     "ultima_ventana": {
       "desde_linea_canonica": 14642,
       "hasta_linea_canonica": 19641,
-      "ultima_linea_textual_revisada": 14819,
-      "lineas_fisicas_tramo": 178,
-      "registros": 172,
-      "corregidos": 49,
-      "conservados": 123,
-      "cotejo_directo": 172,
+      "ultima_linea_textual_revisada": 15227,
+      "lineas_fisicas_tramo": 586,
+      "registros": 560,
+      "corregidos": 143,
+      "conservados": 417,
+      "cotejo_directo": 560,
       "equivalencias_verificadas": 0,
       "estado": "parcial_no_insertar",
       "archivos": [
-        "revision_literaria/LIT-B02-002_14642_14819.csv"
+        "revision_literaria/LIT-B02-002_14642_14819.csv",
+        "revision_literaria/LIT-B02-003_14822_15227.csv"
       ]
     },
     "ventana_anterior": {
