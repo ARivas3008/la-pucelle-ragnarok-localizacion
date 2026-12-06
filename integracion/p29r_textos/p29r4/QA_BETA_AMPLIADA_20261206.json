@@ -1,0 +1,169 @@
+{
+  "version": "P29R4B experimental",
+  "candidate_sha256": "6ec46bdc9ab4b22718b22cdd8546b43ce587182c85b05f46896708d064858e95",
+  "candidate_size": 611891200,
+  "source_commit": "673ad69405ac1cf115462fc1ee7b93d18d83d5d9",
+  "emulator": "PPSSPP 1.20.4 / OpenGL software",
+  "profile": "fresh; texture replacement disabled; working directory AppDir/bin provides assets; SDL dummy audio",
+  "scope": "New game through white introductions of Culotte, Prier and Alouette; not full campaign. 73 captures include partial text and transitions, not 73 unique approved dialogs.",
+  "tests": {
+    "boot": "PASS",
+    "main_menu": "PASS three Spanish labels fit",
+    "options_open": "PASS",
+    "cursor_mode_change": "PASS A to B",
+    "message_speed_change": "PASS normal to fast",
+    "options_translation": "FAIL Japanese settings remain",
+    "continue_empty": "PASS system load UI displays no data",
+    "new_game": "PASS",
+    "patio_dialogues": "PASS sampled Spanish pages and speaker changes; no overlap/cut observed in completed sampled pages; residual English",
+    "pagination_optimization": "FAIL excessive empty space; orphan page olvide.",
+    "white_intro_translation": "FAIL Japanese Culotte/Prier/Alouette; historical ES clipping not retested",
+    "emulator_savestate_roundtrip": "PASS slot 1: save Alouette line, advance, load same previous line and advance again",
+    "native_save_load": "NOT RUN",
+    "combat": "NOT RUN",
+    "chapter_titles": "NOT RUN",
+    "DLC": "NOT RUN",
+    "audio": "NOT VERIFIED; dummy output; 19 INVALID_VOLUME messages"
+  },
+  "log": {
+    "bad_memory_access_count": 0,
+    "invalid_volume_count": 19,
+    "font_atlas_load_failure_count": 0,
+    "sha256": "7b38a491ea5093b5e727997ec48a7acf7ab32dd4cca1637c66160f921f171933"
+  },
+  "savestate": {
+    "size": 8969647,
+    "sha256": "4e899bc9a44c1e3122c7cd166497754542f5a63d04c938248885132cb8f4dd81",
+    "redistributed": false
+  },
+  "incidents": [
+    {
+      "id": "P29R4B-B01",
+      "priority": "P2",
+      "status": "OPEN",
+      "issue": "Internal options in Japanese",
+      "evidence": [
+        "05_opciones.png",
+        "06_cambio_opcion.png"
+      ]
+    },
+    {
+      "id": "P29R4B-B02",
+      "priority": "P2",
+      "status": "OPEN",
+      "issue": "Residual English SHUT UP in Prier dialogue; verify original JP and editorial intent before replacement",
+      "evidence": [
+        "36_dialogo.png"
+      ]
+    },
+    {
+      "id": "P29R4B-B03",
+      "priority": "P2",
+      "status": "OPEN",
+      "issue": "Underused width and orphan continuation page olvide.; preserve text and controls during reflow",
+      "evidence": [
+        "18_dialogo.png",
+        "21_patio.png",
+        "49_dialogo.png"
+      ]
+    },
+    {
+      "id": "P29R4B-B04",
+      "priority": "P1",
+      "status": "OPEN",
+      "issue": "White introductions still Japanese; previous SCRIPT 0x32 Spanish clipping not retested",
+      "evidence": [
+        "66_script.png",
+        "67_dialogo.png",
+        "71_dialogo.png"
+      ]
+    },
+    {
+      "id": "P29R4B-B05",
+      "priority": "P3",
+      "status": "INVESTIGATE",
+      "issue": "19 INVALID_VOLUME log messages; audio output dummy; cause not attributed to patch",
+      "evidence": [
+        "ppsspp.log"
+      ]
+    }
+  ],
+  "capture_count": 73,
+  "capture_sha256": {
+    "01.png": "14b6c3d7d3877ec02134284b966764d8c13fd2402866ed5cc8bfb74ecb9e9823",
+    "02.png": "e0308f664c033efd1480667dfdc828db467b5d25775eac7805e5d61af5bd3ec5",
+    "03.png": "de36af0b096d201ea7bd4b1d051798c71ee69b11b2b561037ad3856a7b99d6bb",
+    "04.png": "244897561d874ba9641bb0c0513eea31b0d31d4231f9c222bca5baae3fec44ee",
+    "05_opciones.png": "12b19d2e5de9dd0512bd83a3ee3c8b50a8c0a61e7d85f1ecfda86d107367082d",
+    "06_cambio_opcion.png": "d93c9b1ce612c998d1c60e1b1ceea51e642a0d4b6ebdad6e725aac0e7b1b0cca",
+    "07_carga.png": "cdc5abd988b3b74ef2893e028f76934617f16a68ee7ef36c98681685934be55b",
+    "08_carga.png": "47a7236786104cf459e0be169747741435d948c3a6a46739ace1c7ee71fb69db",
+    "09_inicio.png": "244897561d874ba9641bb0c0513eea31b0d31d4231f9c222bca5baae3fec44ee",
+    "10_inicio.png": "c8743f09ef16bfab4dc9001364c0cc5552bc9d4b44e1c10fb073dac4b297d4a9",
+    "11_iglesia.png": "824be363c4ae51ac08c6cce6dac898be7e88f95bc77283da2520b12b324ca2a8",
+    "12_patio.png": "7bb4086464105fc39d3723d2abb798941329a84676617bd90c30a3a6791910fe",
+    "13_dialogo.png": "415ec184b7ff6ed75e6de4a52b4b1d07b472976ede57b37a3e2a46cc140b1a07",
+    "14_dialogo.png": "079f27cb9fd6784e50e2904c104e9072150f388705e098e3f707082e78b55efc",
+    "15_dialogo.png": "7fffd11f5a1ae5e9043ddeee46663ba9260e3b3e062aeda63fad96665e0219ff",
+    "16_dialogo.png": "1278802e45d6e2b17b52bdeaf66c499901ebd2419a93c1f4541c74f54238fa0b",
+    "17_dialogo.png": "2238955ccf3e57b68fe345e70f0cf2571b209cff40d19663b9e95713f90d3548",
+    "18_dialogo.png": "31d9aa3f8d55111c49a733eed3875d65abf1dc7ecd4b94b7a8ee8e7e02a371af",
+    "19_dialogo.png": "aad9cd383a7284d242910eabf54be8e455cfe0bcfb4b2c730e87c16d7b6de473",
+    "20_dialogo.png": "bab76e73862fd0584fc27a9bab82cf0b56d3ca923830f6499b20bb5e3fd9c102",
+    "21_patio.png": "3b9bcb4cd1f954f0144d0715113ae63cd8f8dff8046da91ebba7e2e84be465b9",
+    "22_dialogo.png": "dd2c66e2b7975f82f6f6984fd6df93be1694ea62c008b8b9bbdc9b16943bafe7",
+    "23_dialogo.png": "c366c8f9e298d75c3ba456228d809e719a34d96797f72b4b7bce1b4b1f586096",
+    "24_dialogo.png": "1a8f2c1ede7870b9110d38d6a981c8d1cd7d0435b920649147aa8ac9b069f904",
+    "25_dialogo.png": "c74e6118d502e4e34fb8783e8277cdfe27e5fbb95219334e35ddd865bb9bae61",
+    "26_dialogo.png": "06e1461515754971a4e76ce2e1862da96a5bc42ef0836bc454fdb18e283f73af",
+    "27_dialogo.png": "cd85c01f98b3484d2a49e6336335f5715f9ba1d5d15b3eb16ad56a5391d0720d",
+    "28_dialogo.png": "05431f3ac2dce9727caf57a6b1f067ad6806500f5f83f17b24a6c5da96385d59",
+    "29_dialogo.png": "55902be689163c3db9962e867496acbda39f41eef164879187462b743af52769",
+    "30_dialogo.png": "3c4e597e72f376cc98a1e92e4e6891949c450d58ef1d491bab68943b693b841b",
+    "31_dialogo.png": "cb07a4f0fd959da367adcc19698a15723230d56a8f1937d642f6f426426e9c3d",
+    "32_dialogo.png": "dccc50b380b593417a24c7f2b66328c35327114fb0886d6ca59196ef125ed25c",
+    "33_dialogo.png": "ef6c1d8a662d2b45e52f47b8c3420165491009ff832b26572571f30b037f738e",
+    "34_dialogo.png": "f41e7d7928e2f51bc5fad10b22f3e7b3033767b334f960ad9efcecb5404d9d6c",
+    "35_dialogo.png": "51672d15a1a4ed90b9f727c15982b00413bf5130913f4e5f907cc238051474c3",
+    "36_dialogo.png": "75e2c39ab61319d0283c1d9125b07d7af9ef1c6e961dcb994350e9aa50942d69",
+    "37_dialogo.png": "861009d9861b2ba2854d3c0fcf3194ba49e19dfce7a17493b73a8c4865c76f7d",
+    "38_dialogo.png": "934646fb955efd337822f795c0443ae3e56541df3f0f42d73bcc6c10b06cb791",
+    "39_dialogo.png": "f4625e6c77d2f96607c12a7a3fbe8b7cf2cbd4871265b375489202708556a087",
+    "40_dialogo.png": "bc18ee0ad219e431b9b03497d696c43214f60d82ebc40f4fb870064a56cf1b65",
+    "41_dialogo.png": "43e67d41e448ce7b79d3f1bf0df310be19aca0c04705c22d315ebdc1c60e30ae",
+    "42_dialogo.png": "855f887a4a31cf7cd30581ad658790a0648e51485f329b70bf135ba7430e462d",
+    "43_pausa.png": "648ad5188760af3f72866f647522668cf5ac8cf67d44f36f199d1f80c8936e04",
+    "44_save_state.png": "e36efe6d60c4256e2a5aa13e621d1e4fc314a22d167183b200d236ceafd01367",
+    "45_despues_guardar.png": "0613994b3bc90e5867d4efd54fcb9a8de1f59dcb39767af2974e591183362bee",
+    "46_pausa_carga.png": "b976c3eef502326c669aa0b932e7b448df921ad3d61479c6095ab36b0a47eb86",
+    "47_estado_recuperado.png": "b6df602dedc835e302c729e22c0c7c9b7520a17394ce7fde4fdc4db9dd835b57",
+    "48_dialogo.png": "378ad3a82c2e51f65952ca98a7668f40b5a35e3bd365db54ddd5fe458fbf8e5e",
+    "49_dialogo.png": "052306cf1b47ca4b6876cd8b7f282755140bbebb46cbb37bb3b2f41908452d53",
+    "50_dialogo.png": "1b01443b9f35e1f47b9ae160b5010d924d04e8e224aab0ac3963e3c84cf44147",
+    "51_dialogo.png": "4057f5de87a94a084208c2d481a801e0178231da2277abab9531814c036ba615",
+    "52_dialogo.png": "3adc30162e80427cff02f765069cee905226f9d83caa7c0c3b03639c0adbd531",
+    "53_dialogo.png": "2ed1c623bef8ab7fb8aedea33fbad4daad0dbb009ceb006be6006a767a9455ed",
+    "54_dialogo.png": "92f5dbe0fdf610c2075301c8119439b5253c9a8ebf59417fef4bbeac3a8d79db",
+    "55_dialogo.png": "573e0ba3e14114d842c182ac1069cf34d0014e346ee0de7319726bc0401318d1",
+    "56_dialogo.png": "2f15c8943b65ee17ef772babc86c48425497f807ced144397e15efe7c7d5122d",
+    "57_dialogo.png": "cf4ad9c9eeaae8e62e0cdaca3ab9f29e4b68ca72a4f925fe0240e5485ad80bbb",
+    "58_dialogo.png": "9d54eda5b474148ad02d13f31cd796240e02f1851333a53eb5c992eaa517d364",
+    "59_dialogo.png": "f14b397458a4e11cc19ce79e39c4d4f8c19aaa0c2d4e730aa9e9e00ba0e21c5c",
+    "60_dialogo.png": "37c2a4d36731f6a52ebc93f7ec383a5183ab76898305292fcdb1797f80b25e74",
+    "61_dialogo.png": "daa04f0bf9bad3cd759bf77efb265faaf147e8f2a0f93dc11305d5175e531d2d",
+    "62_dialogo.png": "5a0002ebfd229ba38f88b0383a8981636167774e40efa43127ba19a0702265e9",
+    "63_dialogo.png": "0a52ca384f5bca1bf36b6e699139612ea0098c2697d224b488360dcdbe64e275",
+    "64_dialogo.png": "53e6b69268bba0d0f557f1a27df389eda22252c71e7c881088de81099a8a2926",
+    "65_dialogo.png": "fe819ee75161a917143db8301e539bc67de2387f8d7a0a34b4fe0c8e9b3bfc24",
+    "66_script.png": "37cdeef3105f3a95996d1c39bbae4042d6438f30a0ed077043a688b60f5fce6b",
+    "67_dialogo.png": "7ce3606ae9a964d8d3fd440198874b18dd419c5ca535a4473444a077848bd0eb",
+    "68_dialogo.png": "f337198ab3f3e8930f063129fd48f7710b845ad78beb79825f1443faea44e20c",
+    "69_dialogo.png": "9980ba1241fc2d78c6e4b13de368539a758e1d9ba0cee8d59b3c111469157c00",
+    "70_dialogo.png": "ef5df7bfa2e927cc0de18173089652527d433d59db26d69dc1a7ca7496a21999",
+    "71_dialogo.png": "dc7d3b0fb671380095472f70af3dd75654b9aa8554baaf29c093225c7420d420",
+    "72_dialogo.png": "3b3076915c3a3ff3cc6e9d8fb859197b06c04016280fde8143fefa5b4d596152",
+    "73_fin.png": "3718a0aa0c1c8d3112c2610a6dd945c3ce6dea166da08c9fc541edd7c3266a31"
+  },
+  "patch_modified": false,
+  "main_modified": false
+}
