@@ -1,0 +1,74 @@
+{
+  "version": "P29R5C",
+  "candidate_sha256": "fc480af26a5ade24f10507abdb0d67fc95fe4d1cb63f382f590ad32fbef7a529",
+  "base_commit": "086bc1bb7c407b7ce6582089d1c8894eb39ea19d",
+  "emulator": "PPSSPP 1.20.4",
+  "scope": "Continued existing P29R5C process from first completed dialogue, no new game patch or save state loaded. Real screenshots, no generated mockups.",
+  "test_target": {
+    "event": 101,
+    "resource": "talk01_jp.dat",
+    "before_pages": 2,
+    "after_pages": 1,
+    "before_rows": 5,
+    "after_rows": 3,
+    "before_first_page_ink_spans_2x": [
+      306,
+      270,
+      329
+    ],
+    "after_ink_spans_2x": [
+      495,
+      472,
+      313
+    ],
+    "method": "At common 2x PSP scale, threshold max RGB < 140, crop x180:830; y425:457,457:485,485:515; P29R5C +88 y letterbox. Span from first to last dark pixel; not advance width. Lines have different content.",
+    "approx_available_width_2x": 730,
+    "new_longest_span_fraction": 0.678082191780822,
+    "no_visible_clipping": true,
+    "next_speaker_turn_observed": true
+  },
+  "tests": {
+    "first_dialogue": "PASS visible",
+    "target_complaint": "PASS full 3 rows, one page",
+    "next_turn": "PASS visible in 15_continuacion.png",
+    "later_pages": "PASS sampled; some partial captures and transitions",
+    "glyphs_o_m_and_accents": "legible in samples; not exhaustive",
+    "residual_english": "FAIL SHUT visible in 23_prueba.png (partial drawing), historical SHUT UP remains",
+    "full_width": "PARTIAL residual gaps; max 64-byte limit model not changed",
+    "punctuation": "OPEN inverted exclamation resembles i and spacing around signs still needs review",
+    "combat_save_dlc_script": "NOT RUN in this pass"
+  },
+  "bad_memory_access_count": 0,
+  "captures": {
+    "06_actual.png": "eb25c006b00daebad8628aa45eaea31fbab8e44a265478609612c58fdbbf24a1",
+    "07_dialogo.png": "f26b90548ec85a31ecff949413a81e99ae7d263c7c31525d3a5eeb531ce96af6",
+    "08_dialogo.png": "09f4090d30ea9b92dcbc892ede2cdeed25a50d95fa11af4dfd9d76e8a2be4946",
+    "09_dialogo.png": "fde4bcc6e575efbad3924a11ced420e71b5190948c3d9868a030cdfe0cf5793e",
+    "10_dialogo.png": "b335c4e91bb553a8bebfe1c7747cd582e4ab8ccc9000b261cf713aed334b548b",
+    "11_dialogo.png": "8d4b6dad8f2cdf44f76c09514a26c2257e28ead01189e82893bc104b502bb372",
+    "12_dialogo.png": "eca976d73df995d79a68edd40c62f100ed78c4d4f44c3bbc91f1e3fb4c3cd085",
+    "13_espera.png": "a4e1750fb9cf96057cbad28a30db72f9f94655beaa191828c38f0b47d940db09",
+    "14_continuacion.png": "5669386ed7494ff3b740086904d1b050218fbed00ea974fc32ba7f67d2d13d69",
+    "15_continuacion.png": "cca97273680b306905c0b2bf8472dee21f1a7c577a6fdea949e23f5e275b1fbe",
+    "16_continuacion.png": "425cf418d0ade7fae01e58541becec6b57cbfc68ef81a3b752a61018c8f85308",
+    "17_continuacion.png": "286c2db4553c5a0e162553b3730dfecc0a29c05855a00c2c7c49e1f57564bef3",
+    "18_completo.png": "1c75460b474d3f0092e192aef9bdb3a47474a6f73c863ee9286ba537cd85c475",
+    "19_prueba.png": "1a5891967857aa8e4181d72d6b2406ccaca476ad8015e91e9b5c9440973f44e6",
+    "20_prueba.png": "3a8b54ca655000197d9a75cad4b37c6a9c8e6c13c433cf84ae72a465758074f3",
+    "21_prueba.png": "b21c3579584cb31d3c9e96a0fb4ac2d6f2bac33906c73f265729442037975ef2",
+    "22_prueba.png": "d19d1d73952d5805699ad252e14fdb445078d33ed49a4290ecc5bf7284b039a1",
+    "23_prueba.png": "7d6e145f58ad33b6c0faae2c471f4f1888d6905715a583665ce2869fd611ebb5",
+    "24_prueba.png": "a8441a2feb4c64e0e8ba02ba2d5fdf9bc2ed6d73799fa54b2d22b4e86921bf91",
+    "25_prueba.png": "b2d1b2d4bf95fd25c1079c1a0f3ee04af8c0c91ff98246ad567dbec152fc1ba5",
+    "26_prueba.png": "441f2397d3f71ede21b6d82014336be6c435f8fb26b58b1562aa10c78cd5d7c5"
+  },
+  "capture_count": 21,
+  "prior_evidence": {
+    "21_patio.png": "3b9bcb4cd1f954f0144d0715113ae63cd8f8dff8046da91ebba7e2e84be465b9",
+    "22_dialogo.png": "dd2c66e2b7975f82f6f6984fd6df93be1694ea62c008b8b9bbdc9b16943bafe7"
+  },
+  "audio": "dummy, not verified",
+  "runtime_log_sha256": "64b4fb402a5088adb0055c2f4368b6e872bdab18e3c6287e6169e775368db1ee",
+  "main_modified": false,
+  "notes": "No modification of ISO during QA. Not a certification of every TALK page. Previous process was resumed; not a new clean boot."
+}
