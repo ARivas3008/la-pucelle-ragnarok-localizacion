@@ -1,0 +1,7 @@
+# QA textual — segunda sesión
+## Ejecución actual
+PPSSPP 1.20.4, Xvfb 960x544, OpenGL software, perfil separado, SDL audio dummy. ISO japonesa original SHA256 304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1. Arranque, menú, carga sin datos, partida nueva, patio, avance de diálogos y cambio de interlocutor observados. Muestra de tres líneas en cuadro original. 0 coincidencias Bad memory access en el registro recogido. No es prueba de audio ni estabilidad integral.
+Capturas locales seleccionadas: 07.png menú, 13.png primer diálogo, 19.png cambio de interlocutor, 22.png tres líneas, 26.png diálogo posterior. No se publican recursos comerciales completos.
+## P29A
+Materialización del ZIP denegada nuevamente. Ninguna prueba nueva en ejecución española; narración SCRIPT no alcanzada en esta sesión. No se modifica la candidata.
+Auditoría del informe histórico: ver auditoria_textos_p29a.json. 21/21 registros con contadores de ancho y capacidad, 22162 grupos, 63112 filas, 397 opciones, 10055 páginas, cero sobrelímites registrados, cero páginas ahorradas en P29A. 207 casos de controles/espacios, 5 de estado incierto, 9 por capacidad. Las cifras no certifican presentación. Se observan divergencias de tinta en a/á,e/é,i/í,o/ó,I/Í y métricas diferentes en i/í,I/Í. 6 códigos históricos preservados en diario; 3F no consta individualmente. Kerning y recorte SCRIPT siguen pendientes. Ninguna incidencia del parche se cierra.
