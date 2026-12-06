@@ -1,0 +1,107 @@
+{
+  "scope": "Real binary regression on extracted original TALK, using independently transcribed equivalent of compiler and historical metrics. Published CLI not executed from a checked-out repository. No runtime or ISO reconstruction.",
+  "previous_commit": "da58eec307ce455353596ca38d8e8a1ff25653cf",
+  "source": {
+    "start_sha256": "fdaa31cbdebf34369eed3d560e9c20a1b656a582a5b12af4f5d4289f5cce340f",
+    "talk_sha256": "e534325f014534ce55a0baf2e905986df5dc7bf30debbc2d5621b6650317a0dc",
+    "font_sha256": "fbabe00c74f29115491b4683f721eaad5d9c839c9d9d5e7cbc9ccf13b956ed08",
+    "zip_actual_bytes": 323862528,
+    "zip_expected_minimum_bytes": 350463450
+  },
+  "output": {
+    "sha256": "ee6c23cc061426915c4dd1a02f530ba3790bf94ccfca85a4f64c8ef4afd929b5",
+    "bytes": 84576,
+    "exact_previous_hash": true,
+    "records_examined": 39,
+    "records_inserted": 17,
+    "groups": 7,
+    "blocked": {
+      "selector": 18,
+      "terminal": 2,
+      "partial_group": 2
+    },
+    "rows_fixed": 34,
+    "rows_modeled": 24,
+    "pages_fixed": 13,
+    "pages_modeled": 11,
+    "max_row_bytes": 64,
+    "max_modeled_pixels": 288,
+    "groups_master_exact": 7,
+    "events_preserved": 627,
+    "selectors_preserved": 63,
+    "nontext_control_bytes_identical": true,
+    "reverse_exact": true,
+    "no_leading_or_trailing_spaces": true,
+    "wrong_event_rejected": true
+  },
+  "font_coverage": {
+    "distinct_pairs": 41,
+    "mapped_pairs": 34,
+    "missing_pairs": 7,
+    "total_occurrences": 575,
+    "missing_occurrences": 19,
+    "missing": [
+      {
+        "char": "á",
+        "code": "f040",
+        "count": 9
+      },
+      {
+        "char": "é",
+        "code": "f041",
+        "count": 2
+      },
+      {
+        "char": "í",
+        "code": "f042",
+        "count": 3
+      },
+      {
+        "char": "ó",
+        "code": "f043",
+        "count": 1
+      },
+      {
+        "char": "ú",
+        "code": "f044",
+        "count": 1
+      },
+      {
+        "char": "ñ",
+        "code": "f04a",
+        "count": 1
+      },
+      {
+        "char": "¿",
+        "code": "f04e",
+        "count": 2
+      }
+    ],
+    "native_font_applied": false,
+    "status": "FAIL: original FNT maps missing pairs to GID 0; model does not guarantee real rendering"
+  },
+  "incidents": [
+    {
+      "id": "P28-001",
+      "status": "OPEN",
+      "reason": "SCRIPT 0x32 not modified by pilot; historical clipping not retested"
+    },
+    {
+      "id": "P28-002",
+      "status": "OPEN_PARTIAL_STATIC",
+      "reason": "TALK wrapping reproduced; actual glyph spacing not changed or tested"
+    },
+    {
+      "id": "P28-003",
+      "status": "NOT_RETESTED",
+      "reason": "No localized ISO runtime"
+    },
+    {
+      "id": "P29R-001",
+      "status": "FAIL",
+      "reason": "Seven unmapped Spanish pairs in native original FNT, 19 occurrences"
+    }
+  ],
+  "runtime_verified": false,
+  "main_modified": false
+}
