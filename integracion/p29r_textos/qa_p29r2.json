@@ -1,0 +1,123 @@
+{
+  "version": "P29R2 experimental",
+  "scope": "Resource patch, partial; no complete ISO runtime",
+  "original": {
+    "available_prefix_bytes": 586040432,
+    "expected_bytes": 596967424,
+    "missing_bytes": 10926992,
+    "source_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1"
+  },
+  "titles": {
+    "rebuilt": 13,
+    "missing": [
+      "at02.txp",
+      "at04.txp",
+      "at10.txp"
+    ],
+    "static_only": true,
+    "ghosting_possible": true,
+    "hashes": {
+      "at01.txp": "d40a2764f4ada28e8a2413d715307f57153d733aa571ef9914394f8b89e34f46",
+      "at03.txp": "651827d6ee6f8003f6c811c3b2df4fabfa78afcd0a63e8a552fa86c1c311b203",
+      "at05.txp": "940c5bd43177c040f3497f34c8df5f3516880ca34b58c368d406c31837d2aee5",
+      "at06.txp": "bd0c9535dbfc623702b454a94b5fc935719b1d0beb18c5c009775d7a30792a19",
+      "at07.txp": "91c61c67e0e72586e009bb30c6f6c6b9063f836c5435556bf4466ea9a2c1c26c",
+      "at08.txp": "77d482397510aef4868a86c99e2ee80b3584ff2c409164f292c6e4309700223e",
+      "at09.txp": "6b02db6720cd74f8e10a8ca4835dc3353da6a6d8add848fbc6a3d2c308576d52",
+      "at11.txp": "3531e8896aab581ee9aa05ca71c17f9a90f5e16e864465c5039d05ea96ba4bd1",
+      "at12.txp": "390ec6d692ee7a2ee5802aa600fe9a55b334c15f29887cafbde314dc56b7fd47",
+      "at15.txp": "040fb9861a8be05861f0f0ef899d5e4ad8f060ba282caabd0afb43f414020f17",
+      "at16.txp": "a0c179997647325bb3c667ad2b4562bf251d2e7b8ae7959ae3e0ebca4b21f8a0",
+      "at17.txp": "dc767b40af68a96c90a03b0a32f3b58d3a2b5797e0acd361b6e854b4ddbe823b",
+      "at18.txp": "0d5584090b67a5c6030b5abf116ddccbf839f02ae1b1b61e3abc2c9bd1e34f20"
+    }
+  },
+  "menu": {
+    "previous": 15,
+    "added": [
+      [
+        769968,
+        "いいえ",
+        "No"
+      ],
+      [
+        770056,
+        "そうび",
+        "Equipo"
+      ],
+      [
+        770076,
+        "しつけをする",
+        "Disciplinar"
+      ],
+      [
+        770148,
+        "自分で",
+        "Manual"
+      ]
+    ],
+    "total": 19,
+    "blocked": 29,
+    "aliases": [
+      [
+        "q",
+        2457,
+        1792
+      ],
+      [
+        "x",
+        2465,
+        1792
+      ],
+      [
+        "y",
+        2466,
+        1792
+      ],
+      [
+        "Q",
+        2487,
+        1792
+      ],
+      [
+        "V",
+        2492,
+        1792
+      ],
+      [
+        "7",
+        2504,
+        1280
+      ],
+      [
+        "9",
+        2507,
+        1280
+      ]
+    ],
+    "elf_source": "b9c20a10e75af33ad435b552772d0526829b5fb5f55d6d5537d91a4e2dc09066",
+    "elf_target": "7718ddceb727926713bdb87c90fa7ee61d7fbf2d6a939f2ea038b23a40d9b62a"
+  },
+  "start": {
+    "raw_sha256": "89af81c3485ec57aacd70fe14423b62d81cfcbe3fdf5b9633fbae81a9a00e77d",
+    "compressed_sha256": "1f9bd6603acd25ad57ac72c953b8baab2ecc882e08291141cff051536c7913b3",
+    "members_changed": 5,
+    "members_total": 36,
+    "talk_records": 17
+  },
+  "patch": {
+    "name": "LaPucelle_P29R2_Parche_Parcial_EXPERIMENTAL.zip",
+    "sha256": "cc1f085c2e33e190b38df643a78f2b6668f83749f5ba9f51ff80e48242d4c7d2",
+    "size": 154143,
+    "delta_gzip_sha256": "72764d339daf254b7f1534e089e46497d9870a2b153627efff54eed0eb7016d4",
+    "resource_replay_exit": 0,
+    "incomplete_iso_rejected": true,
+    "iso_built": false,
+    "windows_run": false
+  },
+  "remaining": [
+    "3 chapter titles unavailable in truncated archive",
+    "native renderer advance and consolidated JP-ES translation remain incomplete",
+    "menu 19 of 295 historical strings, runtime not verified"
+  ]
+}
