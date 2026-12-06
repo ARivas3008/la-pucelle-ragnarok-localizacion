@@ -1,0 +1,786 @@
+{
+  "source": "089f45b1ab521bf5d80e6b7753237f632a26799def2e23588c8a4fc09e330c65",
+  "target": "4dd8bef19dae036a0e20ca169d259521e9d09ebbb57190d8a6bf8b2dc05c8e65",
+  "source_size": 2526421,
+  "target_size": 3774646,
+  "cap_pairs": 20,
+  "master_counts": {
+    "talk00.dat": 1692,
+    "talk01_jp.dat": 2838,
+    "talk02_jp.dat": 2877,
+    "talk03_jp.dat": 3167,
+    "talk04_jp.dat": 2788,
+    "talk05_jp.dat": 3115,
+    "talk06_jp.dat": 2934,
+    "talk07_jp.dat": 2356,
+    "talk08_jp.dat": 2380,
+    "talk09_jp.dat": 2381,
+    "talk10_jp.dat": 2792,
+    "talk11_jp.dat": 3077,
+    "talk12_jp.dat": 2828,
+    "talk15_jp.dat": 1313,
+    "talk16_jp.dat": 1449,
+    "talk17_jp.dat": 1362,
+    "talk18_jp.dat": 1723
+  },
+  "master_conflicts": 0,
+  "states": {
+    "propuesta_editorial_no_insertar": 41366,
+    "corregido_literariamente_no_insertar": 2637,
+    "conservado_tras_cotejo_no_insertar": 5647,
+    "conservado_por_equivalencia_evento_no_insertar": 1611,
+    "corregido_por_equivalencia_evento_no_insertar": 722,
+    "equivalencia_evento_jp_verificada_no_insertar": 6768
+  },
+  "resources": {
+    "talk06_jp.dat": {
+      "source": "4e1af2d1712d6a5ba72035c3ff7fdf2d3788ec314cb2508be8609a06073e77a5",
+      "target": "5479ff6936e63e04dfd8892d3a3521035c0a30b315b1de7b51cfcd83e171e162",
+      "size_before": 139885,
+      "size_after": 231035,
+      "stats": {
+        "matched": 2934,
+        "inserted": 2815,
+        "reviewed_inserted": 528,
+        "groups": 1590,
+        "rows": 5234,
+        "pages": 2340,
+        "choices": 6,
+        "unmatched_editorial": 0
+      },
+      "blocked": {
+        "terminal before extra page": 53,
+        "missing glyph 'è'": 33,
+        "unknown initial row state": 9,
+        "partial group": 5,
+        "indivisible word": 10,
+        "missing glyph 'ç'": 7,
+        "missing glyph 'À'": 2
+      }
+    },
+    "talk10_jp.dat": {
+      "source": "4642a6ea8df0e9cb6f093b71589b379bf0651605057c4813c47bc5e26e77ccd8",
+      "target": "e8587f1445def46ea0d93268f88a67e63920a7a469b071b47c429b143b7d706b",
+      "size_before": 134689,
+      "size_after": 221291,
+      "stats": {
+        "matched": 2792,
+        "inserted": 2657,
+        "reviewed_inserted": 0,
+        "groups": 1516,
+        "rows": 4961,
+        "pages": 2218,
+        "choices": 6,
+        "unmatched_editorial": 0
+      },
+      "blocked": {
+        "terminal before extra page": 43,
+        "missing glyph 'è'": 34,
+        "missing glyph 'ô'": 20,
+        "unknown initial row state": 9,
+        "partial group": 5,
+        "indivisible word": 12,
+        "missing glyph 'ç'": 10,
+        "missing glyph 'À'": 2
+      }
+    },
+    "talk09_jp.dat": {
+      "source": "5e9777e34c4c1fead094def98fadcc45cd620e6c8cbf307348500e13b2372b51",
+      "target": "0ec98dbde55cea46bea6863dd0382b16b611e87b3473889467f28b4573a62b77",
+      "size_before": 119426,
+      "size_after": 195723,
+      "stats": {
+        "matched": 2381,
+        "inserted": 2253,
+        "reviewed_inserted": 0,
+        "groups": 1255,
+        "rows": 4308,
+        "pages": 1898,
+        "choices": 6,
+        "unmatched_editorial": 0
+      },
+      "blocked": {
+        "terminal before extra page": 35,
+        "missing glyph 'è'": 33,
+        "missing glyph 'ô'": 20,
+        "unknown initial row state": 9,
+        "partial group": 5,
+        "indivisible word": 9,
+        "missing glyph 'ç'": 15,
+        "missing glyph 'À'": 2
+      }
+    },
+    "talk08_jp.dat": {
+      "source": "d7dfd18b397a4d9d3d4212b0ce0d5a89f1d3f74e742ed304a15ecd1a2be88482",
+      "target": "1bc741486248b5fee726bfa385240ec6c462073634857641f2b9265cd04fba72",
+      "size_before": 119654,
+      "size_after": 196246,
+      "stats": {
+        "matched": 2380,
+        "inserted": 2261,
+        "reviewed_inserted": 0,
+        "groups": 1252,
+        "rows": 4324,
+        "pages": 1898,
+        "choices": 8,
+        "unmatched_editorial": 0
+      },
+      "blocked": {
+        "terminal before extra page": 35,
+        "missing glyph 'è'": 33,
+        "missing glyph 'ô'": 20,
+        "unknown initial row state": 9,
+        "partial group": 5,
+        "indivisible word": 8,
+        "missing glyph 'ç'": 7,
+        "missing glyph 'À'": 2
+      }
+    },
+    "talk17_jp.dat": {
+      "source": "d008d4e9ab1edcef3623547cf0536d9475874ffbcd5781882122953a8088a913",
+      "target": "1bbc033e58f17c2177aef55f3e3954195d5eac33f37282c958101df88b4282e3",
+      "size_before": 66951,
+      "size_after": 113935,
+      "stats": {
+        "matched": 1362,
+        "inserted": 1350,
+        "reviewed_inserted": 0,
+        "groups": 665,
+        "rows": 2636,
+        "pages": 1127,
+        "unmatched_editorial": 0
+      },
+      "blocked": {
+        "missing glyph 'ô'": 3,
+        "indivisible word": 5,
+        "structured whitespace": 4
+      }
+    },
+    "talk05_jp.dat": {
+      "source": "45a2d101c29ba94116a6d6981d8fe960847cbb97c2a0ee4cca971e5acab6a48d",
+      "target": "be5b16ae6b7ac4a2e2d10468cff7cd65c628dfef582bcb5cf8a538d2c1830a9c",
+      "size_before": 145751,
+      "size_after": 244446,
+      "stats": {
+        "matched": 3115,
+        "inserted": 3003,
+        "reviewed_inserted": 3003,
+        "groups": 1668,
+        "rows": 5591,
+        "pages": 2471,
+        "choices": 6,
+        "unmatched_editorial": 0
+      },
+      "blocked": {
+        "terminal before extra page": 45,
+        "missing glyph 'è'": 35,
+        "unknown initial row state": 10,
+        "partial group": 5,
+        "indivisible word": 8,
+        "missing glyph 'ç'": 7,
+        "missing glyph 'À'": 2
+      }
+    },
+    "talk18_jp.dat": {
+      "source": "85709994037effc1f7da6d75273a6946356f986663b8da2316bf093286d80de3",
+      "target": "c337b075ace3cf0f7195b44f352d5f4445acc0c64c83996d58e2d857fe917d86",
+      "size_before": 79060,
+      "size_after": 134031,
+      "stats": {
+        "matched": 1723,
+        "inserted": 1710,
+        "reviewed_inserted": 195,
+        "groups": 852,
+        "rows": 3131,
+        "pages": 1373,
+        "unmatched_editorial": 0
+      },
+      "blocked": {
+        "missing glyph 'ô'": 3,
+        "indivisible word": 5,
+        "structured whitespace": 5
+      }
+    },
+    "talk07_jp.dat": {
+      "source": "214f86d0072430bb0593a516683a5d74b9d63cfc3b0c925e1c00aaa9baa603ae",
+      "target": "825047bcf18fe39bbf1ca4f3ecdfa25b10f07bd2ef9a8b713cb1c3eefa30ad8a",
+      "size_before": 118207,
+      "size_after": 194470,
+      "stats": {
+        "matched": 2356,
+        "inserted": 2231,
+        "reviewed_inserted": 0,
+        "groups": 1225,
+        "rows": 4278,
+        "pages": 1872,
+        "choices": 6,
+        "unmatched_editorial": 0
+      },
+      "blocked": {
+        "terminal before extra page": 35,
+        "missing glyph 'è'": 36,
+        "missing glyph 'ô'": 20,
+        "unknown initial row state": 9,
+        "partial group": 5,
+        "indivisible word": 8,
+        "missing glyph 'ç'": 7,
+        "missing glyph 'À'": 2,
+        "missing glyph 'à'": 3
+      }
+    },
+    "talk11_jp.dat": {
+      "source": "01c168d5dfa8a15b6fdd58b2f93f2d5615253d4732e5629da9d1ff88b79f92be",
+      "target": "4ea21e35ff524a0253559719b6dbfb7825611bb647aaf0e82cc77a853a806aac",
+      "size_before": 143978,
+      "size_after": 241405,
+      "stats": {
+        "matched": 3077,
+        "inserted": 2947,
+        "reviewed_inserted": 0,
+        "groups": 1620,
+        "rows": 5551,
+        "pages": 2445,
+        "choices": 6,
+        "unmatched_editorial": 0
+      },
+      "blocked": {
+        "terminal before extra page": 43,
+        "missing glyph 'è'": 33,
+        "missing glyph 'ô'": 20,
+        "unknown initial row state": 10,
+        "partial group": 5,
+        "indivisible word": 10,
+        "missing glyph 'ç'": 7,
+        "missing glyph 'À'": 2
+      }
+    },
+    "talk02_jp.dat": {
+      "source": "28c06851eefe4e748a4e9dc9a80e02a03737f9e5c4f7c084c4a8087cd65d8839",
+      "target": "cb53f3e2c38accf5da32445f20b82b912d4ad382c93048290a6839d847169c0b",
+      "size_before": 136536,
+      "size_after": 223635,
+      "stats": {
+        "matched": 2877,
+        "inserted": 2759,
+        "reviewed_inserted": 2759,
+        "groups": 1573,
+        "rows": 5045,
+        "pages": 2272,
+        "choices": 6,
+        "unmatched_editorial": 0
+      },
+      "blocked": {
+        "terminal before extra page": 47,
+        "missing glyph 'è'": 36,
+        "unknown initial row state": 11,
+        "partial group": 5,
+        "indivisible word": 8,
+        "missing glyph 'ç'": 7,
+        "missing glyph 'À'": 4
+      }
+    },
+    "talk15_jp.dat": {
+      "source": "980f7ee66becf83b8cffcb4c6c43ce1d87d9ce927819d81b8415461956f5de2f",
+      "target": "9b6ee573eefd0cf5e4ab60cc90b31f257ef26c470e9fd69f2bb0656f082256dc",
+      "size_before": 64820,
+      "size_after": 110129,
+      "stats": {
+        "matched": 1313,
+        "inserted": 1302,
+        "reviewed_inserted": 0,
+        "groups": 640,
+        "rows": 2528,
+        "pages": 1081,
+        "unmatched_editorial": 0
+      },
+      "blocked": {
+        "missing glyph 'ô'": 3,
+        "indivisible word": 7,
+        "partial group": 1
+      }
+    },
+    "talk03_jp.dat": {
+      "source": "f6fe6ba63441cbd30f9bc39780ad2c40d3aef48945fc3338b0a58ce11b3100b8",
+      "target": "445d346e9e4d890ceddad532ffb7f241d71d60ff61f33174bae3a5af1df81206",
+      "size_before": 146869,
+      "size_after": 245177,
+      "stats": {
+        "matched": 3167,
+        "inserted": 3045,
+        "reviewed_inserted": 3045,
+        "groups": 1671,
+        "rows": 5609,
+        "pages": 2465,
+        "choices": 6,
+        "unmatched_editorial": 0
+      },
+      "blocked": {
+        "terminal before extra page": 45,
+        "missing glyph 'è'": 38,
+        "unknown initial row state": 10,
+        "partial group": 5,
+        "indivisible word": 8,
+        "missing glyph 'ç'": 7,
+        "missing glyph 'À'": 2,
+        "missing glyph '—'": 7
+      }
+    },
+    "talk16_jp.dat": {
+      "source": "0d73fbfdc98afcbad27dacc85c2d76593556dafab71b9cf9af2b5d43c7dbc354",
+      "target": "30648d1b8f1300b5d1b70b1a3f0071228f356ce0823db69768d87f92d4c16f68",
+      "size_before": 69839,
+      "size_after": 118199,
+      "stats": {
+        "matched": 1449,
+        "inserted": 1421,
+        "reviewed_inserted": 140,
+        "groups": 683,
+        "rows": 2721,
+        "pages": 1163,
+        "unmatched_editorial": 0
+      },
+      "blocked": {
+        "missing glyph 'ô'": 3,
+        "indivisible word": 4,
+        "structured whitespace": 18,
+        "missing glyph 'è'": 3
+      }
+    },
+    "talk04_jp.dat": {
+      "source": "d225f40f6b7599075b3aad6ffb72d885bf5f520ac1dcdbf0d981478eef0c53e4",
+      "target": "b54f2415b5712d1d249c76f87f106fd4c4a9bea5d9a547cc9277c44823df6a42",
+      "size_before": 134322,
+      "size_after": 220799,
+      "stats": {
+        "matched": 2788,
+        "inserted": 2670,
+        "reviewed_inserted": 2670,
+        "groups": 1494,
+        "rows": 4950,
+        "pages": 2189,
+        "choices": 8,
+        "unmatched_editorial": 0
+      },
+      "blocked": {
+        "terminal before extra page": 47,
+        "missing glyph 'è'": 36,
+        "unknown initial row state": 12,
+        "partial group": 6,
+        "indivisible word": 8,
+        "missing glyph 'ç'": 7,
+        "missing glyph 'À'": 2
+      }
+    },
+    "talk12_jp.dat": {
+      "source": "7a863f1a259291047e27c6c1092e6b5eea16bbcd0fe9b3cc96cf36fc4b6b70b6",
+      "target": "29f080349d169e7d9673a5ee454726f1d472809d7930d6233807074ff4b88518",
+      "size_before": 134891,
+      "size_after": 223353,
+      "stats": {
+        "matched": 2828,
+        "inserted": 2705,
+        "reviewed_inserted": 0,
+        "groups": 1513,
+        "rows": 5067,
+        "pages": 2245,
+        "choices": 6,
+        "unmatched_editorial": 0
+      },
+      "blocked": {
+        "terminal before extra page": 35,
+        "missing glyph 'è'": 33,
+        "missing glyph 'ô'": 20,
+        "unknown initial row state": 10,
+        "partial group": 5,
+        "indivisible word": 11,
+        "missing glyph 'ç'": 7,
+        "missing glyph 'À'": 2
+      }
+    },
+    "talk01_jp.dat": {
+      "source": "5839b873d258436cf1a656f599aa9efa24c74ad80a137a401945a52197a6b528",
+      "target": "a5ef44158110530a16e52650ddb829a11fcbf3d20798c6f85d1fc41ed1c13e1f",
+      "size_before": 136405,
+      "size_after": 227510,
+      "stats": {
+        "matched": 2838,
+        "inserted": 2727,
+        "reviewed_inserted": 2727,
+        "groups": 1530,
+        "rows": 5168,
+        "pages": 2285,
+        "choices": 12,
+        "unmatched_editorial": 0
+      },
+      "blocked": {
+        "terminal before extra page": 45,
+        "missing glyph 'è'": 33,
+        "unknown initial row state": 10,
+        "partial group": 6,
+        "indivisible word": 8,
+        "missing glyph 'ç'": 7,
+        "missing glyph 'À'": 2
+      }
+    }
+  },
+  "opening": {
+    "matched": 68,
+    "inserted": 68,
+    "groups": 39
+  },
+  "opening_groups": [
+    {
+      "offset": "0x1b727",
+      "text": "¡Aaah, mierda! ¡¡Qué rabia!!",
+      "rows": [
+        2
+      ]
+    },
+    {
+      "offset": "0x1b74e",
+      "text": "¡¿Por qué tengo que encargarme yo de unos peleles como los zombis?!",
+      "rows": [
+        3,
+        1
+      ]
+    },
+    {
+      "offset": "0x1b79f",
+      "text": "¡¿Y quién se hace cargo si ensucio la ropa recién lavada?!",
+      "rows": [
+        3
+      ]
+    },
+    {
+      "offset": "0x1b7f3",
+      "text": "Por mucho que te quejes, no hay remedio. Ya nos lo dijo el padre Salade hace un rato.",
+      "rows": [
+        3,
+        2
+      ]
+    },
+    {
+      "offset": "0x1b84a",
+      "text": "Tú y yo somos principiantes, hermana. tenemos que empezar luchando contra espíritus malignos débiles para acostumbrarnos al trabajo.",
+      "rows": [
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "offset": "0x1b8a5",
+      "text": "Ayer dejaste escapar a un fantasma por un fallo tuyo, y anteayer también, porque hiciste lo que te dio la gana…",
+      "rows": [
+        3,
+        3
+      ]
+    },
+    {
+      "offset": "0x1b91f",
+      "text": "Además, de todos modos, soy yo quien te lava la ropa. ¿Qué más da…?",
+      "rows": [
+        3,
+        1
+      ]
+    },
+    {
+      "offset": "0x1b96e",
+      "text": "Siempre haces lo mismo, hermana… Murmura, murmura…",
+      "rows": [
+        3
+      ]
+    },
+    {
+      "offset": "0x1b99e",
+      "text": "¡¡¡SHUT UP!!!",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "offset": "0x1b9bc",
+      "text": "Prier. Culotte tiene razón.",
+      "rows": [
+        2
+      ]
+    },
+    {
+      "offset": "0x1b9f5",
+      "text": "Todavía es usted una exorcista principiante. No lo olvide.",
+      "rows": [
+        3,
+        1
+      ]
+    },
+    {
+      "offset": "0x1ba3c",
+      "text": "Además, somos religiosos, ¿recuerda? Llamar «peleles» a las almas errantes…",
+      "rows": [
+        3,
+        2
+      ]
+    },
+    {
+      "offset": "0x1ba9a",
+      "text": "En nombre de la Santa de la Luz, le prohíbo volver a emplear esa palabra.",
+      "rows": [
+        3,
+        1
+      ]
+    },
+    {
+      "offset": "0x1bada",
+      "text": "Grr… Ya estamos otra vez.",
+      "rows": [
+        2
+      ]
+    },
+    {
+      "offset": "0x1bafc",
+      "text": "¿Ha comprendido, hermana Prier?",
+      "rows": [
+        2
+      ]
+    },
+    {
+      "offset": "0x1bb2e",
+      "text": "Sííí…",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "offset": "0x1bb4a",
+      "text": "Entonces, confiese su pecado.",
+      "rows": [
+        2
+      ]
+    },
+    {
+      "offset": "0x1bb6e",
+      "text": "Sí, sí, ya entendí…",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "offset": "0x1bb9c",
+      "text": "Oh, diosa Poitreene. Perdón, ¿sí? ¡Hala, ya está!",
+      "rows": [
+        3
+      ]
+    },
+    {
+      "offset": "0x1bbee",
+      "text": "Hermana Prier. Hágalo con seriedad.",
+      "rows": [
+        2
+      ]
+    },
+    {
+      "offset": "0x1bc2a",
+      "text": "¡Que sí, que ya lo hago! Qué fastidio, de verdad…",
+      "rows": [
+        3
+      ]
+    },
+    {
+      "offset": "0x1bc7c",
+      "text": "¡Oh, diosa! ¡Soy una pecadora, dadme un golpe!",
+      "rows": [
+        3
+      ]
+    },
+    {
+      "offset": "0x1bcc4",
+      "text": "¡¡¿PERO QUÉ HACES?!! ¡¡Se lo pedí a la diosa!!",
+      "rows": [
+        3
+      ]
+    },
+    {
+      "offset": "0x1bd08",
+      "text": "Yo no he hecho nada, ¿sabe?",
+      "rows": [
+        2
+      ]
+    },
+    {
+      "offset": "0x1bd38",
+      "text": "Seguramente su plegaria ha llegado a oídos de la diosa.",
+      "rows": [
+        3
+      ]
+    },
+    {
+      "offset": "0x1bd7c",
+      "text": "(¡¡¡PERO ESTA MUJER…!!!)",
+      "rows": [
+        2
+      ]
+    },
+    {
+      "offset": "0x1bda4",
+      "text": "(¡Tch!)",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "offset": "0x1bdb5",
+      "text": "(Aguanta, Prier.)",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "offset": "0x1bde1",
+      "text": "(¡Algún día me convertiré en la «Santa de la Luz»!)",
+      "rows": [
+        3
+      ]
+    },
+    {
+      "offset": "0x1be22",
+      "text": "(¡No puedo dejar que algo así me haga tropezar en mi camino!)",
+      "rows": [
+        3,
+        1
+      ]
+    },
+    {
+      "offset": "0x1be68",
+      "text": "Muy bien. Entonces, ¿nos ponemos en marcha?",
+      "rows": [
+        3
+      ]
+    },
+    {
+      "offset": "0x1be95",
+      "text": "Culotte. ¿Cuál es la base de toda investigación?",
+      "rows": [
+        3
+      ]
+    },
+    {
+      "offset": "0x1bec5",
+      "text": "S-sí. La base de toda investigación es «recabar información», hermana Alouette.",
+      "rows": [
+        3,
+        2
+      ]
+    },
+    {
+      "offset": "0x1bf17",
+      "text": "Muy bien. Como era de esperar de ti, Culotte.",
+      "rows": [
+        3
+      ]
+    },
+    {
+      "offset": "0x1bf53",
+      "text": "¿Y tú de qué te pones colorado?",
+      "rows": [
+        2
+      ]
+    },
+    {
+      "offset": "0x1bf81",
+      "text": "¡Y-yo no me he puesto colorado…!",
+      "rows": [
+        2
+      ]
+    },
+    {
+      "offset": "0x1bfaf",
+      "text": "Vamos, los dos. Vayamos a salvar a las almas errantes.",
+      "rows": [
+        3
+      ]
+    },
+    {
+      "offset": "0x1bff1",
+      "text": "En nombre de la Santa de la Luz.",
+      "rows": [
+        2
+      ]
+    },
+    {
+      "offset": "0x1c02d",
+      "text": "(¡¡Para convertirme en la Santa de la Luz!!)",
+      "rows": [
+        3
+      ]
+    }
+  ],
+  "runtime_verified": false,
+  "summary": {
+    "matched": 39380,
+    "inserted": 37856,
+    "reviewed_inserted": 15067,
+    "groups": 20747,
+    "rows": 71102,
+    "pages": 31342,
+    "choices": 82,
+    "unmatched_editorial": 0
+  },
+  "blocked_summary": {
+    "terminal before extra page": 508,
+    "missing glyph 'è'": 416,
+    "unknown initial row state": 118,
+    "partial group": 63,
+    "indivisible word": 129,
+    "missing glyph 'ç'": 95,
+    "missing glyph 'À'": 26,
+    "missing glyph 'ô'": 132,
+    "structured whitespace": 27,
+    "missing glyph 'à'": 3,
+    "missing glyph '—'": 7
+  },
+  "source_editorial": {
+    "github_artifact_id": 15892486258,
+    "sha256": "37663495c02808c6247d1199bf8e66ac7b20fae8aa5eabc915bd4760c81dacc4",
+    "reviewed_precedence": true,
+    "master_states_unchanged": true
+  },
+  "candidate": {
+    "base_sha256": "52ecd2dd17d9132f6667f94fac6d962e6a96dcb5fdd53553817921e159a5ac19",
+    "sha256": "f4c9e5507083f51517913ecf162698568c17cf846922d175c4e0c601c99e5cda",
+    "size": 605868032,
+    "replay_exact": true,
+    "changed_iso_files_relative_p29r2": [
+      "SCRIPTPACK.DAT"
+    ],
+    "other_iso_files_preserved": 22
+  },
+  "runtime": {
+    "emulator": "PPSSPP 1.20.4",
+    "first_spanish_dialogue": true,
+    "continuation_page_observed": true,
+    "spacing": "FAIL visually: fixed-looking advance; large gaps",
+    "bad_memory_access_count": 0,
+    "audio_verified": false,
+    "DLC_installed": false,
+    "scope": "intro, main menu, new game and initial patio sample; not full event 101 playback",
+    "ui_atlas_errors_on_initial_launcher": true,
+    "screenshots": {
+      "02.png": "28b255c1a42db457cbf52d90623f9255bb69c1c84c9f526af9cfd2e3ffc4c06a",
+      "04.png": "cee2bffbffacf53b3f58f2d0b7aad8fc47b1c3ae0e59a8e413637cf8846f9348",
+      "07.png": "c991c735d52a3edb9405f5da2316807f16378f799925657357b4024796784c66",
+      "11.png": "767e722aaebb431cd7d1ddfe57a8d7f2c3b7c22b3644695b97842c4efae6035c",
+      "13.png": "30bad834b3119874384b2acbb83c22670bc086bd2e92078bc69641a7a50951ff",
+      "14.png": "536eee6022929529b4727855e3c1963d47b45531958ded55dc1c7801d2fc9a2d",
+      "15.png": "b6803bf00d4f0b0271b9c76030778177c0ae9928361bd52c23c02bfd827d60f6",
+      "17.png": "19d74c36232fd67c6e1cc68022593b66c7b3b43ea9848f548c4044b607fda1f9"
+    }
+  },
+  "limitations": [
+    "16 TALK in SCRIPTPACK only; not full historical 21 TALK (START tutorial unchanged from P29R2, four DLC unchanged).",
+    "P29R2 native font advance not restored; cap 20 pairs per line is conservative, not proportional.",
+    "1,524 matched records blocked; additional corpus exclusions/conflicts not claimed translated.",
+    "SCRIPT 0x32 narration and tables remain original JP; full EBOOT menus and all title assets pending.",
+    "Source states include unreviewed editorial proposals; no master state changed.",
+    "No Windows execution, no full game/DLC test."
+  ]
+}
