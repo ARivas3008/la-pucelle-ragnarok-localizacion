@@ -1,0 +1,54 @@
+{
+  "version": "P29A",
+  "source": {
+    "ISO": {
+      "size": 596967424,
+      "sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+      "status": "PASS"
+    },
+    "DL_JP_00.EDAT": {
+      "size": 5127190,
+      "sha256": "723720fb885a092d1adb71b7ca24b90b6b03e828460669edb662ae6f38dfef00",
+      "status": "PASS"
+    },
+    "DL_JP_01.EDAT": {
+      "size": 5203970,
+      "sha256": "fc2bcc6cdb9ff84d0a365b1f873e12d7d4546b5215a165473eb292a8d72ce17d",
+      "status": "PASS"
+    },
+    "DL_JP_02.EDAT": {
+      "size": 5267964,
+      "sha256": "bd88a3409a1d78b810ff1a07f1eb0d4ded05b9056bea874e720dbdca64bc329e",
+      "status": "PASS"
+    },
+    "DL_JP_03.EDAT": {
+      "size": 5348846,
+      "sha256": "bb879fc608d42e326f41d1e460f97a6beacf6ead86b5734e2c200e515847175e",
+      "status": "PASS"
+    }
+  },
+  "candidate": {
+    "ISO": {
+      "status": "BLOCKED",
+      "error": "candidate not supplied"
+    },
+    "DL_JP_00.EDAT": {
+      "status": "BLOCKED",
+      "error": "candidate not supplied"
+    },
+    "DL_JP_01.EDAT": {
+      "status": "BLOCKED",
+      "error": "candidate not supplied"
+    },
+    "DL_JP_02.EDAT": {
+      "status": "BLOCKED",
+      "error": "candidate not supplied"
+    },
+    "DL_JP_03.EDAT": {
+      "status": "BLOCKED",
+      "error": "candidate not supplied"
+    }
+  },
+  "runtime": "NOT_TESTED",
+  "identity_gate": "NOT_PASSED"
+}

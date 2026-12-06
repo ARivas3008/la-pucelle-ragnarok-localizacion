@@ -1,0 +1,41 @@
+{
+  "version": "P29A",
+  "source_report": "QA_P29A.json",
+  "artifacts": [
+    [
+      "ISO",
+      596967424,
+      "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+      684435456,
+      "f94fe3cda8066ef6be903bb30bb07ff6f9364f937a276ba62a4e5bf9179c5c26"
+    ],
+    [
+      "DL_JP_00.EDAT",
+      5127190,
+      "723720fb885a092d1adb71b7ca24b90b6b03e828460669edb662ae6f38dfef00",
+      5226711,
+      "f5f790f100dbbf1d16a743198538d4776e444d2bfe367526f97d90201a5889ee"
+    ],
+    [
+      "DL_JP_01.EDAT",
+      5203970,
+      "fc2bcc6cdb9ff84d0a365b1f873e12d7d4546b5215a165473eb292a8d72ce17d",
+      5305163,
+      "10798fcf7e4071693b6402c93ce7bc4a651dcc881abe07707d21445ddf632943"
+    ],
+    [
+      "DL_JP_02.EDAT",
+      5267964,
+      "bd88a3409a1d78b810ff1a07f1eb0d4ded05b9056bea874e720dbdca64bc329e",
+      5370667,
+      "a54e25491492924198794047fa38f1760b6565ec56923e0fbff86f8f1f1bc367"
+    ],
+    [
+      "DL_JP_03.EDAT",
+      5348846,
+      "bb879fc608d42e326f41d1e460f97a6beacf6ead86b5734e2c200e515847175e",
+      5453143,
+      "47bfd0b69520a5cd518e4f81366b65e831fdebf0042b3932269259987c678ad3"
+    ]
+  ]
+}
