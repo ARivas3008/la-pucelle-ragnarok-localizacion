@@ -1,0 +1,57 @@
+{
+  "version": "P29R2 experimental",
+  "base_commit": "9794fec7a36dad9bfb1ca2cf544c35e6779ef93a",
+  "patch_sha256": "cc1f085c2e33e190b38df643a78f2b6668f83749f5ba9f51ff80e48242d4c7d2",
+  "original_iso_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+  "original_iso_bytes": 596967424,
+  "decrypted_elf_sha256": "b9c20a10e75af33ad435b552772d0526829b5fb5f55d6d5537d91a4e2dc09066",
+  "candidate_sha256": "52ecd2dd17d9132f6667f94fac6d962e6a96dcb5fdd53553817921e159a5ac19",
+  "candidate_size": 602091520,
+  "installer_exit": 0,
+  "iso_files": 23,
+  "unchanged_iso_files": 19,
+  "changed_iso_files": [
+    "EBOOT.BIN",
+    "ANMPACK.DAT",
+    "BGPACK.DAT",
+    "START_JP.LZS"
+  ],
+  "start_raw_sha256": "89af81c3485ec57aacd70fe14423b62d81cfcbe3fdf5b9633fbae81a9a00e77d",
+  "start_changed_members_hash_verified": 5,
+  "titles_patched_hash_verified": 13,
+  "emulator": "PPSSPP 1.20.4",
+  "renderer": "OpenGL, software driver",
+  "audio": "SDL dummy; not verified",
+  "dlc_installed": false,
+  "bad_memory_access_log_count": 0,
+  "tests": {
+    "boot": "PASS",
+    "presenta": "PASS",
+    "intro_first_two_lines": "PASS with horizontal compression in second line; not all 11 lines visually verified",
+    "title_menu": "PASS labels visible; spacing irregular near i",
+    "continue": "PASS opens empty PSP load dialog; not a save/load roundtrip",
+    "new_game": "PASS reaches church courtyard",
+    "patio_dialogue": "PASS Japanese dialogue appears; Spanish pilot dialogue not reached",
+    "native_spanish_talk_spacing": "NOT VERIFIED",
+    "SCRIPT_0x32_clipping": "NOT RETESTED",
+    "titles_visual": "NOT RUN",
+    "DLC": "NOT RUN",
+    "windows": "NOT RUN"
+  },
+  "evidence": {
+    "es02.png": "76c6917da5f274cf35877f2c07e74793924e69a169145bd24bfb7f41fd1f9918",
+    "es05.png": "3a0f4138d9b181ce690ed74e45a2650bc9a45d5ff60a0d10fc89ae1abd5db1bc",
+    "es08.png": "4b383b5b30265cb83756aa6e98dd82dcf9675b82e6660842cb739c1f463c939c",
+    "es12.png": "c991c735d52a3edb9405f5da2316807f16378f799925657357b4024796784c66",
+    "es14.png": "47a7236786104cf459e0be169747741435d948c3a6a46739ace1c7ee71fb69db",
+    "es18.png": "5ca56fa98df3e6f3c829d35ab96af7b494639c73b23de8d60bb9818c0880a2be",
+    "es24.png": "17b84321ff7eaaea87b6bf694eba5a45a484289b7656615299e10f5a752ad39e",
+    "es26.png": "d33e2bddf78288c3e2aafc58abfae631be4f4f15ffe7cee6de59241d36f2eb5e",
+    "es28.png": "c91a8e84584cfe8bfb0dd8b3908e8d2a351af8d47f8ca660a9ce8b2fae3cb75c"
+  },
+  "limits": [
+    "No new game patch produced; this is actual P29R2 as previously distributed (17 JP-ES TALK records, 19 menu strings, 13 titles). The newer 16-title user reference is not integrated.",
+    "Original JP boot used to dump authentic EBOOT; AppRun failed PulseAudio; direct loader worked. Candidate has full original ISO base; no missing tail.",
+    "No claim of full localization or P29A equivalence."
+  ]
+}
