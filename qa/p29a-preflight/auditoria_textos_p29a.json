@@ -1,0 +1,331 @@
+{
+  "source": "QA_P29A.json (historical report, read in full)",
+  "candidate_iso": "f94fe3cda8066ef6be903bb30bb07ff6f9364f937a276ba62a4e5bf9179c5c26",
+  "resources": 21,
+  "recomputed": {
+    "groups": 22162,
+    "rows_before": 63112,
+    "internal_pages_before": 10055,
+    "rows_after": 63112,
+    "internal_pages_after": 10055,
+    "preserved_control_or_space": 207,
+    "preserved_uncertain_row_state": 5,
+    "pages_saved": 0,
+    "normal": 63112,
+    "choices": 397,
+    "plain": 62905,
+    "over320": 0,
+    "over64": 0,
+    "preserved_capacity": 9
+  },
+  "totals_match": true,
+  "resources_with_explicit_over320_and_over64": 21,
+  "accents": [
+    {
+      "base": "a",
+      "accent": "á",
+      "base_metrics": [
+        0,
+        9
+      ],
+      "accent_metrics": [
+        0,
+        9
+      ],
+      "base_ink": 8,
+      "accent_ink": 7
+    },
+    {
+      "base": "e",
+      "accent": "é",
+      "base_metrics": [
+        0,
+        9
+      ],
+      "accent_metrics": [
+        0,
+        9
+      ],
+      "base_ink": 8,
+      "accent_ink": 7
+    },
+    {
+      "base": "i",
+      "accent": "í",
+      "base_metrics": [
+        2,
+        4
+      ],
+      "accent_metrics": [
+        2,
+        5
+      ],
+      "base_ink": 2,
+      "accent_ink": 3
+    },
+    {
+      "base": "o",
+      "accent": "ó",
+      "base_metrics": [
+        0,
+        9
+      ],
+      "accent_metrics": [
+        0,
+        9
+      ],
+      "base_ink": 8,
+      "accent_ink": 7
+    },
+    {
+      "base": "u",
+      "accent": "ú",
+      "base_metrics": [
+        0,
+        8
+      ],
+      "accent_metrics": [
+        0,
+        8
+      ],
+      "base_ink": 7,
+      "accent_ink": 7
+    },
+    {
+      "base": "u",
+      "accent": "ü",
+      "base_metrics": [
+        0,
+        8
+      ],
+      "accent_metrics": [
+        0,
+        8
+      ],
+      "base_ink": 7,
+      "accent_ink": 7
+    },
+    {
+      "base": "n",
+      "accent": "ñ",
+      "base_metrics": [
+        0,
+        8
+      ],
+      "accent_metrics": [
+        0,
+        8
+      ],
+      "base_ink": 7,
+      "accent_ink": 7
+    },
+    {
+      "base": "A",
+      "accent": "Á",
+      "base_metrics": [
+        0,
+        8
+      ],
+      "accent_metrics": [
+        0,
+        8
+      ],
+      "base_ink": 7,
+      "accent_ink": 7
+    },
+    {
+      "base": "E",
+      "accent": "É",
+      "base_metrics": [
+        0,
+        8
+      ],
+      "accent_metrics": [
+        0,
+        8
+      ],
+      "base_ink": 7,
+      "accent_ink": 7
+    },
+    {
+      "base": "I",
+      "accent": "Í",
+      "base_metrics": [
+        2,
+        5
+      ],
+      "accent_metrics": [
+        2,
+        6
+      ],
+      "base_ink": 3,
+      "accent_ink": 4
+    },
+    {
+      "base": "O",
+      "accent": "Ó",
+      "base_metrics": [
+        0,
+        8
+      ],
+      "accent_metrics": [
+        0,
+        8
+      ],
+      "base_ink": 7,
+      "accent_ink": 7
+    },
+    {
+      "base": "U",
+      "accent": "Ú",
+      "base_metrics": [
+        0,
+        8
+      ],
+      "accent_metrics": [
+        0,
+        8
+      ],
+      "base_ink": 7,
+      "accent_ink": 7
+    },
+    {
+      "base": "U",
+      "accent": "Ü",
+      "base_metrics": [
+        0,
+        8
+      ],
+      "accent_metrics": [
+        0,
+        8
+      ],
+      "base_ink": 7,
+      "accent_ink": 7
+    },
+    {
+      "base": "N",
+      "accent": "Ñ",
+      "base_metrics": [
+        0,
+        8
+      ],
+      "accent_metrics": [
+        0,
+        8
+      ],
+      "base_ink": 7,
+      "accent_ink": 7
+    }
+  ],
+  "punctuation": [
+    {
+      "code": "8141",
+      "entries": [
+        {
+          "char": ",",
+          "metrics_preserved": true,
+          "bitmap_preserved": true
+        }
+      ]
+    },
+    {
+      "code": "8142",
+      "entries": [
+        {
+          "char": ".",
+          "metrics_preserved": true,
+          "bitmap_preserved": true
+        }
+      ]
+    },
+    {
+      "code": "8144",
+      "entries": [
+        {
+          "char": ".",
+          "metrics_preserved": true,
+          "bitmap_preserved": true
+        }
+      ]
+    },
+    {
+      "code": "8163",
+      "entries": [
+        {
+          "char": "…",
+          "metrics_preserved": true,
+          "bitmap_preserved": true
+        }
+      ]
+    },
+    {
+      "code": "8169",
+      "entries": [
+        {
+          "char": "(",
+          "metrics_preserved": true,
+          "bitmap_preserved": true
+        }
+      ]
+    },
+    {
+      "code": "8148",
+      "entries": [
+        {
+          "char": "?",
+          "metrics_preserved": true,
+          "bitmap_preserved": true
+        }
+      ]
+    },
+    {
+      "code": "3f",
+      "entries": []
+    }
+  ],
+  "exceptions": {
+    "ISO_START/talk00.dat": {
+      "control": 39,
+      "uncertain": 1,
+      "capacity": 0
+    },
+    "ISO/talk17_jp.dat": {
+      "control": 0,
+      "uncertain": 0,
+      "capacity": 2
+    },
+    "ISO/talk18_jp.dat": {
+      "control": 0,
+      "uncertain": 0,
+      "capacity": 2
+    },
+    "ISO/talk16_jp.dat": {
+      "control": 2,
+      "uncertain": 0,
+      "capacity": 5
+    },
+    "DLC0/talk00.dat": {
+      "control": 41,
+      "uncertain": 1,
+      "capacity": 0
+    },
+    "DLC1/talk00.dat": {
+      "control": 41,
+      "uncertain": 1,
+      "capacity": 0
+    },
+    "DLC2/talk00.dat": {
+      "control": 42,
+      "uncertain": 1,
+      "capacity": 0
+    },
+    "DLC3/talk00.dat": {
+      "control": 42,
+      "uncertain": 1,
+      "capacity": 0
+    }
+  },
+  "runtime_verified": false,
+  "scope": "Audit of recorded metrics only; no candidate bytes or Spanish runtime available."
+}
