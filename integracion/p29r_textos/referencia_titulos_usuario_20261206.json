@@ -1,0 +1,283 @@
+{
+  "scope": "Referencia gráfica proporcionada por el usuario y autenticación de originales JP. No se sustituye maestro P27G ni se modifica juego en esta sesión.",
+  "preview": {
+    "filename": "Vista_previa_EN.webp",
+    "sha256": "5391c482e11a437bbbbdfb7182509979f25657e5da2e2e06e0662ad25791881b",
+    "size": 182086,
+    "dimensions": [
+      960,
+      1536
+    ],
+    "label": "EN 8bpp",
+    "format": "WEBP composite preview, not original TXP"
+  },
+  "original_iso": {
+    "sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+    "size": 596967424,
+    "extraction_complete": true
+  },
+  "titles": [
+    {
+      "resource": "at01.txp",
+      "heading": "Capítulo 1",
+      "spanish_reference": "El oficio de exorcista",
+      "spanish_p27g": "El oficio de exorcista",
+      "difference": false,
+      "original_jp": {
+        "offset": 553605120,
+        "size": 40880,
+        "sha256": "3d7d73bf78783ea9bc30eb145f35e6129d85f475c003d6eba390dfdd66032327",
+        "verified": true,
+        "header": "e001aa00100000001000010000000100",
+        "format": "JP 4bpp"
+      },
+      "historical_edited_txp_recovered": false
+    },
+    {
+      "resource": "at02.txp",
+      "heading": "Capítulo 2",
+      "spanish_reference": "Un juramento de antaño",
+      "spanish_p27g": "La promesa de antaño",
+      "difference": true,
+      "original_jp": {
+        "offset": 593811456,
+        "size": 40880,
+        "sha256": "d064444ba823b0aab4c15631e911dc8a890ab56c2dbcc14656b4a46c6b92fa07",
+        "verified": true,
+        "header": "e001aa00100000001000010000000100",
+        "format": "JP 4bpp"
+      },
+      "historical_edited_txp_recovered": false
+    },
+    {
+      "resource": "at03.txp",
+      "heading": "Capítulo 3",
+      "spanish_reference": "Prier y Alouette",
+      "spanish_p27g": "Prier y Alouette",
+      "difference": false,
+      "original_jp": {
+        "offset": 541483008,
+        "size": 40880,
+        "sha256": "f69fceb04115d0ea4a1577838f6cb2f7a84ef0ef92eea5992bb7846e156f47ec",
+        "verified": true,
+        "header": "e001aa00100000001000010000000100",
+        "format": "JP 4bpp"
+      },
+      "historical_edited_txp_recovered": false
+    },
+    {
+      "resource": "at04.txp",
+      "heading": "Capítulo 4",
+      "spanish_reference": "Aparece el monstruo gigante",
+      "spanish_p27g": "Aparece un monstruo gigante",
+      "difference": true,
+      "original_jp": {
+        "offset": 589389824,
+        "size": 40880,
+        "sha256": "a390b8280597b4483316a5a3556604c008b3ab0a288fad0b4504a2c5f3657336",
+        "verified": true,
+        "header": "e001aa00100000001000010000000100",
+        "format": "JP 4bpp"
+      },
+      "historical_edited_txp_recovered": false
+    },
+    {
+      "resource": "at05.txp",
+      "heading": "Capítulo 5",
+      "spanish_reference": "¡Oh, cabello!",
+      "spanish_p27g": "¡Oh, cabello!",
+      "difference": false,
+      "original_jp": {
+        "offset": 581924864,
+        "size": 40880,
+        "sha256": "0d2ac40dd2e5940622691d8564b848252c25a38c1551f7054399720003b8a2c5",
+        "verified": true,
+        "header": "e001aa00100000001000010000000100",
+        "format": "JP 4bpp"
+      },
+      "historical_edited_txp_recovered": false
+    },
+    {
+      "resource": "at06.txp",
+      "heading": "Capítulo 6",
+      "spanish_reference": "La partida",
+      "spanish_p27g": "La partida",
+      "difference": false,
+      "original_jp": {
+        "offset": 570327040,
+        "size": 40880,
+        "sha256": "f34b9efecedeafbfbffc9027f4f9cba6bbcea18f15a4aaecee5eacf9adb5311f",
+        "verified": true,
+        "header": "e001aa00100000001000010000000100",
+        "format": "JP 4bpp"
+      },
+      "historical_edited_txp_recovered": false
+    },
+    {
+      "resource": "at07.txp",
+      "heading": "Capítulo 7",
+      "spanish_reference": "Danza en el vasto cielo",
+      "spanish_p27g": "Danza en el cielo",
+      "difference": true,
+      "original_jp": {
+        "offset": 542666752,
+        "size": 40880,
+        "sha256": "0bdbf1ac83ba5daae324c9fe971b5b1bd625ed4e2ec0d5a58f6439bcf52ec0c5",
+        "verified": true,
+        "header": "e001aa00100000001000010000000100",
+        "format": "JP 4bpp"
+      },
+      "historical_edited_txp_recovered": false
+    },
+    {
+      "resource": "at08.txp",
+      "heading": "Capítulo 8",
+      "spanish_reference": "Rumbo a la tierra legendaria",
+      "spanish_p27g": "Rumbo a la tierra legendaria",
+      "difference": false,
+      "original_jp": {
+        "offset": 542093312,
+        "size": 40880,
+        "sha256": "2635569bed5090728616ced50a1f81a950a06b4b10e3dcc013999e1bd37a5316",
+        "verified": true,
+        "header": "e001aa00100000001000010000000100",
+        "format": "JP 4bpp"
+      },
+      "historical_edited_txp_recovered": false
+    },
+    {
+      "resource": "at09.txp",
+      "heading": "Capítulo 9",
+      "spanish_reference": "La memoria de Fátima",
+      "spanish_p27g": "Los recuerdos de Fátima",
+      "difference": true,
+      "original_jp": {
+        "offset": 538261504,
+        "size": 40880,
+        "sha256": "d1ff787cf7754c296702665e8eb357a8cf459eac025e37c0580b9778f67167ab",
+        "verified": true,
+        "header": "e001aa00100000001000010000000100",
+        "format": "JP 4bpp"
+      },
+      "historical_edited_txp_recovered": false
+    },
+    {
+      "resource": "at10.txp",
+      "heading": "Capítulo 10",
+      "spanish_reference": "El príncipe de las tinieblas",
+      "spanish_p27g": "El Príncipe de las Tinieblas",
+      "difference": true,
+      "original_jp": {
+        "offset": 588001280,
+        "size": 40880,
+        "sha256": "0694894efa2bded75cd4ba892c5beab1a164178970372b8ccc0d4bfbe35dbf31",
+        "verified": true,
+        "header": "e001aa00100000001000010000000100",
+        "format": "JP 4bpp"
+      },
+      "historical_edited_txp_recovered": false
+    },
+    {
+      "resource": "at11.txp",
+      "heading": "Capítulo 11",
+      "spanish_reference": "La Doncella de la Luz",
+      "spanish_p27g": "La Santa de la Luz",
+      "difference": true,
+      "original_jp": {
+        "offset": 547813376,
+        "size": 40880,
+        "sha256": "328d07952b51e084b99760a802c96437f035d068c6720c4a9ca5bf11299a257b",
+        "verified": true,
+        "header": "e001aa00100000001000010000000100",
+        "format": "JP 4bpp"
+      },
+      "historical_edited_txp_recovered": false
+    },
+    {
+      "resource": "at12.txp",
+      "heading": "Capítulo final",
+      "spanish_reference": "Y así, hacia la leyenda",
+      "spanish_p27g": "Y así, hacia la leyenda",
+      "difference": false,
+      "original_jp": {
+        "offset": 584204288,
+        "size": 40880,
+        "sha256": "8d462328cfad5cc8e9fadb1a0ee7b72e6323dfd1009a1b3715a75dc3374c1f5d",
+        "verified": true,
+        "header": "e001aa00100000001000010000000100",
+        "format": "JP 4bpp"
+      },
+      "historical_edited_txp_recovered": false
+    },
+    {
+      "resource": "at15.txp",
+      "heading": "Capítulo 1",
+      "spanish_reference": "El nacimiento de la Señora Demonio",
+      "spanish_p27g": "El nacimiento del Rey Demonio",
+      "difference": true,
+      "original_jp": {
+        "offset": 538220544,
+        "size": 40880,
+        "sha256": "780f117c0cf7263e7022d00c30de6122ebeff01f0a9f23f21211933a6658a23d",
+        "verified": true,
+        "header": "e001aa00100000001000010000000100",
+        "format": "JP 4bpp"
+      },
+      "historical_edited_txp_recovered": false
+    },
+    {
+      "resource": "at16.txp",
+      "heading": "Capítulo 2",
+      "spanish_reference": "Fragmentos del corazón",
+      "spanish_p27g": "Fragmentos del corazón",
+      "difference": false,
+      "original_jp": {
+        "offset": 542052352,
+        "size": 40880,
+        "sha256": "fef04e97bf201e154d1205a7ac4c84c397fa6f6fdad14457f04c8f5cc5deb599",
+        "verified": true,
+        "header": "e001aa00100000001000010000000100",
+        "format": "JP 4bpp"
+      },
+      "historical_edited_txp_recovered": false
+    },
+    {
+      "resource": "at17.txp",
+      "heading": "Capítulo 3",
+      "spanish_reference": "Aquello que surgió de la desesperación",
+      "spanish_p27g": "Lo que surge de la desesperación",
+      "difference": true,
+      "original_jp": {
+        "offset": 582633472,
+        "size": 40880,
+        "sha256": "12902702ca54f357a6977e006dd8ed2e4f9312e08e2cd3ad0f78b66666917d14",
+        "verified": true,
+        "header": "e001aa00100000001000010000000100",
+        "format": "JP 4bpp"
+      },
+      "historical_edited_txp_recovered": false
+    },
+    {
+      "resource": "at18.txp",
+      "heading": "Capítulo 4",
+      "spanish_reference": "La Santa Madre de las Tinieblas",
+      "spanish_p27g": "La Santa Madre de las Tinieblas",
+      "difference": false,
+      "original_jp": {
+        "offset": 531378176,
+        "size": 40880,
+        "sha256": "0a119c9894158c4dbc7b113286e7d7f27c90fca5b578eb961274b9d4f856648a",
+        "verified": true,
+        "header": "e001aa00100000001000010000000100",
+        "format": "JP 4bpp"
+      },
+      "historical_edited_txp_recovered": false
+    }
+  ],
+  "notes": [
+    "Preservar fondo dorado de ruta normal y rojo de ruta alternativa, estilo tipográfico, contorno y centrado de la referencia.",
+    "La vista previa identifica EN 8bpp; los originales JP son 4bpp. No copiar archivos EN sobre JP sin resolver formato y lector, ni cuantizar la vista previa como si fuera un TXP exacto.",
+    "La fuente de verdad editorial queda pendiente de reconciliar las ocho variantes de la imagen con P27G; no aplicar cambios silenciosos al maestro.",
+    "Los tres originales previamente bloqueados at02/04/10 están ahora autenticados. P29R2 no se ha modificado."
+  ]
+}
