@@ -1,0 +1,78 @@
+{
+  "scope": "Native FontB and START reconstruction on extracted JP original, EN donor glyphs only, 17-record JP-ES pilot. Not a complete P29A or ISO.",
+  "input": {
+    "jp_start_sha256": "fdaa31cbdebf34369eed3d560e9c20a1b656a582a5b12af4f5d4289f5cce340f",
+    "en_start_sha256": "22be383708fe5520cf9da7efa302a2502a9fca82727874b644ab64ad2d72620a",
+    "talk_sha256": "ee6c23cc061426915c4dd1a02f530ba3790bf94ccfca85a4f64c8ef4afd929b5",
+    "jp_archive_available_bytes": 313262080,
+    "en_archive_available_bytes": 320274432,
+    "full_iso_authenticated": false
+  },
+  "output": {
+    "mapping_entries": 95,
+    "unique_cells": 94,
+    "letters_digits": 62,
+    "spanish_specials": 18,
+    "hashes": {
+      "fontB.fnt": "a121c413f558a1b109eca5bcf062d180f738d4d6083e4d75678280c3ba8d78e1",
+      "fontB.ftd": "6a89cd593486cd5d4f63c52d2ecb1097a0d322cdcd5253486bd12a99d5cafdd2",
+      "FontB0000.txp": "af41aba399edf527839ef6a44dc64e89af0f01c303d34e8b3f478fa841f14001",
+      "FontB0001.txp": "fcb82c8fb267f4c0d14c277bcef270575698aef1741c908ce42faf731f6f4cb4"
+    },
+    "start_raw_sha256": "a2baa88ca3283235f1348da42960c94e404bd134509d856fd759a14461684abf",
+    "start_raw_bytes": 11645040,
+    "start_lzs_sha256": "6170f03d4deb9db0932a2cab92ed749e50f2d8dd3ce4a20d5bd1dea8cd350e4d",
+    "start_lzs_bytes": 5122599,
+    "unchanged_members": 31,
+    "total_members": 36,
+    "palette_headers_preserved": true,
+    "outside_cells_identical_alpha": true,
+    "compressed_roundtrip_exact": true,
+    "local_constructor_cli_exit": 0,
+    "local_constructor_source_sha256": "de50a759586eeb15e88ab3be938500fb72d8ccae267ed41bd2fedc88437cd2b0"
+  },
+  "coverage": {
+    "distinct_pairs": 41,
+    "occurrences": 575,
+    "missing_before": 7,
+    "missing_after": 0,
+    "missing_occurrences_before": 19,
+    "missing_occurrences_after": 0
+  },
+  "ink_widths": {
+    "a": [
+      7,
+      8
+    ],
+    "e": [
+      7,
+      8
+    ],
+    "o": [
+      7,
+      8
+    ],
+    "m": [
+      7,
+      11
+    ],
+    "w": [
+      7,
+      11
+    ],
+    "M": [
+      7,
+      11
+    ],
+    "W": [
+      7,
+      12
+    ]
+  },
+  "limitations": [
+    "Native FTD edge trims set from actual cell bounds; historical P29A runtime advance table and MIPS NOT restored.",
+    "Donor Latin resampled by nearest column; digits derived from EN ASCII; six uppercase accents newly reconstructed, inverted exclamation mask padded with blank row; manual punctuation applied to native cells, not claimed exact P25/P29A.",
+    "Only 17 reviewed source records in talk00.dat; remaining TALK, DLC, SCRIPT clipping, EBOOT, all other P29A changes and runtime remain pending.",
+    "Truncated archives permit recovery of START; no full ISO, no PPSSPP test. Local constructor replayed; GitHub source transcribed from executed file. No commercial binaries distributed."
+  ]
+}
