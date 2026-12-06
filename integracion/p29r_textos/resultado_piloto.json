@@ -1,0 +1,42 @@
+{
+  "scope": "Local equivalent pilot implementation (not the published CLI executed end-to-end); real original TALK bytes, no ISO or font replacement",
+  "source_commit": "4014f081d055fbffe82acbdf747d3731fd0869a2",
+  "editorial": "editorial/jp_es_registros/guion_iso_jp/revision_literaria/LIT-B01-001_tutorial_00007_00461.csv",
+  "canonical_range": [
+    7,
+    57
+  ],
+  "start_sha256": "fdaa31cbdebf34369eed3d560e9c20a1b656a582a5b12af4f5d4289f5cce340f",
+  "talk_original_sha256": "e534325f014534ce55a0baf2e905986df5dc7bf30debbc2d5621b6650317a0dc",
+  "talk_target_sha256": "ee6c23cc061426915c4dd1a02f530ba3790bf94ccfca85a4f64c8ef4afd929b5",
+  "source_size": 83888,
+  "target_size": 84576,
+  "records_examined": 39,
+  "records_inserted": 17,
+  "groups_inserted": 7,
+  "blocked": {
+    "selectors": 18,
+    "terminal": 2,
+    "partial_group": 2
+  },
+  "fixed_rows": 34,
+  "proportional_rows": 24,
+  "fixed_pages": 13,
+  "proportional_pages": 11,
+  "model": "320px, 64 bytes, 3 rows; left+right+1 experimental; fixed comparison 15px",
+  "max_modeled_px": 288,
+  "max_row_bytes": 64,
+  "event_count": 627,
+  "selectors_unchanged": 63,
+  "nontext_control_bytes_identical": true,
+  "event_metadata_identical": true,
+  "reverse_exact": true,
+  "font_applied": false,
+  "runtime_verified": false,
+  "limitations": [
+    "PSN ZIP truncated: declared compressed 350463380 bytes, local archive only 321126400 bytes including header; START intact by historical hash",
+    "P29A ZIP not accessible; no original P29A payload restored",
+    "No native font, EBOOT, full ISO, DLC or runtime test in this pilot",
+    "Does not claim P29A equivalent or whole master coverage"
+  ]
+}
