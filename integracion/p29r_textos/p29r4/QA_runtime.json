@@ -1,0 +1,149 @@
+{
+  "version": "P29R4B experimental",
+  "candidate_sha256": "6ec46bdc9ab4b22718b22cdd8546b43ce587182c85b05f46896708d064858e95",
+  "base_sha256": "f4c9e5507083f51517913ecf162698568c17cf846922d175c4e0c601c99e5cda",
+  "emulator": "PPSSPP 1.20.4, OpenGL software",
+  "tests": {
+    "boot": "PASS",
+    "Presenta": "PASS",
+    "main_menu": "PASS visible Jugar/Seguir/Opciones within box",
+    "new_game": "PASS",
+    "patio_first_page": "PASS same Spanish dialogue, variable advance",
+    "continuation": "PASS los zombis?!",
+    "save_load": "NOT VERIFIED; emulator UI atlas missing",
+    "DLC": "NOT RUN",
+    "audio": "NOT RUN (SDL dummy)",
+    "all_glyphs_runtime": "NOT RUN; static glyph audit only"
+  },
+  "bad_memory_access_count": 0,
+  "glyphs_static": 92,
+  "width_table_codes": 154,
+  "captured_widths_at_2x": {
+    "P29R3": [
+      550,
+      461,
+      493
+    ],
+    "P29R4A": [
+      368,
+      313,
+      327
+    ],
+    "P29R4B": [
+      368,
+      313,
+      327
+    ]
+  },
+  "measurement": "Dark-pixel horizontal bounds, RGB max <130, x180:800 and y426:455,457:485,487:515, screenshots at 960x544. Same three lines.",
+  "iso_member_hashes": {
+    "/PSP_GAME/ICON0.PNG": {
+      "before": "0033f8b74691d542ca09c06341de917322a58d14ff3ffb27c2065db69ce390ad",
+      "after": "0033f8b74691d542ca09c06341de917322a58d14ff3ffb27c2065db69ce390ad"
+    },
+    "/PSP_GAME/PARAM.SFO": {
+      "before": "cf6afa67916e96850cb88b00211316b04e826186d2e7666ac7231dcbcacc8bf6",
+      "after": "cf6afa67916e96850cb88b00211316b04e826186d2e7666ac7231dcbcacc8bf6"
+    },
+    "/PSP_GAME/PIC0.PNG": {
+      "before": "b6009251f571e625d16bae2201cfb020e2700f2f9f49334bfb9f797c74a75661",
+      "after": "b6009251f571e625d16bae2201cfb020e2700f2f9f49334bfb9f797c74a75661"
+    },
+    "/PSP_GAME/PIC1.PNG": {
+      "before": "02890171ca610ece295c16e238f28e8d2b9de0fe265f15c74e5d1968ce89dae9",
+      "after": "02890171ca610ece295c16e238f28e8d2b9de0fe265f15c74e5d1968ce89dae9"
+    },
+    "/PSP_GAME/SND0.AT3": {
+      "before": "102bad1faff1fd000b8cfd8c4a644b1e134675941cb45dabd42a5efa312e8354",
+      "after": "102bad1faff1fd000b8cfd8c4a644b1e134675941cb45dabd42a5efa312e8354"
+    },
+    "/PSP_GAME/SYSDIR/BOOT.BIN": {
+      "before": "5f644e8689171d005f9d87492932084aa3d7449ac0a3a52273b152b41a7c50df",
+      "after": "5f644e8689171d005f9d87492932084aa3d7449ac0a3a52273b152b41a7c50df"
+    },
+    "/PSP_GAME/SYSDIR/EBOOT.BIN": {
+      "before": "7718ddceb727926713bdb87c90fa7ee61d7fbf2d6a939f2ea038b23a40d9b62a",
+      "after": "14babbd4499429406017666c9fd21069ea97b10b81b103704465598086d75661"
+    },
+    "/PSP_GAME/SYSDIR/OPNSSMP.BIN": {
+      "before": "30e14955ebf1352266dc2ff8067e68104607e750abb9d3b36582b8af909fcb58",
+      "after": "30e14955ebf1352266dc2ff8067e68104607e750abb9d3b36582b8af909fcb58"
+    },
+    "/PSP_GAME/SYSDIR/UPDATE/DATA.BIN": {
+      "before": "425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8",
+      "after": "425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8"
+    },
+    "/PSP_GAME/SYSDIR/UPDATE/EBOOT.BIN": {
+      "before": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+      "after": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74"
+    },
+    "/PSP_GAME/SYSDIR/UPDATE/PARAM.SFO": {
+      "before": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "/PSP_GAME/USRDIR/ANMPACK.DAT": {
+      "before": "d2a5f9f6b6c8046008c364805f41e8399ad34e1fb24114bdb8b8b648b583da54",
+      "after": "d2a5f9f6b6c8046008c364805f41e8399ad34e1fb24114bdb8b8b648b583da54"
+    },
+    "/PSP_GAME/USRDIR/BGPACK.DAT": {
+      "before": "3974e55fa1129518dc2ad4fdc12af65cdca334e8eb70890dff5c716009855085",
+      "after": "3974e55fa1129518dc2ad4fdc12af65cdca334e8eb70890dff5c716009855085"
+    },
+    "/PSP_GAME/USRDIR/MAPPACK.DAT": {
+      "before": "72382d14cef8fb928c31324bc0869c7a9883c85c12d4e0cf38845827f188f770",
+      "after": "72382d14cef8fb928c31324bc0869c7a9883c85c12d4e0cf38845827f188f770"
+    },
+    "/PSP_GAME/USRDIR/MODULE/USBPSPCM.PRX": {
+      "before": "d77b72138d76de533d8dec60c5cf4469fffdffa36c798b801577e42d14e87ef7",
+      "after": "d77b72138d76de533d8dec60c5cf4469fffdffa36c798b801577e42d14e87ef7"
+    },
+    "/PSP_GAME/USRDIR/NSAVEICON.PNG": {
+      "before": "694dd7c9762b6b16180ff9a5b622d38adee103a467210a4b695472e494492d5b",
+      "after": "694dd7c9762b6b16180ff9a5b622d38adee103a467210a4b695472e494492d5b"
+    },
+    "/PSP_GAME/USRDIR/SAVE000.PNG": {
+      "before": "48fd91a8d0c03ecfa328ff71485c6f9fe75ab6a3c003552bad68d0162aa2ef7d",
+      "after": "48fd91a8d0c03ecfa328ff71485c6f9fe75ab6a3c003552bad68d0162aa2ef7d"
+    },
+    "/PSP_GAME/USRDIR/SAVE001.PNG": {
+      "before": "47048b99e23dfb33691edd63a4f8b994a1e052f3bdab0561fea4c5e8aae7e69f",
+      "after": "47048b99e23dfb33691edd63a4f8b994a1e052f3bdab0561fea4c5e8aae7e69f"
+    },
+    "/PSP_GAME/USRDIR/SCRIPTPACK.DAT": {
+      "before": "4dd8bef19dae036a0e20ca169d259521e9d09ebbb57190d8a6bf8b2dc05c8e65",
+      "after": "4dd8bef19dae036a0e20ca169d259521e9d09ebbb57190d8a6bf8b2dc05c8e65"
+    },
+    "/PSP_GAME/USRDIR/SOUND_01_JP.DAT": {
+      "before": "d983625ede5d9a660edd2e72e95f16522acab314ff40844574917ab0d518b808",
+      "after": "d983625ede5d9a660edd2e72e95f16522acab314ff40844574917ab0d518b808"
+    },
+    "/PSP_GAME/USRDIR/SOUND_02_JP.DAT": {
+      "before": "b45a109066fe5dc7b9932e0d3be775355f2c9859268878b41971d2204faef33b",
+      "after": "b45a109066fe5dc7b9932e0d3be775355f2c9859268878b41971d2204faef33b"
+    },
+    "/PSP_GAME/USRDIR/START_JP.LZS": {
+      "before": "1f9bd6603acd25ad57ac72c953b8baab2ecc882e08291141cff051536c7913b3",
+      "after": "d952988b312af23dfc34371bfd4c53835c42ad81be31388273babc8e9cdfeeaa"
+    },
+    "/UMD_DATA.BIN": {
+      "before": "c575dd577ebed01c0197d6f3c1b7af97ad478ffb08e024a3f789d28365a518ba",
+      "after": "c575dd577ebed01c0197d6f3c1b7af97ad478ffb08e024a3f789d28365a518ba"
+    }
+  },
+  "evidence": {
+    "b01.png": "2996ff9ccff9fede0a43581fb2112cbf772066349bb6a128e663eb52127d8172",
+    "b06.png": "d8bf09d72e478505712174c162061b1e294021d599c7b8fd00bfd7f0c642dafe",
+    "b09.png": "b8b4126a543679a451d1ceb3ae38292d875cae672a59653fcb4d13056b650518",
+    "b10.png": "259611b5854cea28a9a051e768e41207f92fc7c3bf8be4e6781600bb1afafd57",
+    "b11.png": "c27b16329b40eda77e27db39d40ccd975af282519dea23eae2766813d70fd11f",
+    "vwf09.png": "119d2aeef6ad2d324dc93a0d44700394814017ef118f9398cbb2dfca64df2b7f",
+    "../p29r3/13.png": "30bad834b3119874384b2acbb83c22670bc086bd2e92078bc69641a7a50951ff"
+  },
+  "limitations": [
+    "Native double-byte Latin advances ink width+4; ASCII menu ink+2 total to fit. Selected punctuation uses custom bounds; space 6px. Not every character uses symmetric margins.",
+    "92 entries audited statically; 80 Latin/digits/special shape hashes match donor or preserved P29R3 shape. Selected 12 signs unmodified.",
+    "No changes to SCRIPTPACK or existing page breaks, so longer lines and repagination not implemented.",
+    "Only first dialogue and continuation exercised; no full game beta. 1524 previously blocked narrative records and other historical gaps remain.",
+    "Direct PPSSPP launcher missing UI atlas; native game menu/dialogue rendered; load dialog not certified."
+  ]
+}

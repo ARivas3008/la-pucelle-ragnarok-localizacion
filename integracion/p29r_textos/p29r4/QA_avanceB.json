@@ -1,0 +1,28 @@
+{
+  "hook": "0x885c414",
+  "file_offset": 361576,
+  "original": "3dff001021a8b602",
+  "modified": "80f12e0a00000000",
+  "code": "0x8bbc600",
+  "table": "0x8bbc800",
+  "payload_sha256": "d98a4a79fc1e2a4433ff9144bf796cd2aa6cf05415b435f4045e4de9207684f3",
+  "phoff": 896368,
+  "original_segment": [
+    1,
+    84,
+    142622720,
+    697160,
+    894624,
+    3900928,
+    7,
+    16
+  ],
+  "new_segment_size": 1536,
+  "original_elf_sha256": "7718ddceb727926713bdb87c90fa7ee61d7fbf2d6a939f2ea038b23a40d9b62a",
+  "elf_sha256": "14babbd4499429406017666c9fd21069ea97b10b81b103704465598086d75661",
+  "target_sha256": "6ec46bdc9ab4b22718b22cdd8546b43ce587182c85b05f46896708d064858e95",
+  "target_bytes": 611891200,
+  "base_sha256": "31d3912a26af5a1312f946808cc695d397832d4deaa23dc5d7ff672ffd8817d5",
+  "unchanged_iso_files": 22,
+  "runtime_verified": false
+}
