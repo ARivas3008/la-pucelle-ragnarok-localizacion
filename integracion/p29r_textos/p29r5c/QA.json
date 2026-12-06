@@ -1,0 +1,780 @@
+{
+  "base": "6ec46bdc9ab4b22718b22cdd8546b43ce587182c85b05f46896708d064858e95",
+  "anchors": "52ecd2dd17d9132f6667f94fac6d962e6a96dcb5fdd53553817921e159a5ac19",
+  "editorial": "37663495c02808c6247d1199bf8e66ac7b20fae8aa5eabc915bd4760c81dacc4",
+  "candidate_sha256": "fc480af26a5ade24f10507abdb0d67fc95fe4d1cb63f382f590ad32fbef7a529",
+  "candidate_bytes": 616558592,
+  "max_width_model": 320,
+  "max_row_bytes": 64,
+  "table_changes": {
+    "8281": [
+      11,
+      9
+    ],
+    "8282": [
+      11,
+      9
+    ],
+    "8283": [
+      11,
+      9
+    ],
+    "8284": [
+      11,
+      9
+    ],
+    "8285": [
+      11,
+      9
+    ],
+    "8286": [
+      11,
+      9
+    ],
+    "8287": [
+      11,
+      9
+    ],
+    "8288": [
+      11,
+      9
+    ],
+    "8289": [
+      6,
+      4
+    ],
+    "828a": [
+      9,
+      7
+    ],
+    "828b": [
+      11,
+      9
+    ],
+    "828c": [
+      7,
+      5
+    ],
+    "828d": [
+      11,
+      9
+    ],
+    "828e": [
+      11,
+      9
+    ],
+    "828f": [
+      11,
+      9
+    ],
+    "8290": [
+      11,
+      9
+    ],
+    "8291": [
+      11,
+      9
+    ],
+    "8292": [
+      9,
+      7
+    ],
+    "8293": [
+      11,
+      9
+    ],
+    "8294": [
+      11,
+      9
+    ],
+    "8295": [
+      11,
+      9
+    ],
+    "8296": [
+      11,
+      9
+    ],
+    "8297": [
+      11,
+      9
+    ],
+    "8298": [
+      11,
+      9
+    ],
+    "8299": [
+      11,
+      9
+    ],
+    "829a": [
+      11,
+      9
+    ],
+    "8260": [
+      11,
+      9
+    ],
+    "8261": [
+      11,
+      9
+    ],
+    "8262": [
+      11,
+      9
+    ],
+    "8263": [
+      11,
+      9
+    ],
+    "8264": [
+      11,
+      9
+    ],
+    "8265": [
+      11,
+      9
+    ],
+    "8266": [
+      11,
+      9
+    ],
+    "8267": [
+      11,
+      9
+    ],
+    "8268": [
+      7,
+      5
+    ],
+    "8269": [
+      11,
+      9
+    ],
+    "826a": [
+      11,
+      9
+    ],
+    "826b": [
+      11,
+      9
+    ],
+    "826c": [
+      11,
+      9
+    ],
+    "826d": [
+      11,
+      9
+    ],
+    "826e": [
+      11,
+      9
+    ],
+    "826f": [
+      11,
+      9
+    ],
+    "8270": [
+      11,
+      9
+    ],
+    "8271": [
+      11,
+      9
+    ],
+    "8272": [
+      11,
+      9
+    ],
+    "8273": [
+      11,
+      9
+    ],
+    "8274": [
+      11,
+      9
+    ],
+    "8275": [
+      11,
+      9
+    ],
+    "8276": [
+      11,
+      9
+    ],
+    "8277": [
+      11,
+      9
+    ],
+    "8278": [
+      11,
+      9
+    ],
+    "8279": [
+      11,
+      9
+    ],
+    "824f": [
+      11,
+      9
+    ],
+    "8250": [
+      8,
+      6
+    ],
+    "8251": [
+      11,
+      9
+    ],
+    "8252": [
+      11,
+      9
+    ],
+    "8253": [
+      11,
+      9
+    ],
+    "8254": [
+      11,
+      9
+    ],
+    "8255": [
+      11,
+      9
+    ],
+    "8256": [
+      11,
+      9
+    ],
+    "8257": [
+      11,
+      9
+    ],
+    "8258": [
+      11,
+      9
+    ],
+    "f040": [
+      11,
+      9
+    ],
+    "f041": [
+      11,
+      9
+    ],
+    "f042": [
+      7,
+      5
+    ],
+    "f043": [
+      11,
+      9
+    ],
+    "f044": [
+      11,
+      9
+    ],
+    "f045": [
+      11,
+      9
+    ],
+    "f046": [
+      11,
+      9
+    ],
+    "f047": [
+      8,
+      6
+    ],
+    "f048": [
+      11,
+      9
+    ],
+    "f049": [
+      11,
+      9
+    ],
+    "f04a": [
+      11,
+      9
+    ],
+    "f04b": [
+      11,
+      9
+    ],
+    "f04c": [
+      11,
+      9
+    ],
+    "f04d": [
+      11,
+      9
+    ],
+    "f04e": [
+      12,
+      10
+    ],
+    "f04f": [
+      7,
+      5
+    ],
+    "f050": [
+      14,
+      12
+    ],
+    "f051": [
+      14,
+      12
+    ],
+    "8140": [
+      6,
+      5
+    ]
+  },
+  "unchanged_iso_files": 21,
+  "font_and_intro_unchanged": true,
+  "source_anchors_and_content_identical": true,
+  "resources": {
+    "talk06_jp.dat": {
+      "records": 2815,
+      "groups": 1590,
+      "rows_before": 5234,
+      "rows_after": 3482,
+      "pages_before": 2340,
+      "pages_after": 1762,
+      "sha_before": "5479ff6936e63e04dfd8892d3a3521035c0a30b315b1de7b51cfcd83e171e162",
+      "sha_after": "040f58d22ee6eb710fd0684ba6bb1f76d8e168198592b5d224824b27b4adf448",
+      "source_anchors_identical": true,
+      "text_identical": true
+    },
+    "talk10_jp.dat": {
+      "records": 2657,
+      "groups": 1516,
+      "rows_before": 4961,
+      "rows_after": 3297,
+      "pages_before": 2218,
+      "pages_after": 1684,
+      "sha_before": "e8587f1445def46ea0d93268f88a67e63920a7a469b071b47c429b143b7d706b",
+      "sha_after": "728063b22ed30459681dc6b6811ed7eede838d99fa081412ba1a9a2ff154d62c",
+      "source_anchors_identical": true,
+      "text_identical": true
+    },
+    "talk09_jp.dat": {
+      "records": 2253,
+      "groups": 1255,
+      "rows_before": 4308,
+      "rows_after": 2855,
+      "pages_before": 1898,
+      "pages_after": 1411,
+      "sha_before": "0ec98dbde55cea46bea6863dd0382b16b611e87b3473889467f28b4573a62b77",
+      "sha_after": "4e2c28535bb29e1085adadbaea84eb594bc0527dd0ac86747808bdaed1a6f1a2",
+      "source_anchors_identical": true,
+      "text_identical": true
+    },
+    "talk08_jp.dat": {
+      "records": 2261,
+      "groups": 1252,
+      "rows_before": 4324,
+      "rows_after": 2864,
+      "pages_before": 1898,
+      "pages_after": 1410,
+      "sha_before": "1bc741486248b5fee726bfa385240ec6c462073634857641f2b9265cd04fba72",
+      "sha_after": "3c05ab2c98963cd28eacb18e70d4927a998fe0c87a1abfd6559d1315330b4078",
+      "source_anchors_identical": true,
+      "text_identical": true
+    },
+    "talk17_jp.dat": {
+      "records": 1350,
+      "groups": 665,
+      "rows_before": 2636,
+      "rows_after": 1709,
+      "pages_before": 1127,
+      "pages_after": 818,
+      "sha_before": "1bbc033e58f17c2177aef55f3e3954195d5eac33f37282c958101df88b4282e3",
+      "sha_after": "f018c4fcab95c9af44c23904abc86bf16eb2cb901a4283dce46e47fd393e6dfc",
+      "source_anchors_identical": true,
+      "text_identical": true
+    },
+    "talk05_jp.dat": {
+      "records": 3003,
+      "groups": 1668,
+      "rows_before": 5591,
+      "rows_after": 3731,
+      "pages_before": 2471,
+      "pages_after": 1862,
+      "sha_before": "be5b16ae6b7ac4a2e2d10468cff7cd65c628dfef582bcb5cf8a538d2c1830a9c",
+      "sha_after": "5c1a92571d0609d95c4636d4de36109eb9884ce3527a99aa1fde6343ed749e75",
+      "source_anchors_identical": true,
+      "text_identical": true
+    },
+    "talk18_jp.dat": {
+      "records": 1710,
+      "groups": 852,
+      "rows_before": 3131,
+      "rows_after": 2055,
+      "pages_before": 1373,
+      "pages_after": 1018,
+      "sha_before": "c337b075ace3cf0f7195b44f352d5f4445acc0c64c83996d58e2d857fe917d86",
+      "sha_after": "5c7684d61a949575c535e8b5e31ca2bb739acd2eaad5d8cba5c6649ebd1626c7",
+      "source_anchors_identical": true,
+      "text_identical": true
+    },
+    "talk07_jp.dat": {
+      "records": 2231,
+      "groups": 1225,
+      "rows_before": 4278,
+      "rows_after": 2830,
+      "pages_before": 1872,
+      "pages_after": 1380,
+      "sha_before": "825047bcf18fe39bbf1ca4f3ecdfa25b10f07bd2ef9a8b713cb1c3eefa30ad8a",
+      "sha_after": "e9cf8edcb882404c9d808f3373f3bc3e423be2d34a46d751169a128cf32649f9",
+      "source_anchors_identical": true,
+      "text_identical": true
+    },
+    "talk11_jp.dat": {
+      "records": 2947,
+      "groups": 1620,
+      "rows_before": 5551,
+      "rows_after": 3671,
+      "pages_before": 2445,
+      "pages_after": 1825,
+      "sha_before": "4ea21e35ff524a0253559719b6dbfb7825611bb647aaf0e82cc77a853a806aac",
+      "sha_after": "4fcb141063ba8f372f687d57c77bc283f80729da4155db420fb6881eac50a021",
+      "source_anchors_identical": true,
+      "text_identical": true
+    },
+    "talk02_jp.dat": {
+      "records": 2759,
+      "groups": 1573,
+      "rows_before": 5045,
+      "rows_after": 3365,
+      "pages_before": 2272,
+      "pages_after": 1727,
+      "sha_before": "cb53f3e2c38accf5da32445f20b82b912d4ad382c93048290a6839d847169c0b",
+      "sha_after": "a7047dab5f62576bb8b4a32f757c01baf99ed0128744ddd22933d38a2df2ef03",
+      "source_anchors_identical": true,
+      "text_identical": true
+    },
+    "talk15_jp.dat": {
+      "records": 1302,
+      "groups": 640,
+      "rows_before": 2528,
+      "rows_after": 1651,
+      "pages_before": 1081,
+      "pages_after": 786,
+      "sha_before": "9b6ee573eefd0cf5e4ab60cc90b31f257ef26c470e9fd69f2bb0656f082256dc",
+      "sha_after": "f17fe4d8efbf44f108340a77f26f688cbafe44232f997133e138eca992f6bc74",
+      "source_anchors_identical": true,
+      "text_identical": true
+    },
+    "talk03_jp.dat": {
+      "records": 3045,
+      "groups": 1671,
+      "rows_before": 5609,
+      "rows_after": 3718,
+      "pages_before": 2465,
+      "pages_after": 1858,
+      "sha_before": "445d346e9e4d890ceddad532ffb7f241d71d60ff61f33174bae3a5af1df81206",
+      "sha_after": "80cad32d21b0339840ed8103ef16c7ce831eca2303121d59261750ccd55e2ac6",
+      "source_anchors_identical": true,
+      "text_identical": true
+    },
+    "talk16_jp.dat": {
+      "records": 1421,
+      "groups": 683,
+      "rows_before": 2721,
+      "rows_after": 1772,
+      "pages_before": 1163,
+      "pages_after": 844,
+      "sha_before": "30648d1b8f1300b5d1b70b1a3f0071228f356ce0823db69768d87f92d4c16f68",
+      "sha_after": "470cc45b60c158c7bb13e19f3fed04fe906c34ac4e018560ef3b2ad77d560be4",
+      "source_anchors_identical": true,
+      "text_identical": true
+    },
+    "talk04_jp.dat": {
+      "records": 2670,
+      "groups": 1494,
+      "rows_before": 4950,
+      "rows_after": 3282,
+      "pages_before": 2189,
+      "pages_after": 1656,
+      "sha_before": "b54f2415b5712d1d249c76f87f106fd4c4a9bea5d9a547cc9277c44823df6a42",
+      "sha_after": "865e69c746881de75ec32cf9a59e31fa278d9a8ce173c3cdb33ee2482346ae44",
+      "source_anchors_identical": true,
+      "text_identical": true
+    },
+    "talk12_jp.dat": {
+      "records": 2705,
+      "groups": 1513,
+      "rows_before": 5067,
+      "rows_after": 3369,
+      "pages_before": 2245,
+      "pages_after": 1694,
+      "sha_before": "29f080349d169e7d9673a5ee454726f1d472809d7930d6233807074ff4b88518",
+      "sha_after": "78331d62a4a334d04dff9548913139e14c4e21f3621407f0b47f6d6b98a2d2d2",
+      "source_anchors_identical": true,
+      "text_identical": true
+    },
+    "talk01_jp.dat": {
+      "records": 2727,
+      "groups": 1530,
+      "rows_before": 5168,
+      "rows_after": 3418,
+      "pages_before": 2285,
+      "pages_after": 1726,
+      "sha_before": "a5ef44158110530a16e52650ddb829a11fcbf3d20798c6f85d1fc41ed1c13e1f",
+      "sha_after": "e195a65695df18c18116ca9a98c461c8a63694925ef8711bdc8a2c3866aa04a2",
+      "source_anchors_identical": true,
+      "text_identical": true
+    }
+  },
+  "totals": {
+    "records": 37856,
+    "groups": 20747,
+    "rows_before": 71102,
+    "rows_after": 47069,
+    "pages_before": 31342,
+    "pages_after": 23461
+  },
+  "opening_groups": [
+    {
+      "offset": "0x1b727",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "offset": "0x1b74e",
+      "rows": [
+        3
+      ]
+    },
+    {
+      "offset": "0x1b79f",
+      "rows": [
+        2
+      ]
+    },
+    {
+      "offset": "0x1b7f3",
+      "rows": [
+        3
+      ]
+    },
+    {
+      "offset": "0x1b84a",
+      "rows": [
+        3,
+        2
+      ]
+    },
+    {
+      "offset": "0x1b8a5",
+      "rows": [
+        3,
+        1
+      ]
+    },
+    {
+      "offset": "0x1b91f",
+      "rows": [
+        3
+      ]
+    },
+    {
+      "offset": "0x1b96e",
+      "rows": [
+        2
+      ]
+    },
+    {
+      "offset": "0x1b99e",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "offset": "0x1b9bc",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "offset": "0x1b9f5",
+      "rows": [
+        2
+      ]
+    },
+    {
+      "offset": "0x1ba3c",
+      "rows": [
+        3
+      ]
+    },
+    {
+      "offset": "0x1ba9a",
+      "rows": [
+        3
+      ]
+    },
+    {
+      "offset": "0x1bada",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "offset": "0x1bafc",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "offset": "0x1bb2e",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "offset": "0x1bb4a",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "offset": "0x1bb6e",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "offset": "0x1bb9c",
+      "rows": [
+        2
+      ]
+    },
+    {
+      "offset": "0x1bbee",
+      "rows": [
+        2
+      ]
+    },
+    {
+      "offset": "0x1bc2a",
+      "rows": [
+        2
+      ]
+    },
+    {
+      "offset": "0x1bc7c",
+      "rows": [
+        2
+      ]
+    },
+    {
+      "offset": "0x1bcc4",
+      "rows": [
+        2
+      ]
+    },
+    {
+      "offset": "0x1bd08",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "offset": "0x1bd38",
+      "rows": [
+        2
+      ]
+    },
+    {
+      "offset": "0x1bd7c",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "offset": "0x1bda4",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "offset": "0x1bdb5",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "offset": "0x1bde1",
+      "rows": [
+        2
+      ]
+    },
+    {
+      "offset": "0x1be22",
+      "rows": [
+        2
+      ]
+    },
+    {
+      "offset": "0x1be68",
+      "rows": [
+        2
+      ]
+    },
+    {
+      "offset": "0x1be95",
+      "rows": [
+        2
+      ]
+    },
+    {
+      "offset": "0x1bec5",
+      "rows": [
+        3
+      ]
+    },
+    {
+      "offset": "0x1bf17",
+      "rows": [
+        2
+      ]
+    },
+    {
+      "offset": "0x1bf53",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "offset": "0x1bf81",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "offset": "0x1bfaf",
+      "rows": [
+        2
+      ]
+    },
+    {
+      "offset": "0x1bff1",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "offset": "0x1c02d",
+      "rows": [
+        2
+      ]
+    }
+  ],
+  "runtime_verified": false,
+  "note": "Original anchors replay exact P29R4B for each TALK before new compile. No additions or losses. Choices remain capped at 20 pairs. Native fallback width modeled as 15; actual visual capacity must be tested."
+}
