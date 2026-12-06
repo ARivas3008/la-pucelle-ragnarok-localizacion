@@ -1,0 +1,60 @@
+{
+  "scope": "Resource reconstruction + incomplete ISO boot test, NOT playable or full P29A",
+  "source_iso_prefix_bytes": 539402634,
+  "source_iso_expected_bytes": 596967424,
+  "missing_bytes": 57564790,
+  "source_zip_stream_complete": false,
+  "intro": {
+    "lines": 11,
+    "shadows": 11,
+    "presenta": true,
+    "source_sha256": "4b985673ab0a62d0907214192674476d6c51750e0261915fad9709c18c9f1de3",
+    "target_sha256": "fb37a84748874d0e441cf9216c974f9a1269ca10f2b6a7507055838397c39fbf",
+    "changed_bytes": 64217,
+    "palette_other_pixels_preserved": true,
+    "not_identical_p21b": true
+  },
+  "menu": {
+    "elf_source_sha256": "b9c20a10e75af33ad435b552772d0526829b5fb5f55d6d5537d91a4e2dc09066",
+    "elf_target_sha256": "c3f67a8118e09e2b76fc3e5d872e54a9473a2d74a9c09f2ed08cfbba7fcb4f2c",
+    "selected": 18,
+    "inserted": 15,
+    "blocked": 3,
+    "reverse_exact": true,
+    "mips_words_changed": 9,
+    "codec": "ASCII fixed-length slots; reader not verified",
+    "historical_total": 295
+  },
+  "start_sha256": "6170f03d4deb9db0932a2cab92ed749e50f2d8dd3ce4a20d5bd1dea8cd350e4d",
+  "runtime": {
+    "emulator": "PPSSPP 1.20.4",
+    "incomplete_fixture": true,
+    "missing_tail_zero_filled": true,
+    "baseline": {
+      "booted": true,
+      "bad_memory_access": 99,
+      "capture": "Now Loading",
+      "seconds": 7
+    },
+    "font_intro": {
+      "booted": true,
+      "bad_memory_access": 99,
+      "capture": "Now Loading",
+      "seconds": 7
+    },
+    "menu_intro_font": {
+      "booted": true,
+      "bad_memory_access": 99,
+      "capture": "Now Loading",
+      "seconds": 12
+    },
+    "visual_pass": false,
+    "full_iso_authenticated": false
+  },
+  "limits": [
+    "No full Spanish game or 295-menu recovery",
+    "No P29A native metric table or complete historical expanded tables",
+    "No attribution of memory faults to candidate; same incomplete baseline reproduces count",
+    "Constructor in repository transcribed from locally executed functions; exact downloaded CLI not rerun. No ROM, ELF or commercial assets published."
+  ]
+}

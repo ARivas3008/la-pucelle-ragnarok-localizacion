@@ -1,0 +1,284 @@
+{
+  "intro": {
+    "source_sha256": "4b985673ab0a62d0907214192674476d6c51750e0261915fad9709c18c9f1de3",
+    "target_sha256": "fb37a84748874d0e441cf9216c974f9a1269ca10f2b6a7507055838397c39fbf",
+    "narrative_sha256": "c7c225690a481f36b4dd6093b65ea35741131f35f12c3227fc42804af508bad7",
+    "offset": 483827712,
+    "size": 283008,
+    "font_sha256": "a2af1a0ae7f3a230ddd7eed0b14a82280c936fe0b6249f19d67a56fdf3b09fad",
+    "presenta_font_sha256": "443a4dbd694b6e4689925947b456e0532e10b19c90fa32eb39ea6c2cd9db9ebd",
+    "title_group_source": "76e03cc1de2b5e12b4c2ad4d8f44562171a8d83aa4ba7c6c62f3366b604fd5f9",
+    "title_group_target": "6a4eefc2cfe95f876f0b12eaa0c1f9437648520db5f52cf13252ec60dbb87f3c",
+    "lines": [
+      [
+        1,
+        2,
+        1,
+        2,
+        [
+          35,
+          2,
+          442,
+          26
+        ],
+        16,
+        "Esta es una leyenda transmitida desde tiempos inmemoriales..."
+      ],
+      [
+        3,
+        4,
+        3,
+        4,
+        [
+          35,
+          32,
+          442,
+          26
+        ],
+        16,
+        "Cuando resucite el Príncipe de las Tinieblas, aparecerá una doncella sagrada."
+      ],
+      [
+        7,
+        8,
+        7,
+        8,
+        [
+          149,
+          62,
+          213,
+          26
+        ],
+        16,
+        "El Príncipe de las Tinieblas..."
+      ],
+      [
+        5,
+        6,
+        5,
+        6,
+        [
+          35,
+          92,
+          442,
+          26
+        ],
+        16,
+        "Rebelde contra la humanidad, amado por el ángel caído Calamity."
+      ],
+      [
+        9,
+        10,
+        9,
+        10,
+        [
+          112,
+          122,
+          287,
+          26
+        ],
+        16,
+        "Su poder traerá la oscuridad al mundo."
+      ],
+      [
+        11,
+        12,
+        11,
+        12,
+        [
+          150,
+          152,
+          212,
+          26
+        ],
+        16,
+        "Donde hay tinieblas, hay luz."
+      ],
+      [
+        15,
+        16,
+        14,
+        15,
+        [
+          59,
+          2,
+          394,
+          26
+        ],
+        16,
+        "Cuando aquel príncipe despierte, aparecerá una joven"
+      ],
+      [
+        13,
+        14,
+        13,
+        13,
+        [
+          173,
+          32,
+          166,
+          26
+        ],
+        16,
+        "que salvará al mundo."
+      ],
+      [
+        17,
+        18,
+        16,
+        17,
+        [
+          162,
+          62,
+          187,
+          26
+        ],
+        13,
+        "Ella es la Santa de la Luz."
+      ],
+      [
+        21,
+        22,
+        20,
+        21,
+        [
+          146,
+          92,
+          219,
+          26
+        ],
+        13,
+        "Enviada de la diosa Poitreene"
+      ],
+      [
+        19,
+        20,
+        18,
+        19,
+        [
+          166,
+          122,
+          180,
+          26
+        ],
+        16,
+        "y ejecutora de milagros."
+      ]
+    ]
+  },
+  "elf": {
+    "source_sha256": "b9c20a10e75af33ad435b552772d0526829b5fb5f55d6d5537d91a4e2dc09066",
+    "target_sha256": "c3f67a8118e09e2b76fc3e5d872e54a9473a2d74a9c09f2ed08cfbba7fcb4f2c",
+    "menu": [
+      [
+        769856,
+        "はじめから",
+        "Jugar"
+      ],
+      [
+        769868,
+        "つづきから",
+        "Seguir"
+      ],
+      [
+        769880,
+        "環境設定",
+        "Opciones"
+      ],
+      [
+        770044,
+        "アイテム",
+        "Objetos"
+      ],
+      [
+        770064,
+        "ステータス",
+        "Estado"
+      ],
+      [
+        770092,
+        "ならびかえ",
+        "Ordenar"
+      ],
+      [
+        770104,
+        "環境設定",
+        "Opciones"
+      ],
+      [
+        770116,
+        "ギブアップ",
+        "Rendirse"
+      ],
+      [
+        770136,
+        "プレイ時間",
+        "Tiempo"
+      ],
+      [
+        770156,
+        "レベル",
+        "Nivel"
+      ],
+      [
+        770172,
+        "モンスター",
+        "Monstruo"
+      ],
+      [
+        791240,
+        "戦闘開始",
+        "Atacar"
+      ],
+      [
+        791252,
+        "環境設定",
+        "Opciones"
+      ],
+      [
+        791264,
+        "ギブアップ",
+        "Rendirse"
+      ],
+      [
+        792632,
+        "環境設定",
+        "Opciones"
+      ]
+    ],
+    "mips_offsets": [
+      255328,
+      266012,
+      272080,
+      272200,
+      272616,
+      272680,
+      276004,
+      277380,
+      325736
+    ],
+    "before": "0200023c",
+    "after": "0400023c",
+    "blocked": [
+      [
+        770056,
+        "そうび",
+        "Equipo",
+        "ASCII q unmapped"
+      ],
+      [
+        770164,
+        "人間",
+        "Humano",
+        "capacity"
+      ],
+      [
+        791228,
+        "ターン終了",
+        "Fin turno",
+        "glyph"
+      ]
+    ]
+  },
+  "start_sha256": "6170f03d4deb9db0932a2cab92ed749e50f2d8dd3ce4a20d5bd1dea8cd350e4d"
+}
