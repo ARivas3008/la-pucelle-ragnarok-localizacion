@@ -1,0 +1,371 @@
+﻿offset_elf,direccion_PSP,japones_original_runtime,es_P30E_decodificado,estado_binario,visual_verificado
+766608,0x88bf23c,悪魔,悪魔,JP_intacto,no cotejo visual individual
+766620,0x88bf248,上級悪魔,上級悪魔,JP_intacto,no cotejo visual individual
+766632,0x88bf254,魔神,魔神,JP_intacto,no cotejo visual individual
+766644,0x88bf260,魔王,魔王,JP_intacto,no cotejo visual individual
+766656,0x88bf26c,大魔王,大魔王,JP_intacto,no cotejo visual individual
+767816,0x88bf6f4,ホネ,ホネ,JP_intacto,no cotejo visual individual
+767836,0x88bf708,プチ,プチ,JP_intacto,no cotejo visual individual
+767856,0x88bf71c,こうもり,Murciélago,modificado_sin_JP_detectado,no cotejo visual individual
+767876,0x88bf730,クマ,Oso,modificado_sin_JP_detectado,no cotejo visual individual
+767896,0x88bf744,カバ,カバ,JP_intacto,no cotejo visual individual
+767916,0x88bf758,ハナ,Flor,modificado_sin_JP_detectado,no cotejo visual individual
+767936,0x88bf76c,くじら,Ballena,modificado_sin_JP_detectado,no cotejo visual individual
+767956,0x88bf780,人魂,人魂,JP_intacto,no cotejo visual individual
+767976,0x88bf794,毛玉,毛玉,JP_intacto,no cotejo visual individual
+767996,0x88bf7a8,かぼちゃ,Calabaza,modificado_sin_JP_detectado,no cotejo visual individual
+768016,0x88bf7bc,はこ,Caja,modificado_sin_JP_detectado,no cotejo visual individual
+768036,0x88bf7d0,おばけ,おばけ,JP_intacto,no cotejo visual individual
+768056,0x88bf7e4,きのこ,Hongo,modificado_sin_JP_detectado,no cotejo visual individual
+768076,0x88bf7f8,チビ,Enano,modificado_sin_JP_detectado,no cotejo visual individual
+768096,0x88bf80c,おサカナ,Pez,modificado_sin_JP_detectado,no cotejo visual individual
+768116,0x88bf820,ハニ,ハニ,JP_intacto,no cotejo visual individual
+768416,0x88bf94c,ラ・ピュセル,La Pucelle,modificado_sin_JP_detectado,no cotejo visual individual
+768436,0x88bf960,パプリカの王女,パプリカの王女,JP_intacto,no cotejo visual individual
+768456,0x88bf974,エクレールの闇,Éclair oscura,modificado_sin_JP_detectado,no cotejo visual individual
+768476,0x88bf988,聖女会総裁,聖女会総裁,JP_intacto,no cotejo visual individual
+768496,0x88bf99c,フリーの悪魔祓い,フリーの悪魔祓い,JP_intacto,no cotejo visual individual
+768516,0x88bf9b0,エスカルゴ団,エスカルゴ団,JP_intacto,no cotejo visual individual
+768536,0x88bf9c4,聖母神教会教主,聖母神教会教主,JP_intacto,no cotejo visual individual
+768556,0x88bf9d8,聖母神教会幹部,聖母神教会幹部,JP_intacto,no cotejo visual individual
+768576,0x88bf9ec,超魔王,超魔王,JP_intacto,no cotejo visual individual
+768596,0x88bfa00,魔王,魔王,JP_intacto,no cotejo visual individual
+768616,0x88bfa14,魔神,魔神,JP_intacto,no cotejo visual individual
+768636,0x88bfa28,堕天使,堕天使,JP_intacto,no cotejo visual individual
+768656,0x88bfa3c,プリニー,Prinny,modificado_sin_JP_detectado,no cotejo visual individual
+769116,0x88bfc08,特殊：%sを習得,特殊：%sを習得,JP_intacto,no cotejo visual individual
+769132,0x88bfc18,スキル：%sを習得,スキル：%sを習得,JP_intacto,no cotejo visual individual
+769152,0x88bfc2c,魔法：%sを習得,魔法：%sを習得,JP_intacto,no cotejo visual individual
+769224,0x88bfc74,プリエの特殊技に「変身」が追加されました！,プリエの特殊技に「変身」が追加されました！,JP_intacto,no cotejo visual individual
+769268,0x88bfca0,第一話開始時から全キャラクターを,第一話開始時から全キャラクターを,JP_intacto,no cotejo visual individual
+769304,0x88bfcc4,使用できるようになりました！,使用できるようになりました！,JP_intacto,no cotejo visual individual
+769348,0x88bfcf0,ラ・ピュセル,La Pucelle,modificado_sin_JP_detectado,no cotejo visual individual
+769364,0x88bfd00,魔王,魔王,JP_intacto,no cotejo visual individual
+769372,0x88bfd08,エクレール,Éclair,modificado_sin_JP_detectado,no cotejo visual individual
+769384,0x88bfd14,ダークエクレール,Éclair oscura,modificado_sin_JP_detectado,no cotejo visual individual
+769504,0x88bfd8c,デモをスキップしますか？,¿Omitir la escena?,modificado_sin_JP_detectado,no cotejo visual individual
+769532,0x88bfda8,　はい,  Sí,modificado_sin_JP_detectado,no cotejo visual individual
+769540,0x88bfdb0,　いいえ,  No,modificado_sin_JP_detectado,no cotejo visual individual
+769856,0x88bfeec,はじめから,Jugar,modificado_sin_JP_detectado,solo pantalla inicial/ajustes predeterminados
+769868,0x88bfef8,つづきから,Seguir,modificado_sin_JP_detectado,solo pantalla inicial/ajustes predeterminados
+769880,0x88bff04,環境設定,Opciones,modificado_sin_JP_detectado,solo pantalla inicial/ajustes predeterminados
+769936,0x88bff3c,セーブを実行しますか？,¿Guardar la partida?,modificado_sin_JP_detectado,no cotejo visual individual
+769960,0x88bff54,はい,Sí,modificado_sin_JP_detectado,no cotejo visual individual
+769968,0x88bff5c,いいえ,No,modificado_sin_JP_detectado,no cotejo visual individual
+769976,0x88bff64,セーブを終了します,No guardar,modificado_sin_JP_detectado,no cotejo visual individual
+769996,0x88bff78,よろしいですか？,¿De acuerdo?,modificado_sin_JP_detectado,no cotejo visual individual
+770032,0x88bff9c,メニュー,Menú,modificado_sin_JP_detectado,no cotejo visual individual
+770044,0x88bffa8,アイテム,Objetos,modificado_sin_JP_detectado,no cotejo visual individual
+770056,0x88bffb4,そうび,Equipo,modificado_sin_JP_detectado,no cotejo visual individual
+770064,0x88bffbc,ステータス,Estado,modificado_sin_JP_detectado,no cotejo visual individual
+770076,0x88bffc8,しつけをする,Entrenar,modificado_sin_JP_detectado,no cotejo visual individual
+770092,0x88bffd8,ならびかえ,Ordenar,modificado_sin_JP_detectado,no cotejo visual individual
+770104,0x88bffe4,環境設定,Opciones,modificado_sin_JP_detectado,no cotejo visual individual
+770116,0x88bfff0,ギブアップ,Salir,modificado_sin_JP_detectado,no cotejo visual individual
+770128,0x88bfffc,セーブ,Guardar,modificado_sin_JP_detectado,no cotejo visual individual
+770136,0x88c0004,プレイ時間,Tiempo,modificado_sin_JP_detectado,no cotejo visual individual
+770148,0x88c0010,自分で,Manual,modificado_sin_JP_detectado,no cotejo visual individual
+770156,0x88c0018,レベル,Nivel,modificado_sin_JP_detectado,no cotejo visual individual
+770164,0x88c0020,人間,Hum.,modificado_sin_JP_detectado,no cotejo visual individual
+770172,0x88c0028,モンスター,Monstruos,modificado_sin_JP_detectado,no cotejo visual individual
+770192,0x88c003c,物理攻撃力,Ataque,modificado_sin_JP_detectado,no cotejo visual individual
+770204,0x88c0048,魔法攻撃力,Magia,modificado_sin_JP_detectado,no cotejo visual individual
+770216,0x88c0054,□挿入,□Ins.,modificado_sin_JP_detectado,no cotejo visual individual
+770224,0x88c005c,○入れ替え,○Cambiar,modificado_sin_JP_detectado,no cotejo visual individual
+770236,0x88c0068,自分でならびかえをします,Orden libre,modificado_sin_JP_detectado,no cotejo visual individual
+770264,0x88c0084,レベルの高さを優先します,Por nivel,modificado_sin_JP_detectado,no cotejo visual individual
+770292,0x88c00a0,人間キャラクターを優先します,Por humanos,modificado_sin_JP_detectado,no cotejo visual individual
+770324,0x88c00c0,モンスターを優先します,Por monstruos,modificado_sin_JP_detectado,no cotejo visual individual
+770348,0x88c00d8,ＨＰの高さを優先します,Por PV,modificado_sin_JP_detectado,no cotejo visual individual
+770372,0x88c00f0,物理攻撃力の高さを優先します,Por ataque,modificado_sin_JP_detectado,no cotejo visual individual
+770404,0x88c0110,魔法攻撃力の高さを優先します,Por magia,modificado_sin_JP_detectado,no cotejo visual individual
+770436,0x88c0130,だれのステータスを見ますか？,¿Ver estado de quién?,modificado_sin_JP_detectado,no cotejo visual individual
+770468,0x88c0150,だれの装備を変更しますか？,¿Cambiar equipo de quién?,modificado_sin_JP_detectado,no cotejo visual individual
+770496,0x88c016c,みんなのアイテム,Inventario,modificado_sin_JP_detectado,no cotejo visual individual
+770516,0x88c0180,だれをしつけますか？,¿A quién entrenar?,modificado_sin_JP_detectado,no cotejo visual individual
+770540,0x88c0198,△スキル,△Dotes,modificado_sin_JP_detectado,no cotejo visual individual
+770552,0x88c01a4,△とくしゅ,△Extra,modificado_sin_JP_detectado,no cotejo visual individual
+770564,0x88c01b0,（なし）,(Nada),modificado_sin_JP_detectado,no cotejo visual individual
+770576,0x88c01bc,スキルを１つも覚えていません,Sin habilidades aprendidas,modificado_sin_JP_detectado,no cotejo visual individual
+770608,0x88c01dc,△能力レベル,△Nivel,modificado_sin_JP_detectado,no cotejo visual individual
+770624,0x88c01ec,○ならびかえ,○Ordenar,modificado_sin_JP_detectado,no cotejo visual individual
+770640,0x88c01fc,□整理,□Ord.,modificado_sin_JP_detectado,no cotejo visual individual
+770648,0x88c0204,とくしゅを１つも覚えていません,Sin técnicas aprendidas,modificado_sin_JP_detectado,no cotejo visual individual
+770680,0x88c0224,持ち物がいっぱいです！,¡Inventario lleno!,modificado_sin_JP_detectado,no cotejo visual individual
+770704,0x88c023c,△ではずす,△Quitar,modificado_sin_JP_detectado,no cotejo visual individual
+770716,0x88c0248,（はずす）,(Quitar),modificado_sin_JP_detectado,no cotejo visual individual
+770728,0x88c0254,能力レベル,Nivel,modificado_sin_JP_detectado,no cotejo visual individual
+770748,0x88c0268,△整理,△Ord.,modificado_sin_JP_detectado,no cotejo visual individual
+770756,0x88c0270,○すてる,○Tirar,modificado_sin_JP_detectado,no cotejo visual individual
+770768,0x88c027c,アイテムを１つも持っていません,No tienes objetos,modificado_sin_JP_detectado,no cotejo visual individual
+770800,0x88c029c,を捨ててもいいですか？,¿Deseas tirarlo?,modificado_sin_JP_detectado,no cotejo visual individual
+770824,0x88c02b4,はい,Sí,modificado_sin_JP_detectado,no cotejo visual individual
+770832,0x88c02bc,いいえ,No,modificado_sin_JP_detectado,no cotejo visual individual
+770840,0x88c02c4,ご機嫌度　%d,Humor %d,modificado_sin_JP_detectado,no cotejo visual individual
+770856,0x88c02d4,しつけコマンド,Entrenamiento,modificado_sin_JP_detectado,no cotejo visual individual
+770872,0x88c02e4,%sはどこかへ行ってしまった！,¡%s se ha marchado!,modificado_sin_JP_detectado,no cotejo visual individual
+783616,0x88c34ac,△消去,△消去,JP_intacto,no cotejo visual individual
+783624,0x88c34b4,×戻る,×戻る,JP_intacto,no cotejo visual individual
+783632,0x88c34bc,×中止,×Salir,modificado_sin_JP_detectado,no cotejo visual individual
+783640,0x88c34c4,名前を入力してください,Introduce un nombre,modificado_sin_JP_detectado,no cotejo visual individual
+783664,0x88c34dc,で、よろしいですか？,で、よろしいですか？,JP_intacto,no cotejo visual individual
+783720,0x88c3514,切替,Cambiar,modificado_sin_JP_detectado,no cotejo visual individual
+783744,0x88c352c,危機一髪　　　,危機一髪　　　,JP_intacto,no cotejo visual individual
+783776,0x88c354c,ＨＰ回復　　　,Recuperar PV,modificado_sin_JP_detectado,no cotejo visual individual
+783792,0x88c355c,必殺　　　　　,Golpe crítico,modificado_sin_JP_detectado,no cotejo visual individual
+783808,0x88c356c,消費ＳＰ減少　,消費ＳＰ減少　,JP_intacto,no cotejo visual individual
+783824,0x88c357c,経験値ＵＰ　　,Más EXP,modificado_sin_JP_detectado,no cotejo visual individual
+783840,0x88c358c,ダメージ減少　,Menos daño,modificado_sin_JP_detectado,no cotejo visual individual
+784080,0x88c367c,眠り　　　　　,Sueño,modificado_sin_JP_detectado,no cotejo visual individual
+784096,0x88c368c,マヒ　　　　　,Parálisis,modificado_sin_JP_detectado,no cotejo visual individual
+784112,0x88c369c,ド忘れ　　　　,Olvido,modificado_sin_JP_detectado,no cotejo visual individual
+784128,0x88c36ac,堕落　　　　　,Corrupción,modificado_sin_JP_detectado,no cotejo visual individual
+784144,0x88c36bc,毛玉化　　　　,Bola de pelo,modificado_sin_JP_detectado,no cotejo visual individual
+784160,0x88c36cc,浄化　　　　　,Purificación,modificado_sin_JP_detectado,no cotejo visual individual
+784252,0x88c3728,□追加効果,□追加効果,JP_intacto,no cotejo visual individual
+784264,0x88c3734,（なし）,(Nada),modificado_sin_JP_detectado,no cotejo visual individual
+784320,0x88c376c,いいえ,No,modificado_sin_JP_detectado,no cotejo visual individual
+784496,0x88c381c,お得意様ランク%s,Rango cliente %s,modificado_sin_JP_detectado,no cotejo visual individual
+784516,0x88c3830,一般的な商品をお買い上げいただけます,Aquí puede comprar artículos comunes.,modificado_sin_JP_detectado,no cotejo visual individual
+784556,0x88c3858,怪しい『魔界のアイテム』をお買い上げいただけます,Puede comprar objetos sospechosos del inframundo.,modificado_sin_JP_detectado,no cotejo visual individual
+784608,0x88c388c,在庫切れ,Agotado,modificado_sin_JP_detectado,no cotejo visual individual
+784620,0x88c3898,不要になったアイテムをお売りください,Venda los objetos que ya no necesite.,modificado_sin_JP_detectado,no cotejo visual individual
+784660,0x88c38c0,商品をご購入の方のみにアンケートをお願いしております,Solo pedimos encuestas a quienes compran artículos.,modificado_sin_JP_detectado,no cotejo visual individual
+784716,0x88c38f8,今後の商品構成の参考にさせていただきます,Servirá para elegir los futuros productos.,modificado_sin_JP_detectado,no cotejo visual individual
+784760,0x88c3924,魔神クラス以上の方以外の立ち入りはご遠慮いただきます,魔神クラス以上の方以外の立ち入りはご遠慮いただきます,JP_intacto,no cotejo visual individual
+784816,0x88c395c,ローゼンクイーン商会,Comercio Rosenqueen,modificado_sin_JP_detectado,no cotejo visual individual
+784840,0x88c3974,買い物をする,Comprar,modificado_sin_JP_detectado,no cotejo visual individual
+784856,0x88c3984,アイテムを売る,Vender objetos,modificado_sin_JP_detectado,no cotejo visual individual
+784872,0x88c3994,アンケート,Encuesta,modificado_sin_JP_detectado,no cotejo visual individual
+784884,0x88c39a0,持ち物がいっぱいです！,¡Inventario lleno!,modificado_sin_JP_detectado,no cotejo visual individual
+784908,0x88c39b8,装備できないアイテムです！,¡No se puede equipar!,modificado_sin_JP_detectado,no cotejo visual individual
+784936,0x88c39d4,○購入／△試着,○購入／△試着,JP_intacto,no cotejo visual individual
+784952,0x88c39e4,試着中,Prueba,modificado_sin_JP_detectado,no cotejo visual individual
+784960,0x88c39ec,○装備＆購入,○装備＆購入,JP_intacto,no cotejo visual individual
+784976,0x88c39fc,×やめる,×Cancelar,modificado_sin_JP_detectado,no cotejo visual individual
+784996,0x88c3a10,キャラ選択,Elegir,modificado_sin_JP_detectado,no cotejo visual individual
+785008,0x88c3a1c,△能力レベル,△Nivel,modificado_sin_JP_detectado,no cotejo visual individual
+785024,0x88c3a2c,△ステータス,△Estado,modificado_sin_JP_detectado,no cotejo visual individual
+785040,0x88c3a3c,を買います,を買います,JP_intacto,no cotejo visual individual
+785052,0x88c3a48,○決定／×やめる,○Aceptar/×Salir,modificado_sin_JP_detectado,no cotejo visual individual
+785072,0x88c3a5c,を売ります,を売ります,JP_intacto,no cotejo visual individual
+785096,0x88c3a74,残り：,Libres:,modificado_sin_JP_detectado,no cotejo visual individual
+785108,0x88c3a80,を手に入れた！,を手に入れた！,JP_intacto,no cotejo visual individual
+785124,0x88c3a90,モンスターを紹介する,モンスターを紹介する,JP_intacto,no cotejo visual individual
+785148,0x88c3aa8,紹介者たちのその後,紹介者たちのその後,JP_intacto,no cotejo visual individual
+785168,0x88c3abc,しつけについて聞く,しつけについて聞く,JP_intacto,no cotejo visual individual
+785188,0x88c3ad0,魔界に行く方法について聞く,Cómo ir al inframundo,modificado_sin_JP_detectado,no cotejo visual individual
+785276,0x88c3b28,持ち物がいっぱいですね…。,Tiene el inventario lleno.,modificado_sin_JP_detectado,no cotejo visual individual
+785304,0x88c3b44,どなたをご紹介いただけますか？,¿A quién desea presentarnos?,modificado_sin_JP_detectado,no cotejo visual individual
+785336,0x88c3b64,は魔界に連れて行かれた…,は魔界に連れて行かれた…,JP_intacto,no cotejo visual individual
+785364,0x88c3b80,装備アイテムがないので合成は行われません,装備アイテムがないので合成は行われません,JP_intacto,no cotejo visual individual
+785408,0x88c3bac,装備アイテムが１つなので合成の意味がありません！,装備アイテムが１つなので合成の意味がありません！,JP_intacto,no cotejo visual individual
+785460,0x88c3be0,装備アイテムのレベルが低すぎて合成の意味がありません！,装備アイテムのレベルが低すぎて合成の意味がありません！,JP_intacto,no cotejo visual individual
+785516,0x88c3c18,%d個の項目がパワーアップします,Mejoran %d atributos,modificado_sin_JP_detectado,no cotejo visual individual
+785548,0x88c3c38,装備者が弱いためパワーダウンします,装備者が弱いためパワーダウンします,JP_intacto,no cotejo visual individual
+785584,0x88c3c5c,本当にいいですか？,¿Estás seguro?,modificado_sin_JP_detectado,no cotejo visual individual
+785604,0x88c3c70,（もう２度と会えません！）,(¡No volverás a verlo!),modificado_sin_JP_detectado,no cotejo visual individual
+785832,0x88c3d54,なし,Nada,modificado_sin_JP_detectado,no cotejo visual individual
+785840,0x88c3d5c,物理攻撃系,Físicos,modificado_sin_JP_detectado,no cotejo visual individual
+785852,0x88c3d68,魔法攻撃系,Mágicos,modificado_sin_JP_detectado,no cotejo visual individual
+785864,0x88c3d74,防具系,Defensa,modificado_sin_JP_detectado,no cotejo visual individual
+785872,0x88c3d7c,メガネ系,Gafas,modificado_sin_JP_detectado,no cotejo visual individual
+785884,0x88c3d88,靴系,Botas,modificado_sin_JP_detectado,no cotejo visual individual
+785892,0x88c3d90,秘宝系,Tesoros,modificado_sin_JP_detectado,no cotejo visual individual
+785900,0x88c3d98,育成系,育成系,JP_intacto,no cotejo visual individual
+785908,0x88c3da0,消費系,Consumo,modificado_sin_JP_detectado,no cotejo visual individual
+785916,0x88c3da8,武器,Armas,modificado_sin_JP_detectado,no cotejo visual individual
+785924,0x88c3db0,防具,Armad.,modificado_sin_JP_detectado,no cotejo visual individual
+785932,0x88c3db8,その他,Otros,modificado_sin_JP_detectado,no cotejo visual individual
+785940,0x88c3dc0,全収集率,Colección,modificado_sin_JP_detectado,no cotejo visual individual
+785992,0x88c3df4,戦闘記録,Combate,modificado_sin_JP_detectado,no cotejo visual individual
+786004,0x88c3e00,総プレイ時間,Tiempo total,modificado_sin_JP_detectado,no cotejo visual individual
+786036,0x88c3e20,周回数,Ciclos,modificado_sin_JP_detectado,no cotejo visual individual
+786048,0x88c3e2c,最大ダメージ,Daño máximo,modificado_sin_JP_detectado,no cotejo visual individual
+786068,0x88c3e40,最大トータルダメージ,Daño total máximo,modificado_sin_JP_detectado,no cotejo visual individual
+786092,0x88c3e58,最大地場浄化数,Purif. máxima,modificado_sin_JP_detectado,no cotejo visual individual
+786112,0x88c3e6c,味方殺し数（現周回）,味方殺し数（現周回）,JP_intacto,no cotejo visual individual
+786136,0x88c3e84,敵撃破数,Bajas enem.,modificado_sin_JP_detectado,no cotejo visual individual
+786152,0x88c3e94,最高レベル,Nivel máx.,modificado_sin_JP_detectado,no cotejo visual individual
+786164,0x88c3ea0,アイテム収集率,アイテム収集率,JP_intacto,no cotejo visual individual
+786188,0x88c3eb8,魔界利用回数,魔界利用回数,JP_intacto,no cotejo visual individual
+786204,0x88c3ec8,魔界最大進行界数,魔界最大進行界数,JP_intacto,no cotejo visual individual
+786224,0x88c3edc,%3d界層,%3d界層,JP_intacto,no cotejo visual individual
+786448,0x88c3fbc,○ボタン,Botón ○,modificado_sin_JP_detectado,no cotejo visual individual
+786460,0x88c3fc8,どこに移動しますか？,¿Adónde te mueves?,modificado_sin_JP_detectado,no cotejo visual individual
+789216,0x88c4a8c,を手に入れた！,を手に入れた！,JP_intacto,no cotejo visual individual
+789232,0x88c4a9c,魔界ゲート,魔界ゲート,JP_intacto,no cotejo visual individual
+789244,0x88c4aa8,ベースパネル：○で出撃,Base: ○ desplegar,modificado_sin_JP_detectado,no cotejo visual individual
+789268,0x88c4ac0,これ以上出撃できません,これ以上出撃できません,JP_intacto,no cotejo visual individual
+789336,0x88c4b04,が勝手に仲間になった！,が勝手に仲間になった！,JP_intacto,no cotejo visual individual
+789372,0x88c4b28,はい,Sí,modificado_sin_JP_detectado,no cotejo visual individual
+789380,0x88c4b30,いいえ,No,modificado_sin_JP_detectado,no cotejo visual individual
+789388,0x88c4b38,この先へ進みますか？,¿Seguir adelante?,modificado_sin_JP_detectado,no cotejo visual individual
+789412,0x88c4b50,このポイントを調べますか？,¿Examinar este punto?,modificado_sin_JP_detectado,no cotejo visual individual
+789440,0x88c4b6c,魔界ゲートへ入りますか？,¿Entrar al portal oscuro?,modificado_sin_JP_detectado,no cotejo visual individual
+789468,0x88c4b88,このまま進んでもいいですか？,¿Quieres seguir adelante?,modificado_sin_JP_detectado,no cotejo visual individual
+789500,0x88c4ba8,まだ行動可能なキャラクターがいます,まだAún quedan turnos,JP_parcial,no cotejo visual individual
+789536,0x88c4bcc,ターン終了しますか？,¿Terminar turno?,modificado_sin_JP_detectado,no cotejo visual individual
+789560,0x88c4be4,浄化,Pur.,modificado_sin_JP_detectado,no cotejo visual individual
+789568,0x88c4bec,きせき能力ＵＰ,Milagro +,modificado_sin_JP_detectado,no cotejo visual individual
+789584,0x88c4bfc,浄化を行います,Purificar,modificado_sin_JP_detectado,no cotejo visual individual
+789600,0x88c4c0c,ためたきせきレベルを消費してきせき能力を自由に上げます,Mejora la purificación con niveles de milagro,modificado_sin_JP_detectado,no cotejo visual individual
+789656,0x88c4c44,範囲タイプを選んでください,Elige el tipo de alcance,modificado_sin_JP_detectado,no cotejo visual individual
+789684,0x88c4c60,不浄点の耐久力を減らす浄化パワーをＵＰします,Aumenta el poder de purificación,modificado_sin_JP_detectado,no cotejo visual individual
+789732,0x88c4c90,より遠くまで浄化できるようになります,Purifica a mayor distancia,modificado_sin_JP_detectado,no cotejo visual individual
+789772,0x88c4cb8,より広い範囲を浄化できるようになります,Purifica un área mayor,modificado_sin_JP_detectado,no cotejo visual individual
+789812,0x88c4ce0,よろしいですか？,¿De acuerdo?,modificado_sin_JP_detectado,no cotejo visual individual
+789832,0x88c4cf4,△スキル,△Dotes,modificado_sin_JP_detectado,no cotejo visual individual
+789844,0x88c4d00,（なし）,(Nada),modificado_sin_JP_detectado,no cotejo visual individual
+789856,0x88c4d0c,スキルを１つも覚えていません,Sin habilidades aprendidas,modificado_sin_JP_detectado,no cotejo visual individual
+789888,0x88c4d2c,つかう,Usar,modificado_sin_JP_detectado,no cotejo visual individual
+789896,0x88c4d34,そうび,Equipo,modificado_sin_JP_detectado,no cotejo visual individual
+789904,0x88c4d3c,すてる,Tirar,modificado_sin_JP_detectado,no cotejo visual individual
+789912,0x88c4d44,消費系のアイテムを使います,Usar objetos de consumo,modificado_sin_JP_detectado,no cotejo visual individual
+789940,0x88c4d60,アイテムを装備します,Equipar objeto,modificado_sin_JP_detectado,no cotejo visual individual
+789964,0x88c4d78,いらないアイテムを捨てます,Tirar objetos sobrantes,modificado_sin_JP_detectado,no cotejo visual individual
+789992,0x88c4d94,アイテムを自由に改造します,Mejorar objetos,modificado_sin_JP_detectado,no cotejo visual individual
+790020,0x88c4db0,△整理,△Ord.,modificado_sin_JP_detectado,no cotejo visual individual
+790028,0x88c4db8,範囲外です,Sin alcance,modificado_sin_JP_detectado,no cotejo visual individual
+790040,0x88c4dc4,□で向きの変更,□Cambiar rumbo,modificado_sin_JP_detectado,no cotejo visual individual
+790056,0x88c4dd4,ここにムキカエールを置きますか？,¿Cambiar aquí?,modificado_sin_JP_detectado,no cotejo visual individual
+790092,0x88c4df8,持ち物がいっぱいです！,¡Inventario lleno!,modificado_sin_JP_detectado,no cotejo visual individual
+790116,0x88c4e10,△ではずす,△Quitar,modificado_sin_JP_detectado,no cotejo visual individual
+790128,0x88c4e1c,（はずす）,(Quitar),modificado_sin_JP_detectado,no cotejo visual individual
+790140,0x88c4e28,能力レベル,Nivel,modificado_sin_JP_detectado,no cotejo visual individual
+790152,0x88c4e34,ステータス,Estado,modificado_sin_JP_detectado,no cotejo visual individual
+790172,0x88c4e48,を捨ててもいいですか？,¿Deseas tirarlo?,modificado_sin_JP_detectado,no cotejo visual individual
+790196,0x88c4e60,新たな敵が出現した！,¡Un nuevo enemigo!,modificado_sin_JP_detectado,no cotejo visual individual
+791124,0x88c5200,魔物,Bestia,modificado_sin_JP_detectado,no cotejo visual individual
+791136,0x88c520c,悪魔,Diab.,modificado_sin_JP_detectado,no cotejo visual individual
+791148,0x88c5218,上級悪魔,Gran diab.,modificado_sin_JP_detectado,no cotejo visual individual
+791160,0x88c5224,魔神,Demonio,modificado_sin_JP_detectado,no cotejo visual individual
+791172,0x88c5230,魔王,Rey,modificado_sin_JP_detectado,no cotejo visual individual
+791184,0x88c523c,大魔王,Sober.,modificado_sin_JP_detectado,no cotejo visual individual
+791196,0x88c5248,%s界　第%d界,%s: nivel %d,modificado_sin_JP_detectado,no cotejo visual individual
+791212,0x88c5258,ターン　%03d,Turno %03d,modificado_sin_JP_detectado,no cotejo visual individual
+791228,0x88c5268,ターン終了,Fin turno,modificado_sin_JP_detectado,no cotejo visual individual
+791240,0x88c5274,戦闘開始,Luchar,modificado_sin_JP_detectado,no cotejo visual individual
+791252,0x88c5280,環境設定,Opciones,modificado_sin_JP_detectado,no cotejo visual individual
+791264,0x88c528c,ギブアップ,Salir,modificado_sin_JP_detectado,no cotejo visual individual
+791276,0x88c5298,味方全員の行動を終了させ、敵の行動に移ります,Termina el turno y cede el turno al enemigo,modificado_sin_JP_detectado,no cotejo visual individual
+791324,0x88c52c8,攻撃登録したユニットが、いっせいに攻撃します,Todos atacan al mismo tiempo,modificado_sin_JP_detectado,no cotejo visual individual
+791372,0x88c52f8,各種設定をします,Cambiar ajustes,modificado_sin_JP_detectado,no cotejo visual individual
+791392,0x88c530c,リセットしてタイトルへ戻ります（全データが失われます）,Volver al título: perderás el progreso,modificado_sin_JP_detectado,no cotejo visual individual
+791448,0x88c5344,ユニットを移動させます,Mover unidad,modificado_sin_JP_detectado,no cotejo visual individual
+791472,0x88c535c,敵ユニットに対して攻撃を登録します,Ataca a un enemigo,modificado_sin_JP_detectado,no cotejo visual individual
+791508,0x88c5380,とくしゅを使います,Usa habilidades,modificado_sin_JP_detectado,no cotejo visual individual
+791528,0x88c5394,奇跡の力で敵や土地を浄化します,Purifica enemigos y terreno,modificado_sin_JP_detectado,no cotejo visual individual
+791560,0x88c53b4,アイテムを『つかう』『すてる』『そうび』します,"Usar, tirar o equipar objetos",modificado_sin_JP_detectado,no cotejo visual individual
+791608,0x88c53e4,ステータスを見ます,Ver estado,modificado_sin_JP_detectado,no cotejo visual individual
+791628,0x88c53f8,ユニットの向きを変えます,Cambiar rumbo,modificado_sin_JP_detectado,no cotejo visual individual
+791656,0x88c5414,行動をキャンセルします,Anular acción,modificado_sin_JP_detectado,no cotejo visual individual
+791680,0x88c542c,移動,Ir,modificado_sin_JP_detectado,no cotejo visual individual
+791688,0x88c5434,攻撃,Atacar,modificado_sin_JP_detectado,no cotejo visual individual
+791696,0x88c543c,とくしゅ,Extra,modificado_sin_JP_detectado,no cotejo visual individual
+791708,0x88c5448,アイテム,Objetos,modificado_sin_JP_detectado,no cotejo visual individual
+791720,0x88c5454,向き変更,Rumbo,modificado_sin_JP_detectado,no cotejo visual individual
+791732,0x88c5460,キャンセル,Cancelar,modificado_sin_JP_detectado,no cotejo visual individual
+791744,0x88c546c,ダークエクレール,Éclair oscura,modificado_sin_JP_detectado,no cotejo visual individual
+791764,0x88c5480,エクレール,Éclair,modificado_sin_JP_detectado,no cotejo visual individual
+791776,0x88c548c,魔王,魔王,JP_intacto,no cotejo visual individual
+791784,0x88c5494,超魔王,超魔王,JP_intacto,no cotejo visual individual
+791792,0x88c549c,大魔王,大魔王,JP_intacto,no cotejo visual individual
+791800,0x88c54a4,ラ・ピュセル,La Pucelle,modificado_sin_JP_detectado,no cotejo visual individual
+791816,0x88c54b4,あと%d人,Quedan%d,modificado_sin_JP_detectado,no cotejo visual individual
+791828,0x88c54c0,△ならびかえ,△Ordenar,modificado_sin_JP_detectado,no cotejo visual individual
+791844,0x88c54d0,出撃するキャラクターを選択してください,Elige quién va a combatir,modificado_sin_JP_detectado,no cotejo visual individual
+791884,0x88c54f8,メニュー設定順,Orden inicial,modificado_sin_JP_detectado,no cotejo visual individual
+791900,0x88c5508,レベル,Nivel,modificado_sin_JP_detectado,no cotejo visual individual
+791908,0x88c5510,人間,Hum.,modificado_sin_JP_detectado,no cotejo visual individual
+791916,0x88c5518,モンスター,Monstruos,modificado_sin_JP_detectado,no cotejo visual individual
+791936,0x88c552c,物理攻撃力,Ataque,modificado_sin_JP_detectado,no cotejo visual individual
+791948,0x88c5538,魔法攻撃力,Magia,modificado_sin_JP_detectado,no cotejo visual individual
+791960,0x88c5544,戦闘開始前のならびに戻します,Restaurar orden inicial,modificado_sin_JP_detectado,no cotejo visual individual
+791992,0x88c5564,レベルの高さを優先します,Por nivel,modificado_sin_JP_detectado,no cotejo visual individual
+792020,0x88c5580,人間キャラクターを優先します,Por humanos,modificado_sin_JP_detectado,no cotejo visual individual
+792052,0x88c55a0,モンスターを優先します,Por monstruos,modificado_sin_JP_detectado,no cotejo visual individual
+792076,0x88c55b8,ＨＰの高さを優先します,Por PV,modificado_sin_JP_detectado,no cotejo visual individual
+792100,0x88c55d0,物理攻撃力の高さを優先します,Por ataque,modificado_sin_JP_detectado,no cotejo visual individual
+792132,0x88c55f0,魔法攻撃力の高さを優先します,Por magia,modificado_sin_JP_detectado,no cotejo visual individual
+792172,0x88c5618,□効果範囲の回転,□Girar efecto,modificado_sin_JP_detectado,no cotejo visual individual
+792192,0x88c562c,浄化力%5d,Poder%5d,modificado_sin_JP_detectado,no cotejo visual individual
+792204,0x88c5638,方向を選んでください。○で決定,Elige rumbo. ○Aceptar,modificado_sin_JP_detectado,no cotejo visual individual
+792372,0x88c56e0,撃破ボーナス　　%9d,Bajas %9d,modificado_sin_JP_detectado,no cotejo visual individual
+792392,0x88c56f4,浄化ボーナス　　%9d,Purif. %9d,modificado_sin_JP_detectado,no cotejo visual individual
+792412,0x88c5708,完全浄化ボーナス%9d,Purif. total%9d,modificado_sin_JP_detectado,no cotejo visual individual
+792432,0x88c571c,トータルプリカ%10d,Prica total%10d,modificado_sin_JP_detectado,no cotejo visual individual
+792452,0x88c5730,トータルプリカ：　超いっぱい,トータルプリカ：　超いっぱい,JP_intacto,no cotejo visual individual
+792484,0x88c5750,ＰＵＳＨ　○ボタン,Pulsa ○,modificado_sin_JP_detectado,no cotejo visual individual
+792504,0x88c5764,ソフトウェアリセットをかけて,Reiniciar el juego,modificado_sin_JP_detectado,no cotejo visual individual
+792536,0x88c5784,タイトル画面へ戻ります,Volver al título,modificado_sin_JP_detectado,no cotejo visual individual
+792560,0x88c579c,現在プレイ中のデータは失われます,Se perderá el progreso actual,modificado_sin_JP_detectado,no cotejo visual individual
+792596,0x88c57c0,本当にいいですか？,¿De acuerdo?,modificado_sin_JP_detectado,no cotejo visual individual
+792616,0x88c57d4,はい,Sí,modificado_sin_JP_detectado,no cotejo visual individual
+792624,0x88c57dc,いいえ,No,modificado_sin_JP_detectado,no cotejo visual individual
+792632,0x88c57e4,環境設定,Opciones,modificado_sin_JP_detectado,solo pantalla inicial/ajustes predeterminados
+792644,0x88c57f0,カーソルモード　　Ａ,Cursor A,modificado_sin_JP_detectado,solo pantalla inicial/ajustes predeterminados
+792668,0x88c5808,カーソルモード　　Ｂ,Cursor B,modificado_sin_JP_detectado,no cotejo visual individual
+792692,0x88c5820,ＢＧＭ,Música,modificado_sin_JP_detectado,solo pantalla inicial/ajustes predeterminados
+792700,0x88c5828,デモ音声,Vol. voz,modificado_sin_JP_detectado,solo pantalla inicial/ajustes predeterminados
+792712,0x88c5834,戦闘音声,Vol. lucha,modificado_sin_JP_detectado,solo pantalla inicial/ajustes predeterminados
+792724,0x88c5840,効果音,Efectos,modificado_sin_JP_detectado,solo pantalla inicial/ajustes predeterminados
+792732,0x88c5848,味方戦闘演出　　ＯＮ,Efecto aliado ON,modificado_sin_JP_detectado,solo pantalla inicial/ajustes predeterminados
+792756,0x88c5860,味方戦闘演出　ＯＦＦ,Efecto aliado OFF,modificado_sin_JP_detectado,no cotejo visual individual
+792780,0x88c5878,敵戦闘演出　　　ＯＮ,Efecto enemigo ON,modificado_sin_JP_detectado,solo pantalla inicial/ajustes predeterminados
+792804,0x88c5890,敵戦闘演出　　ＯＦＦ,Efecto enemigo OFF,modificado_sin_JP_detectado,no cotejo visual individual
+792828,0x88c58a8,システム演出　　通常,Sistema normal,modificado_sin_JP_detectado,solo pantalla inicial/ajustes predeterminados
+792852,0x88c58c0,システム演出　　高速,Sistema veloz,modificado_sin_JP_detectado,no cotejo visual individual
+792876,0x88c58d8,戦闘移動速度　　通常,Paso normal,modificado_sin_JP_detectado,solo pantalla inicial/ajustes predeterminados
+792900,0x88c58f0,戦闘移動速度　　速い,Paso veloz,modificado_sin_JP_detectado,no cotejo visual individual
+792924,0x88c5908,戦闘移動速度　　最速,Paso máximo,modificado_sin_JP_detectado,no cotejo visual individual
+792948,0x88c5920,メッセージ速度　遅い,Texto lento,modificado_sin_JP_detectado,no cotejo visual individual
+792972,0x88c5938,メッセージ速度　通常,Texto normal,modificado_sin_JP_detectado,solo pantalla inicial/ajustes predeterminados
+792996,0x88c5950,メッセージ速度　速い,Texto veloz,modificado_sin_JP_detectado,no cotejo visual individual
+793020,0x88c5968,メッセージ速度　最速,Texto máximo,modificado_sin_JP_detectado,no cotejo visual individual
+793044,0x88c5980,ラ・ピュセル,La Pucelle,modificado_sin_JP_detectado,no cotejo visual individual
+793060,0x88c5990,エクレール,Éclair,modificado_sin_JP_detectado,no cotejo visual individual
+793256,0x88c5a54,クリアデータをセーブしますか？,クリアデータをセーブしますか？,JP_intacto,no cotejo visual individual
+793288,0x88c5a74,クリアデータがセーブされていません,No se han guardado esos datos.,modificado_sin_JP_detectado,no cotejo visual individual
+793324,0x88c5a98,このまま終了してよろしいですか？,¿Seguro que quieres salir?,modificado_sin_JP_detectado,no cotejo visual individual
+793360,0x88c5abc,次の周はどちらで開始しますか？,次の周はどちらで開始しますか？,JP_intacto,no cotejo visual individual
+793392,0x88c5adc,魔王プリエ編として,魔王プリエ編として,JP_intacto,no cotejo visual individual
+793412,0x88c5af0,プリエ編（本編）として,プリエ編（本編）として,JP_intacto,no cotejo visual individual
+793532,0x88c5b68,はい,Sí,modificado_sin_JP_detectado,no cotejo visual individual
+793540,0x88c5b70,いいえ,No,modificado_sin_JP_detectado,no cotejo visual individual
+793548,0x88c5b78,すでにクリアしたマップですが、もう一度攻略しますか？,Ya superaste este mapa. ¿Quieres repetirlo?,modificado_sin_JP_detectado,no cotejo visual individual
+793604,0x88c5bb0,このマップを攻略しますか？,¿Superar este mapa?,modificado_sin_JP_detectado,no cotejo visual individual
+793632,0x88c5bcc,ワールドマップに戻りますが、いいですか？,¿Volver al mapa del mundo?,modificado_sin_JP_detectado,no cotejo visual individual
+793676,0x88c5bf8,未知のマップですが、進んでもいいですか？,Es un mapa desconocido. ¿Quieres avanzar?,modificado_sin_JP_detectado,no cotejo visual individual
+793720,0x88c5c24,このまま進んでもいいですか？,¿Quieres seguir adelante?,modificado_sin_JP_detectado,no cotejo visual individual
+793752,0x88c5c44,△メニュー,△Menú,modificado_sin_JP_detectado,no cotejo visual individual
+793764,0x88c5c50,神の試練,神の試練,JP_intacto,no cotejo visual individual
+793776,0x88c5c5c,このマップを攻略する,Superar este mapa,modificado_sin_JP_detectado,no cotejo visual individual
+793800,0x88c5c74,ワールドマップへ戻る,Volver al mapamundi,modificado_sin_JP_detectado,no cotejo visual individual
+793832,0x88c5c94,へ戻る,へ戻る,JP_intacto,no cotejo visual individual
+793840,0x88c5c9c,へ行く,へ行く,JP_intacto,no cotejo visual individual
+793860,0x88c5cb0,この先へ進む,Seguir adelante,modificado_sin_JP_detectado,no cotejo visual individual
+793876,0x88c5cc0,クレソン城中庭へ,クレソン城中庭へ,JP_intacto,no cotejo visual individual
+793896,0x88c5cd4,エスカル号艦橋へ行く,Puente del Escargot,modificado_sin_JP_detectado,no cotejo visual individual
+793920,0x88c5cec,プリエの心の入口へ戻る,プリエの心の入口へ戻る,JP_intacto,no cotejo visual individual
+793944,0x88c5d04,神の試練へ行く,神の試練へ行く,JP_intacto,no cotejo visual individual
+793968,0x88c5d1c,マップクリア回数,Mapas superados,modificado_sin_JP_detectado,no cotejo visual individual
+793996,0x88c5d38,討伐モンスター数,Monstruos vencidos,modificado_sin_JP_detectado,no cotejo visual individual
+794016,0x88c5d4c,浄化度,Purif.,modificado_sin_JP_detectado,no cotejo visual individual
+794024,0x88c5d54,魔界ゲート出現,Portal oscuro,modificado_sin_JP_detectado,no cotejo visual individual
+794040,0x88c5d64,魔界化指数,魔界化指数,JP_intacto,no cotejo visual individual
+794076,0x88c5d88,グッドエンド,Final bueno,modificado_sin_JP_detectado,no cotejo visual individual
+794100,0x88c5da0,ノーマルエンド,Final normal,modificado_sin_JP_detectado,no cotejo visual individual
+794124,0x88c5db8,バッドエンド,Final malo,modificado_sin_JP_detectado,no cotejo visual individual
+794148,0x88c5dd0,スペシャルエンド,Final especial,modificado_sin_JP_detectado,no cotejo visual individual
+795080,0x88c6174,第%s%s話　クリアボーナス,Bono capítulo %s%s,modificado_sin_JP_detectado,no cotejo visual individual
+795108,0x88c6190,　魔界　クリアボーナス,Bono del inframundo,modificado_sin_JP_detectado,no cotejo visual individual
+795132,0x88c61a8,　第%s%s話　クリアボーナス,Bono capítulo %s%s,modificado_sin_JP_detectado,no cotejo visual individual
+795160,0x88c61c4,プリカ　　%11dＰｒ,Prica %11d Pr,modificado_sin_JP_detectado,no cotejo visual individual
+795180,0x88c61d8,持ち物がいっぱいのため,持ち物がいっぱいのため,JP_intacto,no cotejo visual individual
+795204,0x88c61f0,手に入りませんでした,手に入りませんでした,JP_intacto,no cotejo visual individual
+795228,0x88c6208,ごほうびアイテム,Objetos de premio,modificado_sin_JP_detectado,no cotejo visual individual
+795248,0x88c621c,（なし）,(Nada),modificado_sin_JP_detectado,no cotejo visual individual
+795260,0x88c6228,ＰＵＳＨ　○ボタン,Pulsa ○,modificado_sin_JP_detectado,no cotejo visual individual
+795280,0x88c623c,魔王,魔王,JP_intacto,no cotejo visual individual
+795288,0x88c6244,大魔王,大魔王,JP_intacto,no cotejo visual individual
