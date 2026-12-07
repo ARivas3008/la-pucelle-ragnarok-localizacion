@@ -1,0 +1,72 @@
+[
+  {
+    "key": "ISO",
+    "source": "original.iso",
+    "target": "JP_ES_P29A_EXPERIMENTAL.iso",
+    "source_size": 596967424,
+    "target_size": 684435456,
+    "source_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+    "target_sha256": "f94fe3cda8066ef6be903bb30bb07ff6f9364f937a276ba62a4e5bf9179c5c26",
+    "patch_sha256": "66073b7f0d45279ea705506854f1e5a69b13807717bfa1dca35c85439a70cb6d",
+    "stats": {
+      "copy_bytes": 595570688,
+      "literal_bytes": 88864768
+    }
+  },
+  {
+    "key": "DLC0",
+    "source": "DL_JP_00.EDAT",
+    "target": "DL_JP_00.EDAT",
+    "source_size": 5127190,
+    "target_size": 5226711,
+    "source_sha256": "723720fb885a092d1adb71b7ca24b90b6b03e828460669edb662ae6f38dfef00",
+    "target_sha256": "f5f790f100dbbf1d16a743198538d4776e444d2bfe367526f97d90201a5889ee",
+    "patch_sha256": "80f5799f77373cbb3dbdc9b23797ac37a1249dd8deab482391aea42fc627ed8a",
+    "stats": {
+      "copy_bytes": 2916352,
+      "literal_bytes": 2310359
+    }
+  },
+  {
+    "key": "DLC1",
+    "source": "DL_JP_01.EDAT",
+    "target": "DL_JP_01.EDAT",
+    "source_size": 5203970,
+    "target_size": 5305163,
+    "source_sha256": "fc2bcc6cdb9ff84d0a365b1f873e12d7d4546b5215a165473eb292a8d72ce17d",
+    "target_sha256": "10798fcf7e4071693b6402c93ce7bc4a651dcc881abe07707d21445ddf632943",
+    "patch_sha256": "045a3dc80186f26031b9218ad88f3468dd56503005ff0a2678d0bf772b7cf6fc",
+    "stats": {
+      "copy_bytes": 0,
+      "literal_bytes": 5305163
+    }
+  },
+  {
+    "key": "DLC2",
+    "source": "DL_JP_02.EDAT",
+    "target": "DL_JP_02.EDAT",
+    "source_size": 5267964,
+    "target_size": 5370667,
+    "source_sha256": "bd88a3409a1d78b810ff1a07f1eb0d4ded05b9056bea874e720dbdca64bc329e",
+    "target_sha256": "a54e25491492924198794047fa38f1760b6565ec56923e0fbff86f8f1f1bc367",
+    "patch_sha256": "c7492d14f02a66aa7eb8a9d65471dc360db3b08e70fb02fdbe01bd2de0a8c4eb",
+    "stats": {
+      "copy_bytes": 3020800,
+      "literal_bytes": 2349867
+    }
+  },
+  {
+    "key": "DLC3",
+    "source": "DL_JP_03.EDAT",
+    "target": "DL_JP_03.EDAT",
+    "source_size": 5348846,
+    "target_size": 5453143,
+    "source_sha256": "bb879fc608d42e326f41d1e460f97a6beacf6ead86b5734e2c200e515847175e",
+    "target_sha256": "47bfd0b69520a5cd518e4f81366b65e831fdebf0042b3932269259987c678ad3",
+    "patch_sha256": "d7e5c752b9a02c21b8d4f54ff32dd76f800be7f263569a2f2c0d8675ef866276",
+    "stats": {
+      "copy_bytes": 0,
+      "literal_bytes": 5453143
+    }
+  }
+]

@@ -1,0 +1,7 @@
+patcher/payload/
+*.iso
+*.ISO
+*.EDAT
+*.edat
+*.exe
+*.zip

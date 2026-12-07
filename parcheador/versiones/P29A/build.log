@@ -1,0 +1,2 @@
+reflow 21 over 0
+OK {'sha256': 'f94fe3cda8066ef6be903bb30bb07ff6f9364f937a276ba62a4e5bf9179c5c26', 'size': 684435456, 'unchanged_files': 21, 'total_files': 23} {'groups': 22162, 'rows_before': 63112, 'internal_pages_before': 10055, 'rows_after': 63112, 'internal_pages_after': 10055, 'preserved_control_or_space': 207, 'preserved_uncertain_row_state': 5, 'normal': 63112, 'choices': 397, 'plain': 62905, 'preserved_capacity': 9}

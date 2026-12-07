@@ -1,0 +1,7 @@
+La Pucelle Ragnarok — P29A experimental
+
+Ejecutar el EXE Windows x64 con la ISO japonesa PSN original (SHA-256 304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1). Indicar carpeta nueva de salida y opcionalmente la carpeta DLC original ULJS00244. No aplicar a P27G ni a otras ISO.
+
+16 glifos retocados y 63 pares de métricas; conserva los glifos de puntuación manual y el texto JP→ES. Los 21 TALK fueron auditados: 62905 filas ordinarias compatibles con el modelo 320px/64 bytes, cero desbordamientos. No se cambió SCRIPT ni kerning contextual. Arranque y menú principal observados en PPSSPP 1.20.4; no se alcanzó el diálogo en esta ejecución. Motor Linux reproduce los cinco SHA; EXE Windows no ejecutado.
+
+La comparación de composición no es una captura del juego. QA incluye cambios y hashes. Código de construcción depende de las bases exactas P27G/P22 reconstruidas desde los respectivos parches y los originales privados (recover.py). No incluye ISO/EDAT ni archivos de fuente TTF.
