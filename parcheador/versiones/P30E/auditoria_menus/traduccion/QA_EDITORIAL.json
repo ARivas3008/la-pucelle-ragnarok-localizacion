@@ -1,0 +1,44 @@
+{
+  "base_commit": "1bfc730c137b21930d7e7c661893241ddf302c57",
+  "source": "parcheador/versiones/P30E/auditoria_menus/auditoria_menu_P30E.csv",
+  "scope": {
+    "audited": 370,
+    "residual_jp": 79,
+    "residual_translated": 79,
+    "priority_revisions": 51,
+    "untouched_preexisting": 240
+  },
+  "categories": {
+    "rango": 14,
+    "criatura": 7,
+    "título": 7,
+    "habilidades": 4,
+    "desbloqueo": 2,
+    "entrada de nombre": 3,
+    "efecto": 2,
+    "equipo": 1,
+    "tienda": 5,
+    "recompensa": 5,
+    "entrenamiento": 4,
+    "síntesis": 4,
+    "inventario": 1,
+    "estadísticas": 5,
+    "combate": 4,
+    "fin de partida": 1,
+    "nueva vuelta": 3,
+    "mapa": 7
+  },
+  "qa": {
+    "unique_offsets": 130,
+    "japanese_residual_in_new_es": 0,
+    "format_tokens_equal": true,
+    "buttons_equal": true,
+    "all_79_covered": true
+  },
+  "limits": [
+    "Editorial solamente. No EBOOT ni ISO modificados.",
+    "No se certifica capacidad, punteros, codificación, concatenación en pantalla ni funcionamiento.",
+    "Mini, Hani, Alma errante, Cresson, Por los pelos y la denominación Iglesia de la Diosa Madre: propuestas provisionales marcadas.",
+    "El conjunto de 370 no es exhaustivo; las entradas no modificadas no constituyen una nueva aprobación editorial."
+  ]
+}
