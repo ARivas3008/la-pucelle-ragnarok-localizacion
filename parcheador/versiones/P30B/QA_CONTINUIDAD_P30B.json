@@ -1,0 +1,99 @@
+{
+  "fecha": "2026-12-06 (Lima)",
+  "base_p29a_sha256": "f94fe3cda8066ef6be903bb30bb07ff6f9364f937a276ba62a4e5bf9179c5c26",
+  "p30a_sha256": "ecd0984416987c578b380d610b9c6d21cd4817854334fec015f0190232ce15ab",
+  "p30a_reproduccion_exacta": true,
+  "p30a_qa_original_identico": true,
+  "p30b_sha256": "00b7d5f9f42facde25efb9889363a43c3d681d9cd1df9674bc0d78645d1b539f",
+  "p30b_bytes": 693428224,
+  "english_source_sha256": "4360707b251a0f7776a222512926f1f58fb47bda0060b667168de8a1e122e9f5",
+  "m": {
+    "p30a": {
+      "width": 10,
+      "advance": 11
+    },
+    "p30b": {
+      "width": 7,
+      "advance": 8,
+      "left": 0
+    },
+    "alpha_sha256": "11fc2f2d7d046a784dfce4f298ff3d396f90ad1f2f11203426cab6c38c0455e2",
+    "identical_to_english": true,
+    "rescaling": false,
+    "verified_after_iso_extraction": true,
+    "only_changed_journal_character": "m"
+  },
+  "metricas": {
+    "letters": 66,
+    "model_gap_1px": 63,
+    "exceptions_2px": [
+      "á",
+      "é",
+      "ó"
+    ],
+    "runtime_pairwise_validation": false
+  },
+  "reflow": {
+    "start": {
+      "groups": 708,
+      "changed": 13,
+      "rows_saved": 4,
+      "pages_saved": 0
+    },
+    "scriptpack": {
+      "groups": 18329,
+      "changed": 1,
+      "rows_saved": 0,
+      "pages_saved": 0
+    },
+    "native_cap_bytes": 64,
+    "model_px": 352
+  },
+  "runtime": {
+    "emulator": "PPSSPP v1.20.4",
+    "renderer": "OpenGL software",
+    "audio": "dummy; .env de AppImage extraída adaptado localmente",
+    "p30a": {
+      "boot": true,
+      "menu": true,
+      "new_game": true,
+      "patio": true,
+      "culotte_three_lines_no_visible_clip": true,
+      "prier_dialogue": true,
+      "ink_spans_2x": [
+        479,
+        456,
+        299
+      ],
+      "historical_p29a_spans_2x": [
+        483,
+        468,
+        301
+      ],
+      "bad_memory_access_log_count": 0,
+      "captures_sha256": {
+        "culotte": "aac60909c68a1cc5bba56bd91e320a227ac6e3689ea6611077a613b7987d1725",
+        "prier": "eee925c131f902f6ce1e5300fe647151fb3ac2cb61ca75852b10013fa7db1e11"
+      }
+    },
+    "p30b": {
+      "boot": true,
+      "prologue": true,
+      "patio": false,
+      "dialogue_m_visual": false,
+      "bad_memory_access_log_count": 0,
+      "boot_capture_sha256": "aef3644036d0d5143653e364c73b656ccba418b6534fc17b0e7a2eef71da4bce"
+    }
+  },
+  "pending": [
+    "P30B patio y Culotte",
+    "validación visual exacta del gap y acentos",
+    "capacidad nativa 64 bytes y límite real 352 px",
+    "sincronización y pruebas de los cuatro DLC",
+    "resto de rutas de renderizado y regresiones"
+  ],
+  "excluded": [
+    "error 03 por decisión del usuario"
+  ],
+  "release_ready": false
+}
