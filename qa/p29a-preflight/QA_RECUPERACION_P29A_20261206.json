@@ -1,0 +1,527 @@
+{
+  "archive": {
+    "size": 52281967,
+    "sha256": "e76fd963cf89c85c935c6c0bba17b0a18c693485a73435945cadf536c3cda7d8",
+    "crc_error": null,
+    "exe_sha256": "3b5f490612f1e9945884b86c3a5305e290d386b38844dcc51be51e7cafc3088d"
+  },
+  "embedded_payloads": {
+    "DLC0": {
+      "offset": 1248576,
+      "compressed_bytes": 1327515,
+      "sha256": "80f5799f77373cbb3dbdc9b23797ac37a1249dd8deab482391aea42fc627ed8a"
+    },
+    "DLC2": {
+      "offset": 2576096,
+      "compressed_bytes": 1357310,
+      "sha256": "c7492d14f02a66aa7eb8a9d65471dc360db3b08e70fb02fdbe01bd2de0a8c4eb"
+    },
+    "DLC1": {
+      "offset": 3933408,
+      "compressed_bytes": 3133083,
+      "sha256": "045a3dc80186f26031b9218ad88f3468dd56503005ff0a2678d0bf772b7cf6fc"
+    },
+    "DLC3": {
+      "offset": 7066496,
+      "compressed_bytes": 3238887,
+      "sha256": "d7e5c752b9a02c21b8d4f54ff32dd76f800be7f263569a2f2c0d8675ef866276"
+    },
+    "ISO": {
+      "offset": 10305408,
+      "compressed_bytes": 41303605,
+      "sha256": "66073b7f0d45279ea705506854f1e5a69b13807717bfa1dca35c85439a70cb6d"
+    }
+  },
+  "reconstructed": {
+    "ISO": {
+      "size": 684435456,
+      "sha256": "f94fe3cda8066ef6be903bb30bb07ff6f9364f937a276ba62a4e5bf9179c5c26",
+      "copy_bytes": 595570688,
+      "literal_bytes": 88864768
+    },
+    "DLC0": {
+      "size": 5226711,
+      "sha256": "f5f790f100dbbf1d16a743198538d4776e444d2bfe367526f97d90201a5889ee",
+      "copy_bytes": 2916352,
+      "literal_bytes": 2310359
+    },
+    "DLC1": {
+      "size": 5305163,
+      "sha256": "10798fcf7e4071693b6402c93ce7bc4a651dcc881abe07707d21445ddf632943",
+      "copy_bytes": 0,
+      "literal_bytes": 5305163
+    },
+    "DLC2": {
+      "size": 5370667,
+      "sha256": "a54e25491492924198794047fa38f1760b6565ec56923e0fbff86f8f1f1bc367",
+      "copy_bytes": 3020800,
+      "literal_bytes": 2349867
+    },
+    "DLC3": {
+      "size": 5453143,
+      "sha256": "47bfd0b69520a5cd518e4f81366b65e831fdebf0042b3932269259987c678ad3",
+      "copy_bytes": 0,
+      "literal_bytes": 5453143
+    }
+  },
+  "native_metrics_entries_verified": 114,
+  "glyph_hashes_verified": 114,
+  "elf": {
+    "size": 3904416,
+    "sha256": "7c2773fc035ec4891c82c1f905c9429ed82f91533fcce56ef1d68c2915b115b7",
+    "program_headers": 1
+  },
+  "talk": {
+    "ISO_START/talk00.dat": {
+      "events": 627,
+      "normal": 2311,
+      "choices": 63,
+      "plain": 2272,
+      "over320": 0,
+      "over64": 0,
+      "max_px": 269,
+      "max_bytes": 64
+    },
+    "ISO/talk06_jp.dat": {
+      "events": 1043,
+      "normal": 3788,
+      "choices": 6,
+      "plain": 3788,
+      "over320": 0,
+      "over64": 0,
+      "max_px": 294,
+      "max_bytes": 64
+    },
+    "ISO/talk10_jp.dat": {
+      "events": 1029,
+      "normal": 3624,
+      "choices": 6,
+      "plain": 3624,
+      "over320": 0,
+      "over64": 0,
+      "max_px": 285,
+      "max_bytes": 64
+    },
+    "ISO/talk09_jp.dat": {
+      "events": 1017,
+      "normal": 3166,
+      "choices": 6,
+      "plain": 3166,
+      "over320": 0,
+      "over64": 0,
+      "max_px": 285,
+      "max_bytes": 64
+    },
+    "ISO/talk08_jp.dat": {
+      "events": 1022,
+      "normal": 3164,
+      "choices": 8,
+      "plain": 3164,
+      "over320": 0,
+      "over64": 0,
+      "max_px": 285,
+      "max_bytes": 64
+    },
+    "ISO/talk17_jp.dat": {
+      "events": 506,
+      "normal": 1733,
+      "choices": 0,
+      "plain": 1733,
+      "over320": 0,
+      "over64": 0,
+      "max_px": 269,
+      "max_bytes": 64
+    },
+    "ISO/talk05_jp.dat": {
+      "events": 1045,
+      "normal": 4025,
+      "choices": 6,
+      "plain": 4025,
+      "over320": 0,
+      "over64": 0,
+      "max_px": 280,
+      "max_bytes": 64
+    },
+    "ISO/talk18_jp.dat": {
+      "events": 537,
+      "normal": 2084,
+      "choices": 0,
+      "plain": 2084,
+      "over320": 0,
+      "over64": 0,
+      "max_px": 265,
+      "max_bytes": 64
+    },
+    "ISO/talk07_jp.dat": {
+      "events": 1017,
+      "normal": 3138,
+      "choices": 6,
+      "plain": 3138,
+      "over320": 0,
+      "over64": 0,
+      "max_px": 285,
+      "max_bytes": 64
+    },
+    "ISO/talk11_jp.dat": {
+      "events": 1026,
+      "normal": 3999,
+      "choices": 6,
+      "plain": 3999,
+      "over320": 0,
+      "over64": 0,
+      "max_px": 285,
+      "max_bytes": 64
+    },
+    "ISO/talk02_jp.dat": {
+      "events": 1035,
+      "normal": 3663,
+      "choices": 6,
+      "plain": 3663,
+      "over320": 0,
+      "over64": 0,
+      "max_px": 280,
+      "max_bytes": 64
+    },
+    "ISO/talk15_jp.dat": {
+      "events": 501,
+      "normal": 1674,
+      "choices": 0,
+      "plain": 1674,
+      "over320": 0,
+      "over64": 0,
+      "max_px": 262,
+      "max_bytes": 64
+    },
+    "ISO/talk03_jp.dat": {
+      "events": 1054,
+      "normal": 4019,
+      "choices": 6,
+      "plain": 4019,
+      "over320": 0,
+      "over64": 0,
+      "max_px": 280,
+      "max_bytes": 64
+    },
+    "ISO/talk16_jp.dat": {
+      "events": 509,
+      "normal": 1821,
+      "choices": 0,
+      "plain": 1819,
+      "over320": 0,
+      "over64": 0,
+      "max_px": 269,
+      "max_bytes": 64
+    },
+    "ISO/talk04_jp.dat": {
+      "events": 1042,
+      "normal": 3577,
+      "choices": 8,
+      "plain": 3577,
+      "over320": 0,
+      "over64": 0,
+      "max_px": 280,
+      "max_bytes": 64
+    },
+    "ISO/talk12_jp.dat": {
+      "events": 1025,
+      "normal": 3681,
+      "choices": 6,
+      "plain": 3681,
+      "over320": 0,
+      "over64": 0,
+      "max_px": 285,
+      "max_bytes": 64
+    },
+    "ISO/talk01_jp.dat": {
+      "events": 1049,
+      "normal": 3705,
+      "choices": 12,
+      "plain": 3705,
+      "over320": 0,
+      "over64": 0,
+      "max_px": 280,
+      "max_bytes": 64
+    },
+    "DLC0/talk00.dat": {
+      "events": 590,
+      "normal": 2342,
+      "choices": 63,
+      "plain": 2301,
+      "over320": 0,
+      "over64": 0,
+      "max_px": 269,
+      "max_bytes": 64
+    },
+    "DLC1/talk00.dat": {
+      "events": 589,
+      "normal": 2440,
+      "choices": 63,
+      "plain": 2399,
+      "over320": 0,
+      "over64": 0,
+      "max_px": 269,
+      "max_bytes": 64
+    },
+    "DLC2/talk00.dat": {
+      "events": 596,
+      "normal": 2533,
+      "choices": 63,
+      "plain": 2491,
+      "over320": 0,
+      "over64": 0,
+      "max_px": 269,
+      "max_bytes": 64
+    },
+    "DLC3/talk00.dat": {
+      "events": 595,
+      "normal": 2625,
+      "choices": 63,
+      "plain": 2583,
+      "over320": 0,
+      "over64": 0,
+      "max_px": 269,
+      "max_bytes": 64
+    }
+  },
+  "talk_totals": {
+    "normal": 63112,
+    "choices": 397,
+    "plain": 62905,
+    "over320": 0,
+    "over64": 0
+  },
+  "modified_scriptpack_members": [
+    "talk06_jp.dat",
+    "script02.dat",
+    "talk10_jp.dat",
+    "talk09_jp.dat",
+    "talk08_jp.dat",
+    "script11.dat",
+    "script06.dat",
+    "script17.dat",
+    "talk17_jp.dat",
+    "talk05_jp.dat",
+    "script16.dat",
+    "talk18_jp.dat",
+    "script12.dat",
+    "script07.dat",
+    "talk07_jp.dat",
+    "script10.dat",
+    "talk11_jp.dat",
+    "script04.dat",
+    "talk02_jp.dat",
+    "talk15_jp.dat",
+    "talk03_jp.dat",
+    "talk16_jp.dat",
+    "script15.dat",
+    "script03.dat",
+    "talk04_jp.dat",
+    "talk12_jp.dat",
+    "script18.dat",
+    "script09.dat",
+    "script01.dat",
+    "script05.dat",
+    "talk01_jp.dat"
+  ],
+  "modified_start_members": [
+    "attach.dat",
+    "char.dat",
+    "com.dat",
+    "kis.dat",
+    "magic.dat",
+    "mapinfo.dat",
+    "name.dat",
+    "ritem.dat",
+    "script00.dat",
+    "skill.dat",
+    "talk00.dat",
+    "fontB.fnt",
+    "fontB.ftd",
+    "FontB0000.txp",
+    "FontB0001.txp"
+  ],
+  "dlc_font_matches_iso": true,
+  "titles": {
+    "at18.txp": "22fff77445485b7877785d9b7e6e7234b9c4ef56c703efacd7d241652e84f4a9",
+    "at15.txp": "a12d6eaaef1a42d74e43e00990bd81ef41c5dd3f71a6d77f6daa94351f0c820b",
+    "at09.txp": "8e78a6637b815a33a28ca6bb77cc9f6cf1db950d4515a5c9049df12f9ac63a8b",
+    "at03.txp": "476b7c6a32a74d9beaae911a8f6176820ee5ade9e8270c5ecd9769c2b1039b89",
+    "at16.txp": "69f79922115c316c0bad114140df7bf5723413d3ebd6da92e4c2674474784273",
+    "at08.txp": "7fd68a2f91c6fcbdf44b4f60dc26457259c72df6946085f7dd51e25cc9b91c51",
+    "at07.txp": "670f08ea676c3ad86d51a3274fe41b17a02842d3c0c2eae602da5ee0dcb71fb8",
+    "at11.txp": "323180030752981a65c2b9e6563a138a0e7124f2ac84a599227d162937c02492",
+    "at01.txp": "032f11275de21928b8ed597e20a3f3ff86841d24d182586990641152a31a598d",
+    "at06.txp": "f341ffa80bac334ebc2123713a3a336b2d70f02a64044e62d14025f98442ef46",
+    "at05.txp": "febc21c4f4b45ddd4be1ec6a0c77a857ed05d4a3a57d5da43bd242c707af6012",
+    "at17.txp": "42a7c23246d3e3cee0fd5a167840e2f79f2fd0d38736b8dbcfb7a71841cf4015",
+    "at12.txp": "677ced60617b0f2a8b4a03dd334c53517d94865ea2f32e67f03ebec6736837f9",
+    "at10.txp": "ee03bddef12bd08487213e39fa59acfa7b4bd6ac91a06aa17f70af740dc6a7cf",
+    "at04.txp": "4c5cd9714544a851cb9d8d01d0c54a195b016742149d8d7485938a35b88eb5df",
+    "at02.txp": "e69b54b29ecb0d98fb2113b31ecc7a7cb2d04f10169aff237508439c98f7e666"
+  },
+  "example": {
+    "resource": "talk01_jp.dat",
+    "event": 101,
+    "lines": [
+      "Por mucho que te quejes, no hay",
+      "remedio. Ya nos lo dijo el padre",
+      "Salade hace un rato."
+    ],
+    "widths_model_px": [
+      244,
+      236,
+      153
+    ],
+    "row_bytes": [
+      62,
+      64,
+      40
+    ]
+  },
+  "metrics": {
+    "a": {
+      "code": "8281",
+      "ink": 8,
+      "left_advance": [
+        0,
+        9
+      ]
+    },
+    "e": {
+      "code": "8285",
+      "ink": 8,
+      "left_advance": [
+        0,
+        9
+      ]
+    },
+    "i": {
+      "code": "8289",
+      "ink": 2,
+      "left_advance": [
+        2,
+        4
+      ]
+    },
+    "j": {
+      "code": "828a",
+      "ink": 5,
+      "left_advance": [
+        1,
+        7
+      ]
+    },
+    "l": {
+      "code": "828c",
+      "ink": 3,
+      "left_advance": [
+        2,
+        5
+      ]
+    },
+    "m": {
+      "code": "828d",
+      "ink": 11,
+      "left_advance": [
+        0,
+        12
+      ]
+    },
+    "o": {
+      "code": "828f",
+      "ink": 8,
+      "left_advance": [
+        0,
+        9
+      ]
+    },
+    "w": {
+      "code": "8297",
+      "ink": 11,
+      "left_advance": [
+        0,
+        12
+      ]
+    },
+    "M": {
+      "code": "826c",
+      "ink": 11,
+      "left_advance": [
+        0,
+        12
+      ]
+    },
+    "W": {
+      "code": "8276",
+      "ink": 12,
+      "left_advance": [
+        0,
+        13
+      ]
+    },
+    ",": {
+      "code": "8141",
+      "ink": 6,
+      "left_advance": [
+        1,
+        7
+      ]
+    },
+    ".": {
+      "code": "8144",
+      "ink": 3,
+      "left_advance": [
+        3,
+        5
+      ]
+    },
+    "espacio": {
+      "code": "8140",
+      "ink": 0,
+      "left_advance": [
+        0,
+        6
+      ]
+    },
+    "¿": {
+      "code": "f04e",
+      "ink": 8,
+      "left_advance": [
+        0,
+        10
+      ]
+    },
+    "¡": {
+      "code": "f04f",
+      "ink": 3,
+      "left_advance": [
+        2,
+        5
+      ]
+    }
+  },
+  "new_runtime_test": false,
+  "historical_runtime": {
+    "booted": true,
+    "prologue_observed": true,
+    "main_menu_observed": true,
+    "dialogues_observed": false,
+    "bad_memory_access_count": 0,
+    "profile_save_dialog_entered": true,
+    "scope": "Prueba breve de la ISO reconstruida por el parcheador Linux; no se llegó al patio. No se certifica tipografía visual en diálogo."
+  },
+  "limits": [
+    "Sin kerning contextual: ajustes por glifo, no parejas.",
+    "No corrige SCRIPT ni otras rutas de renderizado.",
+    "Se preserva texto, controles, signos manuales y fuentes especiales.",
+    "No se han corregido las parejas con kerning contextual; margen por glifo experimental.",
+    "Sin cambio de saltos de línea o página en esta pasada conservadora; todos los TALK mantienen su texto y estructura semántica.",
+    "No se ha realizado prueba Windows ni DLC en ejecución."
+  ],
+  "notes": [
+    "Reapplied deltas using independent Python reader, not Windows executable.",
+    "P29A historical source requires exact P27G and P22 builds for regeneration from source, not for replay of embedded deltas.",
+    "DLC1 and DLC3 deltas are full target literal; do not publish binary payloads or commercial files.",
+    "Counts from P29A and P29R5C use different scope and denominators."
+  ]
+}
