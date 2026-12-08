@@ -1,0 +1,1313 @@
+{
+  "base_commit": "9dcfc620c1960f4e80598b2da1591bc3d7b45c33",
+  "tipo": "auditoria de fuentes; no lectura de ISO",
+  "totales": {
+    "exacta": 21,
+    "excede_cota": 43,
+    "requiere_reserva": 58,
+    "codificacion": 8
+  },
+  "nota": "La distancia hasta el siguiente offset auditado es una cota superior, no capacidad real. El ultimo registro no tiene cota. La raya U+2014 no se codifica por el motor actual.",
+  "registros": [
+    {
+      "offset": 766608,
+      "p31b": "Demonio",
+      "editorial": "Demonio",
+      "bytes_editorial": 7,
+      "bytes_p31b": 7,
+      "cota_siguiente_offset": 11,
+      "contexto": "rango",
+      "estado": "exacta"
+    },
+    {
+      "offset": 766620,
+      "p31b": "Dem. sup.",
+      "editorial": "Demonio superior",
+      "bytes_editorial": 16,
+      "bytes_p31b": 9,
+      "cota_siguiente_offset": 11,
+      "contexto": "rango",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 766632,
+      "p31b": "Dios dem.",
+      "editorial": "Dios demonio",
+      "bytes_editorial": 12,
+      "bytes_p31b": 9,
+      "cota_siguiente_offset": 11,
+      "contexto": "rango",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 766644,
+      "p31b": "S. demonio",
+      "editorial": "Señor Demonio",
+      "bytes_editorial": 14,
+      "bytes_p31b": 10,
+      "cota_siguiente_offset": 11,
+      "contexto": "rango",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 766656,
+      "p31b": "Gran S.dem.",
+      "editorial": "Gran Señor Demonio",
+      "bytes_editorial": 19,
+      "bytes_p31b": 11,
+      "cota_siguiente_offset": 1159,
+      "contexto": "rango",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 767816,
+      "p31b": "Esqueleto",
+      "editorial": "Esqueleto",
+      "bytes_editorial": 9,
+      "bytes_p31b": 9,
+      "cota_siguiente_offset": 19,
+      "contexto": "criatura",
+      "estado": "exacta"
+    },
+    {
+      "offset": 767836,
+      "p31b": "Mini",
+      "editorial": "Mini",
+      "bytes_editorial": 4,
+      "bytes_p31b": 4,
+      "cota_siguiente_offset": 59,
+      "contexto": "criatura",
+      "estado": "exacta"
+    },
+    {
+      "offset": 767896,
+      "p31b": "Hipopótamo",
+      "editorial": "Hipopótamo",
+      "bytes_editorial": 11,
+      "bytes_p31b": 11,
+      "cota_siguiente_offset": 59,
+      "contexto": "criatura",
+      "estado": "exacta"
+    },
+    {
+      "offset": 767956,
+      "p31b": "Alma errante",
+      "editorial": "Alma errante",
+      "bytes_editorial": 12,
+      "bytes_p31b": 12,
+      "cota_siguiente_offset": 19,
+      "contexto": "criatura",
+      "estado": "exacta"
+    },
+    {
+      "offset": 767976,
+      "p31b": "Bola de pelo",
+      "editorial": "Bola de pelo",
+      "bytes_editorial": 12,
+      "bytes_p31b": 12,
+      "cota_siguiente_offset": 59,
+      "contexto": "criatura",
+      "estado": "exacta"
+    },
+    {
+      "offset": 768036,
+      "p31b": "Fantasma",
+      "editorial": "Fantasma",
+      "bytes_editorial": 8,
+      "bytes_p31b": 8,
+      "cota_siguiente_offset": 79,
+      "contexto": "criatura",
+      "estado": "exacta"
+    },
+    {
+      "offset": 768116,
+      "p31b": "Hani",
+      "editorial": "Hani",
+      "bytes_editorial": 4,
+      "bytes_p31b": 4,
+      "cota_siguiente_offset": 319,
+      "contexto": "criatura",
+      "estado": "exacta"
+    },
+    {
+      "offset": 768436,
+      "p31b": "Princesa Paprika",
+      "editorial": "Princesa de Paprika",
+      "bytes_editorial": 19,
+      "bytes_p31b": 16,
+      "cota_siguiente_offset": 39,
+      "contexto": "título",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 768476,
+      "p31b": "Dir. Santa Doncella",
+      "editorial": "Dirigente de la Iglesia de la Santa Doncella",
+      "bytes_editorial": 44,
+      "bytes_p31b": 19,
+      "cota_siguiente_offset": 19,
+      "contexto": "título",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 768496,
+      "p31b": "Exorcista libre",
+      "editorial": "Exorcista independiente",
+      "bytes_editorial": 23,
+      "bytes_p31b": 15,
+      "cota_siguiente_offset": 19,
+      "contexto": "título",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 768516,
+      "p31b": "Banda Escargot",
+      "editorial": "Banda Escargot",
+      "bytes_editorial": 14,
+      "bytes_p31b": 14,
+      "cota_siguiente_offset": 19,
+      "contexto": "título",
+      "estado": "exacta"
+    },
+    {
+      "offset": 768536,
+      "p31b": "Jefe Diosa Madre",
+      "editorial": "Jefe de la Iglesia de la Diosa Madre",
+      "bytes_editorial": 36,
+      "bytes_p31b": 16,
+      "cota_siguiente_offset": 19,
+      "contexto": "título",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 768556,
+      "p31b": "Cargo Diosa Madre",
+      "editorial": "Alto cargo de la Iglesia de la Diosa Madre",
+      "bytes_editorial": 42,
+      "bytes_p31b": 17,
+      "cota_siguiente_offset": 19,
+      "contexto": "título",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 768576,
+      "p31b": "S. dem. supremo",
+      "editorial": "Señor Demonio supremo",
+      "bytes_editorial": 22,
+      "bytes_p31b": 15,
+      "cota_siguiente_offset": 19,
+      "contexto": "rango",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 768596,
+      "p31b": "S. demonio",
+      "editorial": "Señor Demonio",
+      "bytes_editorial": 14,
+      "bytes_p31b": 10,
+      "cota_siguiente_offset": 19,
+      "contexto": "rango",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 768616,
+      "p31b": "Dios dem.",
+      "editorial": "Dios demonio",
+      "bytes_editorial": 12,
+      "bytes_p31b": 9,
+      "cota_siguiente_offset": 19,
+      "contexto": "rango",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 768636,
+      "p31b": "Ángel caído",
+      "editorial": "Ángel caído",
+      "bytes_editorial": 13,
+      "bytes_p31b": 13,
+      "cota_siguiente_offset": 479,
+      "contexto": "título",
+      "estado": "exacta"
+    },
+    {
+      "offset": 769116,
+      "p31b": "Técnica: %s",
+      "editorial": "Técnica especial aprendida: %s",
+      "bytes_editorial": 31,
+      "bytes_p31b": 12,
+      "cota_siguiente_offset": 15,
+      "contexto": "habilidades",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 769132,
+      "p31b": "Habilidad: %s",
+      "editorial": "Habilidad aprendida: %s",
+      "bytes_editorial": 23,
+      "bytes_p31b": 13,
+      "cota_siguiente_offset": 19,
+      "contexto": "habilidades",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 769152,
+      "p31b": "Magia: %s",
+      "editorial": "Magia aprendida: %s",
+      "bytes_editorial": 19,
+      "bytes_p31b": 9,
+      "cota_siguiente_offset": 71,
+      "contexto": "habilidades",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 769224,
+      "p31b": "¡Prier aprende «Transformación»!",
+      "editorial": "¡Prier ha aprendido la técnica especial «Transformación»!",
+      "bytes_editorial": 62,
+      "bytes_p31b": 36,
+      "cota_siguiente_offset": 43,
+      "contexto": "habilidades",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 769268,
+      "p31b": "Desde el capítulo 1 podrás",
+      "editorial": "Desde el inicio del capítulo 1 podrás",
+      "bytes_editorial": 39,
+      "bytes_p31b": 28,
+      "cota_siguiente_offset": 35,
+      "contexto": "desbloqueo",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 769304,
+      "p31b": "usar a todos los personajes.",
+      "editorial": "usar a todos los personajes.",
+      "bytes_editorial": 28,
+      "bytes_p31b": 28,
+      "cota_siguiente_offset": 59,
+      "contexto": "desbloqueo",
+      "estado": "exacta"
+    },
+    {
+      "offset": 769364,
+      "p31b": "S. dem.",
+      "editorial": "Señor Demonio",
+      "bytes_editorial": 14,
+      "bytes_p31b": 7,
+      "cota_siguiente_offset": 751,
+      "contexto": "rango",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 770116,
+      "p31b": "Rendirse",
+      "editorial": "Rendirse",
+      "bytes_editorial": 8,
+      "bytes_p31b": 8,
+      "cota_siguiente_offset": 75,
+      "contexto": "menú",
+      "estado": "exacta"
+    },
+    {
+      "offset": 770192,
+      "p31b": "At. físico",
+      "editorial": "Ataque físico",
+      "bytes_editorial": 14,
+      "bytes_p31b": 11,
+      "cota_siguiente_offset": 11,
+      "contexto": "estadísticas",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 770204,
+      "p31b": "At. mágico",
+      "editorial": "Ataque mágico",
+      "bytes_editorial": 14,
+      "bytes_p31b": 11,
+      "cota_siguiente_offset": 335,
+      "contexto": "estadísticas",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 770540,
+      "p31b": "△Hab.",
+      "editorial": "△Habilidades",
+      "bytes_editorial": 13,
+      "bytes_p31b": 6,
+      "cota_siguiente_offset": 13075,
+      "contexto": "menú",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 783616,
+      "p31b": "△Borra",
+      "editorial": "△Borrar",
+      "bytes_editorial": 8,
+      "bytes_p31b": 7,
+      "cota_siguiente_offset": 7,
+      "contexto": "entrada de nombre",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 783624,
+      "p31b": "×Atr.",
+      "editorial": "×Volver",
+      "bytes_editorial": 8,
+      "bytes_p31b": 6,
+      "cota_siguiente_offset": 39,
+      "contexto": "entrada de nombre",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 783664,
+      "p31b": " ¿Confirmar nombre?",
+      "editorial": " — ¿Confirmar este nombre?",
+      "bytes_editorial": null,
+      "bytes_p31b": 20,
+      "cota_siguiente_offset": 79,
+      "contexto": "entrada de nombre",
+      "estado": "codificacion"
+    },
+    {
+      "offset": 783744,
+      "p31b": "Por los pelos",
+      "editorial": "Por los pelos",
+      "bytes_editorial": 13,
+      "bytes_p31b": 13,
+      "cota_siguiente_offset": 63,
+      "contexto": "efecto",
+      "estado": "exacta"
+    },
+    {
+      "offset": 783808,
+      "p31b": "Menos uso PE",
+      "editorial": "Menor consumo de PE",
+      "bytes_editorial": 19,
+      "bytes_p31b": 12,
+      "cota_siguiente_offset": 443,
+      "contexto": "efecto",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 784252,
+      "p31b": "□Efectos",
+      "editorial": "□Efectos adicionales",
+      "bytes_editorial": 21,
+      "bytes_p31b": 9,
+      "cota_siguiente_offset": 303,
+      "contexto": "equipo",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 784556,
+      "p31b": "Puede comprar objetos del Mundo Oscuro.",
+      "editorial": "Puede comprar los misteriosos objetos del Mundo Oscuro.",
+      "bytes_editorial": 55,
+      "bytes_p31b": 39,
+      "cota_siguiente_offset": 203,
+      "contexto": "tienda",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 784760,
+      "p31b": "Acceso solo para Dios demonio o rango superior.",
+      "editorial": "El acceso está reservado a quienes tengan el rango de Dios demonio o superior.",
+      "bytes_editorial": 79,
+      "bytes_p31b": 47,
+      "cota_siguiente_offset": 175,
+      "contexto": "tienda",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 784936,
+      "p31b": "○Compra/△Pr.",
+      "editorial": "○Comprar / △Probar",
+      "bytes_editorial": 20,
+      "bytes_p31b": 14,
+      "cota_siguiente_offset": 23,
+      "contexto": "tienda",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 784960,
+      "p31b": "○Equip.+comp.",
+      "editorial": "○Equipar y comprar",
+      "bytes_editorial": 19,
+      "bytes_p31b": 14,
+      "cota_siguiente_offset": 79,
+      "contexto": "tienda",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 785040,
+      "p31b": " - Compra",
+      "editorial": " — Confirmar compra",
+      "bytes_editorial": null,
+      "bytes_p31b": 9,
+      "cota_siguiente_offset": 31,
+      "contexto": "tienda",
+      "estado": "codificacion"
+    },
+    {
+      "offset": 785072,
+      "p31b": " - Venta",
+      "editorial": " — Confirmar venta",
+      "bytes_editorial": null,
+      "bytes_p31b": 8,
+      "cota_siguiente_offset": 35,
+      "contexto": "tienda",
+      "estado": "codificacion"
+    },
+    {
+      "offset": 785108,
+      "p31b": " - Obtenido",
+      "editorial": " — ¡Objeto obtenido!",
+      "bytes_editorial": null,
+      "bytes_p31b": 11,
+      "cota_siguiente_offset": 15,
+      "contexto": "recompensa",
+      "estado": "codificacion"
+    },
+    {
+      "offset": 785124,
+      "p31b": "Presentar monstruo",
+      "editorial": "Presentar un monstruo",
+      "bytes_editorial": 21,
+      "bytes_p31b": 18,
+      "cota_siguiente_offset": 23,
+      "contexto": "entrenamiento",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 785148,
+      "p31b": "Monstruos enviados",
+      "editorial": "Noticias de los monstruos presentados",
+      "bytes_editorial": 37,
+      "bytes_p31b": 18,
+      "cota_siguiente_offset": 19,
+      "contexto": "entrenamiento",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 785168,
+      "p31b": "Sobre entrenamiento",
+      "editorial": "Información sobre el entrenamiento",
+      "bytes_editorial": 35,
+      "bytes_p31b": 19,
+      "cota_siguiente_offset": 19,
+      "contexto": "entrenamiento",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 785188,
+      "p31b": "Ir al Mundo Oscuro",
+      "editorial": "Cómo ir al Mundo Oscuro",
+      "bytes_editorial": 24,
+      "bytes_p31b": 18,
+      "cota_siguiente_offset": 147,
+      "contexto": "entrenamiento",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 785336,
+      "p31b": " - Al Mundo Oscuro…",
+      "editorial": " — Traslado al Mundo Oscuro…",
+      "bytes_editorial": null,
+      "bytes_p31b": 20,
+      "cota_siguiente_offset": 27,
+      "contexto": "entrenamiento",
+      "estado": "codificacion"
+    },
+    {
+      "offset": 785364,
+      "p31b": "Sin objetos equipados, no hay síntesis.",
+      "editorial": "No se realizará la síntesis porque no hay objetos equipados.",
+      "bytes_editorial": 62,
+      "bytes_p31b": 40,
+      "cota_siguiente_offset": 43,
+      "contexto": "síntesis",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 785408,
+      "p31b": "Un solo objeto equipado: síntesis inútil.",
+      "editorial": "¡La síntesis no sirve de nada con un solo objeto equipado!",
+      "bytes_editorial": 60,
+      "bytes_p31b": 43,
+      "cota_siguiente_offset": 51,
+      "contexto": "síntesis",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 785460,
+      "p31b": "Nivel del equipo demasiado bajo para la síntesis.",
+      "editorial": "¡Los objetos equipados tienen un nivel demasiado bajo para que la síntesis sea útil!",
+      "bytes_editorial": 87,
+      "bytes_p31b": 50,
+      "cota_siguiente_offset": 87,
+      "contexto": "síntesis",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 785548,
+      "p31b": "Equipo débil: disminuye el poder.",
+      "editorial": "La síntesis reducirá el poder porque quien lleva el equipo es débil.",
+      "bytes_editorial": 71,
+      "bytes_p31b": 34,
+      "cota_siguiente_offset": 351,
+      "contexto": "síntesis",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 785900,
+      "p31b": "Cría",
+      "editorial": "Crecimiento",
+      "bytes_editorial": 11,
+      "bytes_p31b": 5,
+      "cota_siguiente_offset": 211,
+      "contexto": "inventario",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 786112,
+      "p31b": "Bajas aliadas (vuelta)",
+      "editorial": "Bajas aliadas causadas (vuelta actual)",
+      "bytes_editorial": 38,
+      "bytes_p31b": 22,
+      "cota_siguiente_offset": 51,
+      "contexto": "estadísticas",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 786164,
+      "p31b": "Obj. obtenidos%",
+      "editorial": "Porcentaje de objetos obtenidos",
+      "bytes_editorial": 31,
+      "bytes_p31b": 15,
+      "cota_siguiente_offset": 23,
+      "contexto": "estadísticas",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 786188,
+      "p31b": "Visitas M. osc.",
+      "editorial": "Visitas al Mundo Oscuro",
+      "bytes_editorial": 23,
+      "bytes_p31b": 15,
+      "cota_siguiente_offset": 15,
+      "contexto": "estadísticas",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 786204,
+      "p31b": "Estrato M. osc. max",
+      "editorial": "Estrato más profundo del Mundo Oscuro",
+      "bytes_editorial": 38,
+      "bytes_p31b": 19,
+      "cota_siguiente_offset": 19,
+      "contexto": "estadísticas",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 786224,
+      "p31b": "Piso %3d",
+      "editorial": "Estrato %3d",
+      "bytes_editorial": 11,
+      "bytes_p31b": 8,
+      "cota_siguiente_offset": 2991,
+      "contexto": "estadísticas",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 789216,
+      "p31b": " - Obtenido",
+      "editorial": " — ¡Objeto obtenido!",
+      "bytes_editorial": null,
+      "bytes_p31b": 11,
+      "cota_siguiente_offset": 15,
+      "contexto": "recompensa",
+      "estado": "codificacion"
+    },
+    {
+      "offset": 789232,
+      "p31b": "Puerta M.O.",
+      "editorial": "Puerta al Mundo Oscuro",
+      "bytes_editorial": 22,
+      "bytes_p31b": 11,
+      "cota_siguiente_offset": 35,
+      "contexto": "combate",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 789268,
+      "p31b": "No caben más unidades.",
+      "editorial": "No puedes desplegar más unidades.",
+      "bytes_editorial": 34,
+      "bytes_p31b": 23,
+      "cota_siguiente_offset": 67,
+      "contexto": "combate",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 789336,
+      "p31b": " se unió por su cuenta",
+      "editorial": " se ha unido al grupo por su cuenta.",
+      "bytes_editorial": 36,
+      "bytes_p31b": 23,
+      "cota_siguiente_offset": 103,
+      "contexto": "combate",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 789440,
+      "p31b": "¿Entrar al Mundo Oscuro?",
+      "editorial": "¿Entrar por la Puerta al Mundo Oscuro?",
+      "bytes_editorial": 39,
+      "bytes_p31b": 25,
+      "cota_siguiente_offset": 59,
+      "contexto": "combate",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 789500,
+      "p31b": "Aún hay unidades que pueden actuar",
+      "editorial": "Aún hay personajes que pueden actuar.",
+      "bytes_editorial": 38,
+      "bytes_p31b": 35,
+      "cota_siguiente_offset": 331,
+      "contexto": "combate",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 789832,
+      "p31b": "△Hab.",
+      "editorial": "△Habilidades",
+      "bytes_editorial": 13,
+      "bytes_p31b": 6,
+      "cota_siguiente_offset": 1303,
+      "contexto": "combate",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 791136,
+      "p31b": "Demonio",
+      "editorial": "Demonio",
+      "bytes_editorial": 7,
+      "bytes_p31b": 7,
+      "cota_siguiente_offset": 11,
+      "contexto": "rango",
+      "estado": "exacta"
+    },
+    {
+      "offset": 791148,
+      "p31b": "Dem. sup.",
+      "editorial": "Demonio superior",
+      "bytes_editorial": 16,
+      "bytes_p31b": 9,
+      "cota_siguiente_offset": 11,
+      "contexto": "rango",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 791160,
+      "p31b": "Dios dem.",
+      "editorial": "Dios demonio",
+      "bytes_editorial": 12,
+      "bytes_p31b": 9,
+      "cota_siguiente_offset": 11,
+      "contexto": "rango",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 791172,
+      "p31b": "S. demonio",
+      "editorial": "Señor Demonio",
+      "bytes_editorial": 14,
+      "bytes_p31b": 10,
+      "cota_siguiente_offset": 11,
+      "contexto": "rango",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 791184,
+      "p31b": "Gran S.dem.",
+      "editorial": "Gran Señor Demonio",
+      "bytes_editorial": 19,
+      "bytes_p31b": 11,
+      "cota_siguiente_offset": 55,
+      "contexto": "rango",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 791240,
+      "p31b": "Combatir",
+      "editorial": "Iniciar combate",
+      "bytes_editorial": 15,
+      "bytes_p31b": 8,
+      "cota_siguiente_offset": 23,
+      "contexto": "combate",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 791264,
+      "p31b": "Rendirse",
+      "editorial": "Rendirse",
+      "bytes_editorial": 8,
+      "bytes_p31b": 8,
+      "cota_siguiente_offset": 59,
+      "contexto": "combate",
+      "estado": "exacta"
+    },
+    {
+      "offset": 791324,
+      "p31b": "Atacan a la vez las unidades registradas.",
+      "editorial": "Las unidades con ataques registrados atacarán a la vez.",
+      "bytes_editorial": 56,
+      "bytes_p31b": 41,
+      "cota_siguiente_offset": 147,
+      "contexto": "combate",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 791472,
+      "p31b": "Registrar ataque contra un enemigo.",
+      "editorial": "Registrar un ataque contra una unidad enemiga.",
+      "bytes_editorial": 46,
+      "bytes_p31b": 35,
+      "cota_siguiente_offset": 35,
+      "contexto": "combate",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 791508,
+      "p31b": "Usar téc. especial",
+      "editorial": "Usar técnicas especiales.",
+      "bytes_editorial": 26,
+      "bytes_p31b": 19,
+      "cota_siguiente_offset": 119,
+      "contexto": "combate",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 791628,
+      "p31b": "Cambiar orientación.",
+      "editorial": "Cambiar la orientación de la unidad.",
+      "bytes_editorial": 37,
+      "bytes_p31b": 21,
+      "cota_siguiente_offset": 51,
+      "contexto": "combate",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 791680,
+      "p31b": "Mover",
+      "editorial": "Mover",
+      "bytes_editorial": 5,
+      "bytes_p31b": 5,
+      "cota_siguiente_offset": 15,
+      "contexto": "combate",
+      "estado": "exacta"
+    },
+    {
+      "offset": 791696,
+      "p31b": "Especial",
+      "editorial": "Técnicas especiales",
+      "bytes_editorial": 20,
+      "bytes_p31b": 8,
+      "cota_siguiente_offset": 23,
+      "contexto": "combate",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 791720,
+      "p31b": "Orientar",
+      "editorial": "Orientación",
+      "bytes_editorial": 12,
+      "bytes_p31b": 8,
+      "cota_siguiente_offset": 55,
+      "contexto": "combate",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 791776,
+      "p31b": "S. dem.",
+      "editorial": "Señor Demonio",
+      "bytes_editorial": 14,
+      "bytes_p31b": 7,
+      "cota_siguiente_offset": 7,
+      "contexto": "rango",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 791784,
+      "p31b": "S. sup.",
+      "editorial": "Señor Demonio supremo",
+      "bytes_editorial": 22,
+      "bytes_p31b": 7,
+      "cota_siguiente_offset": 7,
+      "contexto": "rango",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 791792,
+      "p31b": "G. dem.",
+      "editorial": "Gran Señor Demonio",
+      "bytes_editorial": 19,
+      "bytes_p31b": 7,
+      "cota_siguiente_offset": 23,
+      "contexto": "rango",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 791816,
+      "p31b": "Quedan %d",
+      "editorial": "Quedan %d",
+      "bytes_editorial": 9,
+      "bytes_p31b": 9,
+      "cota_siguiente_offset": 119,
+      "contexto": "combate",
+      "estado": "exacta"
+    },
+    {
+      "offset": 791936,
+      "p31b": "At. físico",
+      "editorial": "Ataque físico",
+      "bytes_editorial": 14,
+      "bytes_p31b": 11,
+      "cota_siguiente_offset": 11,
+      "contexto": "estadísticas",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 791948,
+      "p31b": "At. mágico",
+      "editorial": "Ataque mágico",
+      "bytes_editorial": 14,
+      "bytes_p31b": 11,
+      "cota_siguiente_offset": 483,
+      "contexto": "estadísticas",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 792432,
+      "p31b": "Prica total: %10d",
+      "editorial": "Prica total: %10d",
+      "bytes_editorial": 17,
+      "bytes_p31b": 17,
+      "cota_siguiente_offset": 19,
+      "contexto": "recompensa",
+      "estado": "exacta"
+    },
+    {
+      "offset": 792452,
+      "p31b": "Prica total: ¡muchísimo!",
+      "editorial": "Prica total: ¡una barbaridad!",
+      "bytes_editorial": 30,
+      "bytes_p31b": 26,
+      "cota_siguiente_offset": 191,
+      "contexto": "recompensa",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 792644,
+      "p31b": "Modo del cursor A",
+      "editorial": "Modo del cursor A",
+      "bytes_editorial": 17,
+      "bytes_p31b": 17,
+      "cota_siguiente_offset": 23,
+      "contexto": "opciones",
+      "estado": "exacta"
+    },
+    {
+      "offset": 792668,
+      "p31b": "Modo del cursor B",
+      "editorial": "Modo del cursor B",
+      "bytes_editorial": 17,
+      "bytes_p31b": 17,
+      "cota_siguiente_offset": 31,
+      "contexto": "opciones",
+      "estado": "exacta"
+    },
+    {
+      "offset": 792700,
+      "p31b": "Voz escenas",
+      "editorial": "Voces de escenas",
+      "bytes_editorial": 16,
+      "bytes_p31b": 11,
+      "cota_siguiente_offset": 11,
+      "contexto": "opciones",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 792712,
+      "p31b": "Voz combate",
+      "editorial": "Voces de combate",
+      "bytes_editorial": 16,
+      "bytes_p31b": 11,
+      "cota_siguiente_offset": 11,
+      "contexto": "opciones",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 792724,
+      "p31b": "Sonido",
+      "editorial": "Efectos sonoros",
+      "bytes_editorial": 15,
+      "bytes_p31b": 6,
+      "cota_siguiente_offset": 7,
+      "contexto": "opciones",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 792732,
+      "p31b": "Anim. aliada: Sí",
+      "editorial": "Animación aliada: Sí",
+      "bytes_editorial": 22,
+      "bytes_p31b": 17,
+      "cota_siguiente_offset": 23,
+      "contexto": "opciones",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 792756,
+      "p31b": "Anim. aliada: No",
+      "editorial": "Animación aliada: No",
+      "bytes_editorial": 21,
+      "bytes_p31b": 16,
+      "cota_siguiente_offset": 23,
+      "contexto": "opciones",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 792780,
+      "p31b": "Anim. enemiga: Sí",
+      "editorial": "Animación enemiga: Sí",
+      "bytes_editorial": 23,
+      "bytes_p31b": 18,
+      "cota_siguiente_offset": 23,
+      "contexto": "opciones",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 792804,
+      "p31b": "Anim. enemiga: No",
+      "editorial": "Animación enemiga: No",
+      "bytes_editorial": 22,
+      "bytes_p31b": 17,
+      "cota_siguiente_offset": 23,
+      "contexto": "opciones",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 792828,
+      "p31b": "Anim. sist.: normal",
+      "editorial": "Animación del sistema: normal",
+      "bytes_editorial": 30,
+      "bytes_p31b": 19,
+      "cota_siguiente_offset": 23,
+      "contexto": "opciones",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 792852,
+      "p31b": "Anim. sist.: rápida",
+      "editorial": "Animación del sistema: rápida",
+      "bytes_editorial": 31,
+      "bytes_p31b": 20,
+      "cota_siguiente_offset": 23,
+      "contexto": "opciones",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 792876,
+      "p31b": "Movim.: normal",
+      "editorial": "Vel. de movimiento: normal",
+      "bytes_editorial": 26,
+      "bytes_p31b": 14,
+      "cota_siguiente_offset": 23,
+      "contexto": "opciones",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 792900,
+      "p31b": "Movim.: rápido",
+      "editorial": "Vel. de movimiento: rápida",
+      "bytes_editorial": 27,
+      "bytes_p31b": 15,
+      "cota_siguiente_offset": 23,
+      "contexto": "opciones",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 792924,
+      "p31b": "Movim.: máximo",
+      "editorial": "Vel. de movimiento: máxima",
+      "bytes_editorial": 27,
+      "bytes_p31b": 15,
+      "cota_siguiente_offset": 23,
+      "contexto": "opciones",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 792948,
+      "p31b": "Vel. texto: lenta",
+      "editorial": "Vel. del texto: lenta",
+      "bytes_editorial": 21,
+      "bytes_p31b": 17,
+      "cota_siguiente_offset": 23,
+      "contexto": "opciones",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 792972,
+      "p31b": "Vel. texto: normal",
+      "editorial": "Vel. del texto: normal",
+      "bytes_editorial": 22,
+      "bytes_p31b": 18,
+      "cota_siguiente_offset": 23,
+      "contexto": "opciones",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 792996,
+      "p31b": "Vel. texto: rápida",
+      "editorial": "Vel. del texto: rápida",
+      "bytes_editorial": 23,
+      "bytes_p31b": 19,
+      "cota_siguiente_offset": 23,
+      "contexto": "opciones",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 793020,
+      "p31b": "Vel. texto: máxima",
+      "editorial": "Vel. del texto: máxima",
+      "bytes_editorial": 23,
+      "bytes_p31b": 19,
+      "cota_siguiente_offset": 235,
+      "contexto": "opciones",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 793256,
+      "p31b": "¿Guardar datos de final?",
+      "editorial": "¿Guardar los datos de partida completada?",
+      "bytes_editorial": 42,
+      "bytes_p31b": 25,
+      "cota_siguiente_offset": 31,
+      "contexto": "fin de partida",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 793288,
+      "p31b": "Datos de fin sin guardar.",
+      "editorial": "No se han guardado los datos de partida completada.",
+      "bytes_editorial": 51,
+      "bytes_p31b": 25,
+      "cota_siguiente_offset": 71,
+      "contexto": "fin de partida",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 793360,
+      "p31b": "¿Qué historia quieres jugar?",
+      "editorial": "¿Con qué historia quieres empezar la siguiente vuelta?",
+      "bytes_editorial": 56,
+      "bytes_p31b": 30,
+      "cota_siguiente_offset": 31,
+      "contexto": "nueva vuelta",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 793392,
+      "p31b": "Prier Señora Dem.",
+      "editorial": "Historia de Prier, Señora Demonio",
+      "bytes_editorial": 34,
+      "bytes_p31b": 18,
+      "cota_siguiente_offset": 19,
+      "contexto": "nueva vuelta",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 793412,
+      "p31b": "Prier (principal)",
+      "editorial": "Historia de Prier (principal)",
+      "bytes_editorial": 29,
+      "bytes_p31b": 17,
+      "cota_siguiente_offset": 191,
+      "contexto": "nueva vuelta",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 793604,
+      "p31b": "¿Superar este mapa?",
+      "editorial": "¿Quieres superar este mapa?",
+      "bytes_editorial": 28,
+      "bytes_p31b": 20,
+      "cota_siguiente_offset": 159,
+      "contexto": "mapa",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 793764,
+      "p31b": "Prueba div.",
+      "editorial": "Prueba divina",
+      "bytes_editorial": 13,
+      "bytes_p31b": 11,
+      "cota_siguiente_offset": 35,
+      "contexto": "mapa",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 793800,
+      "p31b": "Volver al mapa mundial",
+      "editorial": "Volver al mapa del mundo",
+      "bytes_editorial": 24,
+      "bytes_p31b": 22,
+      "cota_siguiente_offset": 31,
+      "contexto": "mapa",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 793832,
+      "p31b": " Volver",
+      "editorial": " — Volver",
+      "bytes_editorial": null,
+      "bytes_p31b": 7,
+      "cota_siguiente_offset": 7,
+      "contexto": "mapa",
+      "estado": "codificacion"
+    },
+    {
+      "offset": 793840,
+      "p31b": " - Ir",
+      "editorial": " — Ir",
+      "bytes_editorial": null,
+      "bytes_p31b": 5,
+      "cota_siguiente_offset": 35,
+      "contexto": "mapa",
+      "estado": "codificacion"
+    },
+    {
+      "offset": 793876,
+      "p31b": "Patio de Cresson",
+      "editorial": "Ir al patio del castillo de Cresson",
+      "bytes_editorial": 35,
+      "bytes_p31b": 16,
+      "cota_siguiente_offset": 43,
+      "contexto": "mapa",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 793920,
+      "p31b": "Volver a corazón Prier",
+      "editorial": "Volver a la entrada del corazón de Prier",
+      "bytes_editorial": 41,
+      "bytes_p31b": 23,
+      "cota_siguiente_offset": 23,
+      "contexto": "mapa",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 793944,
+      "p31b": "Ir: Prueba div.",
+      "editorial": "Ir a la Prueba divina",
+      "bytes_editorial": 21,
+      "bytes_p31b": 15,
+      "cota_siguiente_offset": 23,
+      "contexto": "mapa",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 793968,
+      "p31b": "Veces superado",
+      "editorial": "Veces que se ha superado el mapa",
+      "bytes_editorial": 32,
+      "bytes_p31b": 14,
+      "cota_siguiente_offset": 55,
+      "contexto": "estadísticas",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 794024,
+      "p31b": "Puerta M. osc.",
+      "editorial": "Aparición de la Puerta al Mundo Oscuro",
+      "bytes_editorial": 39,
+      "bytes_p31b": 14,
+      "cota_siguiente_offset": 15,
+      "contexto": "mapa",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 794040,
+      "p31b": "Índ. osc.",
+      "editorial": "Índice de energía oscura",
+      "bytes_editorial": 26,
+      "bytes_p31b": 10,
+      "cota_siguiente_offset": 1067,
+      "contexto": "mapa",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 795108,
+      "p31b": "Bono del Mundo Oscuro",
+      "editorial": "Bonificación por superar el Mundo Oscuro",
+      "bytes_editorial": 41,
+      "bytes_p31b": 21,
+      "cota_siguiente_offset": 71,
+      "contexto": "recompensa",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 795180,
+      "p31b": "No se pudo obtener",
+      "editorial": "No se pudo obtener",
+      "bytes_editorial": 18,
+      "bytes_p31b": 18,
+      "cota_siguiente_offset": 23,
+      "contexto": "recompensa",
+      "estado": "exacta"
+    },
+    {
+      "offset": 795204,
+      "p31b": "por inventario lleno.",
+      "editorial": "por falta de espacio en el inventario.",
+      "bytes_editorial": 38,
+      "bytes_p31b": 21,
+      "cota_siguiente_offset": 23,
+      "contexto": "recompensa",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 795228,
+      "p31b": "Obj. de recompensa",
+      "editorial": "Objetos de recompensa",
+      "bytes_editorial": 21,
+      "bytes_p31b": 18,
+      "cota_siguiente_offset": 51,
+      "contexto": "recompensa",
+      "estado": "requiere_reserva"
+    },
+    {
+      "offset": 795280,
+      "p31b": "S. dem.",
+      "editorial": "Señor Demonio",
+      "bytes_editorial": 14,
+      "bytes_p31b": 7,
+      "cota_siguiente_offset": 7,
+      "contexto": "rango",
+      "estado": "excede_cota"
+    },
+    {
+      "offset": 795288,
+      "p31b": "G. dem.",
+      "editorial": "Gran Señor Demonio",
+      "bytes_editorial": 19,
+      "bytes_p31b": 7,
+      "cota_siguiente_offset": null,
+      "contexto": "rango",
+      "estado": "requiere_reserva"
+    }
+  ]
+}
