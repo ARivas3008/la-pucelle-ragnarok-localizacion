@@ -1,0 +1,17 @@
+{
+  "base_sha256": "98d7073b5580bd41419c8790406c148bec730aa869ee98b40328cf9c7863c7c3",
+  "output_sha256": "c1085c015bb8dede4c47b22d5b52a0feba226e3d7abd1bd7517acc614c217254",
+  "eboot_sha256": "57614748444a2a760b7a3e15b7c67d2f1f76adc028350df480821c711300bde9",
+  "restored": 9,
+  "repacked": 29,
+  "refs": 35,
+  "changed_bytes": 773,
+  "other_iso_bytes_identical": true,
+  "synthetic_dispatch": {
+    "tested": 5616,
+    "passed": 5616
+  },
+  "exact_editorial": 43,
+  "pending_exact_editorial": 87,
+  "combat_visual_verified": false
+}
