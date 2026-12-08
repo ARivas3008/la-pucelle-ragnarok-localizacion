@@ -1,0 +1,48 @@
+{
+  "base_sha256": "9784afe4eeb34bb7057173795b4be08b0f4f7e210eb646d83ec777f4b24e36fa",
+  "output_sha256": "e2384e034914e619745c0f5c445c9ec3c4519b6c756d62688d38a9cc289b68c1",
+  "eboot_sha256": "98efd3dd274379b2fe2fc36354adc1add04e8cc387f68fce4015e3553a5a6f7c",
+  "stub_bytes": 272,
+  "stub_sha256": "4fb969da223e9ee19c5289eb2bbf07b3c11e96ee180a56e5d2a212c718f2540e",
+  "changed_bytes": 205,
+  "other_iso_bytes_identical": true,
+  "callers": 14,
+  "wide_metrics_verified": 52,
+  "visual": {
+    "inventory": {
+      "one_px": 33,
+      "five_px": 4
+    },
+    "shop_buy": {
+      "one_px": 49,
+      "five_px": 8
+    },
+    "shop_sell": {
+      "one_px": 24,
+      "five_px": 3
+    },
+    "total_one_px": 106,
+    "total_five_px": 15
+  },
+  "runtime": {
+    "PPSSPP": "1.20.4",
+    "native_resolution": [
+      480,
+      272
+    ],
+    "fresh_boot": true,
+    "inventory": true,
+    "shop_buy": true,
+    "shop_sell": true,
+    "transaction": {
+      "initial_balance": 300,
+      "after_buy": 249,
+      "after_sell": 250,
+      "free_slots_before": 250
+    },
+    "title_identical": true,
+    "options_identical": true,
+    "bad_memory_access": 0,
+    "invalid_volume": 314
+  }
+}
