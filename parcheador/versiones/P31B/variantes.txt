@@ -1,0 +1,130 @@
+766608|Demonio
+766620|Dem. sup.
+766632|Dios dem.
+766644|S. demonio
+766656|Gran S.dem.
+767816|Esqueleto
+767836|Mini
+767896|Hipopótamo
+767956|Alma errante
+767976|Bola de pelo
+768036|Fantasma
+768116|Hani
+768436|Princesa Paprika
+768476|Dir. Santa Doncella
+768496|Exorcista libre
+768516|Banda Escargot
+768536|Jefe Diosa Madre
+768556|Cargo Diosa Madre
+768576|S. dem. supremo
+768596|S. demonio
+768616|Dios dem.
+768636|Ángel caído
+769116|Técnica: %s
+769132|Habilidad: %s
+769152|Magia: %s
+769224|¡Prier aprende «Transformación»!
+769268|Desde el capítulo 1 podrás
+769304|usar a todos los personajes.
+769364|S. dem.
+770116|Rendirse
+770192|At. físico
+770204|At. mágico
+770540|△Hab.
+783616|△Borra
+783624|×Atr.
+783664| ¿Confirmar nombre?
+783744|Por los pelos
+783808|Menos uso PE
+784252|□Efectos
+784556|Puede comprar objetos del Mundo Oscuro.
+784760|Acceso solo para Dios demonio o rango superior.
+784936|○Compra/△Pr.
+784960|○Equip.+comp.
+785040| - Compra
+785072| - Venta
+785108| - Obtenido
+785124|Presentar monstruo
+785148|Monstruos enviados
+785168|Sobre entrenamiento
+785188|Ir al Mundo Oscuro
+785336| - Al Mundo Oscuro…
+785364|Sin objetos equipados, no hay síntesis.
+785408|Un solo objeto equipado: síntesis inútil.
+785460|Nivel del equipo demasiado bajo para la síntesis.
+785548|Equipo débil: disminuye el poder.
+785900|Cría
+786112|Bajas aliadas (vuelta)
+786164|Obj. obtenidos%
+786188|Visitas M. osc.
+786204|Estrato M. osc. max
+786224|Piso %3d
+789216| - Obtenido
+789232|Puerta M.O.
+789268|No caben más unidades.
+789336| se unió por su cuenta
+789440|¿Entrar al Mundo Oscuro?
+789500|Aún hay unidades que pueden actuar
+789832|△Hab.
+791136|Demonio
+791148|Dem. sup.
+791160|Dios dem.
+791172|S. demonio
+791184|Gran S.dem.
+791240|Combatir
+791264|Rendirse
+791324|Atacan a la vez las unidades registradas.
+791472|Registrar ataque contra un enemigo.
+791508|Usar téc. especial
+791628|Cambiar orientación.
+791680|Mover
+791696|Especial
+791720|Orientar
+791776|S. dem.
+791784|S. sup.
+791792|G. dem.
+791816|Quedan %d
+791936|At. físico
+791948|At. mágico
+792432|Prica total: %10d
+792452|Prica total: ¡muchísimo!
+792644|Modo del cursor A
+792668|Modo del cursor B
+792700|Voz escenas
+792712|Voz combate
+792724|Sonido
+792732|Anim. aliada: Sí
+792756|Anim. aliada: No
+792780|Anim. enemiga: Sí
+792804|Anim. enemiga: No
+792828|Anim. sist.: normal
+792852|Anim. sist.: rápida
+792876|Movim.: normal
+792900|Movim.: rápido
+792924|Movim.: máximo
+792948|Vel. texto: lenta
+792972|Vel. texto: normal
+792996|Vel. texto: rápida
+793020|Vel. texto: máxima
+793256|¿Guardar datos de final?
+793288|Datos de fin sin guardar.
+793360|¿Qué historia quieres jugar?
+793392|Prier Señora Dem.
+793412|Prier (principal)
+793604|¿Superar este mapa?
+793764|Prueba div.
+793800|Volver al mapa mundial
+793832| Volver
+793840| - Ir
+793876|Patio de Cresson
+793920|Volver a corazón Prier
+793944|Ir: Prueba div.
+793968|Veces superado
+794024|Puerta M. osc.
+794040|Índ. osc.
+795108|Bono del Mundo Oscuro
+795180|No se pudo obtener
+795204|por inventario lleno.
+795228|Obj. de recompensa
+795280|S. dem.
+795288|G. dem.
