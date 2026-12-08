@@ -1,0 +1,68 @@
+{
+  "base_sha256": "5ab93d1f5feaa70e2a8666586d08719339d0f14d41153bf8dbe101e92c7ded5e",
+  "output_sha256": "a3e6cf88abda92854a88a95418aec6adb035dc0fe40e13ecaa4b1835f684aa2e",
+  "eboot_sha256": "2e2d6498a5c289cecaed1412eae1f73bbe443c8dc85289e7153b71d6050b87eb",
+  "stub_sha256": "eb2b8a3d5f196705ff37a6bbdaf90e4d63cf409883121d350dfc2cc586e733c6",
+  "stub_bytes": 100,
+  "changed_bytes": 68,
+  "metrics": {
+    "á": [
+      0,
+      7
+    ],
+    "é": [
+      0,
+      7
+    ],
+    "í": [
+      0,
+      3
+    ],
+    "ó": [
+      0,
+      7
+    ],
+    "ú": [
+      0,
+      7
+    ],
+    "Á": [
+      0,
+      7
+    ],
+    "É": [
+      0,
+      7
+    ],
+    "Í": [
+      0,
+      4
+    ],
+    "Ó": [
+      0,
+      7
+    ],
+    "Ú": [
+      0,
+      7
+    ],
+    "ñ": [
+      0,
+      7
+    ],
+    "Ñ": [
+      0,
+      7
+    ],
+    "ü": [
+      0,
+      7
+    ],
+    "Ü": [
+      0,
+      7
+    ]
+  },
+  "other_iso_bytes_identical": true,
+  "runtime_verified": false
+}
