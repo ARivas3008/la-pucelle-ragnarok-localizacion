@@ -1,0 +1,25 @@
+{
+  "base_commit": "d2aa62b372c54ad02aeef4641f0c4c31b7e6fdd5",
+  "prototype": "P31F",
+  "test": "python hook_mixto.py",
+  "result": "PASS",
+  "stub_bytes": 254,
+  "reserve_expected": 256,
+  "first_attempt_bytes": 262,
+  "dispatch_cases": 160576,
+  "ink_pairs_1px": 1071,
+  "letters": 66,
+  "authorized_callers": 21,
+  "sha256_test": "bb2614ea14f02bc3dad187726dfe04b5b393bdc8652a44e3a8fc7a3c45779ab0",
+  "metrics_artificial": true,
+  "ppsspp_verified": false,
+  "iso_modified": false,
+  "remaining": [
+    "real glyph measurements",
+    "six bytes past prior stub",
+    "BEQL and dynamic delay slot semantics in interpreter/JIT",
+    "scratch register liveness",
+    "panel layout",
+    "reinsertion and gameplay QA"
+  ]
+}
