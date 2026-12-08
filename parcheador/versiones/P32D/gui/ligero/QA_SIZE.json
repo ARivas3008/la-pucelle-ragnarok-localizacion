@@ -1,0 +1,52 @@
+{
+  "old_exe": {
+    "bytes": 57135616,
+    "sha256": "e36496b3bbb821720ad76744e443e9c9e419261e642188e156145bb2d0976a0c"
+  },
+  "new_exe": {
+    "bytes": 33195520,
+    "sha256": "df1c337863a827bc8e497267feeeca9f28387588215a0df4a1246381b5ad080a"
+  },
+  "old_payload": {
+    "ISO": 45077132,
+    "DLC0": 1327515,
+    "DLC1": 3133083,
+    "DLC2": 1357310,
+    "DLC3": 3238887,
+    "art": 507720,
+    "application_other": 2493969
+  },
+  "old_literal": {
+    "total": 90886144,
+    "outside_active_file_extents": 80651229,
+    "START_JP_LZS": 5154905,
+    "SCRIPTPACK_DAT": 3698730,
+    "EBOOT_BIN": 900000,
+    "BGPACK_DAT": 299008,
+    "ANMPACK_DAT": 182272
+  },
+  "new_iso_delta": {
+    "bytes": 21135935,
+    "sha256": "c1589b5f11e280d3e4b384c013944ea8338d2fe4c82a442fb6359d95c3944567",
+    "stats": {
+      "copy_bytes": 598853632,
+      "output_copy_bytes": 53581824,
+      "literal_bytes": 40992768
+    }
+  },
+  "target_sha256": {
+    "ISO": "9784afe4eeb34bb7057173795b4be08b0f4f7e210eb646d83ec777f4b24e36fa",
+    "DLC0": "f5f790f100dbbf1d16a743198538d4776e444d2bfe367526f97d90201a5889ee",
+    "DLC1": "10798fcf7e4071693b6402c93ce7bc4a651dcc881abe07707d21445ddf632943",
+    "DLC2": "a54e25491492924198794047fa38f1760b6565ec56923e0fbff86f8f1f1bc367",
+    "DLC3": "47bfd0b69520a5cd518e4f81366b65e831fdebf0042b3932269259987c678ad3",
+    "PARAM": "25f4966d083bd683cc92f845863ff5f77a1c744349709579db82b2f73dc2a9e1"
+  },
+  "tests": {
+    "windows_x64_build": true,
+    "linux_same_engine_original_iso_all_dlc": true,
+    "all_target_hashes_equal": true,
+    "windows_gui_runtime": false,
+    "new_zip_path_runtime": false
+  }
+}
