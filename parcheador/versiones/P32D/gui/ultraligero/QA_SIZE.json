@@ -1,0 +1,33 @@
+{
+  "exe": {
+    "bytes": 4680704,
+    "sha256": "39b8ebfb424ffd594b7a0b41b78c32c24464ab827aeec2eb785d711cd18918e8",
+    "machine": "AMD64",
+    "subsystem": "GUI"
+  },
+  "previous_exes": {
+    "original": 57135616,
+    "light": 33195520
+  },
+  "reduction_original_percent": 91.80772987552983,
+  "reduction_light_percent": 85.8995912701473,
+  "delta_gzip_bytes": {
+    "ISO": 1196913,
+    "DLC0": 116806,
+    "DLC1": 119268,
+    "DLC2": 121383,
+    "DLC3": 123683
+  },
+  "generator_sha256": "378ab15fdcf4d07a00ef3e6881e7e49b64ccb83e226fd512122aefac928426bc",
+  "unchanged_go_core_sha256": "bf5c4073494fca8146e9420e4a97a849e1b5e1db0001f55851f9631dd585b051",
+  "tests": {
+    "iso_all_dlc": true,
+    "deflated_zip_all_dlc": true,
+    "target_hashes_all_equal": true,
+    "param_hash_equal": true,
+    "incompatible_input_rejected_no_output": true,
+    "windows_gui_runtime": false,
+    "game_content_changed": false
+  },
+  "param_sha256": "25f4966d083bd683cc92f845863ff5f77a1c744349709579db82b2f73dc2a9e1"
+}

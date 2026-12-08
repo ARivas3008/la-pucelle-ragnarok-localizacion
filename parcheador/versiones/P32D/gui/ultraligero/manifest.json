@@ -1,0 +1,82 @@
+[
+  {
+    "key": "ISO",
+    "source": "original.iso",
+    "target": "La Pucelle Ragnarok - ES P32D.iso",
+    "source_size": 596967424,
+    "target_size": 693428224,
+    "source_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+    "target_sha256": "9784afe4eeb34bb7057173795b4be08b0f4f7e210eb646d83ec777f4b24e36fa",
+    "patch_sha256": "a783960529e7c7b11cf4a7c572a07c2a7aa7a5ce1618f072a66c7973cc43c10f",
+    "stats": {
+      "source": 607711127,
+      "literal": 2673410,
+      "output": 83043687,
+      "ops": 29298
+    }
+  },
+  {
+    "key": "DLC0",
+    "source": "DL_JP_00.EDAT",
+    "target": "DL_JP_00.EDAT",
+    "source_size": 5127190,
+    "target_size": 5226711,
+    "source_sha256": "723720fb885a092d1adb71b7ca24b90b6b03e828460669edb662ae6f38dfef00",
+    "target_sha256": "f5f790f100dbbf1d16a743198538d4776e444d2bfe367526f97d90201a5889ee",
+    "patch_sha256": "6432f5f26f87c94b87f3baa575b034a3861f7eac2ff4ebf4b797e2cab9f283e2",
+    "stats": {
+      "source": 4945471,
+      "literal": 194164,
+      "output": 87076,
+      "ops": 2002
+    }
+  },
+  {
+    "key": "DLC1",
+    "source": "DL_JP_01.EDAT",
+    "target": "DL_JP_01.EDAT",
+    "source_size": 5203970,
+    "target_size": 5305163,
+    "source_sha256": "fc2bcc6cdb9ff84d0a365b1f873e12d7d4546b5215a165473eb292a8d72ce17d",
+    "target_sha256": "10798fcf7e4071693b6402c93ce7bc4a651dcc881abe07707d21445ddf632943",
+    "patch_sha256": "2e26959ebd78b05b63920bbe65025bc329ad43ba5494a9925470a4f49bd387d4",
+    "stats": {
+      "source": 5019906,
+      "literal": 198199,
+      "output": 87058,
+      "ops": 1990
+    }
+  },
+  {
+    "key": "DLC2",
+    "source": "DL_JP_02.EDAT",
+    "target": "DL_JP_02.EDAT",
+    "source_size": 5267964,
+    "target_size": 5370667,
+    "source_sha256": "bd88a3409a1d78b810ff1a07f1eb0d4ded05b9056bea874e720dbdca64bc329e",
+    "target_sha256": "a54e25491492924198794047fa38f1760b6565ec56923e0fbff86f8f1f1bc367",
+    "patch_sha256": "780a4fde451e1c7c06f7d308b8a118960d3e95c35ed58ae4e24932b1b123932f",
+    "stats": {
+      "source": 5081814,
+      "literal": 202308,
+      "output": 86545,
+      "ops": 1977
+    }
+  },
+  {
+    "key": "DLC3",
+    "source": "DL_JP_03.EDAT",
+    "target": "DL_JP_03.EDAT",
+    "source_size": 5348846,
+    "target_size": 5453143,
+    "source_sha256": "bb879fc608d42e326f41d1e460f97a6beacf6ead86b5734e2c200e515847175e",
+    "target_sha256": "47bfd0b69520a5cd518e4f81366b65e831fdebf0042b3932269259987c678ad3",
+    "patch_sha256": "e14afc5dd5f8756eed56f5eb1e20634379fc7c5e206415f783fb3ad6070de7da",
+    "stats": {
+      "source": 5160448,
+      "literal": 206801,
+      "output": 85894,
+      "ops": 1964
+    }
+  }
+]
