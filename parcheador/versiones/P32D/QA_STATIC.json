@@ -1,0 +1,21 @@
+{
+  "base_sha256": "c1085c015bb8dede4c47b22d5b52a0feba226e3d7abd1bd7517acc614c217254",
+  "output_sha256": "9784afe4eeb34bb7057173795b4be08b0f4f7e210eb646d83ec777f4b24e36fa",
+  "iso_size": 693428224,
+  "original_kis_sha256": "f5617e263f77ec6289575b0fcff20ff5bc1bbba022e64f988074903b51c8fcef",
+  "base_kis_sha256": "4d3d2635a38defbece0baa30d6bbaeb9f91a8f86cb815aa56804139a2642d91b",
+  "new_kis_sha256": "a2f1693501929531f5940f462266efb495c4a9c41f0a137599287b651b9b795c",
+  "old_start_size": 5154950,
+  "new_start_size": 5154905,
+  "old_start_sha256": "6f58500dc951d62b701b05d6db73cb1fafac5fd3a914a3c9d24f9fcac9b0ea59",
+  "new_start_sha256": "dfd95c6e90280c5751b3a5b8f58eb6d589ddffb776012d71e817b5058b72deda",
+  "entries": 154,
+  "unsafe_before": 19,
+  "unsafe_after": 0,
+  "changed_names": 27,
+  "changed_descriptions": 22,
+  "changed_kis_bytes": 818,
+  "nontext_fields_unchanged": true,
+  "other_start_members_unchanged": true,
+  "other_iso_members_unchanged": true
+}
