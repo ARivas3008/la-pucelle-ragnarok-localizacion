@@ -1,0 +1,11 @@
+{
+  "base_sha256": "a3e6cf88abda92854a88a95418aec6adb035dc0fe40e13ecaa4b1835f684aa2e",
+  "output_sha256": "13f016416b03db88338d0b5fdef5ec8376bc831301333a8ab10b5f3f1ec50172",
+  "eboot_sha256": "4f3dde7a14504c57ded76363016d5d361476cb30708d56faff9d23ded07b140d",
+  "stub_sha256": "2f3b43e59b217c9a10354447f04d216d55e723ed0450aa472d13576004afe909",
+  "stub_bytes": 44,
+  "changed_bytes": 41,
+  "space_advance": 4,
+  "other_iso_bytes_identical": true,
+  "runtime_verified": false
+}
