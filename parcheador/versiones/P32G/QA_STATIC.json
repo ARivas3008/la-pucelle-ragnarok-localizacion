@@ -1,0 +1,76 @@
+{
+  "bank_used": 70,
+  "bank_capacity": 72,
+  "journal": [
+    {
+      "old": 784936,
+      "new": 784936,
+      "ref": "0x8858398",
+      "bytes": 18
+    },
+    {
+      "old": 784952,
+      "new": 784955,
+      "ref": "0x885869c",
+      "bytes": 6
+    },
+    {
+      "old": 784960,
+      "new": 784962,
+      "ref": "0x88586c4",
+      "bytes": 19
+    },
+    {
+      "old": 784976,
+      "new": 784982,
+      "ref": "0x88586ec",
+      "bytes": 10
+    },
+    {
+      "old": 784988,
+      "new": 784993,
+      "ref": "0x8858714",
+      "bytes": 2
+    },
+    {
+      "old": 784992,
+      "new": 784996,
+      "ref": "0x885873c",
+      "bytes": 2
+    },
+    {
+      "old": 784996,
+      "new": 784999,
+      "ref": "0x8858764",
+      "bytes": 6
+    }
+  ],
+  "stub_bytes": 336,
+  "stub_sha256": "2a2555dcb8d9c26e859594d40dd5418f2508dcf9e6b7867d3e8710b7779fd862",
+  "wrap_sha256": "0e6a3bdc9051d43f78f8b39d3fefa833049579a0afce9077dcb37fb92c5c9d09",
+  "wrap_bytes": 48,
+  "wrap_pointer": "0x88c39fa",
+  "changed_bytes": 242,
+  "base_sha256": "863321fa9ca44f0912e9fe014785403e3d9daf6a58a78e5042f447c456601969",
+  "output_sha256": "928c8385e6c74268fc4752275556c1237ecba3375308f6033c5add585bdcde09",
+  "eboot_sha256": "c618d97597f53325044af12814f5ab8eced6edfab44d2aad0163a7011841053a",
+  "other_iso_bytes_identical": true,
+  "runtime": {
+    "options_identical": true,
+    "buy_trial": true,
+    "toggle": true,
+    "equip_and_buy_balance": [
+      300,
+      269
+    ],
+    "free_slots": [
+      250,
+      249
+    ],
+    "bad_memory_access": 0,
+    "invalid_volume": 193,
+    "visual_one_px": 30,
+    "visual_five_px": 1,
+    "graphics_edited": false
+  }
+}
