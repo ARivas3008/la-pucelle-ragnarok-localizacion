@@ -1,0 +1,23 @@
+{
+  "start_members": 36,
+  "unchanged_start_members": 35,
+  "old_start_sha256": "fdaa31cbdebf34369eed3d560e9c20a1b656a582a5b12af4f5d4289f5cce340f",
+  "new_start_sha256": "32733091cdc95f74fef687daa44f937fbb4fbdee38e1cc61e155adbde70e657e",
+  "old_size": 5056422,
+  "new_size": 5056423,
+  "changed_texture_bytes": 230,
+  "changed_pixels": 333,
+  "texture_sha256": "5a3eda459d4d3e5bb8e8b960b0ef7c5a33413ed70fc1dc4cf805e4e6e18b088e",
+  "compressed_prefix_preserved": 4733682,
+  "compressed_suffix_preserved": 321682,
+  "base_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+  "output_sha256": "cf0c46aed40855e9cf34bd7d0781dc0497d84bb31193f1af7aa7f5a78e4a8669",
+  "unchanged_iso_members": 22,
+  "iso_members": 23,
+  "eboot_sha256": "2b3b3aeebbe5609b0dae7cec0da74642939e37721b218deaf346dfacf5b026e0",
+  "runtime_verified": false,
+  "test_source": "original JP only, constants overridden in isolated test",
+  "p32g_generated": false,
+  "production_rejected_original": true,
+  "test_iso_deleted": true
+}
