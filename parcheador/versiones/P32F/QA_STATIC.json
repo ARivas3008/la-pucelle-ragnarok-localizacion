@@ -1,0 +1,36 @@
+{
+  "base_sha256": "e2384e034914e619745c0f5c445c9ec3c4519b6c756d62688d38a9cc289b68c1",
+  "output_sha256": "863321fa9ca44f0912e9fe014785403e3d9daf6a58a78e5042f447c456601969",
+  "eboot_sha256": "ce170516e816716545d0d89efb08007ffa1587ef98b98b94557e5bab31fe62b1",
+  "changed_bytes": 188,
+  "stub_bytes": 304,
+  "stub_sha256": "69948012819f6e29486337ddd604209bd92b41cbb592fb55fd7e093ff91c53e4",
+  "other_iso_bytes_identical": true,
+  "bank_bytes": 44,
+  "free_counter_unit_removed": true,
+  "visual": {
+    "one_px": 25,
+    "five_px": 2
+  },
+  "runtime": {
+    "options_identical": true,
+    "purchase_cancel": true,
+    "sale_cancel": true,
+    "balances": [
+      300,
+      300,
+      270,
+      270,
+      285
+    ],
+    "free_slots": [
+      250,
+      250,
+      249,
+      249,
+      250
+    ],
+    "bad_memory_access": 0,
+    "invalid_volume": 424
+  }
+}
