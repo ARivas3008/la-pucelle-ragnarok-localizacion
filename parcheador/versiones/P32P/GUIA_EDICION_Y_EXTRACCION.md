@@ -7,10 +7,10 @@ Entrega local: P32P_Recursos_visuales_JP_EN.zip, 3305861 bytes, SHA256 0438c8dfd
 
 ## Atlas (01_atlas, nombres sin extensión)
 
-Decisión del usuario (2026-12-10): `item.txp` y `sys2.txp` quedan excluidos de la edición gráfica pendiente. El primero ya tiene arte aprobado P32H; solo falta consolidar su delta en la acumulativa. El segundo conserva íntegramente las etiquetas físicas de PSP y sus iconos. Las imágenes del paquete P32P se mantienen únicamente como referencia.
+Decisión del usuario (2026-12-10): `item.txp` y `sys2.txp` quedan excluidos de la edición gráfica pendiente. El primero ya está hecho: edición gráfica completada y aprobada en P32H. No queda ninguna tarea de traducción ni edición para este recurso. El estado técnico de integración acumulativa se registra por separado en las auditorías de compilación. El segundo conserva íntegramente las etiquetas físicas de PSP y sus iconos. Las imágenes del paquete P32P se mantienen únicamente como referencia.
 | ID | Texto de destino y acción |
 |---|---|
-|item| **Cerrado en edición.** HP→PV, SP→PE, ATK→ATQ, DEF→DEF, INT→INT, SPD→VEL, HIT→PRE, RES→RES. Reutilizar exclusivamente `../P32H/delta_atributos_aprobado.json`; no redibujar. Integración acumulativa pendiente. |
+|item| **Ya hecho. Edición gráfica completada.** HP→PV, SP→PE, ATK→ATQ, DEF→DEF, INT→INT, SPD→VEL, HIT→PRE, RES→RES. Acción de traducción/edición: ninguna. Evidencia: `../P32H/delta_atributos_aprobado.json`. |
 |sys2| **Sin traducción necesaria.** Conservar íntegro el recurso: SELECT, START, L/R, símbolos y botones físicos. No generar delta ni redibujar. |
 |sys3| PLAYER TURN→TURNO ALIADO; ENEMY TURN→TURNO ENEMIGO; GAME OVER→FIN DE LA PARTIDA; STAGE START→INICIO DE BATALLA; STAGE CLEAR→BATALLA SUPERADA; WIN→VICTORIA; DRAW→EMPATE; LOSE→DERROTA; FIGHT!→¡COMBATE!; turn→turno. Propuestas; recuperar P05; no alterar dm sin identificar ni dígitos. |
 |sys4| Condiciones de victoria; ¡Derrota a todos los enemigos!; ¡Atrae al monstruo gigante al monte Tarte!; ¡Derrota al jefe!; ¡Ignora a los enemigos y avanza al siguiente mapa! Propuestas JP; EN omite el último matiz. |
