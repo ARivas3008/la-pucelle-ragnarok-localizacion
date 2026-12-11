@@ -1,0 +1,55 @@
+{
+  "version": "P32V",
+  "test_scope": "JP original laboratory; not P32G cumulative",
+  "source_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+  "output_sha256": "de4ae5df2b4a98e35223d21ef73ac29d66e631a3e8d9d2d0d2fc1ca5d08ece45",
+  "output_size": 602019840,
+  "changed_members": [
+    "PSP_GAME/USRDIR/START_JP.LZS",
+    "PSP_GAME/USRDIR/ANMPACK.DAT"
+  ],
+  "unchanged_iso_members": 21,
+  "total_iso_members": 23,
+  "unchanged_start_members": 32,
+  "total_start_members": 36,
+  "location_groups": 17,
+  "location_occurrences": 19,
+  "textures": {
+    "sys4.txp": {
+      "changes": 8686,
+      "sha256": "527bbe052ca292e739d79951b49cadee40476c0c412ec328b90a6bff4566cc7a"
+    },
+    "item.txp": {
+      "changes": 230,
+      "sha256": "5a3eda459d4d3e5bb8e8b960b0ef7c5a33413ed70fc1dc4cf805e4e6e18b088e"
+    },
+    "sys5.txp": {
+      "changes": 529,
+      "sha256": "494dcc94d78f80a6225fe3462924dfcea5812afd2c75f8c4ee870f4c5ea0a023"
+    },
+    "sys6.txp": {
+      "changes": 9675,
+      "sha256": "6571b05a5c1e4b0d53335c881c7d54fe231cc8e72c10650652df74eb919d54d4"
+    }
+  },
+  "runtime": {
+    "emulator": "PPSSPP 1.20.4",
+    "display": "Xvfb 960x544",
+    "audio": "SDL dummy",
+    "boot_log": true,
+    "visible_memory_stick_check": true,
+    "translated_scenes_verified": false,
+    "notes": "Initial attempt blocked by PulseAudio; extracted AppImage .env set to dummy, then two Booted logs. Captured original Japanese memory-stick check; no gameplay acceptance."
+  },
+  "blocked": [
+    "P32G exact base unavailable",
+    "sys3 approved expanded geometry requires UV changes",
+    "closures exact P32H delta missing",
+    "opening title exact historical payloads missing",
+    "map RC032 exact payload missing",
+    "approved prologue/epilogue/cave payloads not recovered",
+    "small yellow indicators native resource not identified",
+    "BONO+ and user sys6 abbreviations not included in native regional deltas",
+    "DLC exclusive graphics not consolidated"
+  ]
+}
