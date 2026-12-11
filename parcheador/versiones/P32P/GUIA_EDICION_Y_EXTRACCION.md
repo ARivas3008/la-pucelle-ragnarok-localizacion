@@ -5,6 +5,10 @@ ISO9660, NISPACK, START LZS y tablas ANM interpretados localmente. TXP decodific
 
 Entrega local: P32P_Recursos_visuales_JP_EN.zip, 3305861 bytes, SHA256 0438c8dfd4bd892a9debceb8af6de8ae1b5ceccfde7216bd9cb01618f800d70f. ZIP releído sin error, 126 PNG. Incluye guía Markdown, manifiesto JSON y CSV de hashes, dimensiones y ubicaciones. Guía Word separada. No se publican PNG comerciales ni ISO.
 
+## Estado editorial actualizado — confirmación del usuario, 2026-12-11
+
+El usuario confirma que la edición gráfica del juego base ya fue trabajada en su totalidad (incluidos sys4, títulos de inicio y cierre, epílogo, indicadores amarillos y cartel de cueva). La única deuda de edición nueva señalada por el usuario corresponde a los gráficos exclusivos de los DLC. No volver a contabilizar recursos ya editados como tareas de rediseño. Esta confirmación editorial no certifica recuperación de todos los archivos/deltas, equivalencia terminológica, reinserción acumulativa ni pruebas visuales. Los límites e inventarios históricos de abajo se conservan como trazabilidad técnica, no como lista vigente de edición pendiente. Para sys5 se dispone del delta P32S; para sys6 del P32U JP→ES, que sustituye P32T y no incluye las abreviaturas previamente editadas por el usuario en el PNG. Próxima prioridad: inventario diferencial de recursos DLC frente al juego base, edición solo de textos gráficos exclusivos, sin IA generativa de imágenes.
+
 ## Atlas (01_atlas, nombres sin extensión)
 
 Decisión del usuario (2026-12-10): `item.txp` y `sys2.txp` quedan excluidos de la edición gráfica pendiente. El primero ya está hecho: edición gráfica completada y aprobada en P32H. No queda ninguna tarea de traducción ni edición para este recurso. El estado técnico de integración acumulativa se registra por separado en las auditorías de compilación. El segundo conserva íntegramente las etiquetas físicas de PSP y sus iconos. Las imágenes del paquete P32P se mantienen únicamente como referencia.
