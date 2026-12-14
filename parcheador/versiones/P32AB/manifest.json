@@ -1,0 +1,59 @@
+{
+  "version": "P32AB",
+  "format": "LPCOPY03",
+  "complete": false,
+  "mode": "cumulative_direct",
+  "source_exe_sha256": "39b8ebfb424ffd594b7a0b41b78c32c24464ab827aeec2eb785d711cd18918e8",
+  "blocked": [
+    "sys3 ampliada: UV/quad no verificado",
+    "Revisar deltas históricos de apertura/mapa/prólogo/epílogo/cueva/indicadores pequeños frente a base recuperada",
+    "QA campaña y DLC pendiente"
+  ],
+  "entries": [
+    {
+      "key": "ISO",
+      "source_size": 596967424,
+      "source_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+      "target_size": 698578944,
+      "target_sha256": "fa057d2180a3431b52e497e843724b4ca455b36041adccc8bb9a9b86a73684e3",
+      "patch_sha256": "cff5a718f318ead6e45ea636ea8dbdae99649ad39e6a58bb300330565cb03432",
+      "patch_size": 1334155
+    },
+    {
+      "key": "DLC0",
+      "source_size": 5127190,
+      "source_sha256": "723720fb885a092d1adb71b7ca24b90b6b03e828460669edb662ae6f38dfef00",
+      "target_size": 5221813,
+      "target_sha256": "e9cff0326bcc08cf443369064ea75963570f555232cf0e62ea84f9614c5e773e",
+      "patch_sha256": "abff16613cefc039bd201a1cfc805a4daf8f756c47f4c13c840349a4e00980cb",
+      "patch_size": 153283
+    },
+    {
+      "key": "DLC1",
+      "source_size": 5203970,
+      "source_sha256": "fc2bcc6cdb9ff84d0a365b1f873e12d7d4546b5215a165473eb292a8d72ce17d",
+      "target_size": 5300265,
+      "target_sha256": "7b01ff68aaf490a151c98bd26ecd21c3e05880d65ab338311940fde84ed46ecb",
+      "patch_sha256": "2a092c76d60d4365d0676aa9a65bdd76344442dd88d8f734931a6bd3e7e55978",
+      "patch_size": 155641
+    },
+    {
+      "key": "DLC2",
+      "source_size": 5267964,
+      "source_sha256": "bd88a3409a1d78b810ff1a07f1eb0d4ded05b9056bea874e720dbdca64bc329e",
+      "target_size": 5365769,
+      "target_sha256": "79eb700012fc7edb95fc36c18aeebc27d9f320b3a0efffd67abb6e4954a68d0a",
+      "patch_sha256": "7919030948d6796c3823ca54907549e5d02232f304265bf43567fe5480dbdb08",
+      "patch_size": 157852
+    },
+    {
+      "key": "DLC3",
+      "source_size": 5348846,
+      "source_sha256": "bb879fc608d42e326f41d1e460f97a6beacf6ead86b5734e2c200e515847175e",
+      "target_size": 5448245,
+      "target_sha256": "dca368d3857847efd79e576aa874e9c05203105ed429f55a80e4f596a22a5ba8",
+      "patch_sha256": "b6e6d75dcb7c3641996b33ef494e957bc48504ab491e4a8a3a842ba17a9d3df8",
+      "patch_size": 160292
+    }
+  ]
+}
