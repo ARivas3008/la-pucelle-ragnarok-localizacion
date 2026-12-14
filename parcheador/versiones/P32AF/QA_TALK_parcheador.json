@@ -1,0 +1,48 @@
+{
+  "version": "P32AF",
+  "scope": "Verificación TALK real y parcheador autónomo. ISO/DLC P32AF sin cambios",
+  "iso_sha256": "76c04eca7956b0b4a99e728aabcc6c78618021f2d75fc40c8e2ec288699648bb",
+  "eboot_sha256": "00fcc8cad4427d5da07cd74e11db8aa5d41e81ff7cf165b168ea3a5cc4025a35",
+  "table_va": "0x08bbd2cc",
+  "table_bytes": 3570,
+  "runtime": {
+    "emulator": "PPSSPP 1.20.4",
+    "scene": "Partida nueva, primer diálogo en el patio de la iglesia",
+    "text": "¡Aaah, mierda! ¡¡Qué rabia!!",
+    "method": "Anular únicamente la tabla de kerning en memoria de la sesión local, capturar y restaurar exactamente los bytes originales. No se modifican los archivos del juego.",
+    "crop": [
+      180,
+      419,
+      905,
+      470
+    ],
+    "changed_pixels_on_off": 6670,
+    "changed_pixels_on_restored": 0,
+    "screen_sha256": {
+      "on": "18eebd075e2922c715b136de06c18a3a3da41add68e85c7b109e0803c22916c1",
+      "off": "4ada177d6db214d4c35af66a5d99f567e26b9a91f48b8464b476d71b80750571",
+      "restored": "030cfbd5afba22183fdceacdac7632a721caca48d470c8f77f0a859f2f132774"
+    }
+  },
+  "patcher": {
+    "name": "LaPucelle_Parcheador_P32AF.exe",
+    "bytes": 4192256,
+    "sha256": "c41b17dba92b49ed68a957ceadb67d23bd4ab4e17d069b8a3613157c133309e7",
+    "format": "PE32+ AMD64, GUI",
+    "replay_linux_same_core": 5,
+    "param_pbp_unchanged": true,
+    "invalid_iso_rejected": true,
+    "existing_output_rejected": true,
+    "windows_ui_executed": false
+  },
+  "source_bundle": {
+    "name": "P32AF_fuentes_y_deltas.zip",
+    "sha256": "40ea75a27c94a9995709306e877f3e6c7d27c6ec3059870b5a6f4a5f2a83041a",
+    "bytes": 1962435
+  },
+  "limitations": [
+    "La prueba valida la escena TALK concreta; no toda la campaña ni DLC.",
+    "No hay Windows ni Wine disponible para probar los cuadros de selección nativos.",
+    "No publicar ISO/EDAT completos. No merge main."
+  ]
+}
