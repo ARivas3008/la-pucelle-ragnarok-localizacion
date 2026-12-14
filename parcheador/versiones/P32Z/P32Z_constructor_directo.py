@@ -13,7 +13,7 @@ STAGES={
 "F":"863321fa9ca44f0912e9fe014785403e3d9daf6a58a78e5042f447c456601969",
 "G":"928c8385e6c74268fc4752275556c1237ecba3375308f6033c5add585bdcde09"}
 KEYS=("ISO","DLC0","DLC1","DLC2","DLC3")
-BLOCKED=("sys3 ampliada: UV/quad", "deltas históricos de aperturas/cierres/mapa/prólogo/epílogo/cueva/indicadores pequeños no recuperados o verificados", "QA visual integral de campaña y DLC")
+BLOCKED=("sys3 ampliada: UV/quad", "deltas históricos de aperturas/mapa/prólogo/epílogo/cueva/indicadores pequeños no recuperados o verificados", "QA visual integral de campaña y DLC")
 def need(ok,msg):
     if not ok: raise ValueError(msg)
 def sha(b): return hashlib.sha256(b).hexdigest()
@@ -124,11 +124,11 @@ def assemble(repo,exe,original,dlc,output,experimental=False):
             dest=t/("P32"+stage+".iso")
             subprocess.run([sys.executable,"-E",str(versions/("P32"+stage)/("build_p32"+stage.lower()+".py")),str(base),str(dest),"--helpers",str(helpers)],check=True)
             verify(dest,h);base.unlink();base=dest
-        final=t/"P32Y"
-        subprocess.run([sys.executable,"-E",str(versions/"P32Y"/"build_p32y.py"),str(original),str(dlc),str(final),"--base",str(base),"--dlc-base",str(dd)],check=True)
+        final=t/"P32AA"
+        subprocess.run([sys.executable,"-E",str(versions/"P32AA"/"build_p32aa.py"),str(original),str(dlc),str(final),"--base",str(base),"--dlc-base",str(dd)],check=True)
         qa=json.loads((final/"QA.json").read_text(encoding="utf8"))
         need(qa["mode"]=="cumulative_partial" and qa["complete"] is False,"modo inesperado")
-        candidate=final/"P32Y.iso";newdlc=final/"ULJS00244"
+        candidate=final/"P32AA.iso";newdlc=final/"ULJS00244"
         verify(candidate,qa["output_sha256"])
         for k in KEYS[1:]:verify(newdlc/names(k),qa["dlc"][names(k)]["target_sha256"])
         verify(newdlc/"PARAM.PBP",PBP_SHA)
