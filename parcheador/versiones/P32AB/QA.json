@@ -1,0 +1,222 @@
+{
+  "version": "P32AB",
+  "lab": false,
+  "base_sha256": "928c8385e6c74268fc4752275556c1237ecba3375308f6033c5add585bdcde09",
+  "output_sha256": "fa057d2180a3431b52e497e843724b4ca455b36041adccc8bb9a9b86a73684e3",
+  "output_size": 698578944,
+  "textures": {
+    "sys4.txp": {
+      "original_sha256": "21f0fe88b95331f10f9c40ac3ed55b610411a3e022a18820d4cb3b0d7a89d9a0",
+      "before": "21f0fe88b95331f10f9c40ac3ed55b610411a3e022a18820d4cb3b0d7a89d9a0",
+      "after": "527bbe052ca292e739d79951b49cadee40476c0c412ec328b90a6bff4566cc7a",
+      "changes": 8686,
+      "mode": "exact"
+    },
+    "item.txp": {
+      "original_sha256": "eacc3913b55094cc44f2b22cdbac7258185df49379d4f2ad3a96cac3aba6fef3",
+      "before": "eacc3913b55094cc44f2b22cdbac7258185df49379d4f2ad3a96cac3aba6fef3",
+      "after": "5a3eda459d4d3e5bb8e8b960b0ef7c5a33413ed70fc1dc4cf805e4e6e18b088e",
+      "changes": 230,
+      "mode": "exact"
+    },
+    "sys5.txp": {
+      "original_sha256": "f1fc1d147b2172ee9ea05ca2ab20036b3207b323d171b544423ae300a3c78234",
+      "before": "f1fc1d147b2172ee9ea05ca2ab20036b3207b323d171b544423ae300a3c78234",
+      "after": "525aab7db73a9f82213976dcea68e27836459b276b932aa5d93ee81253781130",
+      "changes": 839,
+      "mode": "regional"
+    },
+    "sys6.txp": {
+      "original_sha256": "29453f944eb20163b86bbc306af4a5dd931d2549f12ab86e9cfed334385e3aa0",
+      "before": "29453f944eb20163b86bbc306af4a5dd931d2549f12ab86e9cfed334385e3aa0",
+      "after": "6ab838d2dc34eddd1cad7f6b348eb2c7fc19bc0a408bc0b92a930b074eb665ec",
+      "changes": 10319,
+      "mode": "regional"
+    }
+  },
+  "locations": 17,
+  "physical_locations": 19,
+  "blocked": [
+    "sys3.txp"
+  ],
+  "runtime_verified": "boot_only",
+  "complete": false,
+  "mode": "cumulative_partial",
+  "dlc": {
+    "DL_JP_00.EDAT": {
+      "source_sha256": "f5f790f100dbbf1d16a743198538d4776e444d2bfe367526f97d90201a5889ee",
+      "target_sha256": "e9cff0326bcc08cf443369064ea75963570f555232cf0e62ea84f9614c5e773e",
+      "textures": {
+        "sys4.txp": {
+          "original_sha256": "21f0fe88b95331f10f9c40ac3ed55b610411a3e022a18820d4cb3b0d7a89d9a0",
+          "before": "21f0fe88b95331f10f9c40ac3ed55b610411a3e022a18820d4cb3b0d7a89d9a0",
+          "after": "527bbe052ca292e739d79951b49cadee40476c0c412ec328b90a6bff4566cc7a",
+          "changes": 8686,
+          "mode": "exact"
+        },
+        "item.txp": {
+          "original_sha256": "eacc3913b55094cc44f2b22cdbac7258185df49379d4f2ad3a96cac3aba6fef3",
+          "before": "eacc3913b55094cc44f2b22cdbac7258185df49379d4f2ad3a96cac3aba6fef3",
+          "after": "5a3eda459d4d3e5bb8e8b960b0ef7c5a33413ed70fc1dc4cf805e4e6e18b088e",
+          "changes": 230,
+          "mode": "exact"
+        },
+        "sys5.txp": {
+          "original_sha256": "f1fc1d147b2172ee9ea05ca2ab20036b3207b323d171b544423ae300a3c78234",
+          "before": "f1fc1d147b2172ee9ea05ca2ab20036b3207b323d171b544423ae300a3c78234",
+          "after": "525aab7db73a9f82213976dcea68e27836459b276b932aa5d93ee81253781130",
+          "changes": 839,
+          "mode": "regional"
+        },
+        "sys6.txp": {
+          "original_sha256": "29453f944eb20163b86bbc306af4a5dd931d2549f12ab86e9cfed334385e3aa0",
+          "before": "29453f944eb20163b86bbc306af4a5dd931d2549f12ab86e9cfed334385e3aa0",
+          "after": "6ab838d2dc34eddd1cad7f6b348eb2c7fc19bc0a408bc0b92a930b074eb665ec",
+          "changes": 10319,
+          "mode": "regional"
+        }
+      },
+      "unrelated_members_identical": 32
+    },
+    "DL_JP_01.EDAT": {
+      "source_sha256": "10798fcf7e4071693b6402c93ce7bc4a651dcc881abe07707d21445ddf632943",
+      "target_sha256": "7b01ff68aaf490a151c98bd26ecd21c3e05880d65ab338311940fde84ed46ecb",
+      "textures": {
+        "sys4.txp": {
+          "original_sha256": "21f0fe88b95331f10f9c40ac3ed55b610411a3e022a18820d4cb3b0d7a89d9a0",
+          "before": "21f0fe88b95331f10f9c40ac3ed55b610411a3e022a18820d4cb3b0d7a89d9a0",
+          "after": "527bbe052ca292e739d79951b49cadee40476c0c412ec328b90a6bff4566cc7a",
+          "changes": 8686,
+          "mode": "exact"
+        },
+        "item.txp": {
+          "original_sha256": "eacc3913b55094cc44f2b22cdbac7258185df49379d4f2ad3a96cac3aba6fef3",
+          "before": "eacc3913b55094cc44f2b22cdbac7258185df49379d4f2ad3a96cac3aba6fef3",
+          "after": "5a3eda459d4d3e5bb8e8b960b0ef7c5a33413ed70fc1dc4cf805e4e6e18b088e",
+          "changes": 230,
+          "mode": "exact"
+        },
+        "sys5.txp": {
+          "original_sha256": "f1fc1d147b2172ee9ea05ca2ab20036b3207b323d171b544423ae300a3c78234",
+          "before": "f1fc1d147b2172ee9ea05ca2ab20036b3207b323d171b544423ae300a3c78234",
+          "after": "525aab7db73a9f82213976dcea68e27836459b276b932aa5d93ee81253781130",
+          "changes": 839,
+          "mode": "regional"
+        },
+        "sys6.txp": {
+          "original_sha256": "29453f944eb20163b86bbc306af4a5dd931d2549f12ab86e9cfed334385e3aa0",
+          "before": "29453f944eb20163b86bbc306af4a5dd931d2549f12ab86e9cfed334385e3aa0",
+          "after": "6ab838d2dc34eddd1cad7f6b348eb2c7fc19bc0a408bc0b92a930b074eb665ec",
+          "changes": 10319,
+          "mode": "regional"
+        }
+      },
+      "unrelated_members_identical": 32
+    },
+    "DL_JP_02.EDAT": {
+      "source_sha256": "a54e25491492924198794047fa38f1760b6565ec56923e0fbff86f8f1f1bc367",
+      "target_sha256": "79eb700012fc7edb95fc36c18aeebc27d9f320b3a0efffd67abb6e4954a68d0a",
+      "textures": {
+        "sys4.txp": {
+          "original_sha256": "21f0fe88b95331f10f9c40ac3ed55b610411a3e022a18820d4cb3b0d7a89d9a0",
+          "before": "21f0fe88b95331f10f9c40ac3ed55b610411a3e022a18820d4cb3b0d7a89d9a0",
+          "after": "527bbe052ca292e739d79951b49cadee40476c0c412ec328b90a6bff4566cc7a",
+          "changes": 8686,
+          "mode": "exact"
+        },
+        "item.txp": {
+          "original_sha256": "eacc3913b55094cc44f2b22cdbac7258185df49379d4f2ad3a96cac3aba6fef3",
+          "before": "eacc3913b55094cc44f2b22cdbac7258185df49379d4f2ad3a96cac3aba6fef3",
+          "after": "5a3eda459d4d3e5bb8e8b960b0ef7c5a33413ed70fc1dc4cf805e4e6e18b088e",
+          "changes": 230,
+          "mode": "exact"
+        },
+        "sys5.txp": {
+          "original_sha256": "f1fc1d147b2172ee9ea05ca2ab20036b3207b323d171b544423ae300a3c78234",
+          "before": "f1fc1d147b2172ee9ea05ca2ab20036b3207b323d171b544423ae300a3c78234",
+          "after": "525aab7db73a9f82213976dcea68e27836459b276b932aa5d93ee81253781130",
+          "changes": 839,
+          "mode": "regional"
+        },
+        "sys6.txp": {
+          "original_sha256": "29453f944eb20163b86bbc306af4a5dd931d2549f12ab86e9cfed334385e3aa0",
+          "before": "29453f944eb20163b86bbc306af4a5dd931d2549f12ab86e9cfed334385e3aa0",
+          "after": "6ab838d2dc34eddd1cad7f6b348eb2c7fc19bc0a408bc0b92a930b074eb665ec",
+          "changes": 10319,
+          "mode": "regional"
+        }
+      },
+      "unrelated_members_identical": 32
+    },
+    "DL_JP_03.EDAT": {
+      "source_sha256": "47bfd0b69520a5cd518e4f81366b65e831fdebf0042b3932269259987c678ad3",
+      "target_sha256": "dca368d3857847efd79e576aa874e9c05203105ed429f55a80e4f596a22a5ba8",
+      "textures": {
+        "sys4.txp": {
+          "original_sha256": "21f0fe88b95331f10f9c40ac3ed55b610411a3e022a18820d4cb3b0d7a89d9a0",
+          "before": "21f0fe88b95331f10f9c40ac3ed55b610411a3e022a18820d4cb3b0d7a89d9a0",
+          "after": "527bbe052ca292e739d79951b49cadee40476c0c412ec328b90a6bff4566cc7a",
+          "changes": 8686,
+          "mode": "exact"
+        },
+        "item.txp": {
+          "original_sha256": "eacc3913b55094cc44f2b22cdbac7258185df49379d4f2ad3a96cac3aba6fef3",
+          "before": "eacc3913b55094cc44f2b22cdbac7258185df49379d4f2ad3a96cac3aba6fef3",
+          "after": "5a3eda459d4d3e5bb8e8b960b0ef7c5a33413ed70fc1dc4cf805e4e6e18b088e",
+          "changes": 230,
+          "mode": "exact"
+        },
+        "sys5.txp": {
+          "original_sha256": "f1fc1d147b2172ee9ea05ca2ab20036b3207b323d171b544423ae300a3c78234",
+          "before": "f1fc1d147b2172ee9ea05ca2ab20036b3207b323d171b544423ae300a3c78234",
+          "after": "525aab7db73a9f82213976dcea68e27836459b276b932aa5d93ee81253781130",
+          "changes": 839,
+          "mode": "regional"
+        },
+        "sys6.txp": {
+          "original_sha256": "29453f944eb20163b86bbc306af4a5dd931d2549f12ab86e9cfed334385e3aa0",
+          "before": "29453f944eb20163b86bbc306af4a5dd931d2549f12ab86e9cfed334385e3aa0",
+          "after": "6ab838d2dc34eddd1cad7f6b348eb2c7fc19bc0a408bc0b92a930b074eb665ec",
+          "changes": 10319,
+          "mode": "regional"
+        }
+      },
+      "unrelated_members_identical": 32
+    }
+  },
+  "param_pbp_sha256": "25f4966d083bd683cc92f845863ff5f77a1c744349709579db82b2f73dc2a9e1",
+  "unavailable": {
+    "openings_map_prologue_epilogue_cave_yellow": "exact historical deltas not recovered"
+  },
+  "previous_iso_sha256": "04c64a1ce80bf4d5c941efd77f5ce4a6a958af356672a83e3a19b6c7b343f61c",
+  "closures": {
+    "groups": 14,
+    "occurrences": 22,
+    "unchanged_members": 338,
+    "total_members": 360,
+    "old_sha256": "4f5b48db6f81b241487fb8f94a25151599eec09e0c11bf7ebbe53adc67e6cdb4",
+    "new_sha256": "e9d72e0672bf2ace17eb403226436fab8069fa50f58f90cfe9a6a0f37fc1153f",
+    "same_size": true
+  },
+  "locations_verified_after_closures": 19,
+  "unchanged_iso_members": 22,
+  "recovered_historical_stages": {
+    "D": "9784afe4eeb34bb7057173795b4be08b0f4f7e210eb646d83ec777f4b24e36fa",
+    "E": "e2384e034914e619745c0f5c445c9ec3c4519b6c756d62688d38a9cc289b68c1",
+    "F": "863321fa9ca44f0912e9fe014785403e3d9daf6a58a78e5042f447c456601969",
+    "G": "928c8385e6c74268fc4752275556c1237ecba3375308f6033c5add585bdcde09"
+  },
+  "direct_patch_replay_verified": 5,
+  "runtime": {
+    "emulator": "PPSSPP 1.20.4",
+    "boot_log": "Booted /mnt/data/p32ab_private/result/P32AA.iso",
+    "window": "NPJH50201",
+    "audio": "dummy",
+    "screenshot": "capture failed; no screenshot evidence",
+    "campaign_dlc_execution": false
+  },
+  "opening_cards_modified_from_jp": 16,
+  "sys3_unchanged_from_jp": true,
+  "wmap_03_unchanged_from_jp": true,
+  "installer_replay_verified": 5
+}
