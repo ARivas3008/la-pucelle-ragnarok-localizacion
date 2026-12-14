@@ -4,7 +4,6 @@
   "textures": {
     "sys5.txp": {
       "count": 310,
-      "sha256": "525aab7db73a9f82213976dcea68e27836459b276b932aa5d93ee81253781130",
       "source_image": "sys5.png",
       "source_sha256": "0a218e4372da1cd7879c7fb8a8f221d23f5375e3c065a8b908db169968205861",
       "changes": [
@@ -1558,11 +1557,19 @@
           4,
           0
         ]
+      ],
+      "target_sha256": "525aab7db73a9f82213976dcea68e27836459b276b932aa5d93ee81253781130",
+      "rectangles": [
+        [
+          0,
+          59,
+          92,
+          80
+        ]
       ]
     },
     "sys6.txp": {
       "count": 644,
-      "sha256": "6ab838d2dc34eddd1cad7f6b348eb2c7fc19bc0a408bc0b92a930b074eb665ec",
       "source_image": "sys6.webp",
       "source_sha256": "b45a9a0de3b351d1d409acc226d414fa9bfb589697cc9cf108895c1afb4d3a20",
       "changes": [
@@ -4786,10 +4793,47 @@
           242,
           150
         ]
+      ],
+      "target_sha256": "6ab838d2dc34eddd1cad7f6b348eb2c7fc19bc0a408bc0b92a930b074eb665ec",
+      "rectangles": [
+        [
+          7,
+          37,
+          27,
+          47
+        ],
+        [
+          7,
+          47,
+          27,
+          57
+        ],
+        [
+          7,
+          57,
+          27,
+          67
+        ],
+        [
+          76,
+          37,
+          95,
+          47
+        ],
+        [
+          116,
+          37,
+          138,
+          47
+        ]
       ]
     }
   },
   "dlc_sources": {
-    "DL_JP_00.EDAT": "723720fb885a092d1adb71b7ca24b90b6b03e828460669edb662ae6f38dfef00"
-  }
+    "DL_JP_00.EDAT": "723720fb885a092d1adb71b7ca24b90b6b03e828460669edb662ae6f38dfef00",
+    "DL_JP_01.EDAT": "fc2bcc6cdb9ff84d0a365b1f873e12d7d4546b5215a165473eb292a8d72ce17d",
+    "DL_JP_02.EDAT": "bd88a3409a1d78b810ff1a07f1eb0d4ded05b9056bea874e720dbdca64bc329e",
+    "DL_JP_03.EDAT": "bb879fc608d42e326f41d1e460f97a6beacf6ead86b5734e2c200e515847175e"
+  },
+  "param_pbp_sha256": "25f4966d083bd683cc92f845863ff5f77a1c744349709579db82b2f73dc2a9e1"
 }
