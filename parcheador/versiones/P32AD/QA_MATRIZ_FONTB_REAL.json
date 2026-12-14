@@ -1,0 +1,45 @@
+{
+  "version": "P32AD",
+  "scope": "Comparación estática de glifos reales: P32AC frente a P32AD. No nuevos ajustes ni cambios de ISO.",
+  "iso_sha256": "620c04091669a0f4aea2a9599854e7156d6355b47334d2eb81d190af9c03e143",
+  "eboot_sha256": "9a2d767904cb7c26ab02d3597aa958bf93e9467e7dee56aaa6468aa6af50b3df",
+  "start_sha256": "16a3355176b9787bb54d2720bb850df6cf9627028dfd7704673bf7f70494bc65",
+  "font_sha256": {
+    "fontB.fnt": "33531f7105178a04190ea321a2be251ff8826afbe0f23f5f2dab8d73bf77cc58",
+    "fontB.ftd": "e557d0ce1535a4b1f9f05e769ae45183555c1cfd6105794ad86ecf48840d0efc",
+    "FontB0000.txp": "af41aba399edf527839ef6a44dc64e89af0f01c303d34e8b3f478fa841f14001",
+    "FontB0001.txp": "c892af623d1b12fb80b2f15e194c16186858617aab82afdb68a8ee4545df3300"
+  },
+  "alphabet": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZáéíóúñüÁÉÍÓÚÑÜ",
+  "letters": 66,
+  "ordered_pairs_per_mode": 4356,
+  "encoding_modes": [
+    "ASCII/ASCII",
+    "ANCHO_COMPLETO/ANCHO_COMPLETO",
+    "ASCII/ANCHO_COMPLETO",
+    "ANCHO_COMPLETO/ASCII"
+  ],
+  "examples": 17424,
+  "unique_encoded_pairs": 13924,
+  "changed_examples": 14,
+  "unchanged_examples": 17410,
+  "applied_pairs": {
+    "aj": -1,
+    "pe": -1,
+    "eq": -1,
+    "po": -1,
+    "oc": -1,
+    "co": -1,
+    "op": -1
+  },
+  "method": "FontB real, atlas 4bpp swizzled 512×512, celdas 14×14, índice fontB.fnt; opacidad CLUT nativa; avances y left bearings de las tablas EBOOT 0x08bbc58c, 0x08bbc98c y 0x08bbc4c8. Composición estática de ruta proporcional; no certifica otras rutas. Las 7 parejas se modifican en los 2 modos homogéneos. No se recuperó matriz completa RC12Y.",
+  "observations": "El ajuste de 1 px aproxima franjas antialias; las formas fuertes siguen separadas. Evaluar legibilidad a escala nativa antes de ampliar el kerning. Sin captura runtime de parejas.",
+  "artifact": {
+    "name": "P32AD_todas_las_parejas_FontB_real.zip",
+    "size": 5334505,
+    "sha256": "c06f8957d1a1c72ba35175d3257f1b840e85d700cdab817d437688379b46450d",
+    "sheets": 16,
+    "preview_sha256": "f3cca2e27570b472bc121d236d810435dda225500bf25d091a5d5d31b38fc506",
+    "contents": "16 PNG, comparativa ampliada, CSV y QA con métricas. Entrega privada por chat; no publicar atlas comerciales completos."
+  }
+}
