@@ -1,0 +1,26 @@
+{
+  "version": "P32AI",
+  "base": "P32AH",
+  "glyphs_modified": 15,
+  "glyphs_unchanged": 2577,
+  "font_changed_bytes": 399,
+  "width_preserved": true,
+  "all_kerning_entries_readback_verified": 13924,
+  "eboot_unchanged": true,
+  "other_iso_files_identical": 22,
+  "other_start_members_identical_per_container": 34,
+  "all_five_fonts_equal": true,
+  "direct_reconstruction_verified": 5,
+  "param_pbp_preserved": true,
+  "runtime": "PPSSPP 1.20.4 did not initialize SDL audio (PulseAudio connection); no new in-game visual certification",
+  "windows_gui_tested": false,
+  "exe_sha256": "711986b87a42ba5bd6f98d6be037b1af063469b2713094c0429d35dba5593f08",
+  "exe_size": 4201472,
+  "iso_sha256": "ffd6da695737b2f26d92175455d380371e4de1ec39d368828db9c3631303f2de",
+  "delta_json_sha256": "e70e83f415d10a14588d55d5181ab27cf9931566dbfeb23f18a18e770c24f80e",
+  "remaining": [
+    "Full campaign and DLC visual testing",
+    "Kerning of digits/punctuation not added to the letter table",
+    "historical graphics listed in manifest"
+  ]
+}
