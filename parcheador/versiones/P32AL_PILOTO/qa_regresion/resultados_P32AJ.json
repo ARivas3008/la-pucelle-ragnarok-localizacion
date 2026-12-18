@@ -1,0 +1,1616 @@
+{
+  "schema": 2,
+  "sha256": {
+    "original": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+    "candidate": "14cd96fceb36f90f3341c479d751e2caeed3c2bbecbd52e153bf9235090e2b1e"
+  },
+  "eboot_sha256": "86f0ae3713933cc64fe43564944cba5d4bbe763124c12047962c6858a6a83a0d",
+  "runtime_verified": false,
+  "release_allowed": false,
+  "kerning": {
+    "payload_equal": true,
+    "ids": 118,
+    "pairs": 13924,
+    "digit_ascii_ids": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "digit_wide_ids": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "punctuation_ascii_ids": {
+      "!": 0,
+      "?": 0,
+      ".": 0,
+      ",": 0,
+      ":": 0,
+      ";": 0,
+      "(": 0,
+      ")": 0
+    },
+    "punctuation_wide_ids": {
+      "!": 0,
+      "?": 0,
+      ".": 0,
+      ",": 0,
+      ":": 0,
+      ";": 0,
+      "(": 0,
+      ")": 0
+    }
+  },
+  "pilot_P32AL_in_memory": {
+    "actual_preimage_accepted": true,
+    "records": 6,
+    "table_bytes": 138,
+    "changed_bytes": 99,
+    "outside_table_unchanged": true,
+    "runtime_verified": false
+  },
+  "font_atlas_hash_verification": {
+    "FontB0000.txp": true,
+    "FontB0001.txp": true
+  },
+  "atlas_hash_verification": {
+    "item.txp": true,
+    "sys3.txp": true,
+    "sys4.txp": true,
+    "sys5.txp": true,
+    "sys6.txp": true
+  },
+  "dlc_name_guards": true,
+  "talk": {
+    "talk00.dat": {
+      "events": 627,
+      "records": 2370,
+      "original_records": 1719,
+      "event_metadata_equal": true,
+      "latin": 2343,
+      "choices": 63,
+      "adjacent_nonspace_latin_pairs": 36268,
+      "pairs_outside_kerning_map": 2900,
+      "marker_1b": 10,
+      "other": 27,
+      "trailing_space": 4,
+      "leading_space": 4
+    },
+    "talk01_jp.dat": {
+      "events": 1049,
+      "records": 3717,
+      "original_records": 2872,
+      "event_metadata_equal": true,
+      "latin": 3693,
+      "choices": 12,
+      "adjacent_nonspace_latin_pairs": 58183,
+      "pairs_outside_kerning_map": 5064,
+      "other": 24
+    },
+    "talk02_jp.dat": {
+      "events": 1035,
+      "records": 3669,
+      "original_records": 2910,
+      "event_metadata_equal": true,
+      "latin": 3643,
+      "choices": 6,
+      "adjacent_nonspace_latin_pairs": 56527,
+      "pairs_outside_kerning_map": 5081,
+      "other": 26
+    },
+    "talk03_jp.dat": {
+      "events": 1054,
+      "records": 4025,
+      "original_records": 3199,
+      "event_metadata_equal": true,
+      "latin": 4000,
+      "choices": 6,
+      "adjacent_nonspace_latin_pairs": 62887,
+      "pairs_outside_kerning_map": 5529,
+      "other": 25
+    },
+    "talk04_jp.dat": {
+      "events": 1042,
+      "records": 3585,
+      "original_records": 2818,
+      "event_metadata_equal": true,
+      "latin": 3563,
+      "choices": 8,
+      "adjacent_nonspace_latin_pairs": 55949,
+      "pairs_outside_kerning_map": 5018,
+      "other": 22
+    },
+    "talk05_jp.dat": {
+      "events": 1045,
+      "records": 4031,
+      "original_records": 3151,
+      "event_metadata_equal": true,
+      "latin": 4003,
+      "choices": 6,
+      "adjacent_nonspace_latin_pairs": 62673,
+      "pairs_outside_kerning_map": 5607,
+      "other": 28
+    },
+    "talk06_jp.dat": {
+      "events": 1043,
+      "records": 3794,
+      "original_records": 2967,
+      "event_metadata_equal": true,
+      "latin": 3765,
+      "choices": 6,
+      "adjacent_nonspace_latin_pairs": 58679,
+      "pairs_outside_kerning_map": 5141,
+      "other": 29
+    },
+    "talk07_jp.dat": {
+      "events": 1017,
+      "records": 3144,
+      "original_records": 2385,
+      "event_metadata_equal": true,
+      "latin": 3123,
+      "choices": 6,
+      "adjacent_nonspace_latin_pairs": 48890,
+      "pairs_outside_kerning_map": 4205,
+      "other": 21
+    },
+    "talk08_jp.dat": {
+      "events": 1022,
+      "records": 3172,
+      "original_records": 2413,
+      "event_metadata_equal": true,
+      "latin": 3147,
+      "choices": 8,
+      "adjacent_nonspace_latin_pairs": 49219,
+      "pairs_outside_kerning_map": 4130,
+      "other": 25
+    },
+    "talk09_jp.dat": {
+      "events": 1017,
+      "records": 3172,
+      "original_records": 2413,
+      "event_metadata_equal": true,
+      "latin": 3151,
+      "choices": 6,
+      "adjacent_nonspace_latin_pairs": 49167,
+      "pairs_outside_kerning_map": 4374,
+      "other": 21
+    },
+    "talk10_jp.dat": {
+      "events": 1029,
+      "records": 3630,
+      "original_records": 2830,
+      "event_metadata_equal": true,
+      "latin": 3600,
+      "choices": 6,
+      "adjacent_nonspace_latin_pairs": 56141,
+      "pairs_outside_kerning_map": 5079,
+      "other": 30
+    },
+    "talk11_jp.dat": {
+      "events": 1026,
+      "records": 4005,
+      "original_records": 3123,
+      "event_metadata_equal": true,
+      "latin": 3967,
+      "choices": 6,
+      "adjacent_nonspace_latin_pairs": 62563,
+      "pairs_outside_kerning_map": 5432,
+      "other": 38
+    },
+    "talk12_jp.dat": {
+      "events": 1025,
+      "records": 3687,
+      "original_records": 2868,
+      "event_metadata_equal": true,
+      "latin": 3655,
+      "choices": 6,
+      "adjacent_nonspace_latin_pairs": 56998,
+      "pairs_outside_kerning_map": 4888,
+      "other": 32
+    },
+    "talk15_jp.dat": {
+      "events": 501,
+      "records": 1674,
+      "original_records": 1316,
+      "event_metadata_equal": true,
+      "latin": 1672,
+      "choices": 0,
+      "adjacent_nonspace_latin_pairs": 27660,
+      "pairs_outside_kerning_map": 2720,
+      "other": 2
+    },
+    "talk16_jp.dat": {
+      "events": 509,
+      "records": 1821,
+      "original_records": 1452,
+      "event_metadata_equal": true,
+      "latin": 1817,
+      "choices": 0,
+      "adjacent_nonspace_latin_pairs": 29996,
+      "pairs_outside_kerning_map": 2875,
+      "leading_space": 1,
+      "trailing_space": 1,
+      "other": 4
+    },
+    "talk17_jp.dat": {
+      "events": 506,
+      "records": 1733,
+      "original_records": 1364,
+      "event_metadata_equal": true,
+      "latin": 1731,
+      "choices": 0,
+      "adjacent_nonspace_latin_pairs": 28549,
+      "pairs_outside_kerning_map": 2683,
+      "other": 2
+    },
+    "talk18_jp.dat": {
+      "events": 537,
+      "records": 2084,
+      "original_records": 1727,
+      "event_metadata_equal": true,
+      "latin": 2079,
+      "choices": 0,
+      "adjacent_nonspace_latin_pairs": 34004,
+      "pairs_outside_kerning_map": 3595,
+      "other": 5
+    }
+  },
+  "script_0x32_heuristic": {
+    "script00.dat": {
+      "candidate_records": 18,
+      "latin": 18,
+      "trailing_space": 4
+    },
+    "script01.dat": {
+      "candidate_records": 57,
+      "latin": 57,
+      "trailing_space": 15
+    },
+    "script02.dat": {
+      "candidate_records": 45,
+      "latin": 45,
+      "trailing_space": 12
+    },
+    "script03.dat": {
+      "candidate_records": 8,
+      "latin": 8,
+      "trailing_space": 0
+    },
+    "script04.dat": {
+      "candidate_records": 2,
+      "latin": 2,
+      "trailing_space": 0
+    },
+    "script05.dat": {
+      "candidate_records": 15,
+      "latin": 15,
+      "trailing_space": 6
+    },
+    "script06.dat": {
+      "candidate_records": 32,
+      "latin": 32,
+      "trailing_space": 4
+    },
+    "script07.dat": {
+      "candidate_records": 7,
+      "latin": 7,
+      "trailing_space": 4
+    },
+    "script08.dat": {},
+    "script09.dat": {
+      "candidate_records": 9,
+      "latin": 9,
+      "trailing_space": 4
+    },
+    "script10.dat": {
+      "candidate_records": 16,
+      "latin": 16,
+      "trailing_space": 5
+    },
+    "script11.dat": {
+      "candidate_records": 1,
+      "latin": 1,
+      "trailing_space": 0
+    },
+    "script12.dat": {
+      "candidate_records": 56,
+      "latin": 55,
+      "trailing_space": 12,
+      "jp": 1
+    },
+    "script15.dat": {
+      "candidate_records": 8,
+      "latin": 8,
+      "trailing_space": 2
+    },
+    "script16.dat": {
+      "candidate_records": 22,
+      "latin": 22,
+      "trailing_space": 5
+    },
+    "script17.dat": {
+      "candidate_records": 9,
+      "latin": 9,
+      "trailing_space": 0
+    },
+    "script18.dat": {
+      "candidate_records": 102,
+      "latin": 102,
+      "trailing_space": 25
+    }
+  },
+  "fixed_table_heuristic": {
+    "attach.dat": 0,
+    "char.dat": 0,
+    "com.dat": 5,
+    "kis.dat": 0,
+    "magic.dat": 16,
+    "mapinfo.dat": 1,
+    "name.dat": 0,
+    "ritem.dat": 0,
+    "skill.dat": 14,
+    "takara.dat": 0
+  },
+  "menu_eboot_heuristic": {
+    "708000-710000": 9,
+    "762000-796000": 138
+  },
+  "issues": [
+    {
+      "offset": 14623,
+      "bytes": 38,
+      "resource": "com.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 14856,
+      "bytes": 14,
+      "resource": "com.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 15880,
+      "bytes": 12,
+      "resource": "com.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 17416,
+      "bytes": 12,
+      "resource": "com.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 18207,
+      "bytes": 32,
+      "resource": "com.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 17178,
+      "bytes": 16,
+      "resource": "magic.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 17434,
+      "bytes": 16,
+      "resource": "magic.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 25626,
+      "bytes": 10,
+      "resource": "magic.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 25882,
+      "bytes": 10,
+      "resource": "magic.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 30257,
+      "bytes": 46,
+      "resource": "magic.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 30746,
+      "bytes": 18,
+      "resource": "magic.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 33329,
+      "bytes": 38,
+      "resource": "magic.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 37169,
+      "bytes": 40,
+      "resource": "magic.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 37681,
+      "bytes": 36,
+      "resource": "magic.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 38193,
+      "bytes": 46,
+      "resource": "magic.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 41521,
+      "bytes": 46,
+      "resource": "magic.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 45617,
+      "bytes": 40,
+      "resource": "magic.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 45873,
+      "bytes": 44,
+      "resource": "magic.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 49457,
+      "bytes": 44,
+      "resource": "magic.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 58138,
+      "bytes": 18,
+      "resource": "magic.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 74266,
+      "bytes": 14,
+      "resource": "magic.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 13204,
+      "bytes": 16,
+      "resource": "mapinfo.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 35597,
+      "bytes": 18,
+      "class": "jp",
+      "resource": "script12.dat",
+      "reason": "script_0x32_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 3992,
+      "bytes": 8,
+      "resource": "skill.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 5016,
+      "bytes": 10,
+      "resource": "skill.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 5272,
+      "bytes": 12,
+      "resource": "skill.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 6040,
+      "bytes": 10,
+      "resource": "skill.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 7960,
+      "bytes": 14,
+      "resource": "skill.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 8088,
+      "bytes": 14,
+      "resource": "skill.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 8216,
+      "bytes": 14,
+      "resource": "skill.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 8344,
+      "bytes": 14,
+      "resource": "skill.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 8472,
+      "bytes": 14,
+      "resource": "skill.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 8600,
+      "bytes": 14,
+      "resource": "skill.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 8728,
+      "bytes": 14,
+      "resource": "skill.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 8856,
+      "bytes": 14,
+      "resource": "skill.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 8984,
+      "bytes": 14,
+      "resource": "skill.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 9112,
+      "bytes": 16,
+      "resource": "skill.dat",
+      "reason": "fixed_table_japanese_candidate",
+      "original_match": true
+    },
+    {
+      "offset": 20352,
+      "event_index": 1,
+      "choice": true,
+      "record_bytes": 44,
+      "reason": "marker_1b",
+      "resource": "talk00.dat"
+    },
+    {
+      "offset": 20833,
+      "event_index": 4,
+      "choice": true,
+      "record_bytes": 40,
+      "reason": "marker_1b",
+      "resource": "talk00.dat"
+    },
+    {
+      "offset": 21255,
+      "event_index": 6,
+      "choice": true,
+      "record_bytes": 39,
+      "reason": "marker_1b",
+      "resource": "talk00.dat"
+    },
+    {
+      "offset": 26992,
+      "event_index": 11,
+      "choice": true,
+      "record_bytes": 54,
+      "reason": "marker_1b",
+      "resource": "talk00.dat"
+    },
+    {
+      "offset": 61297,
+      "event_index": 75,
+      "choice": true,
+      "record_bytes": 38,
+      "reason": "marker_1b",
+      "resource": "talk00.dat"
+    },
+    {
+      "offset": 61345,
+      "event_index": 75,
+      "choice": true,
+      "record_bytes": 38,
+      "reason": "marker_1b",
+      "resource": "talk00.dat"
+    },
+    {
+      "offset": 61815,
+      "event_index": 79,
+      "choice": true,
+      "record_bytes": 42,
+      "reason": "marker_1b",
+      "resource": "talk00.dat"
+    },
+    {
+      "offset": 61867,
+      "event_index": 79,
+      "choice": true,
+      "record_bytes": 48,
+      "reason": "marker_1b",
+      "resource": "talk00.dat"
+    },
+    {
+      "offset": 61999,
+      "event_index": 79,
+      "choice": true,
+      "record_bytes": 57,
+      "reason": "marker_1b",
+      "resource": "talk00.dat"
+    },
+    {
+      "offset": 63809,
+      "event_index": 85,
+      "choice": true,
+      "record_bytes": 36,
+      "reason": "marker_1b",
+      "resource": "talk00.dat"
+    },
+    {
+      "offset": 709232,
+      "bytes": 8,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 709255,
+      "bytes": 8,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 709278,
+      "bytes": 16,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 709301,
+      "bytes": 18,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 709324,
+      "bytes": 22,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 709347,
+      "bytes": 16,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 709808,
+      "bytes": 12,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 709872,
+      "bytes": 30,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 709936,
+      "bytes": 14,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 764558,
+      "bytes": 12,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 764598,
+      "bytes": 16,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 764638,
+      "bytes": 10,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 764678,
+      "bytes": 18,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 764718,
+      "bytes": 8,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 764798,
+      "bytes": 14,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 764838,
+      "bytes": 14,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 764878,
+      "bytes": 22,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 764918,
+      "bytes": 10,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 764958,
+      "bytes": 10,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 764998,
+      "bytes": 10,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 765038,
+      "bytes": 10,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 765078,
+      "bytes": 12,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 765118,
+      "bytes": 20,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 765158,
+      "bytes": 18,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 765198,
+      "bytes": 18,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 765238,
+      "bytes": 10,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 765278,
+      "bytes": 16,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 765318,
+      "bytes": 10,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 765358,
+      "bytes": 24,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 765398,
+      "bytes": 10,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 765438,
+      "bytes": 8,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 765478,
+      "bytes": 12,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 765518,
+      "bytes": 12,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 765558,
+      "bytes": 12,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 765598,
+      "bytes": 18,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 765638,
+      "bytes": 18,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 765678,
+      "bytes": 14,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 765718,
+      "bytes": 18,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 765758,
+      "bytes": 10,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 765798,
+      "bytes": 8,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 765838,
+      "bytes": 8,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 765878,
+      "bytes": 8,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 768676,
+      "bytes": 138,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 770904,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 771086,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 771450,
+      "bytes": 100,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 771632,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 771814,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 771996,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 772178,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 772360,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 772542,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 772724,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 772906,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 773088,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 773270,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 773452,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 773634,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 773816,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 773998,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 774180,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 774362,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 774544,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 774726,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 774908,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 775090,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 775272,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 775454,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 775636,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 775818,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 776000,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 776182,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 776364,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 776546,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 776728,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 776910,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 777092,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 777274,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 777456,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 777638,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 777820,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 778002,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 778184,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 778366,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 778548,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 778730,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 778912,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 779094,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 779276,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 779458,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 779640,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 779822,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 780004,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 780186,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 780368,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 780550,
+      "bytes": 180,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 780944,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 780997,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 781050,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 781103,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 781156,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 781209,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 781262,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 781315,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 781368,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 781421,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 781474,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 781527,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 781580,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 781633,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 781686,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 781739,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 781792,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 781845,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 781898,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 781951,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 782004,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 782057,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 782110,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 782163,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 782216,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 782269,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 782322,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 782375,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 782428,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 782481,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 782534,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 782587,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 782640,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 782693,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 782746,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 782799,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 782852,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 782905,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 782958,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 783011,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 783064,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 783117,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 783170,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 783223,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 783276,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 783329,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 783382,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 783435,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 783488,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 783541,
+      "bytes": 6,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    },
+    {
+      "offset": 784280,
+      "bytes": 8,
+      "resource": "EBOOT.BIN",
+      "reason": "menu_japanese_candidate"
+    }
+  ],
+  "talk_total": {
+    "events": 15084,
+    "records": 53313,
+    "original_records": 41527,
+    "latin": 52952,
+    "choices": 145,
+    "adjacent_nonspace_latin_pairs": 834353,
+    "pairs_outside_kerning_map": 74321,
+    "marker_1b": 10,
+    "other": 361,
+    "trailing_space": 5,
+    "leading_space": 5
+  },
+  "fixed_table_original_matches": 36,
+  "all_talk_event_metadata_equal": true,
+  "menu_candidates_after_virtual_pilot": {
+    "708000-710000": 3,
+    "762000-796000": 138
+  }
+}
