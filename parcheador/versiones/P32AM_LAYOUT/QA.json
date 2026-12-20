@@ -1,0 +1,225 @@
+{
+  "actual_modified_members": [
+    "PSP_GAME/SYSDIR/EBOOT.BIN"
+  ],
+  "version": "P32AM experimental",
+  "base_sha256": "14cd96fceb36f90f3341c479d751e2caeed3c2bbecbd52e153bf9235090e2b1e",
+  "target_sha256": "f5951451a5f09a098e8bf1aed7f5d4fc007216f603c20a9b60b8dcfcd78cfb2b",
+  "eboot_sha256": "014d796557534c4047332dff564b91a7a59c8df141466fbfba34c10932cd83fa",
+  "instruction_changes": [
+    {
+      "offset": 3900084,
+      "old": "40f12e0a",
+      "new": "4ff12e0a",
+      "kind": "fallback ASCII metrics"
+    },
+    {
+      "offset": 3900212,
+      "old": "00f12e0a",
+      "new": "09f12e0a",
+      "kind": "fallback ASCII space (4 px)"
+    },
+    {
+      "offset": 3903376,
+      "old": "22000010",
+      "new": "01000010",
+      "kind": "fallback ASCII kerning after existing map/control checks"
+    }
+  ],
+  "pilot_labels": 6,
+  "map_labels": 7,
+  "confirmation_labels": 1,
+  "metric_codes": 116,
+  "max_pixels_provisional": 280,
+  "max_row_bytes": 64,
+  "original_iso_members_unchanged": 22,
+  "changes": [
+    [
+      707639296,
+      3913104,
+      "PSP_GAME/SYSDIR/EBOOT.BIN"
+    ]
+  ],
+  "totals": {
+    "groups": 27348,
+    "no_explicit_reset": 13145,
+    "candidate_groups": 4197,
+    "choice_preserved": 145
+  },
+  "talk": {
+    "talk06_jp.dat": {
+      "counts": {
+        "groups": 1976,
+        "no_explicit_reset": 930,
+        "candidate_groups": 315,
+        "choice_preserved": 6
+      },
+      "applied": true,
+      "edits": []
+    },
+    "talk10_jp.dat": {
+      "counts": {
+        "groups": 1913,
+        "no_explicit_reset": 871,
+        "candidate_groups": 309,
+        "choice_preserved": 6
+      },
+      "applied": true,
+      "edits": []
+    },
+    "talk09_jp.dat": {
+      "counts": {
+        "groups": 1630,
+        "no_explicit_reset": 732,
+        "candidate_groups": 309,
+        "choice_preserved": 6
+      },
+      "applied": true,
+      "edits": []
+    },
+    "talk08_jp.dat": {
+      "counts": {
+        "groups": 1625,
+        "no_explicit_reset": 732,
+        "candidate_groups": 312,
+        "choice_preserved": 8
+      },
+      "applied": true,
+      "edits": []
+    },
+    "talk17_jp.dat": {
+      "counts": {
+        "groups": 833,
+        "no_explicit_reset": 506,
+        "candidate_groups": 42
+      },
+      "applied": true,
+      "edits": []
+    },
+    "talk05_jp.dat": {
+      "counts": {
+        "groups": 2068,
+        "no_explicit_reset": 1009,
+        "candidate_groups": 312,
+        "choice_preserved": 6
+      },
+      "applied": true,
+      "edits": []
+    },
+    "talk18_jp.dat": {
+      "counts": {
+        "groups": 1036,
+        "no_explicit_reset": 609,
+        "candidate_groups": 44
+      },
+      "applied": true,
+      "edits": []
+    },
+    "talk07_jp.dat": {
+      "counts": {
+        "groups": 1594,
+        "no_explicit_reset": 735,
+        "candidate_groups": 310,
+        "choice_preserved": 6
+      },
+      "applied": true,
+      "edits": []
+    },
+    "talk11_jp.dat": {
+      "counts": {
+        "groups": 2060,
+        "no_explicit_reset": 990,
+        "candidate_groups": 319,
+        "choice_preserved": 6
+      },
+      "applied": true,
+      "edits": []
+    },
+    "talk02_jp.dat": {
+      "counts": {
+        "groups": 1935,
+        "no_explicit_reset": 878,
+        "candidate_groups": 302,
+        "choice_preserved": 6
+      },
+      "applied": true,
+      "edits": []
+    },
+    "talk15_jp.dat": {
+      "counts": {
+        "groups": 801,
+        "no_explicit_reset": 494,
+        "candidate_groups": 40
+      },
+      "applied": true,
+      "edits": []
+    },
+    "talk03_jp.dat": {
+      "counts": {
+        "groups": 2066,
+        "no_explicit_reset": 1022,
+        "candidate_groups": 309,
+        "choice_preserved": 6
+      },
+      "applied": true,
+      "edits": []
+    },
+    "talk16_jp.dat": {
+      "counts": {
+        "groups": 869,
+        "no_explicit_reset": 533,
+        "candidate_groups": 41
+      },
+      "applied": true,
+      "edits": []
+    },
+    "talk04_jp.dat": {
+      "counts": {
+        "groups": 1859,
+        "no_explicit_reset": 875,
+        "candidate_groups": 306,
+        "choice_preserved": 8
+      },
+      "applied": true,
+      "edits": []
+    },
+    "talk12_jp.dat": {
+      "counts": {
+        "groups": 1918,
+        "no_explicit_reset": 886,
+        "candidate_groups": 313,
+        "choice_preserved": 6
+      },
+      "applied": true,
+      "edits": []
+    },
+    "talk01_jp.dat": {
+      "counts": {
+        "groups": 1931,
+        "no_explicit_reset": 877,
+        "candidate_groups": 331,
+        "choice_preserved": 12
+      },
+      "applied": true,
+      "edits": []
+    },
+    "talk00.dat": {
+      "counts": {
+        "groups": 1234,
+        "no_explicit_reset": 466,
+        "choice_preserved": 63,
+        "candidate_groups": 283
+      },
+      "applied": true,
+      "edits": []
+    }
+  },
+  "runtime_verified": false,
+  "release_allowed": false,
+  "source_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+  "changed_iso_bytes": 226,
+  "patch_sha256": "23d3ab0a405935d38854912561f9deda13a4919483699ca9d45ad664015dda69",
+  "patch_bytes": 31727891,
+  "independent_vcdiff_windows": 1652,
+  "independent_vcdiff_sha_match": true
+}
