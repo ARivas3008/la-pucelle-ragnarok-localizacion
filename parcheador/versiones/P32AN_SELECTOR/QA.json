@@ -1,0 +1,1418 @@
+{
+  "code_bytes": 276,
+  "choice_records": 145,
+  "fallback_records": 0,
+  "marker_1b_records": [
+    {
+      "resource": "talk00.dat",
+      "offset": 20352,
+      "bytes": 44,
+      "old_width": 330,
+      "new_width": 319,
+      "fallback": false,
+      "marker_1b": true
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 20833,
+      "bytes": 40,
+      "old_width": 300,
+      "new_width": 299,
+      "fallback": false,
+      "marker_1b": true
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 21255,
+      "bytes": 39,
+      "old_width": 285,
+      "new_width": 282,
+      "fallback": false,
+      "marker_1b": true
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 26992,
+      "bytes": 54,
+      "old_width": 405,
+      "new_width": 399,
+      "fallback": false,
+      "marker_1b": true
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 61297,
+      "bytes": 38,
+      "old_width": 285,
+      "new_width": 281,
+      "fallback": false,
+      "marker_1b": true
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 61345,
+      "bytes": 38,
+      "old_width": 285,
+      "new_width": 288,
+      "fallback": false,
+      "marker_1b": true
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 61815,
+      "bytes": 42,
+      "old_width": 315,
+      "new_width": 307,
+      "fallback": false,
+      "marker_1b": true
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 61867,
+      "bytes": 48,
+      "old_width": 360,
+      "new_width": 336,
+      "fallback": false,
+      "marker_1b": true
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 61999,
+      "bytes": 57,
+      "old_width": 420,
+      "new_width": 430,
+      "fallback": false,
+      "marker_1b": true
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 63809,
+      "bytes": 36,
+      "old_width": 270,
+      "new_width": 263,
+      "fallback": false,
+      "marker_1b": true
+    }
+  ],
+  "old_max": 480,
+  "new_max": 430,
+  "widths": [
+    {
+      "resource": "talk00.dat",
+      "offset": 20180,
+      "bytes": 46,
+      "old_width": 345,
+      "new_width": 206,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 20238,
+      "bytes": 42,
+      "old_width": 315,
+      "new_width": 167,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 20292,
+      "bytes": 48,
+      "old_width": 360,
+      "new_width": 207,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 20352,
+      "bytes": 44,
+      "old_width": 330,
+      "new_width": 319,
+      "fallback": false,
+      "marker_1b": true
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 20408,
+      "bytes": 38,
+      "old_width": 285,
+      "new_width": 165,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 20458,
+      "bytes": 62,
+      "old_width": 465,
+      "new_width": 284,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 20532,
+      "bytes": 58,
+      "old_width": 435,
+      "new_width": 248,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 20602,
+      "bytes": 10,
+      "old_width": 75,
+      "new_width": 35,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 20779,
+      "bytes": 42,
+      "old_width": 315,
+      "new_width": 177,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 20833,
+      "bytes": 40,
+      "old_width": 300,
+      "new_width": 299,
+      "fallback": false,
+      "marker_1b": true
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 20885,
+      "bytes": 38,
+      "old_width": 285,
+      "new_width": 161,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 20935,
+      "bytes": 42,
+      "old_width": 315,
+      "new_width": 173,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 20989,
+      "bytes": 10,
+      "old_width": 75,
+      "new_width": 35,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 21201,
+      "bytes": 42,
+      "old_width": 315,
+      "new_width": 167,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 21255,
+      "bytes": 39,
+      "old_width": 285,
+      "new_width": 282,
+      "fallback": false,
+      "marker_1b": true
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 21306,
+      "bytes": 44,
+      "old_width": 330,
+      "new_width": 188,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 21362,
+      "bytes": 42,
+      "old_width": 315,
+      "new_width": 174,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 21416,
+      "bytes": 10,
+      "old_width": 75,
+      "new_width": 35,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 26950,
+      "bytes": 30,
+      "old_width": 225,
+      "new_width": 122,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 26992,
+      "bytes": 54,
+      "old_width": 405,
+      "new_width": 399,
+      "fallback": false,
+      "marker_1b": true
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 27058,
+      "bytes": 10,
+      "old_width": 75,
+      "new_width": 35,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 28340,
+      "bytes": 30,
+      "old_width": 225,
+      "new_width": 137,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 28382,
+      "bytes": 34,
+      "old_width": 255,
+      "new_width": 147,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 28428,
+      "bytes": 50,
+      "old_width": 375,
+      "new_width": 222,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 28490,
+      "bytes": 10,
+      "old_width": 75,
+      "new_width": 35,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 40682,
+      "bytes": 50,
+      "old_width": 375,
+      "new_width": 208,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 40744,
+      "bytes": 50,
+      "old_width": 375,
+      "new_width": 215,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 40806,
+      "bytes": 10,
+      "old_width": 75,
+      "new_width": 35,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 61022,
+      "bytes": 30,
+      "old_width": 225,
+      "new_width": 134,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 61062,
+      "bytes": 38,
+      "old_width": 285,
+      "new_width": 169,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 61110,
+      "bytes": 54,
+      "old_width": 405,
+      "new_width": 235,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 61174,
+      "bytes": 26,
+      "old_width": 195,
+      "new_width": 107,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 61297,
+      "bytes": 38,
+      "old_width": 285,
+      "new_width": 281,
+      "fallback": false,
+      "marker_1b": true
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 61345,
+      "bytes": 38,
+      "old_width": 285,
+      "new_width": 288,
+      "fallback": false,
+      "marker_1b": true
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 61393,
+      "bytes": 28,
+      "old_width": 210,
+      "new_width": 116,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 61504,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 14,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 61518,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 61685,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 14,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 61696,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 61815,
+      "bytes": 42,
+      "old_width": 315,
+      "new_width": 307,
+      "fallback": false,
+      "marker_1b": true
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 61867,
+      "bytes": 48,
+      "old_width": 360,
+      "new_width": 336,
+      "fallback": false,
+      "marker_1b": true
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 61925,
+      "bytes": 64,
+      "old_width": 480,
+      "new_width": 258,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 61999,
+      "bytes": 57,
+      "old_width": 420,
+      "new_width": 430,
+      "fallback": false,
+      "marker_1b": true
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 62429,
+      "bytes": 54,
+      "old_width": 405,
+      "new_width": 226,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 62493,
+      "bytes": 38,
+      "old_width": 285,
+      "new_width": 161,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 62638,
+      "bytes": 30,
+      "old_width": 225,
+      "new_width": 134,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 62675,
+      "bytes": 38,
+      "old_width": 285,
+      "new_width": 169,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 62720,
+      "bytes": 54,
+      "old_width": 405,
+      "new_width": 235,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 62781,
+      "bytes": 26,
+      "old_width": 195,
+      "new_width": 107,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 62814,
+      "bytes": 2,
+      "old_width": 15,
+      "new_width": 11,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 62823,
+      "bytes": 2,
+      "old_width": 15,
+      "new_width": 11,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 62832,
+      "bytes": 2,
+      "old_width": 15,
+      "new_width": 11,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 62841,
+      "bytes": 2,
+      "old_width": 15,
+      "new_width": 11,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 62850,
+      "bytes": 2,
+      "old_width": 15,
+      "new_width": 11,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 62859,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 20,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 63323,
+      "bytes": 58,
+      "old_width": 435,
+      "new_width": 245,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 63388,
+      "bytes": 56,
+      "old_width": 420,
+      "new_width": 248,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 63451,
+      "bytes": 16,
+      "old_width": 120,
+      "new_width": 73,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 63474,
+      "bytes": 12,
+      "old_width": 90,
+      "new_width": 50,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 63809,
+      "bytes": 36,
+      "old_width": 270,
+      "new_width": 263,
+      "fallback": false,
+      "marker_1b": true
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 63857,
+      "bytes": 64,
+      "old_width": 480,
+      "new_width": 270,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 63933,
+      "bytes": 46,
+      "old_width": 345,
+      "new_width": 188,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk00.dat",
+      "offset": 63991,
+      "bytes": 10,
+      "old_width": 75,
+      "new_width": 35,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk06_jp.dat",
+      "offset": 93531,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 14,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk06_jp.dat",
+      "offset": 93547,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk06_jp.dat",
+      "offset": 95198,
+      "bytes": 18,
+      "old_width": 135,
+      "new_width": 80,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk06_jp.dat",
+      "offset": 95228,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk06_jp.dat",
+      "offset": 115995,
+      "bytes": 6,
+      "old_width": 45,
+      "new_width": 26,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk06_jp.dat",
+      "offset": 116013,
+      "bytes": 12,
+      "old_width": 90,
+      "new_width": 52,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "offset": 93430,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 14,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "offset": 93446,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "offset": 95097,
+      "bytes": 18,
+      "old_width": 135,
+      "new_width": 80,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "offset": 95127,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "offset": 115894,
+      "bytes": 6,
+      "old_width": 45,
+      "new_width": 26,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "offset": 115912,
+      "bytes": 12,
+      "old_width": 90,
+      "new_width": 52,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk09_jp.dat",
+      "offset": 93046,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 14,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk09_jp.dat",
+      "offset": 93062,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk09_jp.dat",
+      "offset": 94713,
+      "bytes": 18,
+      "old_width": 135,
+      "new_width": 80,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk09_jp.dat",
+      "offset": 94743,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk09_jp.dat",
+      "offset": 115510,
+      "bytes": 6,
+      "old_width": 45,
+      "new_width": 26,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk09_jp.dat",
+      "offset": 115528,
+      "bytes": 12,
+      "old_width": 90,
+      "new_width": 52,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "offset": 93206,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 14,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "offset": 93222,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "offset": 94873,
+      "bytes": 18,
+      "old_width": 135,
+      "new_width": 80,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "offset": 94903,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "offset": 115670,
+      "bytes": 6,
+      "old_width": 45,
+      "new_width": 26,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "offset": 115688,
+      "bytes": 12,
+      "old_width": 90,
+      "new_width": 52,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "offset": 200351,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 14,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "offset": 200367,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk05_jp.dat",
+      "offset": 93406,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 14,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk05_jp.dat",
+      "offset": 93422,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk05_jp.dat",
+      "offset": 95095,
+      "bytes": 18,
+      "old_width": 135,
+      "new_width": 80,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk05_jp.dat",
+      "offset": 95125,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk05_jp.dat",
+      "offset": 115454,
+      "bytes": 6,
+      "old_width": 45,
+      "new_width": 26,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk05_jp.dat",
+      "offset": 115472,
+      "bytes": 12,
+      "old_width": 90,
+      "new_width": 52,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk07_jp.dat",
+      "offset": 93046,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 14,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk07_jp.dat",
+      "offset": 93062,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk07_jp.dat",
+      "offset": 94713,
+      "bytes": 18,
+      "old_width": 135,
+      "new_width": 80,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk07_jp.dat",
+      "offset": 94743,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk07_jp.dat",
+      "offset": 115510,
+      "bytes": 6,
+      "old_width": 45,
+      "new_width": 26,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk07_jp.dat",
+      "offset": 115528,
+      "bytes": 12,
+      "old_width": 90,
+      "new_width": 52,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "offset": 93334,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 14,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "offset": 93350,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "offset": 95001,
+      "bytes": 18,
+      "old_width": 135,
+      "new_width": 80,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "offset": 95031,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "offset": 115798,
+      "bytes": 6,
+      "old_width": 45,
+      "new_width": 26,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "offset": 115816,
+      "bytes": 12,
+      "old_width": 90,
+      "new_width": 52,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk02_jp.dat",
+      "offset": 93086,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 14,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk02_jp.dat",
+      "offset": 93102,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk02_jp.dat",
+      "offset": 94775,
+      "bytes": 18,
+      "old_width": 135,
+      "new_width": 80,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk02_jp.dat",
+      "offset": 94805,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk02_jp.dat",
+      "offset": 115134,
+      "bytes": 6,
+      "old_width": 45,
+      "new_width": 26,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk02_jp.dat",
+      "offset": 115152,
+      "bytes": 12,
+      "old_width": 90,
+      "new_width": 52,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk03_jp.dat",
+      "offset": 93694,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 14,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk03_jp.dat",
+      "offset": 93710,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk03_jp.dat",
+      "offset": 95383,
+      "bytes": 18,
+      "old_width": 135,
+      "new_width": 80,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk03_jp.dat",
+      "offset": 95413,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk03_jp.dat",
+      "offset": 115742,
+      "bytes": 6,
+      "old_width": 45,
+      "new_width": 26,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk03_jp.dat",
+      "offset": 115760,
+      "bytes": 12,
+      "old_width": 90,
+      "new_width": 52,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "offset": 93310,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 14,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "offset": 93326,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "offset": 94999,
+      "bytes": 18,
+      "old_width": 135,
+      "new_width": 80,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "offset": 95029,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "offset": 115358,
+      "bytes": 6,
+      "old_width": 45,
+      "new_width": 26,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "offset": 115376,
+      "bytes": 12,
+      "old_width": 90,
+      "new_width": 52,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "offset": 209731,
+      "bytes": 14,
+      "old_width": 105,
+      "new_width": 61,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "offset": 209757,
+      "bytes": 20,
+      "old_width": 150,
+      "new_width": 87,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "offset": 93302,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 14,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "offset": 93318,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "offset": 94969,
+      "bytes": 18,
+      "old_width": 135,
+      "new_width": 80,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "offset": 94999,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "offset": 115766,
+      "bytes": 6,
+      "old_width": 45,
+      "new_width": 26,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "offset": 115784,
+      "bytes": 12,
+      "old_width": 90,
+      "new_width": 52,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "offset": 93534,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 14,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "offset": 93550,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "offset": 95223,
+      "bytes": 18,
+      "old_width": 135,
+      "new_width": 80,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "offset": 95253,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "offset": 115582,
+      "bytes": 6,
+      "old_width": 45,
+      "new_width": 26,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "offset": 115600,
+      "bytes": 12,
+      "old_width": 90,
+      "new_width": 52,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "offset": 190360,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 14,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "offset": 190376,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "offset": 194028,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 14,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "offset": 194044,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "offset": 200284,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 14,
+      "fallback": false,
+      "marker_1b": false
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "offset": 200300,
+      "bytes": 4,
+      "old_width": 30,
+      "new_width": 19,
+      "fallback": false,
+      "marker_1b": false
+    }
+  ],
+  "model_agreement": true,
+  "scope": "TALK selector opcode 0x14 only",
+  "runtime_verified": false,
+  "version": "P32AN experimental",
+  "source_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+  "target_sha256": "3ab59331346c2a479ba4f2ab32aec550119a5f26e983bdf48c28a7a178162b12",
+  "patch_sha256": "a4d44ed6bf89428977b3aa57f04e955ce432507c9967128347d85a75646ec8ba",
+  "patch_bytes": 31728624,
+  "changed_iso_bytes": 409,
+  "eboot_sha256": "eba3264bf9213a710d34997244fb0090ddd06fd40eb75393e8562ad29d3fca81",
+  "independent_vcdiff_windows": 1652,
+  "release_allowed": false
+}
