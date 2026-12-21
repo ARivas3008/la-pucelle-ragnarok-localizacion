@@ -1,0 +1,1482 @@
+{
+  "version": "P32AS experimental",
+  "base_sha256": "2661befe0e990db693fbbc2b16b5faff602890e01328d88d2067f4624a9cb58c",
+  "target_sha256": "970ea83dd80cea8560c7d36e09b916027a4f425786f833109ac3dcdb9f589669",
+  "diagnostics": {
+    "font": {
+      "glyphs": [
+        {
+          "char": "Á",
+          "gid": 2422,
+          "body_height": 12,
+          "accent_rows": 2,
+          "render_baseline_offset": -2,
+          "advance": 8
+        },
+        {
+          "char": "É",
+          "gid": 2423,
+          "body_height": 12,
+          "accent_rows": 2,
+          "render_baseline_offset": -2,
+          "advance": 8
+        },
+        {
+          "char": "Í",
+          "gid": 2424,
+          "body_height": 12,
+          "accent_rows": 2,
+          "render_baseline_offset": -2,
+          "advance": 5
+        },
+        {
+          "char": "Ó",
+          "gid": 2425,
+          "body_height": 12,
+          "accent_rows": 2,
+          "render_baseline_offset": -2,
+          "advance": 8
+        },
+        {
+          "char": "Ú",
+          "gid": 2426,
+          "body_height": 12,
+          "accent_rows": 2,
+          "render_baseline_offset": -2,
+          "advance": 8
+        },
+        {
+          "char": "Ñ",
+          "gid": 2428,
+          "body_height": 12,
+          "accent_rows": 2,
+          "render_baseline_offset": -2,
+          "advance": 8
+        },
+        {
+          "char": "Ü",
+          "gid": 2430,
+          "body_height": 12,
+          "accent_rows": 2,
+          "render_baseline_offset": -2,
+          "advance": 8
+        }
+      ],
+      "reference_gap_px": 0,
+      "changed_pairs": 2082
+    },
+    "options": [
+      {
+        "call": 609216,
+        "label_px": 104,
+        "value_px": 8
+      },
+      {
+        "call": 609260,
+        "label_px": 104,
+        "value_px": 8
+      },
+      {
+        "call": 609812,
+        "label_px": 107,
+        "value_px": 12
+      },
+      {
+        "call": 609856,
+        "label_px": 107,
+        "value_px": 16
+      },
+      {
+        "call": 609912,
+        "label_px": 119,
+        "value_px": 12
+      },
+      {
+        "call": 609956,
+        "label_px": 119,
+        "value_px": 16
+      },
+      {
+        "call": 610012,
+        "label_px": 143,
+        "value_px": 43
+      },
+      {
+        "call": 610056,
+        "label_px": 143,
+        "value_px": 44
+      },
+      {
+        "call": 610112,
+        "label_px": 71,
+        "value_px": 43
+      },
+      {
+        "call": 610168,
+        "label_px": 71,
+        "value_px": 44
+      },
+      {
+        "call": 610212,
+        "label_px": 71,
+        "value_px": 46
+      },
+      {
+        "call": 610268,
+        "label_px": 131,
+        "value_px": 40
+      },
+      {
+        "call": 610324,
+        "label_px": 131,
+        "value_px": 43
+      },
+      {
+        "call": 610380,
+        "label_px": 131,
+        "value_px": 44
+      },
+      {
+        "call": 610424,
+        "label_px": 131,
+        "value_px": 46
+      }
+    ],
+    "hud": {
+      "offset": 860756,
+      "bytes": 32848,
+      "labels": [
+        {
+          "label": "NV",
+          "rect": [
+            0,
+            130,
+            28,
+            9
+          ],
+          "ink": [
+            11,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "PV",
+          "rect": [
+            0,
+            140,
+            28,
+            9
+          ],
+          "ink": [
+            11,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "PE",
+          "rect": [
+            0,
+            150,
+            28,
+            9
+          ],
+          "ink": [
+            11,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "ATQ",
+          "rect": [
+            0,
+            160,
+            32,
+            9
+          ],
+          "ink": [
+            17,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "DEF",
+          "rect": [
+            0,
+            170,
+            32,
+            9
+          ],
+          "ink": [
+            17,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "PRE",
+          "rect": [
+            0,
+            180,
+            32,
+            9
+          ],
+          "ink": [
+            17,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "EXP",
+          "rect": [
+            0,
+            190,
+            35,
+            9
+          ],
+          "ink": [
+            17,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "SIG.",
+          "rect": [
+            0,
+            200,
+            43,
+            9
+          ],
+          "ink": [
+            17,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "MOV",
+          "rect": [
+            48,
+            130,
+            29,
+            9
+          ],
+          "ink": [
+            17,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "SAL",
+          "rect": [
+            48,
+            140,
+            17,
+            9
+          ],
+          "ink": [
+            15,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "INT",
+          "rect": [
+            48,
+            160,
+            32,
+            9
+          ],
+          "ink": [
+            15,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "VEL",
+          "rect": [
+            48,
+            170,
+            32,
+            9
+          ],
+          "ink": [
+            17,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "RES",
+          "rect": [
+            48,
+            180,
+            32,
+            9
+          ],
+          "ink": [
+            17,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "POD",
+          "rect": [
+            88,
+            130,
+            43,
+            9
+          ],
+          "ink": [
+            17,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "LON",
+          "rect": [
+            88,
+            140,
+            43,
+            9
+          ],
+          "ink": [
+            17,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "TAM",
+          "rect": [
+            88,
+            150,
+            43,
+            9
+          ],
+          "ink": [
+            17,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "PUNTOS",
+          "rect": [
+            88,
+            160,
+            43,
+            9
+          ],
+          "ink": [
+            35,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "NV +",
+          "rect": [
+            140,
+            130,
+            69,
+            9
+          ],
+          "ink": [
+            20,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "PV +",
+          "rect": [
+            140,
+            140,
+            69,
+            9
+          ],
+          "ink": [
+            20,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "PE +",
+          "rect": [
+            140,
+            150,
+            69,
+            9
+          ],
+          "ink": [
+            20,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "ATQ +",
+          "rect": [
+            140,
+            160,
+            69,
+            9
+          ],
+          "ink": [
+            26,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "DEF +",
+          "rect": [
+            140,
+            170,
+            69,
+            9
+          ],
+          "ink": [
+            26,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "INT +",
+          "rect": [
+            140,
+            180,
+            69,
+            9
+          ],
+          "ink": [
+            24,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "VEL +",
+          "rect": [
+            140,
+            190,
+            69,
+            9
+          ],
+          "ink": [
+            26,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "PRE +",
+          "rect": [
+            140,
+            200,
+            69,
+            9
+          ],
+          "ink": [
+            26,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "RES +",
+          "rect": [
+            140,
+            210,
+            69,
+            9
+          ],
+          "ink": [
+            26,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "FALLO",
+          "rect": [
+            134,
+            16,
+            52,
+            12
+          ],
+          "ink": [
+            29,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "NIVEL",
+          "rect": [
+            0,
+            44,
+            58,
+            9
+          ],
+          "ink": [
+            27,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "ATQ",
+          "rect": [
+            63,
+            44,
+            48,
+            9
+          ],
+          "ink": [
+            17,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "SUBE",
+          "rect": [
+            0,
+            53,
+            39,
+            8
+          ],
+          "ink": [
+            23,
+            6
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "BAJA",
+          "rect": [
+            48,
+            53,
+            66,
+            8
+          ],
+          "ink": [
+            23,
+            6
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "SUBE NIVEL",
+          "rect": [
+            82,
+            65,
+            154,
+            29
+          ],
+          "ink": [
+            108,
+            14
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "GUARDIA",
+          "rect": [
+            128,
+            96,
+            82,
+            11
+          ],
+          "ink": [
+            39,
+            7
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "CARGANDO...",
+          "rect": [
+            0,
+            240,
+            140,
+            16
+          ],
+          "ink": [
+            106,
+            14
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        },
+        {
+          "label": "LISTO",
+          "rect": [
+            50,
+            193,
+            29,
+            9
+          ],
+          "ink": [
+            27,
+            7
+          ],
+          "native_indices": [
+            8,
+            11
+          ]
+        },
+        {
+          "label": "LISTO!",
+          "rect": [
+            50,
+            207,
+            34,
+            9
+          ],
+          "ink": [
+            29,
+            7
+          ],
+          "native_indices": [
+            8,
+            11
+          ]
+        }
+      ],
+      "changed_pixels": 13290,
+      "palette_unchanged": true
+    },
+    "texture_geometry": {
+      "sys4.txp": [
+        {
+          "y": 5,
+          "end": 29,
+          "original_x": 6,
+          "new_x": 2,
+          "width": 105,
+          "source_width": 110
+        },
+        {
+          "y": 32,
+          "end": 48,
+          "original_x": 4,
+          "new_x": 37,
+          "width": 126,
+          "source_width": 200
+        },
+        {
+          "y": 55,
+          "end": 72,
+          "original_x": 4,
+          "new_x": 40,
+          "width": 175,
+          "source_width": 256
+        },
+        {
+          "y": 80,
+          "end": 93,
+          "original_x": 141,
+          "new_x": 75,
+          "width": 105,
+          "source_width": 256
+        },
+        {
+          "y": 101,
+          "end": 120,
+          "original_x": 4,
+          "new_x": 18,
+          "width": 116,
+          "source_width": 152
+        },
+        {
+          "y": 124,
+          "end": 144,
+          "original_x": 4,
+          "new_x": 64,
+          "width": 127,
+          "source_width": 256
+        },
+        {
+          "y": 149,
+          "end": 168,
+          "original_x": 57,
+          "new_x": 33,
+          "width": 189,
+          "source_width": 256
+        }
+      ],
+      "sys2.txp": [
+        {
+          "label": "OMITIR",
+          "rect": [
+            0,
+            60,
+            20,
+            7
+          ],
+          "ink": [
+            18,
+            5
+          ],
+          "native_indices": [
+            15,
+            1
+          ]
+        }
+      ],
+      "sys6.txp": [
+        {
+          "label": "PV",
+          "rect": [
+            0,
+            244,
+            16,
+            10
+          ],
+          "ink": [
+            11,
+            7
+          ],
+          "native_indices": [
+            253,
+            1
+          ]
+        }
+      ],
+      "anm0000.dat": {
+        "group": 9207,
+        "labels": [
+          {
+            "label": "RAGNAROK",
+            "rect": [
+              26,
+              46,
+              79,
+              18
+            ],
+            "ink": [
+              77,
+              14
+            ],
+            "native_indices": [
+              15,
+              8
+            ]
+          },
+          {
+            "label": "RÉQUIEM",
+            "rect": [
+              28,
+              66,
+              79,
+              17
+            ],
+            "ink": [
+              77,
+              15
+            ],
+            "native_indices": [
+              15,
+              8
+            ]
+          },
+          {
+            "label": "TESTAMENTO",
+            "rect": [
+              21,
+              84,
+              94,
+              17
+            ],
+            "ink": [
+              92,
+              14
+            ],
+            "native_indices": [
+              15,
+              8
+            ]
+          },
+          {
+            "label": "GÓSPEL",
+            "rect": [
+              35,
+              102,
+              62,
+              17
+            ],
+            "ink": [
+              60,
+              15
+            ],
+            "native_indices": [
+              15,
+              8
+            ]
+          },
+          {
+            "label": "LOCURA SUPREMA",
+            "rect": [
+              0,
+              120,
+              135,
+              18
+            ],
+            "ink": [
+              133,
+              14
+            ],
+            "native_indices": [
+              15,
+              8
+            ]
+          },
+          {
+            "label": "EVANGELIO",
+            "rect": [
+              13,
+              139,
+              113,
+              18
+            ],
+            "ink": [
+              102,
+              14
+            ],
+            "native_indices": [
+              15,
+              8
+            ]
+          },
+          {
+            "label": "ARMAGEDÓN",
+            "rect": [
+              22,
+              158,
+              95,
+              18
+            ],
+            "ink": [
+              93,
+              16
+            ],
+            "native_indices": [
+              15,
+              8
+            ]
+          },
+          {
+            "label": "RAGNAROK",
+            "rect": [
+              144,
+              106,
+              81,
+              20
+            ],
+            "ink": [
+              79,
+              14
+            ],
+            "native_indices": [
+              15,
+              8
+            ]
+          },
+          {
+            "label": "RÉQUIEM",
+            "rect": [
+              146,
+              128,
+              81,
+              19
+            ],
+            "ink": [
+              78,
+              17
+            ],
+            "native_indices": [
+              15,
+              8
+            ]
+          },
+          {
+            "label": "TESTAMENTO",
+            "rect": [
+              139,
+              148,
+              96,
+              19
+            ],
+            "ink": [
+              94,
+              14
+            ],
+            "native_indices": [
+              15,
+              8
+            ]
+          },
+          {
+            "label": "GÓSPEL",
+            "rect": [
+              153,
+              169,
+              64,
+              19
+            ],
+            "ink": [
+              62,
+              17
+            ],
+            "native_indices": [
+              15,
+              8
+            ]
+          },
+          {
+            "label": "LOCURA SUPREMA",
+            "rect": [
+              119,
+              190,
+              136,
+              19
+            ],
+            "ink": [
+              134,
+              14
+            ],
+            "native_indices": [
+              15,
+              8
+            ]
+          },
+          {
+            "label": "EVANGELIO",
+            "rect": [
+              131,
+              211,
+              115,
+              20
+            ],
+            "ink": [
+              102,
+              14
+            ],
+            "native_indices": [
+              15,
+              8
+            ]
+          },
+          {
+            "label": "ARMAGEDÓN",
+            "rect": [
+              140,
+              234,
+              97,
+              20
+            ],
+            "ink": [
+              95,
+              18
+            ],
+            "native_indices": [
+              15,
+              8
+            ]
+          }
+        ],
+        "palette_unchanged": true
+      }
+    },
+    "added_elf_bytes": 832,
+    "intro": [
+      {
+        "offset": 3246,
+        "width": 393,
+        "slot": 64
+      },
+      {
+        "offset": 3313,
+        "width": 381,
+        "slot": 60
+      },
+      {
+        "offset": 3376,
+        "width": 383,
+        "slot": 64
+      },
+      {
+        "offset": 3443,
+        "width": 254,
+        "slot": 38
+      }
+    ]
+  },
+  "talk_total": {
+    "resources": 17,
+    "pages_removed": 3303,
+    "edits": 3282,
+    "rows_measured": 38407,
+    "rows_unmeasured": 347,
+    "rows_overflow": 0
+  },
+  "talk_resources": {
+    "talk00.dat": {
+      "edits": 196,
+      "removed_pages": 202,
+      "audit": {
+        "groups": 969,
+        "rows": 1638,
+        "max_bytes": 120,
+        "measured": 1595,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 63,
+        "unmeasured": 43,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 205902,
+        "nonfinal_budget_sum": 236000
+      }
+    },
+    "talk06_jp.dat": {
+      "edits": 218,
+      "removed_pages": 219,
+      "audit": {
+        "groups": 1751,
+        "rows": 2767,
+        "max_bytes": 118,
+        "measured": 2739,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 6,
+        "unmeasured": 28,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 335042,
+        "nonfinal_budget_sum": 365260
+      }
+    },
+    "talk10_jp.dat": {
+      "edits": 211,
+      "removed_pages": 212,
+      "audit": {
+        "groups": 1695,
+        "rows": 2673,
+        "max_bytes": 118,
+        "measured": 2636,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 6,
+        "unmeasured": 37,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 319266,
+        "nonfinal_budget_sum": 349992
+      }
+    },
+    "talk09_jp.dat": {
+      "edits": 200,
+      "removed_pages": 201,
+      "audit": {
+        "groups": 1423,
+        "rows": 2305,
+        "max_bytes": 118,
+        "measured": 2282,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 6,
+        "unmeasured": 23,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 289068,
+        "nonfinal_budget_sum": 317106
+      }
+    },
+    "talk08_jp.dat": {
+      "edits": 203,
+      "removed_pages": 204,
+      "audit": {
+        "groups": 1413,
+        "rows": 2296,
+        "max_bytes": 118,
+        "measured": 2277,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 8,
+        "unmeasured": 19,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 289702,
+        "nonfinal_budget_sum": 316522
+      }
+    },
+    "talk17_jp.dat": {
+      "edits": 123,
+      "removed_pages": 123,
+      "audit": {
+        "groups": 710,
+        "rows": 1246,
+        "max_bytes": 118,
+        "measured": 1245,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 0,
+        "unmeasured": 1,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 181355,
+        "nonfinal_budget_sum": 197608
+      }
+    },
+    "talk05_jp.dat": {
+      "edits": 234,
+      "removed_pages": 236,
+      "audit": {
+        "groups": 1826,
+        "rows": 2948,
+        "max_bytes": 118,
+        "measured": 2899,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 6,
+        "unmeasured": 49,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 363554,
+        "nonfinal_budget_sum": 399908
+      }
+    },
+    "talk18_jp.dat": {
+      "edits": 126,
+      "removed_pages": 126,
+      "audit": {
+        "groups": 910,
+        "rows": 1516,
+        "max_bytes": 118,
+        "measured": 1515,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 0,
+        "unmeasured": 1,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 204685,
+        "nonfinal_budget_sum": 223344
+      }
+    },
+    "talk07_jp.dat": {
+      "edits": 199,
+      "removed_pages": 200,
+      "audit": {
+        "groups": 1388,
+        "rows": 2277,
+        "max_bytes": 118,
+        "measured": 2257,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 6,
+        "unmeasured": 20,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 290136,
+        "nonfinal_budget_sum": 317914
+      }
+    },
+    "talk11_jp.dat": {
+      "edits": 228,
+      "removed_pages": 229,
+      "audit": {
+        "groups": 1825,
+        "rows": 2926,
+        "max_bytes": 120,
+        "measured": 2892,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 6,
+        "unmeasured": 34,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 360178,
+        "nonfinal_budget_sum": 395692
+      }
+    },
+    "talk02_jp.dat": {
+      "edits": 202,
+      "removed_pages": 204,
+      "audit": {
+        "groups": 1725,
+        "rows": 2700,
+        "max_bytes": 118,
+        "measured": 2685,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 6,
+        "unmeasured": 15,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 320636,
+        "nonfinal_budget_sum": 350058
+      }
+    },
+    "talk15_jp.dat": {
+      "edits": 120,
+      "removed_pages": 120,
+      "audit": {
+        "groups": 681,
+        "rows": 1194,
+        "max_bytes": 118,
+        "measured": 1192,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 0,
+        "unmeasured": 2,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 174261,
+        "nonfinal_budget_sum": 189030
+      }
+    },
+    "talk03_jp.dat": {
+      "edits": 225,
+      "removed_pages": 227,
+      "audit": {
+        "groups": 1833,
+        "rows": 2932,
+        "max_bytes": 118,
+        "measured": 2915,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 6,
+        "unmeasured": 17,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 361327,
+        "nonfinal_budget_sum": 394876
+      }
+    },
+    "talk16_jp.dat": {
+      "edits": 132,
+      "removed_pages": 132,
+      "audit": {
+        "groups": 737,
+        "rows": 1320,
+        "max_bytes": 118,
+        "measured": 1318,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 0,
+        "unmeasured": 2,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 194437,
+        "nonfinal_budget_sum": 214052
+      }
+    },
+    "talk04_jp.dat": {
+      "edits": 210,
+      "removed_pages": 212,
+      "audit": {
+        "groups": 1639,
+        "rows": 2607,
+        "max_bytes": 118,
+        "measured": 2588,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 8,
+        "unmeasured": 19,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 317739,
+        "nonfinal_budget_sum": 347678
+      }
+    },
+    "talk12_jp.dat": {
+      "edits": 218,
+      "removed_pages": 219,
+      "audit": {
+        "groups": 1693,
+        "rows": 2688,
+        "max_bytes": 118,
+        "measured": 2673,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 6,
+        "unmeasured": 15,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 326491,
+        "nonfinal_budget_sum": 356492
+      }
+    },
+    "talk01_jp.dat": {
+      "edits": 237,
+      "removed_pages": 237,
+      "audit": {
+        "groups": 1682,
+        "rows": 2721,
+        "max_bytes": 118,
+        "measured": 2699,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 12,
+        "unmeasured": 22,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 340234,
+        "nonfinal_budget_sum": 374144
+      }
+    }
+  },
+  "unchanged_iso_members": 20,
+  "modified_members": {
+    "PSP_GAME/SYSDIR/EBOOT.BIN": [
+      707639296,
+      716761088,
+      3913712,
+      3914544
+    ],
+    "PSP_GAME/USRDIR/START_JP.LZS": [
+      711553024,
+      711553024,
+      5206937,
+      5203147
+    ],
+    "PSP_GAME/USRDIR/SCRIPTPACK.DAT": [
+      689592320,
+      689592320,
+      3833898,
+      3829569
+    ]
+  },
+  "runtime_verified": false,
+  "release_allowed": false,
+  "remaining": [
+    "unidentified residual Japanese and English in resources not exhaustively classified",
+    "other clipped or abbreviated menu variants",
+    "full language and runtime QA"
+  ],
+  "source_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+  "source_ap_patch_sha256": "48063f0d5deb151afad929331257b7675b3ed8f81a10e349ef7bd41355cf528f",
+  "patch_sha256": "a38d730180d3ec5711ae159761cef5d54f5c01d37b115f685516f6cf9b4e45fe",
+  "patch_bytes": 48876124,
+  "unchanged_vcdiff_windows": 1620,
+  "changed_vcdiff_windows": 31,
+  "independent_vcdiff_windows": 1651,
+  "independent_vcdiff_sha_match": true,
+  "independent_audit": {
+    "counts": {
+      "language_decoded": 39299,
+      "script_anchors": 407,
+      "talk_resources": 17,
+      "language_undecodable": 7,
+      "plain_rows": 38407,
+      "native_special_rows": 312,
+      "conditional_variable_rows": 35,
+      "options_cpu_cases": 15,
+      "reward_cpu_cases": 16
+    },
+    "overflow": [],
+    "language_matches": [],
+    "scope": "static reread of TALK, recognized SCRIPT anchors; bounded special/variable widths; MIPS wrapper unit model, not runtime"
+  }
+}
