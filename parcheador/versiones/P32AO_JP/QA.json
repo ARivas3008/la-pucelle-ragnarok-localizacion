@@ -1,0 +1,2517 @@
+{
+  "version": "P32AO experimental",
+  "base_sha256": "3ab59331346c2a479ba4f2ab32aec550119a5f26e983bdf48c28a7a178162b12",
+  "target_sha256": "8de838249f126e2ab475e515d46ac81baa926f7181498dc04743b0923f050c06",
+  "map_labels": 27,
+  "music_labels": 32,
+  "other_eboot_labels": {
+    "name heading": 54,
+    "status": 2,
+    "save": 26
+  },
+  "fixed_fields": {
+    "com.dat": 5,
+    "magic.dat": 119,
+    "skill.dat": 23,
+    "mapinfo.dat": 4
+  },
+  "adapted_short_fields": 144,
+  "remaining_targeted_fields": {
+    "com.dat": 0,
+    "magic.dat": 0,
+    "skill.dat": 0,
+    "mapinfo.dat": 0
+  },
+  "script_label": 1,
+  "members": {
+    "PSP_GAME/SYSDIR/EBOOT.BIN": [
+      3913104,
+      3913104
+    ],
+    "PSP_GAME/USRDIR/START_JP.LZS": [
+      5148801,
+      5207939
+    ],
+    "PSP_GAME/USRDIR/SCRIPTPACK.DAT": [
+      3833898,
+      3833898
+    ]
+  },
+  "iso_growth_bytes": 57344,
+  "unchanged_START_members": 32,
+  "unchanged_ISO_members": 20,
+  "edits": [
+    {
+      "resource": "com.dat",
+      "index": 57,
+      "offset": 14623,
+      "capacity": 56,
+      "old_bytes": 38,
+      "new_bytes": 49,
+      "adapted": false,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "com.dat",
+      "index": 58,
+      "offset": 14856,
+      "capacity": 22,
+      "old_bytes": 14,
+      "new_bytes": 19,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "com.dat",
+      "index": 62,
+      "offset": 15880,
+      "capacity": 22,
+      "old_bytes": 12,
+      "new_bytes": 20,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "com.dat",
+      "index": 68,
+      "offset": 17416,
+      "capacity": 22,
+      "old_bytes": 12,
+      "new_bytes": 17,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "com.dat",
+      "index": 71,
+      "offset": 18207,
+      "capacity": 56,
+      "old_bytes": 32,
+      "new_bytes": 50,
+      "adapted": false,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 8,
+      "offset": 2074,
+      "capacity": 22,
+      "old_bytes": 10,
+      "new_bytes": 15,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 9,
+      "offset": 2330,
+      "capacity": 22,
+      "old_bytes": 10,
+      "new_bytes": 16,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 10,
+      "offset": 2586,
+      "capacity": 22,
+      "old_bytes": 10,
+      "new_bytes": 19,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 11,
+      "offset": 2842,
+      "capacity": 22,
+      "old_bytes": 10,
+      "new_bytes": 15,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 12,
+      "offset": 3098,
+      "capacity": 22,
+      "old_bytes": 10,
+      "new_bytes": 17,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 13,
+      "offset": 3354,
+      "capacity": 22,
+      "old_bytes": 10,
+      "new_bytes": 15,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 14,
+      "offset": 3610,
+      "capacity": 22,
+      "old_bytes": 10,
+      "new_bytes": 17,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 21,
+      "offset": 5425,
+      "capacity": 56,
+      "old_bytes": 30,
+      "new_bytes": 53,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 22,
+      "offset": 5681,
+      "capacity": 56,
+      "old_bytes": 38,
+      "new_bytes": 43,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 23,
+      "offset": 5937,
+      "capacity": 56,
+      "old_bytes": 38,
+      "new_bytes": 53,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 24,
+      "offset": 6193,
+      "capacity": 56,
+      "old_bytes": 44,
+      "new_bytes": 45,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 25,
+      "offset": 6449,
+      "capacity": 56,
+      "old_bytes": 42,
+      "new_bytes": 47,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 26,
+      "offset": 6705,
+      "capacity": 56,
+      "old_bytes": 42,
+      "new_bytes": 53,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 30,
+      "offset": 7729,
+      "capacity": 56,
+      "old_bytes": 38,
+      "new_bytes": 52,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 33,
+      "offset": 8497,
+      "capacity": 56,
+      "old_bytes": 30,
+      "new_bytes": 46,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 34,
+      "offset": 8753,
+      "capacity": 56,
+      "old_bytes": 34,
+      "new_bytes": 40,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 35,
+      "offset": 9009,
+      "capacity": 56,
+      "old_bytes": 36,
+      "new_bytes": 39,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 38,
+      "offset": 9777,
+      "capacity": 56,
+      "old_bytes": 38,
+      "new_bytes": 48,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 45,
+      "offset": 11569,
+      "capacity": 56,
+      "old_bytes": 30,
+      "new_bytes": 46,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 46,
+      "offset": 11825,
+      "capacity": 56,
+      "old_bytes": 34,
+      "new_bytes": 40,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 47,
+      "offset": 12081,
+      "capacity": 56,
+      "old_bytes": 36,
+      "new_bytes": 39,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 48,
+      "offset": 12337,
+      "capacity": 56,
+      "old_bytes": 30,
+      "new_bytes": 47,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 49,
+      "offset": 12593,
+      "capacity": 56,
+      "old_bytes": 44,
+      "new_bytes": 45,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 50,
+      "offset": 12849,
+      "capacity": 56,
+      "old_bytes": 40,
+      "new_bytes": 45,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 51,
+      "offset": 13105,
+      "capacity": 56,
+      "old_bytes": 36,
+      "new_bytes": 45,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 52,
+      "offset": 13361,
+      "capacity": 56,
+      "old_bytes": 38,
+      "new_bytes": 47,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 54,
+      "offset": 13873,
+      "capacity": 56,
+      "old_bytes": 42,
+      "new_bytes": 48,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 60,
+      "offset": 15409,
+      "capacity": 56,
+      "old_bytes": 38,
+      "new_bytes": 48,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 61,
+      "offset": 15665,
+      "capacity": 56,
+      "old_bytes": 34,
+      "new_bytes": 44,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 62,
+      "offset": 15921,
+      "capacity": 56,
+      "old_bytes": 26,
+      "new_bytes": 49,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 63,
+      "offset": 16177,
+      "capacity": 56,
+      "old_bytes": 42,
+      "new_bytes": 46,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 67,
+      "offset": 17178,
+      "capacity": 22,
+      "old_bytes": 16,
+      "new_bytes": 18,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 68,
+      "offset": 17434,
+      "capacity": 22,
+      "old_bytes": 16,
+      "new_bytes": 18,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 69,
+      "offset": 17713,
+      "capacity": 56,
+      "old_bytes": 44,
+      "new_bytes": 45,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 70,
+      "offset": 17969,
+      "capacity": 56,
+      "old_bytes": 42,
+      "new_bytes": 43,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 71,
+      "offset": 18225,
+      "capacity": 56,
+      "old_bytes": 44,
+      "new_bytes": 48,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 76,
+      "offset": 19505,
+      "capacity": 56,
+      "old_bytes": 44,
+      "new_bytes": 49,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 79,
+      "offset": 20273,
+      "capacity": 56,
+      "old_bytes": 36,
+      "new_bytes": 43,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 80,
+      "offset": 20529,
+      "capacity": 56,
+      "old_bytes": 30,
+      "new_bytes": 45,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 81,
+      "offset": 20785,
+      "capacity": 56,
+      "old_bytes": 46,
+      "new_bytes": 51,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 86,
+      "offset": 22065,
+      "capacity": 56,
+      "old_bytes": 34,
+      "new_bytes": 45,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 89,
+      "offset": 22833,
+      "capacity": 56,
+      "old_bytes": 36,
+      "new_bytes": 39,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 90,
+      "offset": 23089,
+      "capacity": 56,
+      "old_bytes": 32,
+      "new_bytes": 42,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 91,
+      "offset": 23345,
+      "capacity": 56,
+      "old_bytes": 38,
+      "new_bytes": 45,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 92,
+      "offset": 23601,
+      "capacity": 56,
+      "old_bytes": 44,
+      "new_bytes": 47,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 93,
+      "offset": 23857,
+      "capacity": 56,
+      "old_bytes": 38,
+      "new_bytes": 43,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 94,
+      "offset": 24113,
+      "capacity": 56,
+      "old_bytes": 46,
+      "new_bytes": 46,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 97,
+      "offset": 24881,
+      "capacity": 56,
+      "old_bytes": 32,
+      "new_bytes": 37,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 99,
+      "offset": 25393,
+      "capacity": 56,
+      "old_bytes": 32,
+      "new_bytes": 54,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 100,
+      "offset": 25626,
+      "capacity": 22,
+      "old_bytes": 10,
+      "new_bytes": 21,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 100,
+      "offset": 25649,
+      "capacity": 56,
+      "old_bytes": 30,
+      "new_bytes": 47,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 101,
+      "offset": 25882,
+      "capacity": 22,
+      "old_bytes": 10,
+      "new_bytes": 18,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 101,
+      "offset": 25905,
+      "capacity": 56,
+      "old_bytes": 30,
+      "new_bytes": 45,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 102,
+      "offset": 26161,
+      "capacity": 56,
+      "old_bytes": 38,
+      "new_bytes": 50,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 104,
+      "offset": 26673,
+      "capacity": 56,
+      "old_bytes": 38,
+      "new_bytes": 42,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 110,
+      "offset": 28209,
+      "capacity": 56,
+      "old_bytes": 34,
+      "new_bytes": 52,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 111,
+      "offset": 28442,
+      "capacity": 22,
+      "old_bytes": 14,
+      "new_bytes": 19,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 112,
+      "offset": 28698,
+      "capacity": 22,
+      "old_bytes": 12,
+      "new_bytes": 14,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 112,
+      "offset": 28721,
+      "capacity": 56,
+      "old_bytes": 36,
+      "new_bytes": 50,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 114,
+      "offset": 29233,
+      "capacity": 56,
+      "old_bytes": 44,
+      "new_bytes": 45,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 115,
+      "offset": 29489,
+      "capacity": 56,
+      "old_bytes": 42,
+      "new_bytes": 43,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 116,
+      "offset": 29745,
+      "capacity": 56,
+      "old_bytes": 46,
+      "new_bytes": 53,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 117,
+      "offset": 30001,
+      "capacity": 56,
+      "old_bytes": 44,
+      "new_bytes": 52,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 118,
+      "offset": 30257,
+      "capacity": 56,
+      "old_bytes": 46,
+      "new_bytes": 45,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 119,
+      "offset": 30513,
+      "capacity": 56,
+      "old_bytes": 48,
+      "new_bytes": 49,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 120,
+      "offset": 30746,
+      "capacity": 22,
+      "old_bytes": 18,
+      "new_bytes": 18,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 125,
+      "offset": 32049,
+      "capacity": 56,
+      "old_bytes": 36,
+      "new_bytes": 48,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 129,
+      "offset": 33073,
+      "capacity": 56,
+      "old_bytes": 38,
+      "new_bytes": 40,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 130,
+      "offset": 33329,
+      "capacity": 56,
+      "old_bytes": 38,
+      "new_bytes": 47,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 131,
+      "offset": 33585,
+      "capacity": 56,
+      "old_bytes": 32,
+      "new_bytes": 50,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 134,
+      "offset": 34353,
+      "capacity": 56,
+      "old_bytes": 30,
+      "new_bytes": 47,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 136,
+      "offset": 34865,
+      "capacity": 56,
+      "old_bytes": 44,
+      "new_bytes": 49,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 140,
+      "offset": 35889,
+      "capacity": 56,
+      "old_bytes": 38,
+      "new_bytes": 48,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 141,
+      "offset": 36145,
+      "capacity": 56,
+      "old_bytes": 32,
+      "new_bytes": 47,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 142,
+      "offset": 36401,
+      "capacity": 56,
+      "old_bytes": 48,
+      "new_bytes": 49,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 143,
+      "offset": 36657,
+      "capacity": 56,
+      "old_bytes": 44,
+      "new_bytes": 53,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 145,
+      "offset": 37169,
+      "capacity": 56,
+      "old_bytes": 40,
+      "new_bytes": 46,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 147,
+      "offset": 37681,
+      "capacity": 56,
+      "old_bytes": 36,
+      "new_bytes": 52,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 149,
+      "offset": 38193,
+      "capacity": 56,
+      "old_bytes": 46,
+      "new_bytes": 45,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 150,
+      "offset": 38449,
+      "capacity": 56,
+      "old_bytes": 32,
+      "new_bytes": 45,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 151,
+      "offset": 38705,
+      "capacity": 56,
+      "old_bytes": 40,
+      "new_bytes": 51,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 153,
+      "offset": 39217,
+      "capacity": 56,
+      "old_bytes": 48,
+      "new_bytes": 47,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 157,
+      "offset": 40241,
+      "capacity": 56,
+      "old_bytes": 26,
+      "new_bytes": 35,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 159,
+      "offset": 40753,
+      "capacity": 56,
+      "old_bytes": 40,
+      "new_bytes": 46,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 160,
+      "offset": 41009,
+      "capacity": 56,
+      "old_bytes": 40,
+      "new_bytes": 39,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 162,
+      "offset": 41521,
+      "capacity": 56,
+      "old_bytes": 46,
+      "new_bytes": 45,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 165,
+      "offset": 42289,
+      "capacity": 56,
+      "old_bytes": 40,
+      "new_bytes": 43,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 168,
+      "offset": 43057,
+      "capacity": 56,
+      "old_bytes": 38,
+      "new_bytes": 47,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 169,
+      "offset": 43313,
+      "capacity": 56,
+      "old_bytes": 34,
+      "new_bytes": 45,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 173,
+      "offset": 44337,
+      "capacity": 56,
+      "old_bytes": 42,
+      "new_bytes": 49,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 177,
+      "offset": 45361,
+      "capacity": 56,
+      "old_bytes": 42,
+      "new_bytes": 49,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 178,
+      "offset": 45617,
+      "capacity": 56,
+      "old_bytes": 40,
+      "new_bytes": 46,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 179,
+      "offset": 45873,
+      "capacity": 56,
+      "old_bytes": 44,
+      "new_bytes": 50,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 180,
+      "offset": 46129,
+      "capacity": 56,
+      "old_bytes": 38,
+      "new_bytes": 52,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 181,
+      "offset": 46385,
+      "capacity": 56,
+      "old_bytes": 44,
+      "new_bytes": 50,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 192,
+      "offset": 49201,
+      "capacity": 56,
+      "old_bytes": 38,
+      "new_bytes": 39,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 193,
+      "offset": 49457,
+      "capacity": 56,
+      "old_bytes": 44,
+      "new_bytes": 46,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 194,
+      "offset": 49713,
+      "capacity": 56,
+      "old_bytes": 32,
+      "new_bytes": 48,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 195,
+      "offset": 49969,
+      "capacity": 56,
+      "old_bytes": 38,
+      "new_bytes": 49,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 196,
+      "offset": 50225,
+      "capacity": 56,
+      "old_bytes": 38,
+      "new_bytes": 49,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 199,
+      "offset": 50993,
+      "capacity": 56,
+      "old_bytes": 42,
+      "new_bytes": 47,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 207,
+      "offset": 53041,
+      "capacity": 56,
+      "old_bytes": 32,
+      "new_bytes": 50,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 225,
+      "offset": 57649,
+      "capacity": 56,
+      "old_bytes": 36,
+      "new_bytes": 48,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 226,
+      "offset": 57905,
+      "capacity": 56,
+      "old_bytes": 40,
+      "new_bytes": 50,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 227,
+      "offset": 58138,
+      "capacity": 22,
+      "old_bytes": 18,
+      "new_bytes": 20,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 279,
+      "offset": 71473,
+      "capacity": 56,
+      "old_bytes": 34,
+      "new_bytes": 53,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 280,
+      "offset": 71729,
+      "capacity": 56,
+      "old_bytes": 46,
+      "new_bytes": 49,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 281,
+      "offset": 71985,
+      "capacity": 56,
+      "old_bytes": 30,
+      "new_bytes": 45,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 290,
+      "offset": 74266,
+      "capacity": 22,
+      "old_bytes": 14,
+      "new_bytes": 18,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 290,
+      "offset": 74289,
+      "capacity": 56,
+      "old_bytes": 48,
+      "new_bytes": 50,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 298,
+      "offset": 76337,
+      "capacity": 56,
+      "old_bytes": 30,
+      "new_bytes": 53,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 299,
+      "offset": 76593,
+      "capacity": 56,
+      "old_bytes": 38,
+      "new_bytes": 43,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 302,
+      "offset": 77361,
+      "capacity": 56,
+      "old_bytes": 42,
+      "new_bytes": 47,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 303,
+      "offset": 77617,
+      "capacity": 56,
+      "old_bytes": 42,
+      "new_bytes": 53,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 308,
+      "offset": 78897,
+      "capacity": 56,
+      "old_bytes": 30,
+      "new_bytes": 53,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 309,
+      "offset": 79153,
+      "capacity": 56,
+      "old_bytes": 38,
+      "new_bytes": 43,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 311,
+      "offset": 79665,
+      "capacity": 56,
+      "old_bytes": 44,
+      "new_bytes": 45,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 312,
+      "offset": 79921,
+      "capacity": 56,
+      "old_bytes": 42,
+      "new_bytes": 47,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "magic.dat",
+      "index": 313,
+      "offset": 80177,
+      "capacity": 56,
+      "old_bytes": 42,
+      "new_bytes": 53,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "skill.dat",
+      "index": 31,
+      "offset": 3992,
+      "capacity": 20,
+      "old_bytes": 8,
+      "new_bytes": 14,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "skill.dat",
+      "index": 39,
+      "offset": 5016,
+      "capacity": 20,
+      "old_bytes": 10,
+      "new_bytes": 16,
+      "adapted": false,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "skill.dat",
+      "index": 40,
+      "offset": 5144,
+      "capacity": 20,
+      "old_bytes": 6,
+      "new_bytes": 14,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "skill.dat",
+      "index": 41,
+      "offset": 5272,
+      "capacity": 20,
+      "old_bytes": 12,
+      "new_bytes": 14,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "skill.dat",
+      "index": 47,
+      "offset": 6040,
+      "capacity": 20,
+      "old_bytes": 10,
+      "new_bytes": 17,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "skill.dat",
+      "index": 54,
+      "offset": 6936,
+      "capacity": 20,
+      "old_bytes": 12,
+      "new_bytes": 17,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "skill.dat",
+      "index": 55,
+      "offset": 7064,
+      "capacity": 20,
+      "old_bytes": 12,
+      "new_bytes": 17,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "skill.dat",
+      "index": 56,
+      "offset": 7192,
+      "capacity": 20,
+      "old_bytes": 12,
+      "new_bytes": 17,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "skill.dat",
+      "index": 57,
+      "offset": 7320,
+      "capacity": 20,
+      "old_bytes": 12,
+      "new_bytes": 17,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "skill.dat",
+      "index": 58,
+      "offset": 7448,
+      "capacity": 20,
+      "old_bytes": 12,
+      "new_bytes": 17,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "skill.dat",
+      "index": 59,
+      "offset": 7576,
+      "capacity": 20,
+      "old_bytes": 12,
+      "new_bytes": 17,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "skill.dat",
+      "index": 60,
+      "offset": 7704,
+      "capacity": 20,
+      "old_bytes": 12,
+      "new_bytes": 17,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "skill.dat",
+      "index": 61,
+      "offset": 7832,
+      "capacity": 20,
+      "old_bytes": 12,
+      "new_bytes": 17,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "skill.dat",
+      "index": 62,
+      "offset": 7960,
+      "capacity": 20,
+      "old_bytes": 14,
+      "new_bytes": 18,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "skill.dat",
+      "index": 63,
+      "offset": 8088,
+      "capacity": 20,
+      "old_bytes": 14,
+      "new_bytes": 18,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "skill.dat",
+      "index": 64,
+      "offset": 8216,
+      "capacity": 20,
+      "old_bytes": 14,
+      "new_bytes": 18,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "skill.dat",
+      "index": 65,
+      "offset": 8344,
+      "capacity": 20,
+      "old_bytes": 14,
+      "new_bytes": 18,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "skill.dat",
+      "index": 66,
+      "offset": 8472,
+      "capacity": 20,
+      "old_bytes": 14,
+      "new_bytes": 18,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "skill.dat",
+      "index": 67,
+      "offset": 8600,
+      "capacity": 20,
+      "old_bytes": 14,
+      "new_bytes": 18,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "skill.dat",
+      "index": 68,
+      "offset": 8728,
+      "capacity": 20,
+      "old_bytes": 14,
+      "new_bytes": 18,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "skill.dat",
+      "index": 69,
+      "offset": 8856,
+      "capacity": 20,
+      "old_bytes": 14,
+      "new_bytes": 18,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "skill.dat",
+      "index": 70,
+      "offset": 8984,
+      "capacity": 20,
+      "old_bytes": 14,
+      "new_bytes": 18,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "skill.dat",
+      "index": 71,
+      "offset": 9112,
+      "capacity": 20,
+      "old_bytes": 16,
+      "new_bytes": 19,
+      "adapted": true,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "mapinfo.dat",
+      "index": 57,
+      "offset": 7316,
+      "capacity": 83,
+      "old_bytes": 12,
+      "new_bytes": 29,
+      "adapted": false,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "mapinfo.dat",
+      "index": 103,
+      "offset": 13204,
+      "capacity": 83,
+      "old_bytes": 16,
+      "new_bytes": 28,
+      "adapted": false,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "mapinfo.dat",
+      "index": 110,
+      "offset": 14100,
+      "capacity": 83,
+      "old_bytes": 12,
+      "new_bytes": 28,
+      "adapted": false,
+      "extended_unchanged": true
+    },
+    {
+      "resource": "mapinfo.dat",
+      "index": 111,
+      "offset": 14228,
+      "capacity": 83,
+      "old_bytes": 12,
+      "new_bytes": 28,
+      "adapted": false,
+      "extended_unchanged": true
+    }
+  ],
+  "labels": [
+    [
+      764558,
+      30,
+      "map"
+    ],
+    [
+      764678,
+      30,
+      "map"
+    ],
+    [
+      764718,
+      30,
+      "map"
+    ],
+    [
+      764758,
+      30,
+      "map"
+    ],
+    [
+      764798,
+      30,
+      "map"
+    ],
+    [
+      764838,
+      30,
+      "map"
+    ],
+    [
+      764878,
+      30,
+      "map"
+    ],
+    [
+      764918,
+      30,
+      "map"
+    ],
+    [
+      764958,
+      30,
+      "map"
+    ],
+    [
+      765078,
+      30,
+      "map"
+    ],
+    [
+      765118,
+      30,
+      "map"
+    ],
+    [
+      765198,
+      30,
+      "map"
+    ],
+    [
+      765238,
+      30,
+      "map"
+    ],
+    [
+      765278,
+      30,
+      "map"
+    ],
+    [
+      765318,
+      30,
+      "map"
+    ],
+    [
+      765358,
+      30,
+      "map"
+    ],
+    [
+      765438,
+      30,
+      "map"
+    ],
+    [
+      765478,
+      30,
+      "map"
+    ],
+    [
+      765518,
+      30,
+      "map"
+    ],
+    [
+      765558,
+      30,
+      "map"
+    ],
+    [
+      765598,
+      30,
+      "map"
+    ],
+    [
+      765678,
+      30,
+      "map"
+    ],
+    [
+      765718,
+      30,
+      "map"
+    ],
+    [
+      765758,
+      30,
+      "map"
+    ],
+    [
+      765798,
+      30,
+      "map"
+    ],
+    [
+      765838,
+      30,
+      "map"
+    ],
+    [
+      765878,
+      30,
+      "map"
+    ],
+    [
+      709808,
+      64,
+      "music"
+    ],
+    [
+      709872,
+      64,
+      "music"
+    ],
+    [
+      709936,
+      64,
+      "music"
+    ],
+    [
+      710000,
+      64,
+      "music"
+    ],
+    [
+      710064,
+      64,
+      "music"
+    ],
+    [
+      710128,
+      64,
+      "music"
+    ],
+    [
+      710192,
+      64,
+      "music"
+    ],
+    [
+      710256,
+      64,
+      "music"
+    ],
+    [
+      710320,
+      64,
+      "music"
+    ],
+    [
+      710384,
+      64,
+      "music"
+    ],
+    [
+      710448,
+      64,
+      "music"
+    ],
+    [
+      710512,
+      64,
+      "music"
+    ],
+    [
+      710576,
+      64,
+      "music"
+    ],
+    [
+      710640,
+      64,
+      "music"
+    ],
+    [
+      710704,
+      64,
+      "music"
+    ],
+    [
+      710768,
+      64,
+      "music"
+    ],
+    [
+      710832,
+      64,
+      "music"
+    ],
+    [
+      710896,
+      64,
+      "music"
+    ],
+    [
+      710960,
+      64,
+      "music"
+    ],
+    [
+      711024,
+      64,
+      "music"
+    ],
+    [
+      711088,
+      64,
+      "music"
+    ],
+    [
+      711152,
+      64,
+      "music"
+    ],
+    [
+      711216,
+      64,
+      "music"
+    ],
+    [
+      711280,
+      64,
+      "music"
+    ],
+    [
+      711344,
+      64,
+      "music"
+    ],
+    [
+      711408,
+      64,
+      "music"
+    ],
+    [
+      711472,
+      64,
+      "music"
+    ],
+    [
+      711536,
+      64,
+      "music"
+    ],
+    [
+      711600,
+      64,
+      "music"
+    ],
+    [
+      711664,
+      64,
+      "music"
+    ],
+    [
+      711728,
+      64,
+      "music"
+    ],
+    [
+      711792,
+      64,
+      "music"
+    ],
+    [
+      780732,
+      53,
+      "name heading"
+    ],
+    [
+      780785,
+      53,
+      "name heading"
+    ],
+    [
+      780838,
+      53,
+      "name heading"
+    ],
+    [
+      780891,
+      53,
+      "name heading"
+    ],
+    [
+      780944,
+      53,
+      "name heading"
+    ],
+    [
+      780997,
+      53,
+      "name heading"
+    ],
+    [
+      781050,
+      53,
+      "name heading"
+    ],
+    [
+      781103,
+      53,
+      "name heading"
+    ],
+    [
+      781156,
+      53,
+      "name heading"
+    ],
+    [
+      781209,
+      53,
+      "name heading"
+    ],
+    [
+      781262,
+      53,
+      "name heading"
+    ],
+    [
+      781315,
+      53,
+      "name heading"
+    ],
+    [
+      781368,
+      53,
+      "name heading"
+    ],
+    [
+      781421,
+      53,
+      "name heading"
+    ],
+    [
+      781474,
+      53,
+      "name heading"
+    ],
+    [
+      781527,
+      53,
+      "name heading"
+    ],
+    [
+      781580,
+      53,
+      "name heading"
+    ],
+    [
+      781633,
+      53,
+      "name heading"
+    ],
+    [
+      781686,
+      53,
+      "name heading"
+    ],
+    [
+      781739,
+      53,
+      "name heading"
+    ],
+    [
+      781792,
+      53,
+      "name heading"
+    ],
+    [
+      781845,
+      53,
+      "name heading"
+    ],
+    [
+      781898,
+      53,
+      "name heading"
+    ],
+    [
+      781951,
+      53,
+      "name heading"
+    ],
+    [
+      782004,
+      53,
+      "name heading"
+    ],
+    [
+      782057,
+      53,
+      "name heading"
+    ],
+    [
+      782110,
+      53,
+      "name heading"
+    ],
+    [
+      782163,
+      53,
+      "name heading"
+    ],
+    [
+      782216,
+      53,
+      "name heading"
+    ],
+    [
+      782269,
+      53,
+      "name heading"
+    ],
+    [
+      782322,
+      53,
+      "name heading"
+    ],
+    [
+      782375,
+      53,
+      "name heading"
+    ],
+    [
+      782428,
+      53,
+      "name heading"
+    ],
+    [
+      782481,
+      53,
+      "name heading"
+    ],
+    [
+      782534,
+      53,
+      "name heading"
+    ],
+    [
+      782587,
+      53,
+      "name heading"
+    ],
+    [
+      782640,
+      53,
+      "name heading"
+    ],
+    [
+      782693,
+      53,
+      "name heading"
+    ],
+    [
+      782746,
+      53,
+      "name heading"
+    ],
+    [
+      782799,
+      53,
+      "name heading"
+    ],
+    [
+      782852,
+      53,
+      "name heading"
+    ],
+    [
+      782905,
+      53,
+      "name heading"
+    ],
+    [
+      782958,
+      53,
+      "name heading"
+    ],
+    [
+      783011,
+      53,
+      "name heading"
+    ],
+    [
+      783064,
+      53,
+      "name heading"
+    ],
+    [
+      783117,
+      53,
+      "name heading"
+    ],
+    [
+      783170,
+      53,
+      "name heading"
+    ],
+    [
+      783223,
+      53,
+      "name heading"
+    ],
+    [
+      783276,
+      53,
+      "name heading"
+    ],
+    [
+      783329,
+      53,
+      "name heading"
+    ],
+    [
+      783382,
+      53,
+      "name heading"
+    ],
+    [
+      783435,
+      53,
+      "name heading"
+    ],
+    [
+      783488,
+      53,
+      "name heading"
+    ],
+    [
+      783541,
+      53,
+      "name heading"
+    ],
+    [
+      784280,
+      15,
+      "status"
+    ],
+    [
+      784296,
+      15,
+      "status"
+    ],
+    [
+      858164,
+      48,
+      "save"
+    ],
+    [
+      858212,
+      40,
+      "save"
+    ],
+    [
+      858252,
+      40,
+      "save"
+    ],
+    [
+      858292,
+      32,
+      "save"
+    ],
+    [
+      858324,
+      48,
+      "save"
+    ],
+    [
+      858372,
+      32,
+      "save"
+    ],
+    [
+      858404,
+      48,
+      "save"
+    ],
+    [
+      858452,
+      36,
+      "save"
+    ],
+    [
+      858488,
+      32,
+      "save"
+    ],
+    [
+      858520,
+      48,
+      "save"
+    ],
+    [
+      858568,
+      36,
+      "save"
+    ],
+    [
+      858604,
+      40,
+      "save"
+    ],
+    [
+      858644,
+      28,
+      "save"
+    ],
+    [
+      858672,
+      28,
+      "save"
+    ],
+    [
+      858700,
+      24,
+      "save"
+    ],
+    [
+      858724,
+      28,
+      "save"
+    ],
+    [
+      858752,
+      24,
+      "save"
+    ],
+    [
+      858776,
+      20,
+      "save"
+    ],
+    [
+      858796,
+      24,
+      "save"
+    ],
+    [
+      858820,
+      20,
+      "save"
+    ],
+    [
+      858840,
+      44,
+      "save"
+    ],
+    [
+      858884,
+      44,
+      "save"
+    ],
+    [
+      858928,
+      24,
+      "save"
+    ],
+    [
+      858952,
+      40,
+      "save"
+    ],
+    [
+      858992,
+      52,
+      "save"
+    ],
+    [
+      859044,
+      60,
+      "save"
+    ]
+  ],
+  "runtime_verified": false,
+  "release_allowed": false,
+  "source_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+  "patch_sha256": "4a8d3e96d8970f130c814d8b3c40332b5fa85fac1d453de91b05aa07ea3a46e0",
+  "patch_bytes": 36591614,
+  "independent_vcdiff_windows": 1650,
+  "independent_vcdiff_sha_match": true,
+  "eboot_delta_bytes": 2848,
+  "post_audit": {
+    "talk": {
+      "talk00.dat": {
+        "records": 2370,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk06_jp.dat": {
+        "records": 3794,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk10_jp.dat": {
+        "records": 3630,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk09_jp.dat": {
+        "records": 3172,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk08_jp.dat": {
+        "records": 3172,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk17_jp.dat": {
+        "records": 1733,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk05_jp.dat": {
+        "records": 4031,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk18_jp.dat": {
+        "records": 2084,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk07_jp.dat": {
+        "records": 3144,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk11_jp.dat": {
+        "records": 4005,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk02_jp.dat": {
+        "records": 3669,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk15_jp.dat": {
+        "records": 1674,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk03_jp.dat": {
+        "records": 4025,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk16_jp.dat": {
+        "records": 1821,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk04_jp.dat": {
+        "records": 3585,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk12_jp.dat": {
+        "records": 3687,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk01_jp.dat": {
+        "records": 3717,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      }
+    },
+    "script_0x32": {
+      "script00.dat": {
+        "counts": {
+          "candidate_records": 18,
+          "latin": 18,
+          "trailing_space": 4
+        },
+        "japanese_or_mixed": 0
+      },
+      "script02.dat": {
+        "counts": {
+          "candidate_records": 45,
+          "latin": 45,
+          "trailing_space": 12
+        },
+        "japanese_or_mixed": 0
+      },
+      "script11.dat": {
+        "counts": {
+          "candidate_records": 1,
+          "latin": 1,
+          "trailing_space": 0
+        },
+        "japanese_or_mixed": 0
+      },
+      "script06.dat": {
+        "counts": {
+          "candidate_records": 32,
+          "latin": 32,
+          "trailing_space": 4
+        },
+        "japanese_or_mixed": 0
+      },
+      "script17.dat": {
+        "counts": {
+          "candidate_records": 9,
+          "latin": 9,
+          "trailing_space": 0
+        },
+        "japanese_or_mixed": 0
+      },
+      "script16.dat": {
+        "counts": {
+          "candidate_records": 22,
+          "latin": 22,
+          "trailing_space": 5
+        },
+        "japanese_or_mixed": 0
+      },
+      "script12.dat": {
+        "counts": {
+          "candidate_records": 56,
+          "latin": 56,
+          "trailing_space": 12
+        },
+        "japanese_or_mixed": 0
+      },
+      "script07.dat": {
+        "counts": {
+          "candidate_records": 7,
+          "latin": 7,
+          "trailing_space": 4
+        },
+        "japanese_or_mixed": 0
+      },
+      "script10.dat": {
+        "counts": {
+          "candidate_records": 16,
+          "latin": 16,
+          "trailing_space": 5
+        },
+        "japanese_or_mixed": 0
+      },
+      "script04.dat": {
+        "counts": {
+          "candidate_records": 2,
+          "latin": 2,
+          "trailing_space": 0
+        },
+        "japanese_or_mixed": 0
+      },
+      "script15.dat": {
+        "counts": {
+          "candidate_records": 8,
+          "latin": 8,
+          "trailing_space": 2
+        },
+        "japanese_or_mixed": 0
+      },
+      "script03.dat": {
+        "counts": {
+          "candidate_records": 8,
+          "latin": 8,
+          "trailing_space": 0
+        },
+        "japanese_or_mixed": 0
+      },
+      "script18.dat": {
+        "counts": {
+          "candidate_records": 102,
+          "latin": 102,
+          "trailing_space": 25
+        },
+        "japanese_or_mixed": 0
+      },
+      "script09.dat": {
+        "counts": {
+          "candidate_records": 9,
+          "latin": 9,
+          "trailing_space": 4
+        },
+        "japanese_or_mixed": 0
+      },
+      "script01.dat": {
+        "counts": {
+          "candidate_records": 57,
+          "latin": 57,
+          "trailing_space": 15
+        },
+        "japanese_or_mixed": 0
+      },
+      "script05.dat": {
+        "counts": {
+          "candidate_records": 15,
+          "latin": 15,
+          "trailing_space": 6
+        },
+        "japanese_or_mixed": 0
+      },
+      "script08.dat": {
+        "counts": {},
+        "japanese_or_mixed": 0
+      }
+    },
+    "fixed_table_heuristic": {
+      "attach.dat": 0,
+      "char.dat": 0,
+      "com.dat": 0,
+      "kis.dat": 0,
+      "magic.dat": 0,
+      "mapinfo.dat": 0,
+      "name.dat": 0,
+      "ritem.dat": 0,
+      "skill.dat": 0,
+      "takara.dat": 0
+    },
+    "eboot_prose_heuristic": 0,
+    "name_input_alphabet_runs": 54,
+    "name_input_data_preserved": true,
+    "selector_P32AN_preserved": true,
+    "scope": "structural TALK, documented SCRIPT anchor, ten fixed tables heuristic >=3 CP932 pairs, .data heuristic; not full game, graphics or runtime",
+    "remaining_risks": [
+      "unclassified SCRIPT opcodes",
+      "short/encrypted/compressed graphical text beyond inspected fields",
+      "other width and scale call sites",
+      "live PSP/PPSSPP validation",
+      "optional Japanese input glyph grids"
+    ]
+  }
+}
