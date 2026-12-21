@@ -1,0 +1,1196 @@
+{
+  "version": "P32AT experimental",
+  "base_sha256": "970ea83dd80cea8560c7d36e09b916027a4f425786f833109ac3dcdb9f589669",
+  "target_sha256": "b9b16c183986f9aeac1939e9d0c49104727230369e0754179161bf0e3afaa293",
+  "metrics": {
+    "distinct_glyph_ids": 118,
+    "ordered_pairs": 13924,
+    "changed_pairs": 6163,
+    "reference_bbox_gap_px": 0,
+    "advances": [
+      {
+        "char": "á",
+        "code": "f040",
+        "before": 9,
+        "after": 8
+      },
+      {
+        "char": "é",
+        "code": "f041",
+        "before": 9,
+        "after": 8
+      },
+      {
+        "char": "ó",
+        "code": "f043",
+        "before": 9,
+        "after": 8
+      }
+    ]
+  },
+  "center": {
+    "cpu_cases": 2124,
+    "helper_offset": 3912884,
+    "selector_unchanged": true,
+    "title_widths": [
+      38,
+      41,
+      59
+    ],
+    "title_frame": 75,
+    "options_header_x": 337
+  },
+  "hud": {
+    "labels": [
+      {
+        "label": "Nv",
+        "rect": [
+          0,
+          130,
+          28,
+          9
+        ],
+        "ink": [
+          0,
+          0,
+          25,
+          9
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Pv",
+        "rect": [
+          0,
+          140,
+          28,
+          9
+        ],
+        "ink": [
+          0,
+          0,
+          25,
+          9
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Pe",
+        "rect": [
+          0,
+          150,
+          28,
+          9
+        ],
+        "ink": [
+          0,
+          0,
+          21,
+          9
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Atq",
+        "rect": [
+          0,
+          160,
+          32,
+          9
+        ],
+        "ink": [
+          0,
+          0,
+          29,
+          9
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Pre",
+        "rect": [
+          0,
+          180,
+          32,
+          9
+        ],
+        "ink": [
+          0,
+          0,
+          27,
+          9
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Sig.",
+        "rect": [
+          0,
+          200,
+          43,
+          9
+        ],
+        "ink": [
+          0,
+          0,
+          29,
+          9
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Sal",
+        "rect": [
+          48,
+          140,
+          34,
+          9
+        ],
+        "ink": [
+          0,
+          0,
+          23,
+          9
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Vel",
+        "rect": [
+          48,
+          170,
+          32,
+          9
+        ],
+        "ink": [
+          0,
+          0,
+          24,
+          9
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Pot",
+        "rect": [
+          88,
+          130,
+          43,
+          9
+        ],
+        "ink": [
+          0,
+          0,
+          30,
+          9
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Lon",
+        "rect": [
+          88,
+          140,
+          43,
+          9
+        ],
+        "ink": [
+          0,
+          0,
+          27,
+          9
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Tam",
+        "rect": [
+          88,
+          150,
+          43,
+          9
+        ],
+        "ink": [
+          0,
+          1,
+          33,
+          9
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Pto.",
+        "rect": [
+          88,
+          160,
+          43,
+          9
+        ],
+        "ink": [
+          0,
+          0,
+          33,
+          9
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Nv +",
+        "rect": [
+          140,
+          130,
+          70,
+          9
+        ],
+        "ink": [
+          0,
+          0,
+          36,
+          9
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Pv +",
+        "rect": [
+          140,
+          140,
+          70,
+          9
+        ],
+        "ink": [
+          0,
+          0,
+          36,
+          9
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Pe +",
+        "rect": [
+          140,
+          150,
+          70,
+          9
+        ],
+        "ink": [
+          0,
+          0,
+          32,
+          9
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Atq +",
+        "rect": [
+          140,
+          160,
+          70,
+          9
+        ],
+        "ink": [
+          0,
+          0,
+          40,
+          9
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Def +",
+        "rect": [
+          140,
+          170,
+          70,
+          9
+        ],
+        "ink": [
+          0,
+          0,
+          39,
+          9
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Int +",
+        "rect": [
+          140,
+          180,
+          70,
+          9
+        ],
+        "ink": [
+          0,
+          0,
+          40,
+          9
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Vel +",
+        "rect": [
+          140,
+          190,
+          70,
+          9
+        ],
+        "ink": [
+          0,
+          0,
+          35,
+          9
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Pre +",
+        "rect": [
+          140,
+          200,
+          70,
+          9
+        ],
+        "ink": [
+          0,
+          0,
+          38,
+          9
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Res +",
+        "rect": [
+          140,
+          210,
+          70,
+          9
+        ],
+        "ink": [
+          0,
+          0,
+          39,
+          9
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Nivel",
+        "rect": [
+          0,
+          44,
+          60,
+          9
+        ],
+        "ink": [
+          0,
+          0,
+          39,
+          9
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Atq",
+        "rect": [
+          63,
+          44,
+          48,
+          9
+        ],
+        "ink": [
+          0,
+          0,
+          29,
+          9
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Sube",
+        "rect": [
+          0,
+          53,
+          43,
+          8
+        ],
+        "ink": [
+          0,
+          0,
+          36,
+          7
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Baja",
+        "rect": [
+          48,
+          53,
+          70,
+          8
+        ],
+        "ink": [
+          0,
+          0,
+          38,
+          7
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Guardia",
+        "rect": [
+          128,
+          96,
+          82,
+          11
+        ],
+        "ink": [
+          0,
+          0,
+          53,
+          9
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Fallo",
+        "rect": [
+          134,
+          16,
+          57,
+          13
+        ],
+        "ink": [
+          0,
+          0,
+          51,
+          12
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Nivel +",
+        "rect": [
+          81,
+          64,
+          157,
+          30
+        ],
+        "ink": [
+          0,
+          3,
+          131,
+          29
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "Cargando...",
+        "rect": [
+          0,
+          240,
+          140,
+          16
+        ],
+        "ink": [
+          0,
+          0,
+          117,
+          16
+        ],
+        "method": "native indexed glyphs"
+      },
+      {
+        "label": "LISTO",
+        "rect": [
+          50,
+          194,
+          29,
+          8
+        ],
+        "method": "native CLEAR glyph derivatives, original border"
+      },
+      {
+        "label": "LISTO!",
+        "rect": [
+          50,
+          208,
+          35,
+          8
+        ],
+        "method": "native CLEAR glyph derivatives, original border"
+      }
+    ],
+    "unchanged_outside": true,
+    "palette_unchanged": true,
+    "source_matches_previous_outside": true,
+    "exact_native_labels": [
+      "Def",
+      "Int",
+      "Res",
+      "Exp",
+      "Mv"
+    ],
+    "pixel_diff_from_as": 9664
+  },
+  "texture_geometry": {
+    "sys2.txp": {
+      "label": "SALTA",
+      "source": "native SELECT/START 3x5 letter pixels",
+      "rect": [
+        0,
+        60,
+        20,
+        7
+      ]
+    },
+    "sys6.txp": {
+      "label": "PV",
+      "source": "native indexed SYS6 Pv donor, original transparent index",
+      "rect": [
+        0,
+        244,
+        16,
+        10
+      ]
+    },
+    "anm0000.dat": {
+      "group": 9207,
+      "labels": [
+        {
+          "label": "RAGNAROK",
+          "rect": [
+            26,
+            46,
+            79,
+            18
+          ],
+          "ink": [
+            63,
+            12
+          ],
+          "offset": [
+            34,
+            49
+          ],
+          "bold": false
+        },
+        {
+          "label": "RÉQUIEM",
+          "rect": [
+            28,
+            66,
+            79,
+            17
+          ],
+          "ink": [
+            55,
+            16
+          ],
+          "offset": [
+            40,
+            66
+          ],
+          "bold": false
+        },
+        {
+          "label": "TESTAMENTO",
+          "rect": [
+            21,
+            84,
+            94,
+            17
+          ],
+          "ink": [
+            83,
+            12
+          ],
+          "offset": [
+            26,
+            86
+          ],
+          "bold": false
+        },
+        {
+          "label": "GÓSPEL",
+          "rect": [
+            35,
+            102,
+            62,
+            17
+          ],
+          "ink": [
+            47,
+            14
+          ],
+          "offset": [
+            42,
+            103
+          ],
+          "bold": false
+        },
+        {
+          "label": "LOCURA SUPREMA",
+          "rect": [
+            0,
+            120,
+            135,
+            18
+          ],
+          "ink": [
+            112,
+            12
+          ],
+          "offset": [
+            11,
+            123
+          ],
+          "bold": false
+        },
+        {
+          "label": "EVANGELIO",
+          "rect": [
+            13,
+            139,
+            113,
+            18
+          ],
+          "ink": [
+            67,
+            12
+          ],
+          "offset": [
+            36,
+            142
+          ],
+          "bold": false
+        },
+        {
+          "label": "ARMAGEDÓN",
+          "rect": [
+            22,
+            158,
+            95,
+            18
+          ],
+          "ink": [
+            75,
+            14
+          ],
+          "offset": [
+            32,
+            160
+          ],
+          "bold": false
+        },
+        {
+          "label": "RAGNAROK",
+          "rect": [
+            144,
+            106,
+            81,
+            20
+          ],
+          "ink": [
+            64,
+            13
+          ],
+          "offset": [
+            152,
+            109
+          ],
+          "bold": true
+        },
+        {
+          "label": "RÉQUIEM",
+          "rect": [
+            146,
+            128,
+            81,
+            19
+          ],
+          "ink": [
+            56,
+            17
+          ],
+          "offset": [
+            158,
+            129
+          ],
+          "bold": true
+        },
+        {
+          "label": "TESTAMENTO",
+          "rect": [
+            139,
+            148,
+            96,
+            19
+          ],
+          "ink": [
+            84,
+            13
+          ],
+          "offset": [
+            145,
+            151
+          ],
+          "bold": true
+        },
+        {
+          "label": "GÓSPEL",
+          "rect": [
+            153,
+            169,
+            64,
+            19
+          ],
+          "ink": [
+            48,
+            15
+          ],
+          "offset": [
+            161,
+            171
+          ],
+          "bold": true
+        },
+        {
+          "label": "LOCURA SUPREMA",
+          "rect": [
+            119,
+            190,
+            136,
+            19
+          ],
+          "ink": [
+            113,
+            13
+          ],
+          "offset": [
+            130,
+            193
+          ],
+          "bold": true
+        },
+        {
+          "label": "EVANGELIO",
+          "rect": [
+            131,
+            211,
+            115,
+            20
+          ],
+          "ink": [
+            68,
+            13
+          ],
+          "offset": [
+            154,
+            214
+          ],
+          "bold": true
+        },
+        {
+          "label": "ARMAGEDÓN",
+          "rect": [
+            140,
+            234,
+            97,
+            20
+          ],
+          "ink": [
+            76,
+            15
+          ],
+          "offset": [
+            150,
+            236
+          ],
+          "bold": true
+        }
+      ],
+      "palette_unchanged": true,
+      "method": "native FontB masks, bold with one-pixel emboldening"
+    }
+  },
+  "talk_total": {
+    "resources": 17,
+    "pages_removed": 22,
+    "edits": 45,
+    "editorial_replacements": 10,
+    "rows_measured": 38378,
+    "rows_unmeasured": 347,
+    "rows_overflow": 0
+  },
+  "unchanged_iso_members": 20,
+  "modified_members": {
+    "PSP_GAME/SYSDIR/EBOOT.BIN": [
+      716761088,
+      716761088,
+      3914544,
+      3914576
+    ],
+    "PSP_GAME/USRDIR/START_JP.LZS": [
+      711553024,
+      720676864,
+      5203147,
+      5204061
+    ],
+    "PSP_GAME/USRDIR/SCRIPTPACK.DAT": [
+      689592320,
+      689592320,
+      3829569,
+      3829553
+    ]
+  },
+  "runtime_verified": false,
+  "release_allowed": false,
+  "editorial_review_scope": [
+    "talk00.dat entries 13–27",
+    "talk01_jp.dat entries 1009 and 1022"
+  ],
+  "remaining": [
+    "Remaining graphic atlas typography outside reviewed slots",
+    "unmeasured and dynamic text, all gameplay routes in PPSSPP",
+    "complete JP-ES editorial review, other graphic centering"
+  ],
+  "source_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+  "source_ap_patch_sha256": "a38d730180d3ec5711ae159761cef5d54f5c01d37b115f685516f6cf9b4e45fe",
+  "patch_sha256": "edc63c2b096796932141a2a694a2211ed0269ceeff2cddb38174888ffc738161",
+  "patch_bytes": 54082178,
+  "unchanged_vcdiff_windows": 1637,
+  "changed_vcdiff_windows": 16,
+  "independent_vcdiff_windows": 1653,
+  "independent_vcdiff_sha_match": true,
+  "independent_audit": {
+    "counts": {
+      "language_decoded": 39270,
+      "script_anchors": 407,
+      "talk_resources": 17,
+      "language_undecodable": 7,
+      "plain_rows": 38378,
+      "native_special_rows": 312,
+      "conditional_variable_rows": 35,
+      "options_cpu_cases": 15,
+      "reward_cpu_cases": 16
+    },
+    "overflow": [],
+    "language_matches": [],
+    "scope": "static reread of TALK, recognized SCRIPT anchors; bounded special/variable widths; MIPS wrapper unit model, not runtime"
+  },
+  "resource_summaries": {
+    "talk00.dat": {
+      "edits": 19,
+      "pages_removed": 14,
+      "editorial_replacements": 4,
+      "layout": {
+        "groups": 955,
+        "rows": 1628,
+        "max_bytes": 120,
+        "measured": 1585,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 63,
+        "unmeasured": 43,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 207040,
+        "nonfinal_budget_sum": 237776
+      }
+    },
+    "talk06_jp.dat": {
+      "edits": 3,
+      "pages_removed": 2,
+      "editorial_replacements": 0,
+      "layout": {
+        "groups": 1749,
+        "rows": 2765,
+        "max_bytes": 118,
+        "measured": 2737,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 6,
+        "unmeasured": 28,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 333851,
+        "nonfinal_budget_sum": 365298
+      }
+    },
+    "talk10_jp.dat": {
+      "edits": 2,
+      "pages_removed": 1,
+      "editorial_replacements": 0,
+      "layout": {
+        "groups": 1694,
+        "rows": 2671,
+        "max_bytes": 118,
+        "measured": 2634,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 6,
+        "unmeasured": 37,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 317795,
+        "nonfinal_budget_sum": 349666
+      }
+    },
+    "talk09_jp.dat": {
+      "edits": 2,
+      "pages_removed": 1,
+      "editorial_replacements": 0,
+      "layout": {
+        "groups": 1422,
+        "rows": 2303,
+        "max_bytes": 118,
+        "measured": 2280,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 6,
+        "unmeasured": 23,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 287739,
+        "nonfinal_budget_sum": 316780
+      }
+    },
+    "talk08_jp.dat": {
+      "edits": 2,
+      "pages_removed": 1,
+      "editorial_replacements": 0,
+      "layout": {
+        "groups": 1412,
+        "rows": 2294,
+        "max_bytes": 118,
+        "measured": 2275,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 8,
+        "unmeasured": 19,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 288336,
+        "nonfinal_budget_sum": 316196
+      }
+    },
+    "talk17_jp.dat": {
+      "edits": 0,
+      "pages_removed": 0,
+      "editorial_replacements": 0,
+      "layout": {
+        "groups": 710,
+        "rows": 1246,
+        "max_bytes": 118,
+        "measured": 1245,
+        "max_measured_width": 427,
+        "max_linear_rows": 3,
+        "choice_records": 0,
+        "unmeasured": 1,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 180711,
+        "nonfinal_budget_sum": 197608
+      }
+    },
+    "talk05_jp.dat": {
+      "edits": 1,
+      "pages_removed": 0,
+      "editorial_replacements": 0,
+      "layout": {
+        "groups": 1826,
+        "rows": 2947,
+        "max_bytes": 118,
+        "measured": 2898,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 6,
+        "unmeasured": 49,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 361932,
+        "nonfinal_budget_sum": 399582
+      }
+    },
+    "talk18_jp.dat": {
+      "edits": 0,
+      "pages_removed": 0,
+      "editorial_replacements": 0,
+      "layout": {
+        "groups": 910,
+        "rows": 1516,
+        "max_bytes": 118,
+        "measured": 1515,
+        "max_measured_width": 427,
+        "max_linear_rows": 3,
+        "choice_records": 0,
+        "unmeasured": 1,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 203908,
+        "nonfinal_budget_sum": 223344
+      }
+    },
+    "talk07_jp.dat": {
+      "edits": 2,
+      "pages_removed": 1,
+      "editorial_replacements": 0,
+      "layout": {
+        "groups": 1387,
+        "rows": 2275,
+        "max_bytes": 118,
+        "measured": 2255,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 6,
+        "unmeasured": 20,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 288795,
+        "nonfinal_budget_sum": 317588
+      }
+    },
+    "talk11_jp.dat": {
+      "edits": 2,
+      "pages_removed": 1,
+      "editorial_replacements": 0,
+      "layout": {
+        "groups": 1824,
+        "rows": 2924,
+        "max_bytes": 120,
+        "measured": 2890,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 6,
+        "unmeasured": 34,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 358532,
+        "nonfinal_budget_sum": 395366
+      }
+    },
+    "talk02_jp.dat": {
+      "edits": 1,
+      "pages_removed": 0,
+      "editorial_replacements": 0,
+      "layout": {
+        "groups": 1725,
+        "rows": 2699,
+        "max_bytes": 118,
+        "measured": 2684,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 6,
+        "unmeasured": 15,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 319183,
+        "nonfinal_budget_sum": 349732
+      }
+    },
+    "talk15_jp.dat": {
+      "edits": 0,
+      "pages_removed": 0,
+      "editorial_replacements": 0,
+      "layout": {
+        "groups": 681,
+        "rows": 1194,
+        "max_bytes": 118,
+        "measured": 1192,
+        "max_measured_width": 427,
+        "max_linear_rows": 3,
+        "choice_records": 0,
+        "unmeasured": 2,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 173621,
+        "nonfinal_budget_sum": 189030
+      }
+    },
+    "talk03_jp.dat": {
+      "edits": 1,
+      "pages_removed": 0,
+      "editorial_replacements": 0,
+      "layout": {
+        "groups": 1833,
+        "rows": 2931,
+        "max_bytes": 118,
+        "measured": 2914,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 6,
+        "unmeasured": 17,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 359723,
+        "nonfinal_budget_sum": 394550
+      }
+    },
+    "talk16_jp.dat": {
+      "edits": 0,
+      "pages_removed": 0,
+      "editorial_replacements": 0,
+      "layout": {
+        "groups": 737,
+        "rows": 1320,
+        "max_bytes": 118,
+        "measured": 1318,
+        "max_measured_width": 427,
+        "max_linear_rows": 3,
+        "choice_records": 0,
+        "unmeasured": 2,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 193741,
+        "nonfinal_budget_sum": 214052
+      }
+    },
+    "talk04_jp.dat": {
+      "edits": 1,
+      "pages_removed": 0,
+      "editorial_replacements": 0,
+      "layout": {
+        "groups": 1639,
+        "rows": 2606,
+        "max_bytes": 118,
+        "measured": 2587,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 8,
+        "unmeasured": 19,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 316291,
+        "nonfinal_budget_sum": 347352
+      }
+    },
+    "talk12_jp.dat": {
+      "edits": 2,
+      "pages_removed": 1,
+      "editorial_replacements": 0,
+      "layout": {
+        "groups": 1692,
+        "rows": 2686,
+        "max_bytes": 118,
+        "measured": 2671,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 6,
+        "unmeasured": 15,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 324979,
+        "nonfinal_budget_sum": 356166
+      }
+    },
+    "talk01_jp.dat": {
+      "edits": 7,
+      "pages_removed": 0,
+      "editorial_replacements": 6,
+      "layout": {
+        "groups": 1682,
+        "rows": 2720,
+        "max_bytes": 118,
+        "measured": 2698,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 12,
+        "unmeasured": 22,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 338620,
+        "nonfinal_budget_sum": 373818
+      }
+    }
+  }
+}
