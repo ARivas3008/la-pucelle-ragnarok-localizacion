@@ -32,7 +32,10 @@ def audit(iso,base,qa):
     b.require(len(talk)==17 and sum(x['records'] for x in talk.values())==53313 and all(x['unknown_opcodes']==x['japanese_or_mixed']==0 for x in talk.values()),'TALK regression')
     b.require(len(script)==17 and all(x['japanese_or_mixed']==0 for x in script.values()),'SCRIPT 0x32 heuristic regression')
     b.require(all(x==0 for x in fixed.values()) and not other and len(alphabet)==54,'remaining heuristic Japanese')
-    b.require(e[768676:780732]==old[768676:780732],'intentional input alphabet changed')
+    # The region also contains unrelated menu literals. Compare the actual
+    # alphabet runs and their terminators, not the whole mixed region.
+    old_alphabet=[h for h in prior.jp_runs(old,700604,894708) if 768676<=h['offset']<=780730]
+    b.require(alphabet==old_alphabet and all(e[h['offset']:h['offset']+h['bytes']+1]==old[h['offset']:h['offset']+h['bytes']+1] for h in alphabet),'intentional input alphabet changed')
     b.require(all(raw==oldpack[n] for n,raw in pack.items() if n!='script12.dat'),'other SCRIPTPACK member regression')
     b.require(e[s.CAVE:s.END]==old[s.CAVE:s.END] and e[s.SITE:s.SITE+4]==old[s.SITE:s.SITE+4] and e[s.SCALE:s.SCALE+4]==old[s.SCALE:s.SCALE+4],'P32AN selector regression')
     q.update(post_audit=dict(talk=talk,script_0x32=script,fixed_table_heuristic=fixed,eboot_prose_heuristic=len(other),name_input_alphabet_runs=len(alphabet),name_input_data_preserved=True,selector_P32AN_preserved=True,scope='structural TALK, documented SCRIPT anchor, ten fixed tables heuristic >=3 CP932 pairs, .data heuristic; not full game, graphics or runtime',remaining_risks=['unclassified SCRIPT opcodes','short/encrypted/compressed graphical text beyond inspected fields','other width and scale call sites','live PSP/PPSSPP validation','optional Japanese input glyph grids']))

@@ -1,0 +1,558 @@
+{
+  "short_labels": [
+    {
+      "offset": 784488,
+      "capacity": 3,
+      "kind": "rank"
+    },
+    {
+      "offset": 784491,
+      "capacity": 3,
+      "kind": "rank"
+    },
+    {
+      "offset": 795047,
+      "capacity": 3,
+      "kind": "chapter numeral"
+    },
+    {
+      "offset": 795050,
+      "capacity": 3,
+      "kind": "chapter numeral"
+    },
+    {
+      "offset": 795053,
+      "capacity": 3,
+      "kind": "chapter numeral"
+    },
+    {
+      "offset": 795056,
+      "capacity": 3,
+      "kind": "chapter numeral"
+    },
+    {
+      "offset": 795059,
+      "capacity": 3,
+      "kind": "chapter numeral"
+    },
+    {
+      "offset": 795062,
+      "capacity": 3,
+      "kind": "chapter numeral"
+    },
+    {
+      "offset": 795065,
+      "capacity": 3,
+      "kind": "chapter numeral"
+    },
+    {
+      "offset": 795068,
+      "capacity": 3,
+      "kind": "chapter numeral"
+    },
+    {
+      "offset": 795071,
+      "capacity": 3,
+      "kind": "chapter numeral"
+    },
+    {
+      "offset": 795074,
+      "capacity": 3,
+      "kind": "chapter numeral"
+    },
+    {
+      "offset": 783604,
+      "capacity": 8,
+      "kind": "name input"
+    },
+    {
+      "offset": 769404,
+      "capacity": 28,
+      "kind": "debug log"
+    },
+    {
+      "offset": 769432,
+      "capacity": 28,
+      "kind": "debug log"
+    },
+    {
+      "offset": 769504,
+      "capacity": 28,
+      "kind": "native punctuation"
+    },
+    {
+      "offset": 769936,
+      "capacity": 24,
+      "kind": "native punctuation"
+    },
+    {
+      "offset": 793360,
+      "capacity": 32,
+      "kind": "native punctuation"
+    }
+  ],
+  "instruction_changes": [
+    {
+      "offset": 273912,
+      "kind": "longest title label",
+      "before": "0x2484feec",
+      "after": "0x2484ff04"
+    },
+    {
+      "offset": 274032,
+      "kind": "left alignment of Opciones",
+      "before": "0x26040006",
+      "after": "0x26040008"
+    },
+    {
+      "offset": 274076,
+      "kind": "frame width = longest + 16",
+      "before": "0x24070058",
+      "after": "0x24070053"
+    },
+    {
+      "offset": 260644,
+      "kind": "skip-scene dialog box width and centering",
+      "original_width": 135,
+      "new_width": 142,
+      "source_offset": 769504,
+      "simulation_fallback": false
+    },
+    {
+      "offset": 273908,
+      "kind": "title box centering by longest visible label",
+      "original_width": 30,
+      "new_width": 67,
+      "source_offset": 769880,
+      "simulation_fallback": false
+    },
+    {
+      "offset": 277544,
+      "kind": "save confirmation width and centering",
+      "original_width": 150,
+      "new_width": 161,
+      "source_offset": 769936,
+      "simulation_fallback": false
+    },
+    {
+      "offset": 548956,
+      "kind": "range box width",
+      "original_width": 75,
+      "new_width": 86,
+      "source_offset": 790028,
+      "simulation_fallback": false
+    },
+    {
+      "offset": 614556,
+      "kind": "story selector heading box and centering",
+      "original_width": 225,
+      "new_width": 222,
+      "source_offset": 793360,
+      "simulation_fallback": false
+    },
+    {
+      "offset": 625908,
+      "kind": "map-clear panel width",
+      "original_width": 120,
+      "new_width": 141,
+      "source_offset": 793776,
+      "simulation_fallback": false
+    }
+  ],
+  "title_widths": [
+    43,
+    47,
+    67
+  ],
+  "title_frame_width": 83,
+  "title_x_offsets": [
+    8,
+    8,
+    8
+  ],
+  "title_ink_bounds": [
+    {
+      "char": "J",
+      "first": 0,
+      "last": 6,
+      "width": 7
+    },
+    {
+      "char": "u",
+      "first": 0,
+      "last": 6,
+      "width": 7
+    },
+    {
+      "char": "g",
+      "first": 0,
+      "last": 6,
+      "width": 7
+    },
+    {
+      "char": "a",
+      "first": 0,
+      "last": 6,
+      "width": 7
+    },
+    {
+      "char": "r",
+      "first": 1,
+      "last": 5,
+      "width": 5
+    },
+    {
+      "char": "S",
+      "first": 0,
+      "last": 6,
+      "width": 7
+    },
+    {
+      "char": "e",
+      "first": 0,
+      "last": 6,
+      "width": 7
+    },
+    {
+      "char": "g",
+      "first": 0,
+      "last": 6,
+      "width": 7
+    },
+    {
+      "char": "u",
+      "first": 0,
+      "last": 6,
+      "width": 7
+    },
+    {
+      "char": "i",
+      "first": 2,
+      "last": 3,
+      "width": 2
+    },
+    {
+      "char": "r",
+      "first": 1,
+      "last": 5,
+      "width": 5
+    },
+    {
+      "char": "O",
+      "first": 0,
+      "last": 6,
+      "width": 7
+    },
+    {
+      "char": "p",
+      "first": 0,
+      "last": 6,
+      "width": 7
+    },
+    {
+      "char": "c",
+      "first": 0,
+      "last": 6,
+      "width": 7
+    },
+    {
+      "char": "i",
+      "first": 2,
+      "last": 3,
+      "width": 2
+    },
+    {
+      "char": "o",
+      "first": 0,
+      "last": 6,
+      "width": 7
+    },
+    {
+      "char": "n",
+      "first": 0,
+      "last": 6,
+      "width": 7
+    },
+    {
+      "char": "e",
+      "first": 0,
+      "last": 6,
+      "width": 7
+    },
+    {
+      "char": "s",
+      "first": 0,
+      "last": 6,
+      "width": 7
+    }
+  ],
+  "confirmed_width_calls": 6,
+  "unclassified_original_measure_calls": 47,
+  "version": "P32AP experimental",
+  "base_sha256": "8de838249f126e2ab475e515d46ac81baa926f7181498dc04743b0923f050c06",
+  "target_sha256": "00e5c0bacedeecf4ee1c8c41da526d31df20aa46c229a84337cab0e49e87fd94",
+  "runtime_verified": false,
+  "release_allowed": false,
+  "reference": "Disgaea2 rc12u-espaciado-nativo / rc12v-kerning-optico: ink extents, same baseline, preserve glyph height, measure actual strings instead of bytes",
+  "source_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+  "patch_sha256": "06628b9b5fd396c4a405f0ce1403a414976db287efa7e9bd337aa3b75b055167",
+  "patch_bytes": 36591673,
+  "independent_vcdiff_windows": 1650,
+  "independent_vcdiff_sha_match": true,
+  "eboot_delta_bytes": 2929,
+  "post_audit": {
+    "talk": {
+      "talk00.dat": {
+        "records": 2370,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk06_jp.dat": {
+        "records": 3794,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk10_jp.dat": {
+        "records": 3630,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk09_jp.dat": {
+        "records": 3172,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk08_jp.dat": {
+        "records": 3172,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk17_jp.dat": {
+        "records": 1733,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk05_jp.dat": {
+        "records": 4031,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk18_jp.dat": {
+        "records": 2084,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk07_jp.dat": {
+        "records": 3144,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk11_jp.dat": {
+        "records": 4005,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk02_jp.dat": {
+        "records": 3669,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk15_jp.dat": {
+        "records": 1674,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk03_jp.dat": {
+        "records": 4025,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk16_jp.dat": {
+        "records": 1821,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk04_jp.dat": {
+        "records": 3585,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk12_jp.dat": {
+        "records": 3687,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      },
+      "talk01_jp.dat": {
+        "records": 3717,
+        "japanese_or_mixed": 0,
+        "unknown_opcodes": 0
+      }
+    },
+    "script_0x32": {
+      "script00.dat": {
+        "counts": {
+          "candidate_records": 18,
+          "latin": 18,
+          "trailing_space": 4
+        },
+        "japanese_or_mixed": 0
+      },
+      "script02.dat": {
+        "counts": {
+          "candidate_records": 45,
+          "latin": 45,
+          "trailing_space": 12
+        },
+        "japanese_or_mixed": 0
+      },
+      "script11.dat": {
+        "counts": {
+          "candidate_records": 1,
+          "latin": 1,
+          "trailing_space": 0
+        },
+        "japanese_or_mixed": 0
+      },
+      "script06.dat": {
+        "counts": {
+          "candidate_records": 32,
+          "latin": 32,
+          "trailing_space": 4
+        },
+        "japanese_or_mixed": 0
+      },
+      "script17.dat": {
+        "counts": {
+          "candidate_records": 9,
+          "latin": 9,
+          "trailing_space": 0
+        },
+        "japanese_or_mixed": 0
+      },
+      "script16.dat": {
+        "counts": {
+          "candidate_records": 22,
+          "latin": 22,
+          "trailing_space": 5
+        },
+        "japanese_or_mixed": 0
+      },
+      "script12.dat": {
+        "counts": {
+          "candidate_records": 56,
+          "latin": 56,
+          "trailing_space": 12
+        },
+        "japanese_or_mixed": 0
+      },
+      "script07.dat": {
+        "counts": {
+          "candidate_records": 7,
+          "latin": 7,
+          "trailing_space": 4
+        },
+        "japanese_or_mixed": 0
+      },
+      "script10.dat": {
+        "counts": {
+          "candidate_records": 16,
+          "latin": 16,
+          "trailing_space": 5
+        },
+        "japanese_or_mixed": 0
+      },
+      "script04.dat": {
+        "counts": {
+          "candidate_records": 2,
+          "latin": 2,
+          "trailing_space": 0
+        },
+        "japanese_or_mixed": 0
+      },
+      "script15.dat": {
+        "counts": {
+          "candidate_records": 8,
+          "latin": 8,
+          "trailing_space": 2
+        },
+        "japanese_or_mixed": 0
+      },
+      "script03.dat": {
+        "counts": {
+          "candidate_records": 8,
+          "latin": 8,
+          "trailing_space": 0
+        },
+        "japanese_or_mixed": 0
+      },
+      "script18.dat": {
+        "counts": {
+          "candidate_records": 102,
+          "latin": 102,
+          "trailing_space": 25
+        },
+        "japanese_or_mixed": 0
+      },
+      "script09.dat": {
+        "counts": {
+          "candidate_records": 9,
+          "latin": 9,
+          "trailing_space": 4
+        },
+        "japanese_or_mixed": 0
+      },
+      "script01.dat": {
+        "counts": {
+          "candidate_records": 57,
+          "latin": 57,
+          "trailing_space": 15
+        },
+        "japanese_or_mixed": 0
+      },
+      "script05.dat": {
+        "counts": {
+          "candidate_records": 15,
+          "latin": 15,
+          "trailing_space": 6
+        },
+        "japanese_or_mixed": 0
+      },
+      "script08.dat": {
+        "counts": {},
+        "japanese_or_mixed": 0
+      }
+    },
+    "fixed_table_heuristic": {
+      "attach.dat": 0,
+      "char.dat": 0,
+      "com.dat": 0,
+      "kis.dat": 0,
+      "magic.dat": 0,
+      "mapinfo.dat": 0,
+      "name.dat": 0,
+      "ritem.dat": 0,
+      "skill.dat": 0,
+      "takara.dat": 0
+    },
+    "eboot_prose_heuristic": 0,
+    "name_input_alphabet_runs": 54,
+    "name_input_data_preserved": true,
+    "selector_P32AN_preserved": true,
+    "scope": "structural TALK, documented SCRIPT anchor, ten fixed tables heuristic >=3 CP932 pairs, .data heuristic; not full game, graphics or runtime",
+    "remaining_risks": [
+      "unclassified SCRIPT opcodes",
+      "short/encrypted/compressed graphical text beyond inspected fields",
+      "other width and scale call sites",
+      "live PSP/PPSSPP validation",
+      "optional Japanese input glyph grids"
+    ]
+  },
+  "title_old_frame_width": 88,
+  "title_old_x_offsets": [
+    8,
+    8,
+    6
+  ],
+  "title_measurement_scope": "guarded P32AN model +1 conservative; not pixel-perfect runtime spacing certification",
+  "source_ao_fixes_preserved": true
+}
