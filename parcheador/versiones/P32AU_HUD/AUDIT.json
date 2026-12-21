@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "language_decoded": 39277,
+    "script_anchors": 407,
+    "talk_resources": 17,
+    "plain_rows": 38378,
+    "native_special_rows": 312,
+    "conditional_variable_rows": 35,
+    "options_cpu_cases": 15,
+    "reward_cpu_cases": 16
+  },
+  "overflow": [],
+  "language_matches": [],
+  "scope": "static reread of TALK, recognized SCRIPT anchors; bounded special/variable widths; MIPS wrapper unit model, not runtime"
+}

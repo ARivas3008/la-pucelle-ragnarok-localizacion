@@ -1,0 +1,2553 @@
+{
+  "version": "P32AU experimental",
+  "base_sha256": "b9b16c183986f9aeac1939e9d0c49104727230369e0754179161bf0e3afaa293",
+  "target_sha256": "dd2e46a56fa6ccccb5b727bb9fee38d3fa60924ca67a3aeb045b666d9ee35cd3",
+  "hud": {
+    "patch_sites": [
+      {
+        "offset": 148272,
+        "old": "240bffff",
+        "new": "240b0000",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 148200,
+        "old": "24020081",
+        "new": "24020082",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 148208,
+        "old": "24020024",
+        "new": "24020019",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 148216,
+        "old": "2402000c",
+        "new": "2402000a",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 148348,
+        "old": "240bffff",
+        "new": "240b0000",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 148276,
+        "old": "240200bd",
+        "new": "240200be",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 148284,
+        "old": "2402002b",
+        "new": "24020022",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 148292,
+        "old": "2402000c",
+        "new": "2402000a",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 302192,
+        "old": "240bffff",
+        "new": "240b0000",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 302120,
+        "old": "24020081",
+        "new": "24020082",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 302136,
+        "old": "2402000b",
+        "new": "2402000a",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 302300,
+        "old": "240bffff",
+        "new": "240b0000",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 302228,
+        "old": "2402008b",
+        "new": "2402008c",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 302236,
+        "old": "2402001a",
+        "new": "24020019",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 302244,
+        "old": "2402000b",
+        "new": "2402000a",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 303568,
+        "old": "240bffff",
+        "new": "240b0000",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 303496,
+        "old": "24020081",
+        "new": "24020082",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 303504,
+        "old": "24020024",
+        "new": "24020019",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 303512,
+        "old": "2402000c",
+        "new": "2402000a",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 303556,
+        "old": "24090016",
+        "new": "24090011",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 303676,
+        "old": "240bffff",
+        "new": "240b0000",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 303604,
+        "old": "2402008b",
+        "new": "2402008c",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 303612,
+        "old": "2402001a",
+        "new": "24020019",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 303620,
+        "old": "2402000c",
+        "new": "2402000a",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 304416,
+        "old": "240bffff",
+        "new": "240b0000",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 304344,
+        "old": "24020081",
+        "new": "24020082",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 304352,
+        "old": "24020024",
+        "new": "24020019",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 304360,
+        "old": "2402000c",
+        "new": "2402000a",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 304404,
+        "old": "24090016",
+        "new": "24090011",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 304524,
+        "old": "240bffff",
+        "new": "240b0000",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 304452,
+        "old": "2402008b",
+        "new": "2402008c",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 304460,
+        "old": "2402001a",
+        "new": "24020019",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 304468,
+        "old": "2402000c",
+        "new": "2402000a",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 308496,
+        "old": "240bffff",
+        "new": "240b0000",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 308424,
+        "old": "240200bd",
+        "new": "240200be",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 308432,
+        "old": "24020024",
+        "new": "24020022",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 308440,
+        "old": "2402000c",
+        "new": "2402000a",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 308572,
+        "old": "240bffff",
+        "new": "240b0000",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 308500,
+        "old": "24020081",
+        "new": "24020082",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 308508,
+        "old": "24020024",
+        "new": "24020019",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 308516,
+        "old": "2402000c",
+        "new": "2402000a",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 308560,
+        "old": "24090016",
+        "new": "24090013",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 308648,
+        "old": "240bffff",
+        "new": "240b0000",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 308576,
+        "old": "24020095",
+        "new": "24020096",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 308584,
+        "old": "2402001a",
+        "new": "24020015",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 308592,
+        "old": "2402000c",
+        "new": "2402000a",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 329228,
+        "old": "240bffff",
+        "new": "240b0000",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 329156,
+        "old": "24020081",
+        "new": "24020082",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 329164,
+        "old": "24020024",
+        "new": "24020019",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 329172,
+        "old": "2402000c",
+        "new": "2402000a",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 329716,
+        "old": "240bffff",
+        "new": "240b0000",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 329640,
+        "old": "24020081",
+        "new": "24020082",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 329648,
+        "old": "24020024",
+        "new": "24020019",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 329656,
+        "old": "24020015",
+        "new": "24020014",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 329796,
+        "old": "240bffff",
+        "new": "240b0000",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 329720,
+        "old": "2402009f",
+        "new": "240200a0",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 329728,
+        "old": "24020026",
+        "new": "2402001e",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 329736,
+        "old": "24020020",
+        "new": "2402001e",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 329784,
+        "old": "24090017",
+        "new": "24090018",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 329876,
+        "old": "240b002f",
+        "new": "240b0030",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 329800,
+        "old": "24020081",
+        "new": "24020082",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 329808,
+        "old": "24020024",
+        "new": "2402001b",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 329816,
+        "old": "2402000b",
+        "new": "24020009",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 329864,
+        "old": "24090014",
+        "new": "24090016",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 329956,
+        "old": "240bffff",
+        "new": "240b0000",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 329880,
+        "old": "24020094",
+        "new": "24020096",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 329888,
+        "old": "2402001a",
+        "new": "24020015",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 329896,
+        "old": "2402000c",
+        "new": "2402000a",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 329944,
+        "old": "24090010",
+        "new": "24090011",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 330036,
+        "old": "240b002f",
+        "new": "240b0030",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 329960,
+        "old": "2402009f",
+        "new": "240200a0",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 329968,
+        "old": "24020024",
+        "new": "2402001e",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 329976,
+        "old": "24020020",
+        "new": "2402001e",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 330024,
+        "old": "24090014",
+        "new": "24090017",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 334908,
+        "old": "240bffff",
+        "new": "240b0000",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 334832,
+        "old": "2402008b",
+        "new": "2402008c",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 334840,
+        "old": "2402002c",
+        "new": "24020019",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 334848,
+        "old": "24020015",
+        "new": "24020014",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 334896,
+        "old": "2409001b",
+        "new": "24090018",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 335752,
+        "old": "240bffff",
+        "new": "240b0000",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 335676,
+        "old": "2402008b",
+        "new": "2402008c",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 335684,
+        "old": "2402002c",
+        "new": "24020019",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 335692,
+        "old": "24020015",
+        "new": "24020014",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 335740,
+        "old": "2409001b",
+        "new": "24090018",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 337300,
+        "old": "240bffff",
+        "new": "240b0000",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 337224,
+        "old": "24020081",
+        "new": "24020082",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 337232,
+        "old": "2402002c",
+        "new": "24020022",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 337240,
+        "old": "24020052",
+        "new": "24020050",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 337376,
+        "old": "240b002f",
+        "new": "240b0030",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 337304,
+        "old": "2402009f",
+        "new": "240200a0",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 337312,
+        "old": "24020024",
+        "new": "2402001e",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 337320,
+        "old": "24020020",
+        "new": "2402001e",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 337364,
+        "old": "24090014",
+        "new": "24090017",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 337540,
+        "old": "240b002f",
+        "new": "240b0030",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 337468,
+        "old": "24020081",
+        "new": "24020082",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 337476,
+        "old": "24020024",
+        "new": "2402001b",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 337484,
+        "old": "2402000b",
+        "new": "24020009",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 337528,
+        "old": "24090014",
+        "new": "24090015",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 337664,
+        "old": "240b002f",
+        "new": "240b0030",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 337592,
+        "old": "2402008b",
+        "new": "2402008c",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 337608,
+        "old": "2402000b",
+        "new": "24020009",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 337652,
+        "old": "24090011",
+        "new": "24090012",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 339308,
+        "old": "240bffff",
+        "new": "240b0000",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 339236,
+        "old": "24020081",
+        "new": "24020082",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 339244,
+        "old": "24020024",
+        "new": "24020019",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 339252,
+        "old": "2402000c",
+        "new": "2402000a",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 339384,
+        "old": "240bffff",
+        "new": "240b0000",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 339312,
+        "old": "240200bd",
+        "new": "240200be",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 339320,
+        "old": "2402002b",
+        "new": "24020022",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 339328,
+        "old": "2402000c",
+        "new": "2402000a",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 516180,
+        "old": "240bffff",
+        "new": "240b0000",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 516108,
+        "old": "2402008b",
+        "new": "2402008c",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 516116,
+        "old": "2402001a",
+        "new": "24020019",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 516124,
+        "old": "2402000c",
+        "new": "2402000a",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 540376,
+        "old": "240bffff",
+        "new": "240b0000",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 540304,
+        "old": "24020094",
+        "new": "24020096",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 540312,
+        "old": "2402001b",
+        "new": "24020015",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 540320,
+        "old": "2402000c",
+        "new": "2402000a",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 567616,
+        "old": "240bffff",
+        "new": "240b0000",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 567540,
+        "old": "240200bd",
+        "new": "240200be",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 567548,
+        "old": "24020024",
+        "new": "24020022",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 567556,
+        "old": "2402000c",
+        "new": "2402000a",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 567696,
+        "old": "240bffff",
+        "new": "240b0000",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 567620,
+        "old": "24020081",
+        "new": "24020082",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 567628,
+        "old": "24020024",
+        "new": "24020019",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 567636,
+        "old": "2402000c",
+        "new": "2402000a",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 567776,
+        "old": "240bffff",
+        "new": "240b0000",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 567700,
+        "old": "24020095",
+        "new": "24020096",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 567708,
+        "old": "2402001a",
+        "new": "24020015",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 567716,
+        "old": "2402000c",
+        "new": "2402000a",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 576964,
+        "old": "240bffff",
+        "new": "240b0000",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 576892,
+        "old": "24020081",
+        "new": "24020082",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 576900,
+        "old": "24020024",
+        "new": "24020019",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 576908,
+        "old": "2402000c",
+        "new": "2402000a",
+        "kind": "HUD UV and destination"
+      },
+      {
+        "offset": 337344,
+        "old": "26660054",
+        "new": "26660052",
+        "kind": "HUD alignment with numeric anchors"
+      },
+      {
+        "offset": 330004,
+        "old": "26a6004e",
+        "new": "26a6004c",
+        "kind": "HUD alignment with numeric anchors"
+      },
+      {
+        "offset": 337508,
+        "old": "2666004c",
+        "new": "2666004a",
+        "kind": "HUD alignment with numeric anchors"
+      }
+    ],
+    "draw_routes": [
+      {
+        "call": 148268,
+        "before_uv": [
+          -1,
+          129,
+          36,
+          12
+        ],
+        "after_uv": [
+          0,
+          130,
+          25,
+          10
+        ],
+        "before_dest": [
+          22,
+          10
+        ],
+        "after_dest": [
+          22,
+          10
+        ],
+        "old_horizontal_scale": 0.6111,
+        "new_horizontal_scale": 0.88,
+        "source_ink_width": 25
+      },
+      {
+        "call": 148344,
+        "before_uv": [
+          -1,
+          189,
+          43,
+          12
+        ],
+        "after_uv": [
+          0,
+          190,
+          34,
+          10
+        ],
+        "before_dest": [
+          26,
+          10
+        ],
+        "after_dest": [
+          26,
+          10
+        ],
+        "old_horizontal_scale": 0.6047,
+        "new_horizontal_scale": 0.7647,
+        "source_ink_width": 34
+      },
+      {
+        "call": 302188,
+        "before_uv": [
+          -1,
+          129,
+          25,
+          11
+        ],
+        "after_uv": [
+          0,
+          130,
+          25,
+          10
+        ],
+        "before_dest": [
+          12,
+          10
+        ],
+        "after_dest": [
+          12,
+          10
+        ],
+        "old_horizontal_scale": 0.48,
+        "new_horizontal_scale": 0.48,
+        "source_ink_width": 25
+      },
+      {
+        "call": 302296,
+        "before_uv": [
+          -1,
+          139,
+          26,
+          11
+        ],
+        "after_uv": [
+          0,
+          140,
+          25,
+          10
+        ],
+        "before_dest": [
+          12,
+          10
+        ],
+        "after_dest": [
+          12,
+          10
+        ],
+        "old_horizontal_scale": 0.4615,
+        "new_horizontal_scale": 0.48,
+        "source_ink_width": 25
+      },
+      {
+        "call": 303564,
+        "before_uv": [
+          -1,
+          129,
+          36,
+          12
+        ],
+        "after_uv": [
+          0,
+          130,
+          25,
+          10
+        ],
+        "before_dest": [
+          22,
+          10
+        ],
+        "after_dest": [
+          17,
+          10
+        ],
+        "old_horizontal_scale": 0.6111,
+        "new_horizontal_scale": 0.68,
+        "source_ink_width": 25
+      },
+      {
+        "call": 303672,
+        "before_uv": [
+          -1,
+          139,
+          26,
+          12
+        ],
+        "after_uv": [
+          0,
+          140,
+          25,
+          10
+        ],
+        "before_dest": [
+          15,
+          10
+        ],
+        "after_dest": [
+          15,
+          10
+        ],
+        "old_horizontal_scale": 0.5769,
+        "new_horizontal_scale": 0.6,
+        "source_ink_width": 25
+      },
+      {
+        "call": 304412,
+        "before_uv": [
+          -1,
+          129,
+          36,
+          12
+        ],
+        "after_uv": [
+          0,
+          130,
+          25,
+          10
+        ],
+        "before_dest": [
+          22,
+          10
+        ],
+        "after_dest": [
+          17,
+          10
+        ],
+        "old_horizontal_scale": 0.6111,
+        "new_horizontal_scale": 0.68,
+        "source_ink_width": 25
+      },
+      {
+        "call": 304520,
+        "before_uv": [
+          -1,
+          139,
+          26,
+          12
+        ],
+        "after_uv": [
+          0,
+          140,
+          25,
+          10
+        ],
+        "before_dest": [
+          15,
+          10
+        ],
+        "after_dest": [
+          15,
+          10
+        ],
+        "old_horizontal_scale": 0.5769,
+        "new_horizontal_scale": 0.6,
+        "source_ink_width": 25
+      },
+      {
+        "call": 308492,
+        "before_uv": [
+          -1,
+          189,
+          36,
+          12
+        ],
+        "after_uv": [
+          0,
+          190,
+          34,
+          10
+        ],
+        "before_dest": [
+          20,
+          10
+        ],
+        "after_dest": [
+          20,
+          10
+        ],
+        "old_horizontal_scale": 0.5556,
+        "new_horizontal_scale": 0.5882,
+        "source_ink_width": 34
+      },
+      {
+        "call": 308568,
+        "before_uv": [
+          -1,
+          129,
+          36,
+          12
+        ],
+        "after_uv": [
+          0,
+          130,
+          25,
+          10
+        ],
+        "before_dest": [
+          22,
+          10
+        ],
+        "after_dest": [
+          19,
+          10
+        ],
+        "old_horizontal_scale": 0.6111,
+        "new_horizontal_scale": 0.76,
+        "source_ink_width": 25
+      },
+      {
+        "call": 308644,
+        "before_uv": [
+          -1,
+          149,
+          26,
+          12
+        ],
+        "after_uv": [
+          0,
+          150,
+          21,
+          10
+        ],
+        "before_dest": [
+          15,
+          10
+        ],
+        "after_dest": [
+          15,
+          10
+        ],
+        "old_horizontal_scale": 0.5769,
+        "new_horizontal_scale": 0.7143,
+        "source_ink_width": 21
+      },
+      {
+        "call": 329224,
+        "before_uv": [
+          -1,
+          129,
+          36,
+          12
+        ],
+        "after_uv": [
+          0,
+          130,
+          25,
+          10
+        ],
+        "before_dest": [
+          22,
+          10
+        ],
+        "after_dest": [
+          22,
+          10
+        ],
+        "old_horizontal_scale": 0.6111,
+        "new_horizontal_scale": 0.88,
+        "source_ink_width": 25
+      },
+      {
+        "call": 329712,
+        "before_uv": [
+          -1,
+          129,
+          36,
+          21
+        ],
+        "after_uv": [
+          0,
+          130,
+          25,
+          20
+        ],
+        "before_dest": [
+          22,
+          19
+        ],
+        "after_dest": [
+          22,
+          19
+        ],
+        "old_horizontal_scale": 0.6111,
+        "new_horizontal_scale": 0.88,
+        "source_ink_width": 25
+      },
+      {
+        "call": 329792,
+        "before_uv": [
+          -1,
+          159,
+          38,
+          32
+        ],
+        "after_uv": [
+          0,
+          160,
+          30,
+          30
+        ],
+        "before_dest": [
+          23,
+          30
+        ],
+        "after_dest": [
+          24,
+          30
+        ],
+        "old_horizontal_scale": 0.6053,
+        "new_horizontal_scale": 0.8,
+        "source_ink_width": 30
+      },
+      {
+        "call": 329872,
+        "before_uv": [
+          47,
+          129,
+          36,
+          11
+        ],
+        "after_uv": [
+          48,
+          130,
+          27,
+          9
+        ],
+        "before_dest": [
+          20,
+          9
+        ],
+        "after_dest": [
+          22,
+          9
+        ],
+        "old_horizontal_scale": 0.5556,
+        "new_horizontal_scale": 0.8148,
+        "source_ink_width": 27
+      },
+      {
+        "call": 329952,
+        "before_uv": [
+          -1,
+          148,
+          26,
+          12
+        ],
+        "after_uv": [
+          0,
+          150,
+          21,
+          10
+        ],
+        "before_dest": [
+          16,
+          10
+        ],
+        "after_dest": [
+          17,
+          10
+        ],
+        "old_horizontal_scale": 0.6154,
+        "new_horizontal_scale": 0.8095,
+        "source_ink_width": 21
+      },
+      {
+        "call": 330032,
+        "before_uv": [
+          47,
+          159,
+          36,
+          32
+        ],
+        "after_uv": [
+          48,
+          160,
+          30,
+          30
+        ],
+        "before_dest": [
+          20,
+          30
+        ],
+        "after_dest": [
+          23,
+          30
+        ],
+        "old_horizontal_scale": 0.5556,
+        "new_horizontal_scale": 0.7667,
+        "source_ink_width": 30
+      },
+      {
+        "call": 334904,
+        "before_uv": [
+          -1,
+          139,
+          44,
+          21
+        ],
+        "after_uv": [
+          0,
+          140,
+          25,
+          20
+        ],
+        "before_dest": [
+          27,
+          19
+        ],
+        "after_dest": [
+          24,
+          19
+        ],
+        "old_horizontal_scale": 0.6136,
+        "new_horizontal_scale": 0.96,
+        "source_ink_width": 25
+      },
+      {
+        "call": 335748,
+        "before_uv": [
+          -1,
+          139,
+          44,
+          21
+        ],
+        "after_uv": [
+          0,
+          140,
+          25,
+          20
+        ],
+        "before_dest": [
+          27,
+          19
+        ],
+        "after_dest": [
+          24,
+          19
+        ],
+        "old_horizontal_scale": 0.6136,
+        "new_horizontal_scale": 0.96,
+        "source_ink_width": 25
+      },
+      {
+        "call": 337296,
+        "before_uv": [
+          -1,
+          129,
+          44,
+          82
+        ],
+        "after_uv": [
+          0,
+          130,
+          34,
+          80
+        ],
+        "before_dest": [
+          27,
+          80
+        ],
+        "after_dest": [
+          27,
+          80
+        ],
+        "old_horizontal_scale": 0.6136,
+        "new_horizontal_scale": 0.7941,
+        "source_ink_width": 34
+      },
+      {
+        "call": 337372,
+        "before_uv": [
+          47,
+          159,
+          36,
+          32
+        ],
+        "after_uv": [
+          48,
+          160,
+          30,
+          30
+        ],
+        "before_dest": [
+          20,
+          30
+        ],
+        "after_dest": [
+          23,
+          30
+        ],
+        "old_horizontal_scale": 0.5556,
+        "new_horizontal_scale": 0.7667,
+        "source_ink_width": 30
+      },
+      {
+        "call": 337536,
+        "before_uv": [
+          47,
+          129,
+          36,
+          11
+        ],
+        "after_uv": [
+          48,
+          130,
+          27,
+          9
+        ],
+        "before_dest": [
+          20,
+          9
+        ],
+        "after_dest": [
+          21,
+          9
+        ],
+        "old_horizontal_scale": 0.5556,
+        "new_horizontal_scale": 0.7778,
+        "source_ink_width": 27
+      },
+      {
+        "call": 337660,
+        "before_uv": [
+          47,
+          139,
+          23,
+          11
+        ],
+        "after_uv": [
+          48,
+          140,
+          23,
+          9
+        ],
+        "before_dest": [
+          17,
+          9
+        ],
+        "after_dest": [
+          18,
+          9
+        ],
+        "old_horizontal_scale": 0.7391,
+        "new_horizontal_scale": 0.7826,
+        "source_ink_width": 23
+      },
+      {
+        "call": 339304,
+        "before_uv": [
+          -1,
+          129,
+          36,
+          12
+        ],
+        "after_uv": [
+          0,
+          130,
+          25,
+          10
+        ],
+        "before_dest": [
+          22,
+          10
+        ],
+        "after_dest": [
+          22,
+          10
+        ],
+        "old_horizontal_scale": 0.6111,
+        "new_horizontal_scale": 0.88,
+        "source_ink_width": 25
+      },
+      {
+        "call": 339380,
+        "before_uv": [
+          -1,
+          189,
+          43,
+          12
+        ],
+        "after_uv": [
+          0,
+          190,
+          34,
+          10
+        ],
+        "before_dest": [
+          26,
+          10
+        ],
+        "after_dest": [
+          26,
+          10
+        ],
+        "old_horizontal_scale": 0.6047,
+        "new_horizontal_scale": 0.7647,
+        "source_ink_width": 34
+      },
+      {
+        "call": 516176,
+        "before_uv": [
+          -1,
+          139,
+          26,
+          12
+        ],
+        "after_uv": [
+          0,
+          140,
+          25,
+          10
+        ],
+        "before_dest": [
+          15,
+          10
+        ],
+        "after_dest": [
+          15,
+          10
+        ],
+        "old_horizontal_scale": 0.5769,
+        "new_horizontal_scale": 0.6,
+        "source_ink_width": 25
+      },
+      {
+        "call": 540372,
+        "before_uv": [
+          -1,
+          148,
+          27,
+          12
+        ],
+        "after_uv": [
+          0,
+          150,
+          21,
+          10
+        ],
+        "before_dest": [
+          17,
+          10
+        ],
+        "after_dest": [
+          17,
+          10
+        ],
+        "old_horizontal_scale": 0.6296,
+        "new_horizontal_scale": 0.8095,
+        "source_ink_width": 21
+      },
+      {
+        "call": 567612,
+        "before_uv": [
+          -1,
+          189,
+          36,
+          12
+        ],
+        "after_uv": [
+          0,
+          190,
+          34,
+          10
+        ],
+        "before_dest": [
+          20,
+          10
+        ],
+        "after_dest": [
+          20,
+          10
+        ],
+        "old_horizontal_scale": 0.5556,
+        "new_horizontal_scale": 0.5882,
+        "source_ink_width": 34
+      },
+      {
+        "call": 567692,
+        "before_uv": [
+          -1,
+          129,
+          36,
+          12
+        ],
+        "after_uv": [
+          0,
+          130,
+          25,
+          10
+        ],
+        "before_dest": [
+          22,
+          10
+        ],
+        "after_dest": [
+          22,
+          10
+        ],
+        "old_horizontal_scale": 0.6111,
+        "new_horizontal_scale": 0.88,
+        "source_ink_width": 25
+      },
+      {
+        "call": 567772,
+        "before_uv": [
+          -1,
+          149,
+          26,
+          12
+        ],
+        "after_uv": [
+          0,
+          150,
+          21,
+          10
+        ],
+        "before_dest": [
+          15,
+          10
+        ],
+        "after_dest": [
+          15,
+          10
+        ],
+        "old_horizontal_scale": 0.5769,
+        "new_horizontal_scale": 0.7143,
+        "source_ink_width": 21
+      },
+      {
+        "call": 576960,
+        "before_uv": [
+          -1,
+          129,
+          36,
+          12
+        ],
+        "after_uv": [
+          0,
+          130,
+          25,
+          10
+        ],
+        "before_dest": [
+          22,
+          10
+        ],
+        "after_dest": [
+          22,
+          10
+        ],
+        "old_horizontal_scale": 0.6111,
+        "new_horizontal_scale": 0.88,
+        "source_ink_width": 25
+      }
+    ],
+    "atlas_unchanged": true,
+    "render_scope": "proven static 102420 -> 433620 arguments; actual hardware rendering not yet verified"
+  },
+  "fixed_edits": [
+    {
+      "resource": "kis.dat",
+      "offset": 8,
+      "capacity": 22,
+      "source": "\u30ea\u30b9\u30c8\u30d0\u30f3\u30c9",
+      "kind": "JP name",
+      "bytes": 11,
+      "width": 70
+    },
+    {
+      "resource": "kis.dat",
+      "offset": 30,
+      "capacity": 54,
+      "source": "U\u6483\u529b\u304c\u30a2\u30c3\u30d7\u3057\u3066\u3001\u5c11\u3057\u30ab\u30c3\u30b3\u3088\u304f\u306a\u308b\u306f\u305a",
+      "kind": "JP description",
+      "bytes": 43,
+      "width": 270
+    },
+    {
+      "resource": "kis.dat",
+      "offset": 304,
+      "capacity": 22,
+      "source": "\u8089\u7403\u30b0\u30ed\u30fc\u30d6",
+      "kind": "JP name",
+      "bytes": 18,
+      "width": 131
+    },
+    {
+      "resource": "kis.dat",
+      "offset": 326,
+      "capacity": 54,
+      "source": "v\u30cb\u30d7\u30cb\u306e\u8089\u7403\u3067\u3059",
+      "kind": "JP description",
+      "bytes": 38,
+      "width": 247
+    },
+    {
+      "resource": "kis.dat",
+      "offset": 600,
+      "capacity": 22,
+      "source": "\u30a2\u30a4\u30a2\u30f3\u30af\u30ed\u30fc",
+      "kind": "JP name",
+      "bytes": 16,
+      "width": 107
+    },
+    {
+      "resource": "kis.dat",
+      "offset": 1636,
+      "capacity": 22,
+      "source": "\u6bd2\u624b",
+      "kind": "JP name",
+      "bytes": 13,
+      "width": 100
+    },
+    {
+      "resource": "kis.dat",
+      "offset": 1658,
+      "capacity": 54,
+      "source": "\uff96\u65ad\u306e\u9b54\u624b\u3002\u3046\u304b\u3064\u306b\u30cf\u30ca\u3082\u307b\u3058\u308c\u306a\u304f\u306a\u308b",
+      "kind": "JP description",
+      "bytes": 39,
+      "width": 240
+    },
+    {
+      "resource": "kis.dat",
+      "offset": 18508,
+      "kind": "stat glossary JP",
+      "source": "HP\u30bd\u30c0\u30fc\u30c4"
+    },
+    {
+      "resource": "kis.dat",
+      "offset": 18656,
+      "kind": "stat glossary JP",
+      "source": "SP\u30bd\u30c0\u30fc\u30c4"
+    },
+    {
+      "resource": "kis.dat",
+      "offset": 18804,
+      "kind": "stat glossary JP",
+      "source": "ATK\u30bd\u30c0\u30fc\u30c4"
+    },
+    {
+      "resource": "kis.dat",
+      "offset": 19248,
+      "kind": "stat glossary JP",
+      "source": "SPD\u30bd\u30c0\u30fc\u30c4"
+    },
+    {
+      "resource": "kis.dat",
+      "offset": 19396,
+      "kind": "stat glossary JP",
+      "source": "HIT\u30bd\u30c0\u30fc\u30c4"
+    },
+    {
+      "resource": "kis.dat",
+      "offset": 19692,
+      "kind": "stat glossary JP",
+      "source": "HP\u30a2\u30ac\u30fc\u30eb"
+    },
+    {
+      "resource": "kis.dat",
+      "offset": 19840,
+      "kind": "stat glossary JP",
+      "source": "SP\u30a2\u30ac\u30fc\u30eb"
+    },
+    {
+      "resource": "kis.dat",
+      "offset": 19988,
+      "kind": "stat glossary JP",
+      "source": "ATK\u30a2\u30ac\u30fc\u30eb"
+    },
+    {
+      "resource": "kis.dat",
+      "offset": 20432,
+      "kind": "stat glossary JP",
+      "source": "SPD\u30a2\u30ac\u30fc\u30eb"
+    },
+    {
+      "resource": "kis.dat",
+      "offset": 20580,
+      "kind": "stat glossary JP",
+      "source": "HIT\u30a2\u30ac\u30fc\u30eb"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 26,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 49,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 124,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 228,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 282,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 305,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 380,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 484,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 538,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 561,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 636,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 740,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 1306,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 1329,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 1404,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 1508,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 1562,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 1585,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 1660,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 1764,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 24113,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 35121,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 35196,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 38193,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 38268,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 41521,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 41596,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 67889,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 67964,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 68145,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 68220,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 68401,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 68476,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 68657,
+      "kind": "stat glossary JP"
+    },
+    {
+      "resource": "magic.dat",
+      "offset": 68732,
+      "kind": "stat glossary JP"
+    }
+  ],
+  "talk_total": {
+    "resources": 17,
+    "edits": 35,
+    "choices_normal_font": 10,
+    "rows_measured": 38378,
+    "rows_unmeasured": 347,
+    "overflow": 0
+  },
+  "talk_resources": {
+    "talk00.dat": {
+      "edits": [
+        {
+          "entry": 1,
+          "offset": 20352,
+          "kind": [
+            "normal font"
+          ],
+          "choice": true,
+          "width": 227
+        },
+        {
+          "entry": 4,
+          "offset": 20833,
+          "kind": [
+            "normal font"
+          ],
+          "choice": true,
+          "width": 126
+        },
+        {
+          "entry": 6,
+          "offset": 21254,
+          "kind": [
+            "normal font"
+          ],
+          "choice": true,
+          "width": 132
+        },
+        {
+          "entry": 7,
+          "offset": 22507,
+          "kind": [
+            "stat JP ATK"
+          ],
+          "choice": false,
+          "width": 374
+        },
+        {
+          "entry": 8,
+          "offset": 22807,
+          "kind": [
+            "stat JP ATK"
+          ],
+          "choice": false,
+          "width": 266
+        },
+        {
+          "entry": 8,
+          "offset": 23027,
+          "kind": [
+            "stat JP ATK"
+          ],
+          "choice": false,
+          "width": 388
+        },
+        {
+          "entry": 8,
+          "offset": 23343,
+          "kind": [
+            "stat JP ATK"
+          ],
+          "choice": false,
+          "width": 29
+        },
+        {
+          "entry": 8,
+          "offset": 23862,
+          "kind": [
+            "stat JP HP",
+            "stat JP ATK"
+          ],
+          "choice": false,
+          "width": 53
+        },
+        {
+          "entry": 8,
+          "offset": 24046,
+          "kind": [
+            "stat JP SP"
+          ],
+          "choice": false,
+          "width": 57
+        },
+        {
+          "entry": 11,
+          "offset": 26970,
+          "kind": [
+            "normal font"
+          ],
+          "choice": true,
+          "width": 248
+        },
+        {
+          "entry": 12,
+          "offset": 27165,
+          "kind": [
+            "stat JP SP"
+          ],
+          "choice": false,
+          "width": 336
+        },
+        {
+          "entry": 27,
+          "offset": 40591,
+          "kind": [
+            "reaction JP"
+          ],
+          "choice": true,
+          "width": 170
+        },
+        {
+          "entry": 27,
+          "offset": 40653,
+          "kind": [
+            "reaction JP"
+          ],
+          "choice": true,
+          "width": 178
+        },
+        {
+          "entry": 28,
+          "offset": 40740,
+          "kind": [
+            "reaction JP"
+          ],
+          "choice": false,
+          "width": 353
+        },
+        {
+          "entry": 28,
+          "offset": 41182,
+          "kind": [
+            "reaction JP"
+          ],
+          "choice": false,
+          "width": 387
+        },
+        {
+          "entry": 28,
+          "offset": 41313,
+          "kind": [
+            "reaction JP"
+          ],
+          "choice": false,
+          "width": 315
+        },
+        {
+          "entry": 28,
+          "offset": 42063,
+          "kind": [
+            "reaction JP"
+          ],
+          "choice": false,
+          "width": 385
+        },
+        {
+          "entry": 29,
+          "offset": 42376,
+          "kind": [
+            "reaction JP"
+          ],
+          "choice": false,
+          "width": 342
+        },
+        {
+          "entry": 29,
+          "offset": 42479,
+          "kind": [
+            "reaction JP"
+          ],
+          "choice": false,
+          "width": 344
+        },
+        {
+          "entry": 68,
+          "offset": 54693,
+          "kind": [
+            "stat JP ATK"
+          ],
+          "choice": false,
+          "width": 299
+        },
+        {
+          "entry": 75,
+          "offset": 61159,
+          "kind": [
+            "normal font"
+          ],
+          "choice": true,
+          "width": 230
+        },
+        {
+          "entry": 75,
+          "offset": 61207,
+          "kind": [
+            "normal font"
+          ],
+          "choice": true,
+          "width": 208
+        },
+        {
+          "entry": 79,
+          "offset": 61677,
+          "kind": [
+            "normal font"
+          ],
+          "choice": true,
+          "width": 231
+        },
+        {
+          "entry": 79,
+          "offset": 61729,
+          "kind": [
+            "normal font"
+          ],
+          "choice": true,
+          "width": 252
+        },
+        {
+          "entry": 79,
+          "offset": 61861,
+          "kind": [
+            "normal font"
+          ],
+          "choice": true,
+          "width": 274
+        },
+        {
+          "entry": 85,
+          "offset": 63668,
+          "kind": [
+            "normal font"
+          ],
+          "choice": true,
+          "width": 180
+        },
+        {
+          "entry": 86,
+          "offset": 64133,
+          "kind": [
+            "stat JP ATK"
+          ],
+          "choice": false,
+          "width": 230
+        }
+      ],
+      "summary": {
+        "groups": 955,
+        "rows": 1628,
+        "max_bytes": 120,
+        "measured": 1585,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 63,
+        "unmeasured": 43,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 207004,
+        "nonfinal_budget_sum": 237776
+      }
+    },
+    "talk06_jp.dat": {
+      "edits": [],
+      "summary": {
+        "groups": 1749,
+        "rows": 2765,
+        "max_bytes": 118,
+        "measured": 2737,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 6,
+        "unmeasured": 28,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 333851,
+        "nonfinal_budget_sum": 365298
+      }
+    },
+    "talk10_jp.dat": {
+      "edits": [],
+      "summary": {
+        "groups": 1694,
+        "rows": 2671,
+        "max_bytes": 118,
+        "measured": 2634,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 6,
+        "unmeasured": 37,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 317795,
+        "nonfinal_budget_sum": 349666
+      }
+    },
+    "talk09_jp.dat": {
+      "edits": [],
+      "summary": {
+        "groups": 1422,
+        "rows": 2303,
+        "max_bytes": 118,
+        "measured": 2280,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 6,
+        "unmeasured": 23,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 287739,
+        "nonfinal_budget_sum": 316780
+      }
+    },
+    "talk08_jp.dat": {
+      "edits": [],
+      "summary": {
+        "groups": 1412,
+        "rows": 2294,
+        "max_bytes": 118,
+        "measured": 2275,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 8,
+        "unmeasured": 19,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 288336,
+        "nonfinal_budget_sum": 316196
+      }
+    },
+    "talk17_jp.dat": {
+      "edits": [],
+      "summary": {
+        "groups": 710,
+        "rows": 1246,
+        "max_bytes": 118,
+        "measured": 1245,
+        "max_measured_width": 427,
+        "max_linear_rows": 3,
+        "choice_records": 0,
+        "unmeasured": 1,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 180711,
+        "nonfinal_budget_sum": 197608
+      }
+    },
+    "talk05_jp.dat": {
+      "edits": [],
+      "summary": {
+        "groups": 1826,
+        "rows": 2947,
+        "max_bytes": 118,
+        "measured": 2898,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 6,
+        "unmeasured": 49,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 361932,
+        "nonfinal_budget_sum": 399582
+      }
+    },
+    "talk18_jp.dat": {
+      "edits": [],
+      "summary": {
+        "groups": 910,
+        "rows": 1516,
+        "max_bytes": 118,
+        "measured": 1515,
+        "max_measured_width": 427,
+        "max_linear_rows": 3,
+        "choice_records": 0,
+        "unmeasured": 1,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 203908,
+        "nonfinal_budget_sum": 223344
+      }
+    },
+    "talk07_jp.dat": {
+      "edits": [],
+      "summary": {
+        "groups": 1387,
+        "rows": 2275,
+        "max_bytes": 118,
+        "measured": 2255,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 6,
+        "unmeasured": 20,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 288795,
+        "nonfinal_budget_sum": 317588
+      }
+    },
+    "talk11_jp.dat": {
+      "edits": [],
+      "summary": {
+        "groups": 1824,
+        "rows": 2924,
+        "max_bytes": 120,
+        "measured": 2890,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 6,
+        "unmeasured": 34,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 358532,
+        "nonfinal_budget_sum": 395366
+      }
+    },
+    "talk02_jp.dat": {
+      "edits": [],
+      "summary": {
+        "groups": 1725,
+        "rows": 2699,
+        "max_bytes": 118,
+        "measured": 2684,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 6,
+        "unmeasured": 15,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 319183,
+        "nonfinal_budget_sum": 349732
+      }
+    },
+    "talk15_jp.dat": {
+      "edits": [],
+      "summary": {
+        "groups": 681,
+        "rows": 1194,
+        "max_bytes": 118,
+        "measured": 1192,
+        "max_measured_width": 427,
+        "max_linear_rows": 3,
+        "choice_records": 0,
+        "unmeasured": 2,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 173621,
+        "nonfinal_budget_sum": 189030
+      }
+    },
+    "talk03_jp.dat": {
+      "edits": [],
+      "summary": {
+        "groups": 1833,
+        "rows": 2931,
+        "max_bytes": 118,
+        "measured": 2914,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 6,
+        "unmeasured": 17,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 359723,
+        "nonfinal_budget_sum": 394550
+      }
+    },
+    "talk16_jp.dat": {
+      "edits": [],
+      "summary": {
+        "groups": 737,
+        "rows": 1320,
+        "max_bytes": 118,
+        "measured": 1318,
+        "max_measured_width": 427,
+        "max_linear_rows": 3,
+        "choice_records": 0,
+        "unmeasured": 2,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 193741,
+        "nonfinal_budget_sum": 214052
+      }
+    },
+    "talk04_jp.dat": {
+      "edits": [],
+      "summary": {
+        "groups": 1639,
+        "rows": 2606,
+        "max_bytes": 118,
+        "measured": 2587,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 8,
+        "unmeasured": 19,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 316291,
+        "nonfinal_budget_sum": 347352
+      }
+    },
+    "talk12_jp.dat": {
+      "edits": [],
+      "summary": {
+        "groups": 1692,
+        "rows": 2686,
+        "max_bytes": 118,
+        "measured": 2671,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 6,
+        "unmeasured": 15,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 324979,
+        "nonfinal_budget_sum": 356166
+      }
+    },
+    "talk01_jp.dat": {
+      "edits": [
+        {
+          "entry": 1019,
+          "offset": 195139,
+          "kind": [
+            "stat JP HP"
+          ],
+          "choice": false,
+          "width": 328
+        },
+        {
+          "entry": 1019,
+          "offset": 195358,
+          "kind": [
+            "stat JP HP"
+          ],
+          "choice": false,
+          "width": 344
+        },
+        {
+          "entry": 1019,
+          "offset": 195593,
+          "kind": [
+            "reaction JP"
+          ],
+          "choice": false,
+          "width": 337
+        },
+        {
+          "entry": 1019,
+          "offset": 195690,
+          "kind": [
+            "reaction JP"
+          ],
+          "choice": false,
+          "width": 296
+        },
+        {
+          "entry": 1019,
+          "offset": 196555,
+          "kind": [
+            "reaction JP"
+          ],
+          "choice": false,
+          "width": 287
+        },
+        {
+          "entry": 1026,
+          "offset": 206448,
+          "kind": [
+            "reaction JP"
+          ],
+          "choice": false,
+          "width": 275
+        },
+        {
+          "entry": 1026,
+          "offset": 206529,
+          "kind": [
+            "reaction JP"
+          ],
+          "choice": false,
+          "width": 282
+        },
+        {
+          "entry": 1030,
+          "offset": 208304,
+          "kind": [
+            "stat JP HP",
+            "stat JP SP"
+          ],
+          "choice": false,
+          "width": 276
+        }
+      ],
+      "summary": {
+        "groups": 1682,
+        "rows": 2720,
+        "max_bytes": 118,
+        "measured": 2698,
+        "max_measured_width": 428,
+        "max_linear_rows": 3,
+        "choice_records": 12,
+        "unmeasured": 22,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 338584,
+        "nonfinal_budget_sum": 373818
+      }
+    }
+  },
+  "unchanged_iso_members": 20,
+  "runtime_verified": false,
+  "release_allowed": false,
+  "source_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+  "source_ap_patch_sha256": "edc63c2b096796932141a2a694a2211ed0269ceeff2cddb38174888ffc738161",
+  "patch_sha256": "351cabf3cf0e070d0be8ce83aa243f10dcaa32723452b72bdb367a54adaf2c04",
+  "patch_bytes": 54082178,
+  "unchanged_vcdiff_windows": 1647,
+  "changed_vcdiff_windows": 6,
+  "independent_vcdiff_windows": 1653,
+  "independent_vcdiff_sha_match": true
+}
