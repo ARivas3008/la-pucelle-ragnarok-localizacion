@@ -1,0 +1,322 @@
+{
+  "version": "P32BB experimental",
+  "base_sha256": "27c12622a56e8421b065e8d7e5ef1b9f4b33fc6b3e0ed728867e5bea0e1dc5aa",
+  "source_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+  "target_sha256": "35db140f91cc69be0cac43f711635d9cd5393bf0bde0b1d578908f982b532041",
+  "target_bytes": 731088896,
+  "patch_sha256": "2a5caf752de0c59e9d6f208dd01847e9e4e1cc472eeab72756939cafb041753e",
+  "patch_bytes": 63470086,
+  "rar_sha256": "4a2167b41c0029751d50297729a81faeb90451ded210b12c2f3615534e6d3c52",
+  "independent_vcdiff_windows": 1655,
+  "independent_vcdiff_sha_match": true,
+  "rar_independent_extract_match": true,
+  "cursor": {
+    "site": 102360,
+    "shared_native_routine": 102328,
+    "call_sites": 66,
+    "shift_px": 4,
+    "edge_fallback_if_x_below": 17,
+    "model_coordinate_cases": 545,
+    "original_sprite_unchanged": true,
+    "visual_verified": false,
+    "visual_verified_on_byte_identical_P32BA_eboot": true
+  },
+  "layout": {
+    "rows_by_class": {
+      "native_metric": 37978,
+      "native_symbol": 312,
+      "variable_upper_bound": 35
+    },
+    "possible_overflow": [],
+    "machine_model_differences": [],
+    "source_event_identity_counts": {
+      "talk00.dat": 627,
+      "talk06_jp.dat": 1043,
+      "talk10_jp.dat": 1029,
+      "talk09_jp.dat": 1017,
+      "talk08_jp.dat": 1022,
+      "talk17_jp.dat": 506,
+      "talk05_jp.dat": 1045,
+      "talk18_jp.dat": 537,
+      "talk07_jp.dat": 1017,
+      "talk11_jp.dat": 1026,
+      "talk02_jp.dat": 1035,
+      "talk15_jp.dat": 501,
+      "talk03_jp.dat": 1054,
+      "talk16_jp.dat": 509,
+      "talk04_jp.dat": 1042,
+      "talk12_jp.dat": 1025,
+      "talk01_jp.dat": 1049
+    }
+  },
+  "shop": {
+    "native_sections": {
+      "item_lookup": {
+        "start": 620004,
+        "end_exclusive": 620096,
+        "sha256": "9bbbb940d7cab9cd485fb8c7a2be90c6cf2211d90df2d8e5af1c55b8414709f4"
+      },
+      "item_constructor": {
+        "start": 176636,
+        "end_exclusive": 179428,
+        "sha256": "05d7dbefd06aa5883492145763653fbdde6d5fa852e7994f37156f64bce6b2d7"
+      },
+      "price": {
+        "start": 620096,
+        "end_exclusive": 620332,
+        "sha256": "0d4a52e4a58b952b687b7959adb8ba346d2373b5f929f5e2afd876e78805f9d5"
+      },
+      "buy_display_confirm": {
+        "start": 343632,
+        "end_exclusive": 345020,
+        "sha256": "8374e7758e9d4acf956e38a459f9826a3c4860a76bdab6a07c530b762ec8123d"
+      },
+      "buy_charge": {
+        "start": 345168,
+        "end_exclusive": 345552,
+        "sha256": "d0f5e305b22b4afb2a98b86b606c1fa97d488a740ea5e2eac8a4be44dad485d5"
+      },
+      "try_and_buy": {
+        "start": 346788,
+        "end_exclusive": 347104,
+        "sha256": "4aa1be7884407998bb579c825f7f5057b6cdb79e1734476b5c7d62c9211bd982"
+      },
+      "buy_inventory_commit": {
+        "start": 347452,
+        "end_exclusive": 347520,
+        "sha256": "8e5f3b0671e6ee4de9e718041244a914dde7718269dd09d0bfc81cfa79b613cc"
+      },
+      "sell_commit": {
+        "start": 348160,
+        "end_exclusive": 348324,
+        "sha256": "49240bcf240b05a8a8e6d44cb58de4924f1d298645541ee12da345729a046456"
+      },
+      "inventory_insert": {
+        "start": 179572,
+        "end_exclusive": 179712,
+        "sha256": "26369aa58660cd6dfe1a75cf41491ed6f28deb65a4e24fe8bf43c0b6fdb052a4"
+      },
+      "inventory_remove": {
+        "start": 179712,
+        "end_exclusive": 180060,
+        "sha256": "1d86d02d869aaea457f809bc46f8614d19ba5b904daef7bc712ffde0993eef6d"
+      },
+      "stock_insert": {
+        "start": 180060,
+        "end_exclusive": 180188,
+        "sha256": "c5ecefdc1b3fdce74d557ba05ba7ebc29de9055b6713ab9ed97ed5a059226620"
+      },
+      "stock_remove": {
+        "start": 180296,
+        "end_exclusive": 180380,
+        "sha256": "0b9258381845983f91f29e6cb0e45dbf5b5308b6ac8d30b3586530636c0ab562"
+      },
+      "mul64": {
+        "start": 394648,
+        "end_exclusive": 394692,
+        "sha256": "4a475fd81d0d04d2c57c1fdde68d9d61d8adac34a0edd9564999585f58d560a7"
+      },
+      "div64": {
+        "start": 396380,
+        "end_exclusive": 397600,
+        "sha256": "fbbd13215cd2f974552f227b5887497c6c59ce69527d06ebcf1cf6c0f48fd5aa"
+      }
+    },
+    "datasets": [
+      {
+        "resource": "ISO/kis.dat",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      },
+      {
+        "resource": "DL_JP_00.EDAT",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      },
+      {
+        "resource": "DL_JP_01.EDAT",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      },
+      {
+        "resource": "DL_JP_02.EDAT",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      },
+      {
+        "resource": "DL_JP_03.EDAT",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      }
+    ],
+    "synthetic_price_execution_cases": 10120,
+    "native_wallet_arithmetic_cases": 10,
+    "intentional_mutations_rejected": [
+      "header",
+      "price",
+      "item_stat",
+      "debit_instruction"
+    ],
+    "runtime_shop_tested": false,
+    "limitations": "Synthetic runtime item structs; helper arithmetic modeled; native instructions pinned; no full UI or RNG execution."
+  },
+  "final_alias_audit": [
+    {
+      "dataset": "ISO",
+      "events": 9124,
+      "residual": []
+    },
+    {
+      "dataset": "DL_JP_00.EDAT",
+      "events": 307,
+      "residual": []
+    },
+    {
+      "dataset": "DL_JP_01.EDAT",
+      "events": 302,
+      "residual": []
+    },
+    {
+      "dataset": "DL_JP_02.EDAT",
+      "events": 300,
+      "residual": []
+    },
+    {
+      "dataset": "DL_JP_03.EDAT",
+      "events": 295,
+      "residual": []
+    }
+  ],
+  "runtime_evidence": {
+    "P32BB": "PPSSPP 1.20.4 boot and intro screenshot",
+    "P32BA_same_eboot": true,
+    "P32BA_visual": [
+      "title menu",
+      "Sí / No skip selector with both states",
+      "Catedral de la Orden exterior label",
+      "main menu hand cursor"
+    ],
+    "full_runtime_coverage": false
+  },
+  "release_allowed": false,
+  "terminology": {
+    "iso": {
+      "fixed": 12,
+      "talk": 767,
+      "elf": 5,
+      "cross_page": 27,
+      "unresolved": 0,
+      "source_unmatched": 0
+    },
+    "dlc": [
+      {
+        "file": "DL_JP_00.EDAT",
+        "fixed": 12,
+        "talk": 5,
+        "cross_page": 1,
+        "unresolved": 0,
+        "source_unmatched": 0,
+        "layout": {
+          "rows_by_class": {
+            "native_metric": 1597,
+            "native_symbol": 8,
+            "variable_upper_bound": 35
+          },
+          "possible_overflow": [],
+          "machine_model_differences": [],
+          "source_event_identity_counts": {
+            "talk00.dat": 590
+          }
+        },
+        "sha256": "c0e01f162a4f23e6c3d282a572cb46ef552cae5b234bf9430fec4a66d2ed0966"
+      },
+      {
+        "file": "DL_JP_01.EDAT",
+        "fixed": 12,
+        "talk": 5,
+        "cross_page": 1,
+        "unresolved": 0,
+        "source_unmatched": 0,
+        "layout": {
+          "rows_by_class": {
+            "native_metric": 1671,
+            "native_symbol": 8,
+            "variable_upper_bound": 35
+          },
+          "possible_overflow": [],
+          "machine_model_differences": [],
+          "source_event_identity_counts": {
+            "talk00.dat": 589
+          }
+        },
+        "sha256": "faa9a9b637221fff191926dbd808f2167c52c9d1eea2e3352bdcd82c5848f32b"
+      },
+      {
+        "file": "DL_JP_02.EDAT",
+        "fixed": 12,
+        "talk": 5,
+        "cross_page": 1,
+        "unresolved": 0,
+        "source_unmatched": 0,
+        "layout": {
+          "rows_by_class": {
+            "native_metric": 1746,
+            "native_symbol": 8,
+            "variable_upper_bound": 35
+          },
+          "possible_overflow": [],
+          "machine_model_differences": [],
+          "source_event_identity_counts": {
+            "talk00.dat": 596
+          }
+        },
+        "sha256": "1a8104befbbd3b231bd396e2ca1cc352a4c172cab9d1bf31c2225c686111cdc7"
+      },
+      {
+        "file": "DL_JP_03.EDAT",
+        "fixed": 12,
+        "talk": 5,
+        "cross_page": 1,
+        "unresolved": 0,
+        "source_unmatched": 0,
+        "layout": {
+          "rows_by_class": {
+            "native_metric": 1813,
+            "native_symbol": 9,
+            "variable_upper_bound": 35
+          },
+          "possible_overflow": [],
+          "machine_model_differences": [],
+          "source_event_identity_counts": {
+            "talk00.dat": 595
+          }
+        },
+        "sha256": "a9766c9537e37bf8be821757be58bd78280977d376e17b1e0fa3b086b5e8f68a"
+      }
+    ],
+    "alias_changes": {
+      "tarte": 100,
+      "prier_title": 30,
+      "cathedral": 5,
+      "udon": 41,
+      "order": 118,
+      "demon_stomach": 108,
+      "eringa": 147,
+      "saint_light": 158,
+      "deity": 54,
+      "rosenqueen": 12,
+      "dark_world": 18,
+      "saint_dark": 2
+    }
+  }
+}
