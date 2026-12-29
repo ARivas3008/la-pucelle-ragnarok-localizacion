@@ -34,3 +34,6 @@ python build_bc.py BB.iso JP.iso EBOOT_JP_descifrado.bin DLC_JP/ULJS00244 DLC_BB
 python emit_bc.py JP.iso BB.xdelta BB.iso BC.iso QA_P32BC.json salida.xdelta prueba.iso
 
 Requiere módulos de las versiones anteriores, NumPy, Pillow, SciPy y fuente NotoSerif-Bold. No se suben ISOs ni recursos del juego al repositorio: solo scripts, manifiesto de metadatos, informe y enlaces de entrega.
+
+## Evidencias visuales privadas
+[P32BC_QA_GRAFICOS_ZONAS.zip](https://drive.google.com/file/d/1un0aSK3a1YYnMj9nt_pNNi230Vl1vfY1/view?usp=drivesdk) — comparación de atlas antes/después, carteles de zona y QA. SHA-256 8c3e13bd00e83ca5ce01fabec5a89e331e4ef60695050238cdc968b86381f028; verificado en Drive.
