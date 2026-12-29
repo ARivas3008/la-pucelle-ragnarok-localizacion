@@ -1,0 +1,262 @@
+{
+  "source_sha256": "3e66565c20073800af7743b9670dab26d9a66df6c3b6df30897025cb6a7d9116",
+  "output_sha256": "9b6f08fdc916fc35ef8f530c64a1a011ea3b70c488c14bae85becc4049347703",
+  "dimensions": [
+    256,
+    256
+  ],
+  "translated": [
+    {
+      "jp": "属性効果",
+      "es": "Ef. atrib.",
+      "rect": [
+        7,
+        67,
+        58,
+        82
+      ],
+      "ink": [
+        9,
+        69,
+        49,
+        10
+      ],
+      "scale": 0.875,
+      "native_palette_for_new_ink": true
+    },
+    {
+      "jp": "向き変更",
+      "es": "Orientar",
+      "rect": [
+        201,
+        30,
+        251,
+        45
+      ],
+      "ink": [
+        202,
+        32,
+        49,
+        10
+      ],
+      "scale": 0.9074,
+      "native_palette_for_new_ink": true
+    },
+    {
+      "jp": "地場の長さ：",
+      "es": "Longitud:",
+      "rect": [
+        44,
+        140,
+        109,
+        155
+      ],
+      "ink": [
+        46,
+        142,
+        52,
+        12
+      ],
+      "scale": 0.8571,
+      "native_palette_for_new_ink": true
+    },
+    {
+      "jp": "マス",
+      "es": "cas.",
+      "rect": [
+        117,
+        140,
+        141,
+        155
+      ],
+      "ink": [
+        119,
+        144,
+        22,
+        7
+      ],
+      "scale": 0.8462,
+      "native_palette_for_new_ink": true
+    },
+    {
+      "jp": "不浄点",
+      "es": "Portal",
+      "rect": [
+        160,
+        140,
+        199,
+        155
+      ],
+      "ink": [
+        162,
+        143,
+        37,
+        10
+      ],
+      "scale": 0.9024,
+      "native_palette_for_new_ink": true
+    },
+    {
+      "jp": "あと",
+      "es": "En",
+      "rect": [
+        44,
+        156,
+        68,
+        170
+      ],
+      "ink": [
+        46,
+        157,
+        15,
+        12
+      ],
+      "scale": 1,
+      "native_palette_for_new_ink": true
+    },
+    {
+      "jp": "ターンで出現",
+      "es": "turnos sale",
+      "rect": [
+        76,
+        156,
+        158,
+        170
+      ],
+      "ink": [
+        78,
+        157,
+        75,
+        12
+      ],
+      "scale": 1,
+      "native_palette_for_new_ink": true
+    },
+    {
+      "jp": "闇の地場",
+      "es": "Corr. osc.",
+      "rect": [
+        160,
+        156,
+        212,
+        170
+      ],
+      "ink": [
+        162,
+        158,
+        50,
+        10
+      ],
+      "scale": 0.8475,
+      "native_palette_for_new_ink": true
+    },
+    {
+      "jp": "少しこちらに興味を持っている",
+      "es": "Tiene algo de interés",
+      "rect": [
+        5,
+        172,
+        160,
+        187
+      ],
+      "ink": [
+        6,
+        172,
+        133,
+        14
+      ],
+      "scale": 1,
+      "native_palette_for_new_ink": true
+    },
+    {
+      "jp": "仲間になるか迷っている",
+      "es": "Duda si unirse al grupo",
+      "rect": [
+        5,
+        190,
+        160,
+        205
+      ],
+      "ink": [
+        6,
+        190,
+        141,
+        14
+      ],
+      "scale": 1,
+      "native_palette_for_new_ink": true
+    },
+    {
+      "jp": "仲間になりたそうだ",
+      "es": "Parece querer unirse",
+      "rect": [
+        5,
+        208,
+        160,
+        223
+      ],
+      "ink": [
+        6,
+        208,
+        134,
+        14
+      ],
+      "scale": 1,
+      "native_palette_for_new_ink": true
+    },
+    {
+      "jp": "いやでも仲間になる気らしい",
+      "es": "Quiere unirse sí o sí",
+      "rect": [
+        5,
+        226,
+        160,
+        241
+      ],
+      "ink": [
+        6,
+        227,
+        126,
+        13
+      ],
+      "scale": 1,
+      "native_palette_for_new_ink": true
+    }
+  ],
+  "changed_pixels": 9757,
+  "outside_rectangles_changed": 0,
+  "alpha_and_rgba_preserved_outside": true,
+  "native_font_hashes": [
+    "fbabe00c74f29115491b4683f721eaad5d9c839c9d9d5e7cbc9ccf13b956ed08",
+    "08040642d7f85e752a97cfe85acb5d84b1a44c600ca97d6d1088e4fd9c5a2a95",
+    "b56b6af03bbbf9ccf888726565b0b9260945087c5081ea79f644719cb9e22589",
+    "a94498c1a2527150dabceee18beb258918d45d56580ae0e14f9fd2212bddf8c3"
+  ],
+  "output_is_rgba_png_not_indexed_txp": true,
+  "integration": "not integrated; edited user image only",
+  "banner_screenshot": {
+    "frame_lines_y": [
+      308,
+      309,
+      310,
+      403,
+      404,
+      405
+    ],
+    "frame_middle_y": 356.5,
+    "ink_bbox_rgb_min_gt_140": [
+      614,
+      318,
+      920,
+      393
+    ],
+    "body_bbox_excluding_open_exclamation": [
+      636,
+      318,
+      920,
+      376
+    ],
+    "method": "screenshot luminance threshold; CRT and antialias affect margin; one screenshot only, not runtime correction",
+    "p32au_has_global_y_center": false
+  }
+}
