@@ -1,0 +1,352 @@
+{
+  "version": "P32AZ experimental",
+  "base_sha256": "c09ca35729c375aa3b9d2f72c2c9921fcadb63c2ce799901e07f0c0c0620b5bd",
+  "source_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+  "target_sha256": "27c12622a56e8421b065e8d7e5ef1b9f4b33fc6b3e0ed728867e5bea0e1dc5aa",
+  "target_bytes": 731088896,
+  "iso_members_unchanged": 22,
+  "start_resource_changed": "char.dat",
+  "exterior_name": {
+    "record": 153,
+    "before_bytes": 22,
+    "after_bytes": 21,
+    "font_glyph_id": 2457,
+    "before_width": 144,
+    "after_width": 144,
+    "name": "Compañía Rosenqueen",
+    "source_name": "ローゼンクイーン商会",
+    "field_runtime_tested": true,
+    "runtime_evidence": "rose8.png: Compañía Rosenqueen, final n visible; PPSSPP 1.20.4, P32AZ fresh game"
+  },
+  "talk_audit": {
+    "rows_by_class": {
+      "native_metric": 37978,
+      "native_symbol": 312,
+      "variable_upper_bound": 35
+    },
+    "possible_overflow": [],
+    "machine_model_differences": [],
+    "source_event_identity_counts": {
+      "talk00.dat": 627,
+      "talk06_jp.dat": 1043,
+      "talk10_jp.dat": 1029,
+      "talk09_jp.dat": 1017,
+      "talk08_jp.dat": 1022,
+      "talk17_jp.dat": 506,
+      "talk05_jp.dat": 1045,
+      "talk18_jp.dat": 537,
+      "talk07_jp.dat": 1017,
+      "talk11_jp.dat": 1026,
+      "talk02_jp.dat": 1035,
+      "talk15_jp.dat": 501,
+      "talk03_jp.dat": 1054,
+      "talk16_jp.dat": 509,
+      "talk04_jp.dat": 1042,
+      "talk12_jp.dat": 1025,
+      "talk01_jp.dat": 1049
+    }
+  },
+  "shop_guard": {
+    "native_sections": {
+      "item_lookup": {
+        "start": 620004,
+        "end_exclusive": 620096,
+        "sha256": "9bbbb940d7cab9cd485fb8c7a2be90c6cf2211d90df2d8e5af1c55b8414709f4"
+      },
+      "item_constructor": {
+        "start": 176636,
+        "end_exclusive": 179428,
+        "sha256": "05d7dbefd06aa5883492145763653fbdde6d5fa852e7994f37156f64bce6b2d7"
+      },
+      "price": {
+        "start": 620096,
+        "end_exclusive": 620332,
+        "sha256": "0d4a52e4a58b952b687b7959adb8ba346d2373b5f929f5e2afd876e78805f9d5"
+      },
+      "buy_display_confirm": {
+        "start": 343632,
+        "end_exclusive": 345020,
+        "sha256": "8374e7758e9d4acf956e38a459f9826a3c4860a76bdab6a07c530b762ec8123d"
+      },
+      "buy_charge": {
+        "start": 345168,
+        "end_exclusive": 345552,
+        "sha256": "d0f5e305b22b4afb2a98b86b606c1fa97d488a740ea5e2eac8a4be44dad485d5"
+      },
+      "try_and_buy": {
+        "start": 346788,
+        "end_exclusive": 347104,
+        "sha256": "4aa1be7884407998bb579c825f7f5057b6cdb79e1734476b5c7d62c9211bd982"
+      },
+      "buy_inventory_commit": {
+        "start": 347452,
+        "end_exclusive": 347520,
+        "sha256": "8e5f3b0671e6ee4de9e718041244a914dde7718269dd09d0bfc81cfa79b613cc"
+      },
+      "sell_commit": {
+        "start": 348160,
+        "end_exclusive": 348324,
+        "sha256": "49240bcf240b05a8a8e6d44cb58de4924f1d298645541ee12da345729a046456"
+      },
+      "inventory_insert": {
+        "start": 179572,
+        "end_exclusive": 179712,
+        "sha256": "26369aa58660cd6dfe1a75cf41491ed6f28deb65a4e24fe8bf43c0b6fdb052a4"
+      },
+      "inventory_remove": {
+        "start": 179712,
+        "end_exclusive": 180060,
+        "sha256": "1d86d02d869aaea457f809bc46f8614d19ba5b904daef7bc712ffde0993eef6d"
+      },
+      "stock_insert": {
+        "start": 180060,
+        "end_exclusive": 180188,
+        "sha256": "c5ecefdc1b3fdce74d557ba05ba7ebc29de9055b6713ab9ed97ed5a059226620"
+      },
+      "stock_remove": {
+        "start": 180296,
+        "end_exclusive": 180380,
+        "sha256": "0b9258381845983f91f29e6cb0e45dbf5b5308b6ac8d30b3586530636c0ab562"
+      },
+      "mul64": {
+        "start": 394648,
+        "end_exclusive": 394692,
+        "sha256": "4a475fd81d0d04d2c57c1fdde68d9d61d8adac34a0edd9564999585f58d560a7"
+      },
+      "div64": {
+        "start": 396380,
+        "end_exclusive": 397600,
+        "sha256": "fbbd13215cd2f974552f227b5887497c6c59ce69527d06ebcf1cf6c0f48fd5aa"
+      }
+    },
+    "datasets": [
+      {
+        "resource": "ISO/kis.dat",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      },
+      {
+        "resource": "DL_JP_00.EDAT",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      },
+      {
+        "resource": "DL_JP_01.EDAT",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      },
+      {
+        "resource": "DL_JP_02.EDAT",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      },
+      {
+        "resource": "DL_JP_03.EDAT",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      }
+    ],
+    "synthetic_price_execution_cases": 10120,
+    "native_wallet_arithmetic_cases": 10,
+    "intentional_mutations_rejected": [
+      "header",
+      "price",
+      "item_stat",
+      "debit_instruction"
+    ],
+    "runtime_shop_tested": true,
+    "limitations": "Synthetic runtime item structs; helper arithmetic modeled; native instructions pinned; no full UI or RNG execution.",
+    "runtime_scope": "Fresh P32AZ, 1 purchase, 1 sale, 1 cancellation, survey navigation. Earlier AX also tested insufficient funds, second buy and sale; full game not tested."
+  },
+  "dlc": [
+    {
+      "file": "DL_JP_00.EDAT",
+      "base_sha256": "bc64927612dbd9aada3d83d56859b36c5fc4e179c51d301f11477d41fb4d4c00",
+      "target_sha256": "38fb6db259d49800a8f5728c681021a7d10df0fffc5d92f924ae6b60b0009414",
+      "name": {
+        "record": 153,
+        "before_bytes": 22,
+        "after_bytes": 21,
+        "font_glyph_id": 2457,
+        "before_width": 144,
+        "after_width": 144,
+        "name": "Compañía Rosenqueen",
+        "source_name": "ローゼンクイーン商会",
+        "field_runtime_tested": false
+      },
+      "talk": {
+        "rows_by_class": {
+          "native_metric": 1597,
+          "native_symbol": 8,
+          "variable_upper_bound": 35
+        },
+        "possible_overflow": [],
+        "machine_model_differences": [],
+        "source_event_identity_counts": {
+          "talk00.dat": 590
+        }
+      }
+    },
+    {
+      "file": "DL_JP_01.EDAT",
+      "base_sha256": "18655594cd7698da5b0933a9ec8844c9a8d1163c5ea467d0725f31edbd84e2d1",
+      "target_sha256": "6dae7b6b6819bacf29aa2a28dbd21a14df22b94523b41087200e084f2047a4c4",
+      "name": {
+        "record": 153,
+        "before_bytes": 22,
+        "after_bytes": 21,
+        "font_glyph_id": 2457,
+        "before_width": 144,
+        "after_width": 144,
+        "name": "Compañía Rosenqueen",
+        "source_name": "ローゼンクイーン商会",
+        "field_runtime_tested": false
+      },
+      "talk": {
+        "rows_by_class": {
+          "native_metric": 1671,
+          "native_symbol": 8,
+          "variable_upper_bound": 35
+        },
+        "possible_overflow": [],
+        "machine_model_differences": [],
+        "source_event_identity_counts": {
+          "talk00.dat": 589
+        }
+      }
+    },
+    {
+      "file": "DL_JP_02.EDAT",
+      "base_sha256": "92823b612f05be6ca6ffff58ad91f7df95eba3fa37dbafb15f4b10e305f2fd13",
+      "target_sha256": "3a69f73dd68b6aed84eada14d7793c8d9d2c54b5082692e131a750d263e2cc50",
+      "name": {
+        "record": 153,
+        "before_bytes": 22,
+        "after_bytes": 21,
+        "font_glyph_id": 2457,
+        "before_width": 144,
+        "after_width": 144,
+        "name": "Compañía Rosenqueen",
+        "source_name": "ローゼンクイーン商会",
+        "field_runtime_tested": false
+      },
+      "talk": {
+        "rows_by_class": {
+          "native_metric": 1746,
+          "native_symbol": 8,
+          "variable_upper_bound": 35
+        },
+        "possible_overflow": [],
+        "machine_model_differences": [],
+        "source_event_identity_counts": {
+          "talk00.dat": 596
+        }
+      }
+    },
+    {
+      "file": "DL_JP_03.EDAT",
+      "base_sha256": "8278b8265832bfc144ad3a03c54da4a1766b345b3aaeba9b93a4804fae0d4acb",
+      "target_sha256": "325a17e4861fde8bce828824b163ae8c7ac9d4aee55cdf94d18d2f03fcd08635",
+      "name": {
+        "record": 153,
+        "before_bytes": 22,
+        "after_bytes": 21,
+        "font_glyph_id": 2457,
+        "before_width": 144,
+        "after_width": 144,
+        "name": "Compañía Rosenqueen",
+        "source_name": "ローゼンクイーン商会",
+        "field_runtime_tested": false
+      },
+      "talk": {
+        "rows_by_class": {
+          "native_metric": 1813,
+          "native_symbol": 9,
+          "variable_upper_bound": 35
+        },
+        "possible_overflow": [],
+        "machine_model_differences": [],
+        "source_event_identity_counts": {
+          "talk00.dat": 595
+        }
+      }
+    }
+  ],
+  "rar_sha256": "27ebab8b124ecc09c7e528c5701bd245f72c04e11237a1fbb50e3fd14b48b391",
+  "rar_bytes": 21582857,
+  "runtime_verified": false,
+  "release_allowed": false,
+  "source_ap_patch_sha256": "351cabf3cf0e070d0be8ce83aa243f10dcaa32723452b72bdb367a54adaf2c04",
+  "patch_sha256": "77ca145230fa1f9c7ec0176c46fa5e0c46a77ed233f99f619ed91f64d59ae54a",
+  "patch_bytes": 63470086,
+  "unchanged_vcdiff_windows": 1631,
+  "changed_vcdiff_windows": 24,
+  "independent_vcdiff_windows": 1655,
+  "independent_vcdiff_sha_match": true,
+  "rar_verified_independent_extraction": true,
+  "runtime_observations": {
+    "emulator": "PPSSPP 1.20.4",
+    "build": "P32AZ",
+    "title": "pass",
+    "skip_yes_no": "pass",
+    "exterior_rosenqueen": "pass",
+    "shop_entry": "pass",
+    "full_playthrough": false,
+    "shop_menu_and_stock": "pass",
+    "purchased_item": {
+      "item": "Muñequera",
+      "visible_price": 30,
+      "wallet_before": 300,
+      "wallet_after": 270,
+      "free_slots_before": 250,
+      "free_slots_after": 249,
+      "stock_removed": true
+    },
+    "open_visual_issue": "Cursor touches first character on some shop menu and survey rows; general selector spacing still needs adjustment.",
+    "sold_item": {
+      "item": "Muñequera",
+      "visible_price": 15,
+      "wallet_before": 270,
+      "wallet_after": 285,
+      "free_slots_before": 249,
+      "free_slots_after": 250,
+      "inventory_removed": true
+    },
+    "cancel_sale": "pass: cancellation of Cambio de rumbo left wallet at 270 and free slots at 249"
+  },
+  "delivery": {
+    "patch": "https://drive.google.com/file/d/1PH9nW9TvCBoid9FkcZiyalOZPHNRKz1j/view?usp=drivesdk",
+    "dlc": "https://drive.google.com/file/d/1DJFfEL4sYKALwx7AIIoEMG_5mG6oS7-H/view?usp=drivesdk",
+    "drive_checksums_match": true,
+    "evidence": "https://drive.google.com/file/d/1CF-toPtLLuc_b1Ua2KDdno12rBvs3Ync/view?usp=drivesdk",
+    "evidence_sha256": "b65dd59daa7c8117c617955431d3adfc592cf16977ead3c6ea421d3bb6598bf7"
+  },
+  "runtime_evidence_sha256": {
+    "next.png": "bb03f7ff8c222d5c243ae15e3aff58ced7a1cc8bf99b096cfda99e664bc254a6",
+    "skip2.png": "c03f4ffd6a3829a24aa9cba4983ef32f714ddef0a950044d734ea33070a1c0f9",
+    "rose8.png": "c8376be97a8825d76144c35375e36cc3697946742433419668766578cb0d8f11",
+    "shopentry.png": "9575619d5ad641778962c448bc08bc442b245ae6c1c60da6e86c59cf3c45c326",
+    "merchant.png": "44afef2401736d98f19be757958b35660329f20c1191ed0c40bc94beb6bffd5b",
+    "menu.png": "763c2c3c199a593ce052232357ad52074d2594c14a98d51d825edf175e83ee04",
+    "buylist.png": "714e37b559d518032e647ad4677d2448556f93f7c3ff91287058f6cffc0ef294",
+    "confirm.png": "ba3cd6dcf72436728d252120af9b5742f9e9935c138670eb1f77db455e00cda7",
+    "buyresult.png": "e4dba6e4841be6cac9d2868ec2c0c74cbae96c0c08eb25929e759bf45ccffff2",
+    "selllist.png": "bf0d5b686bd5ffe3f4872a162c3d01f423b7a63c07c1e84b770b07811f17d053",
+    "pollchosen.png": "2fab5e5bc8a1ba6b52be5ba43452fd7c05e96795d14c9b5cc25715299b68d4c0",
+    "sale_items.png": "fc4818c3e8d7fb20facd6fa87ed456f78a00a6f84bf778a8e045bc439abb7e93",
+    "sale_confirm.png": "678d1809caa97a603d7d0b7aa756580651fc06d442f376d9d7b2ec6eea410e7e",
+    "sale_select.png": "563d6b38d66e0e3611424f34fdf57d338b0bd2156f0df6c865c37c208c74d853",
+    "sale_confirm_correct.png": "1fd17937e4e644e04d2582a1e3f822d310f03c65adadf2c96ed762a678f28b2d",
+    "sale_result.png": "015e1f2ba7f218bbc16353607acb4b845cfe76659c4b2b3ff41770e7eff3c21e"
+  }
+}
