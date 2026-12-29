@@ -1083,6 +1083,50 @@
     "title": true,
     "first_scene": true,
     "skip_prompt_cursor_clear": true,
-    "shop_transaction": false
+    "shop_transaction": true,
+    "shop_test_cases": [
+      {
+        "type": "buy",
+        "price": 31,
+        "balance_before": 300,
+        "balance_after": 269,
+        "free_before": 250,
+        "free_after": 249
+      },
+      {
+        "type": "buy",
+        "price": 84,
+        "balance_before": 269,
+        "balance_after": 185,
+        "free_before": 249,
+        "free_after": 248
+      },
+      {
+        "type": "blocked_insufficient",
+        "price": 206,
+        "balance_before": 185,
+        "balance_after": 185,
+        "free_before": 248,
+        "free_after": 248
+      },
+      {
+        "type": "sell",
+        "price": 42,
+        "balance_before": 185,
+        "balance_after": 227,
+        "free_before": 248,
+        "free_after": 249
+      },
+      {
+        "type": "sell",
+        "price": 15,
+        "balance_before": 227,
+        "balance_after": 242,
+        "free_before": 249,
+        "free_after": 250
+      }
+    ],
+    "open_issue": "Exterior Rosenqueen truncated final n; interior correct",
+    "evidence_archive_sha256": "30b624845297951bbb2ad92c4519670561eb97262a76a07efedc48e840fcc071"
   }
 }
