@@ -59,6 +59,7 @@ def audit(resources,source,e):
                         if model!=machine:differences.append({'resource':name,'entry':r['entry'],'offset':r['offset'],'model':model,'machine':machine})
                 total[kind]+=1
                 if w is None or w>cap:suspects.append({'resource':name,'entry':r['entry'],'offset':r['offset'],'kind':kind,'bound_px':w,'capacity_px':cap})
+    assert not suspects, f'Unresolved or overflowing TALK rows: {suspects[:5]}'
     return {'rows_by_class':dict(total),'possible_overflow':suspects,'machine_model_differences':differences,'source_event_identity_counts':identity}
 def main(base,jp,jpelf,jpdlc,aydlc,out,work,rar,qa,packer):
     assert X.b.file_sha(base)==PIN and X.b.file_sha(jp)==X.JP
