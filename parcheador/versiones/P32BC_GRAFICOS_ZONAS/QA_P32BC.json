@@ -1,0 +1,4954 @@
+{
+  "fixed": [
+    {
+      "resource": "mapinfo.dat",
+      "record": 27,
+      "source": "クレソン城中庭",
+      "old": [
+        "Jardín del Castillo",
+        "Jardín del Castillo"
+      ],
+      "new": "Patio de Cresson",
+      "width": 113,
+      "fields": [
+        [
+          3476,
+          28
+        ],
+        [
+          3560,
+          32
+        ]
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "resource": "talk00.dat",
+      "entry": 369,
+      "offset": 79669,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "e8fb76c155ef003286b3485a30a9814e17545c9d64648b09143cd3b7d4e8976f"
+    },
+    {
+      "resource": "talk06_jp.dat",
+      "entry": 966,
+      "offset": 173350,
+      "kind": "JP-verified concise equivalent",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica parece una persona muy bondadosa。",
+          "Angélique parece muy bondadosa。",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "c008eba15e05d30ccc6583103185cccf365cfacfa285a9c166546fbe58c3fe8b"
+    },
+    {
+      "resource": "talk06_jp.dat",
+      "entry": 52,
+      "offset": 38732,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7e7b65a40ed7017ab3674325f902254aaef8d0cf5c01d462525cda7da5d9dc1a"
+    },
+    {
+      "resource": "talk06_jp.dat",
+      "entry": 350,
+      "offset": 78827,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "9b284938e56e0647e08636cf6b39285507c1ac5d5df054df7576ee2c7e1a1f95"
+    },
+    {
+      "resource": "talk06_jp.dat",
+      "entry": 387,
+      "offset": 84034,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "a1b0c274ecae664e5b12b6c4177bf7e87d439d013a54a468e6d75c4a9c996cb4"
+    },
+    {
+      "resource": "talk06_jp.dat",
+      "entry": 738,
+      "offset": 125800,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "d2bbcb39d49d5e0129657abd51f281ecb85a2c3854d568e19fe3f4a4883a747b"
+    },
+    {
+      "resource": "talk06_jp.dat",
+      "entry": 741,
+      "offset": 127119,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "8a0c3031fd6f1b68b723ddb35f97e51c36e5ae08c86618858c2ff18de8d6b3a8"
+    },
+    {
+      "resource": "talk06_jp.dat",
+      "entry": 742,
+      "offset": 127517,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "f83856841457fa39508a13baabbf067062513ec4c015f0ce0f54c302bf7e2a10"
+    },
+    {
+      "resource": "talk06_jp.dat",
+      "entry": 742,
+      "offset": 128031,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "f83856841457fa39508a13baabbf067062513ec4c015f0ce0f54c302bf7e2a10"
+    },
+    {
+      "resource": "talk06_jp.dat",
+      "entry": 778,
+      "offset": 133846,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "dbe773bc44a3a774f6f3e0b711bf8df7646847995c29bbfbf64640e7ede2e1b6"
+    },
+    {
+      "resource": "talk06_jp.dat",
+      "entry": 860,
+      "offset": 152396,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ],
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7995523d32dcc4f049b9ef5a047fd3c316277ab2adca743eeb4a58c2f0611cd1"
+    },
+    {
+      "resource": "talk06_jp.dat",
+      "entry": 872,
+      "offset": 155576,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "31ead7e11e7acdc100ae9368f6b390a28eca5b79e74ac7fe22b7fa3725a53b33"
+    },
+    {
+      "resource": "talk06_jp.dat",
+      "entry": 876,
+      "offset": 156684,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "ff867f869057c366f6f5a1284a83b80090d987a64f8e5c3e72bbb4880e9078f6"
+    },
+    {
+      "resource": "talk06_jp.dat",
+      "entry": 884,
+      "offset": 159014,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "92688c6bae50290e785b685f526ee171baa614cabb0060b69184502b1fe1a58f"
+    },
+    {
+      "resource": "talk06_jp.dat",
+      "entry": 961,
+      "offset": 172475,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "a7d9d5c5967554bbb238ca252aad76419f78b74ff6926781ee555ea23dc92e3d"
+    },
+    {
+      "resource": "talk06_jp.dat",
+      "entry": 971,
+      "offset": 174456,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "82d3c17e581b8d982217e87fecc68a8ab0fe61277653fd77d94e09498bbb1155"
+    },
+    {
+      "resource": "talk06_jp.dat",
+      "entry": 972,
+      "offset": 174613,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "eba891a2e8c3d00a2d429c9f5fd2d8cd927cba026ab202f5a70fb201b369ed6e"
+    },
+    {
+      "resource": "talk06_jp.dat",
+      "entry": 974,
+      "offset": 174908,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "c185fecb397c7b3913c8324fddb08435dee780e8b80cc689b96965ed5a27056d"
+    },
+    {
+      "resource": "talk06_jp.dat",
+      "entry": 976,
+      "offset": 175171,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "0e6d7b4f4ba512550dd2a6ecc7f1a87aca241b12ee9b5922f5166032a1993db7"
+    },
+    {
+      "resource": "talk06_jp.dat",
+      "entry": 978,
+      "offset": 175490,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "36c60b880ea364fa86dba72fa08f9fc77311d62ff3dbbb36c8149d21ea8902f0"
+    },
+    {
+      "resource": "talk06_jp.dat",
+      "entry": 984,
+      "offset": 176445,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "479b5dbb8b5654b9d14dcd9e9c68c275b490f74112be8beb9f04dee502d363b8"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 966,
+      "offset": 173269,
+      "kind": "JP-verified concise equivalent",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica parece una persona muy bondadosa。",
+          "Angélique parece muy bondadosa。",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "c008eba15e05d30ccc6583103185cccf365cfacfa285a9c166546fbe58c3fe8b"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 52,
+      "offset": 38331,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7e7b65a40ed7017ab3674325f902254aaef8d0cf5c01d462525cda7da5d9dc1a"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 350,
+      "offset": 78746,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "9b284938e56e0647e08636cf6b39285507c1ac5d5df054df7576ee2c7e1a1f95"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 387,
+      "offset": 83953,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "a1b0c274ecae664e5b12b6c4177bf7e87d439d013a54a468e6d75c4a9c996cb4"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 738,
+      "offset": 125719,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "d2bbcb39d49d5e0129657abd51f281ecb85a2c3854d568e19fe3f4a4883a747b"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 741,
+      "offset": 127038,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "8a0c3031fd6f1b68b723ddb35f97e51c36e5ae08c86618858c2ff18de8d6b3a8"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 742,
+      "offset": 127436,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "f83856841457fa39508a13baabbf067062513ec4c015f0ce0f54c302bf7e2a10"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 742,
+      "offset": 127950,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "f83856841457fa39508a13baabbf067062513ec4c015f0ce0f54c302bf7e2a10"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 778,
+      "offset": 133765,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "dbe773bc44a3a774f6f3e0b711bf8df7646847995c29bbfbf64640e7ede2e1b6"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 860,
+      "offset": 152315,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ],
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7995523d32dcc4f049b9ef5a047fd3c316277ab2adca743eeb4a58c2f0611cd1"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 872,
+      "offset": 155495,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "31ead7e11e7acdc100ae9368f6b390a28eca5b79e74ac7fe22b7fa3725a53b33"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 876,
+      "offset": 156603,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "ff867f869057c366f6f5a1284a83b80090d987a64f8e5c3e72bbb4880e9078f6"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 884,
+      "offset": 158933,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "92688c6bae50290e785b685f526ee171baa614cabb0060b69184502b1fe1a58f"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 961,
+      "offset": 172394,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "a7d9d5c5967554bbb238ca252aad76419f78b74ff6926781ee555ea23dc92e3d"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 971,
+      "offset": 174375,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "82d3c17e581b8d982217e87fecc68a8ab0fe61277653fd77d94e09498bbb1155"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 972,
+      "offset": 174532,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "eba891a2e8c3d00a2d429c9f5fd2d8cd927cba026ab202f5a70fb201b369ed6e"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 974,
+      "offset": 174827,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "c185fecb397c7b3913c8324fddb08435dee780e8b80cc689b96965ed5a27056d"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 976,
+      "offset": 175090,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "0e6d7b4f4ba512550dd2a6ecc7f1a87aca241b12ee9b5922f5166032a1993db7"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 978,
+      "offset": 175409,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "36c60b880ea364fa86dba72fa08f9fc77311d62ff3dbbb36c8149d21ea8902f0"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 984,
+      "offset": 176364,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "479b5dbb8b5654b9d14dcd9e9c68c275b490f74112be8beb9f04dee502d363b8"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 1019,
+      "offset": 199668,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "4809415e96a78a6a1a9682c5858dfb8df2d3f5952d4763161dcd333cc5c1a904"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 1019,
+      "offset": 200038,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "4809415e96a78a6a1a9682c5858dfb8df2d3f5952d4763161dcd333cc5c1a904"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 1021,
+      "offset": 204435,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "d298ab03d841a058a3a51072b57faea2aa0a3f79a97a544106eafef978937e9d"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 1021,
+      "offset": 204559,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "d298ab03d841a058a3a51072b57faea2aa0a3f79a97a544106eafef978937e9d"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 1021,
+      "offset": 205827,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "d298ab03d841a058a3a51072b57faea2aa0a3f79a97a544106eafef978937e9d"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 1023,
+      "offset": 210678,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7079fc6ca5d5165796875f94f45d114da683352d3271dfe375ae538c1802b740"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 1023,
+      "offset": 213225,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7079fc6ca5d5165796875f94f45d114da683352d3271dfe375ae538c1802b740"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 1023,
+      "offset": 214159,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7079fc6ca5d5165796875f94f45d114da683352d3271dfe375ae538c1802b740"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 1023,
+      "offset": 214665,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7079fc6ca5d5165796875f94f45d114da683352d3271dfe375ae538c1802b740"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 1023,
+      "offset": 214971,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7079fc6ca5d5165796875f94f45d114da683352d3271dfe375ae538c1802b740"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 1023,
+      "offset": 215125,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7079fc6ca5d5165796875f94f45d114da683352d3271dfe375ae538c1802b740"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 1023,
+      "offset": 217527,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7079fc6ca5d5165796875f94f45d114da683352d3271dfe375ae538c1802b740"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 1025,
+      "offset": 218583,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "838bd0eb3b0c2432fccbeb2dc5e14c53f27a75f7b06700a5ceb40c12d054bcc6"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 1025,
+      "offset": 218645,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "838bd0eb3b0c2432fccbeb2dc5e14c53f27a75f7b06700a5ceb40c12d054bcc6"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 1025,
+      "offset": 219898,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "838bd0eb3b0c2432fccbeb2dc5e14c53f27a75f7b06700a5ceb40c12d054bcc6"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 1025,
+      "offset": 221135,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "838bd0eb3b0c2432fccbeb2dc5e14c53f27a75f7b06700a5ceb40c12d054bcc6"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 1027,
+      "offset": 221245,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "9074a371e91481c0e0ed1840fa5d5749d65fb73c6f086f1a3f52fc38e3d753e4"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 1027,
+      "offset": 222077,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "9074a371e91481c0e0ed1840fa5d5749d65fb73c6f086f1a3f52fc38e3d753e4"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 1027,
+      "offset": 222393,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "9074a371e91481c0e0ed1840fa5d5749d65fb73c6f086f1a3f52fc38e3d753e4"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 1027,
+      "offset": 222489,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "9074a371e91481c0e0ed1840fa5d5749d65fb73c6f086f1a3f52fc38e3d753e4"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 1027,
+      "offset": 222531,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "9074a371e91481c0e0ed1840fa5d5749d65fb73c6f086f1a3f52fc38e3d753e4"
+    },
+    {
+      "resource": "talk10_jp.dat",
+      "entry": 1027,
+      "offset": 222831,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "9074a371e91481c0e0ed1840fa5d5749d65fb73c6f086f1a3f52fc38e3d753e4"
+    },
+    {
+      "resource": "talk09_jp.dat",
+      "entry": 966,
+      "offset": 172885,
+      "kind": "JP-verified concise equivalent",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica parece una persona muy bondadosa。",
+          "Angélique parece muy bondadosa。",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "c008eba15e05d30ccc6583103185cccf365cfacfa285a9c166546fbe58c3fe8b"
+    },
+    {
+      "resource": "talk09_jp.dat",
+      "entry": 52,
+      "offset": 37947,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7e7b65a40ed7017ab3674325f902254aaef8d0cf5c01d462525cda7da5d9dc1a"
+    },
+    {
+      "resource": "talk09_jp.dat",
+      "entry": 350,
+      "offset": 78362,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "9b284938e56e0647e08636cf6b39285507c1ac5d5df054df7576ee2c7e1a1f95"
+    },
+    {
+      "resource": "talk09_jp.dat",
+      "entry": 387,
+      "offset": 83569,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "a1b0c274ecae664e5b12b6c4177bf7e87d439d013a54a468e6d75c4a9c996cb4"
+    },
+    {
+      "resource": "talk09_jp.dat",
+      "entry": 738,
+      "offset": 125335,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "d2bbcb39d49d5e0129657abd51f281ecb85a2c3854d568e19fe3f4a4883a747b"
+    },
+    {
+      "resource": "talk09_jp.dat",
+      "entry": 741,
+      "offset": 126654,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "8a0c3031fd6f1b68b723ddb35f97e51c36e5ae08c86618858c2ff18de8d6b3a8"
+    },
+    {
+      "resource": "talk09_jp.dat",
+      "entry": 742,
+      "offset": 127052,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "f83856841457fa39508a13baabbf067062513ec4c015f0ce0f54c302bf7e2a10"
+    },
+    {
+      "resource": "talk09_jp.dat",
+      "entry": 742,
+      "offset": 127566,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "f83856841457fa39508a13baabbf067062513ec4c015f0ce0f54c302bf7e2a10"
+    },
+    {
+      "resource": "talk09_jp.dat",
+      "entry": 778,
+      "offset": 133381,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "dbe773bc44a3a774f6f3e0b711bf8df7646847995c29bbfbf64640e7ede2e1b6"
+    },
+    {
+      "resource": "talk09_jp.dat",
+      "entry": 860,
+      "offset": 151931,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ],
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7995523d32dcc4f049b9ef5a047fd3c316277ab2adca743eeb4a58c2f0611cd1"
+    },
+    {
+      "resource": "talk09_jp.dat",
+      "entry": 872,
+      "offset": 155111,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "31ead7e11e7acdc100ae9368f6b390a28eca5b79e74ac7fe22b7fa3725a53b33"
+    },
+    {
+      "resource": "talk09_jp.dat",
+      "entry": 876,
+      "offset": 156219,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "ff867f869057c366f6f5a1284a83b80090d987a64f8e5c3e72bbb4880e9078f6"
+    },
+    {
+      "resource": "talk09_jp.dat",
+      "entry": 884,
+      "offset": 158549,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "92688c6bae50290e785b685f526ee171baa614cabb0060b69184502b1fe1a58f"
+    },
+    {
+      "resource": "talk09_jp.dat",
+      "entry": 961,
+      "offset": 172010,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "a7d9d5c5967554bbb238ca252aad76419f78b74ff6926781ee555ea23dc92e3d"
+    },
+    {
+      "resource": "talk09_jp.dat",
+      "entry": 971,
+      "offset": 173991,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "82d3c17e581b8d982217e87fecc68a8ab0fe61277653fd77d94e09498bbb1155"
+    },
+    {
+      "resource": "talk09_jp.dat",
+      "entry": 972,
+      "offset": 174148,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "eba891a2e8c3d00a2d429c9f5fd2d8cd927cba026ab202f5a70fb201b369ed6e"
+    },
+    {
+      "resource": "talk09_jp.dat",
+      "entry": 974,
+      "offset": 174443,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "c185fecb397c7b3913c8324fddb08435dee780e8b80cc689b96965ed5a27056d"
+    },
+    {
+      "resource": "talk09_jp.dat",
+      "entry": 976,
+      "offset": 174706,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "0e6d7b4f4ba512550dd2a6ecc7f1a87aca241b12ee9b5922f5166032a1993db7"
+    },
+    {
+      "resource": "talk09_jp.dat",
+      "entry": 978,
+      "offset": 175025,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "36c60b880ea364fa86dba72fa08f9fc77311d62ff3dbbb36c8149d21ea8902f0"
+    },
+    {
+      "resource": "talk09_jp.dat",
+      "entry": 984,
+      "offset": 175980,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "479b5dbb8b5654b9d14dcd9e9c68c275b490f74112be8beb9f04dee502d363b8"
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "entry": 966,
+      "offset": 173045,
+      "kind": "JP-verified concise equivalent",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica parece una persona muy bondadosa。",
+          "Angélique parece muy bondadosa。",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "c008eba15e05d30ccc6583103185cccf365cfacfa285a9c166546fbe58c3fe8b"
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "entry": 52,
+      "offset": 38107,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7e7b65a40ed7017ab3674325f902254aaef8d0cf5c01d462525cda7da5d9dc1a"
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "entry": 350,
+      "offset": 78522,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "9b284938e56e0647e08636cf6b39285507c1ac5d5df054df7576ee2c7e1a1f95"
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "entry": 387,
+      "offset": 83729,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "a1b0c274ecae664e5b12b6c4177bf7e87d439d013a54a468e6d75c4a9c996cb4"
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "entry": 738,
+      "offset": 125495,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "d2bbcb39d49d5e0129657abd51f281ecb85a2c3854d568e19fe3f4a4883a747b"
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "entry": 741,
+      "offset": 126814,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "8a0c3031fd6f1b68b723ddb35f97e51c36e5ae08c86618858c2ff18de8d6b3a8"
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "entry": 742,
+      "offset": 127212,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "f83856841457fa39508a13baabbf067062513ec4c015f0ce0f54c302bf7e2a10"
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "entry": 742,
+      "offset": 127726,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "f83856841457fa39508a13baabbf067062513ec4c015f0ce0f54c302bf7e2a10"
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "entry": 778,
+      "offset": 133541,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "dbe773bc44a3a774f6f3e0b711bf8df7646847995c29bbfbf64640e7ede2e1b6"
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "entry": 860,
+      "offset": 152091,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ],
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7995523d32dcc4f049b9ef5a047fd3c316277ab2adca743eeb4a58c2f0611cd1"
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "entry": 872,
+      "offset": 155271,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "31ead7e11e7acdc100ae9368f6b390a28eca5b79e74ac7fe22b7fa3725a53b33"
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "entry": 876,
+      "offset": 156379,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "ff867f869057c366f6f5a1284a83b80090d987a64f8e5c3e72bbb4880e9078f6"
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "entry": 884,
+      "offset": 158709,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "92688c6bae50290e785b685f526ee171baa614cabb0060b69184502b1fe1a58f"
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "entry": 961,
+      "offset": 172170,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "a7d9d5c5967554bbb238ca252aad76419f78b74ff6926781ee555ea23dc92e3d"
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "entry": 971,
+      "offset": 174151,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "82d3c17e581b8d982217e87fecc68a8ab0fe61277653fd77d94e09498bbb1155"
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "entry": 972,
+      "offset": 174308,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "eba891a2e8c3d00a2d429c9f5fd2d8cd927cba026ab202f5a70fb201b369ed6e"
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "entry": 974,
+      "offset": 174603,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "c185fecb397c7b3913c8324fddb08435dee780e8b80cc689b96965ed5a27056d"
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "entry": 976,
+      "offset": 174866,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "0e6d7b4f4ba512550dd2a6ecc7f1a87aca241b12ee9b5922f5166032a1993db7"
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "entry": 978,
+      "offset": 175185,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "36c60b880ea364fa86dba72fa08f9fc77311d62ff3dbbb36c8149d21ea8902f0"
+    },
+    {
+      "resource": "talk08_jp.dat",
+      "entry": 984,
+      "offset": 176140,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "479b5dbb8b5654b9d14dcd9e9c68c275b490f74112be8beb9f04dee502d363b8"
+    },
+    {
+      "resource": "talk05_jp.dat",
+      "entry": 966,
+      "offset": 172058,
+      "kind": "JP-verified concise equivalent",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica parece una persona muy bondadosa。",
+          "Angélique parece muy bondadosa。",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "c008eba15e05d30ccc6583103185cccf365cfacfa285a9c166546fbe58c3fe8b"
+    },
+    {
+      "resource": "talk05_jp.dat",
+      "entry": 52,
+      "offset": 38796,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7e7b65a40ed7017ab3674325f902254aaef8d0cf5c01d462525cda7da5d9dc1a"
+    },
+    {
+      "resource": "talk05_jp.dat",
+      "entry": 350,
+      "offset": 78847,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "9b284938e56e0647e08636cf6b39285507c1ac5d5df054df7576ee2c7e1a1f95"
+    },
+    {
+      "resource": "talk05_jp.dat",
+      "entry": 387,
+      "offset": 84024,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "a1b0c274ecae664e5b12b6c4177bf7e87d439d013a54a468e6d75c4a9c996cb4"
+    },
+    {
+      "resource": "talk05_jp.dat",
+      "entry": 738,
+      "offset": 125405,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "d2bbcb39d49d5e0129657abd51f281ecb85a2c3854d568e19fe3f4a4883a747b"
+    },
+    {
+      "resource": "talk05_jp.dat",
+      "entry": 741,
+      "offset": 126702,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "8a0c3031fd6f1b68b723ddb35f97e51c36e5ae08c86618858c2ff18de8d6b3a8"
+    },
+    {
+      "resource": "talk05_jp.dat",
+      "entry": 742,
+      "offset": 127064,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "f83856841457fa39508a13baabbf067062513ec4c015f0ce0f54c302bf7e2a10"
+    },
+    {
+      "resource": "talk05_jp.dat",
+      "entry": 742,
+      "offset": 127578,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "f83856841457fa39508a13baabbf067062513ec4c015f0ce0f54c302bf7e2a10"
+    },
+    {
+      "resource": "talk05_jp.dat",
+      "entry": 778,
+      "offset": 133279,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "dbe773bc44a3a774f6f3e0b711bf8df7646847995c29bbfbf64640e7ede2e1b6"
+    },
+    {
+      "resource": "talk05_jp.dat",
+      "entry": 860,
+      "offset": 151323,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ],
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7995523d32dcc4f049b9ef5a047fd3c316277ab2adca743eeb4a58c2f0611cd1"
+    },
+    {
+      "resource": "talk05_jp.dat",
+      "entry": 872,
+      "offset": 154406,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "31ead7e11e7acdc100ae9368f6b390a28eca5b79e74ac7fe22b7fa3725a53b33"
+    },
+    {
+      "resource": "talk05_jp.dat",
+      "entry": 876,
+      "offset": 155480,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "ff867f869057c366f6f5a1284a83b80090d987a64f8e5c3e72bbb4880e9078f6"
+    },
+    {
+      "resource": "talk05_jp.dat",
+      "entry": 884,
+      "offset": 157780,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "92688c6bae50290e785b685f526ee171baa614cabb0060b69184502b1fe1a58f"
+    },
+    {
+      "resource": "talk05_jp.dat",
+      "entry": 961,
+      "offset": 171211,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "a7d9d5c5967554bbb238ca252aad76419f78b74ff6926781ee555ea23dc92e3d"
+    },
+    {
+      "resource": "talk05_jp.dat",
+      "entry": 971,
+      "offset": 173141,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "82d3c17e581b8d982217e87fecc68a8ab0fe61277653fd77d94e09498bbb1155"
+    },
+    {
+      "resource": "talk05_jp.dat",
+      "entry": 972,
+      "offset": 173363,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "eba891a2e8c3d00a2d429c9f5fd2d8cd927cba026ab202f5a70fb201b369ed6e"
+    },
+    {
+      "resource": "talk05_jp.dat",
+      "entry": 974,
+      "offset": 173666,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "c185fecb397c7b3913c8324fddb08435dee780e8b80cc689b96965ed5a27056d"
+    },
+    {
+      "resource": "talk05_jp.dat",
+      "entry": 976,
+      "offset": 173939,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "0e6d7b4f4ba512550dd2a6ecc7f1a87aca241b12ee9b5922f5166032a1993db7"
+    },
+    {
+      "resource": "talk05_jp.dat",
+      "entry": 978,
+      "offset": 174264,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "36c60b880ea364fa86dba72fa08f9fc77311d62ff3dbbb36c8149d21ea8902f0"
+    },
+    {
+      "resource": "talk05_jp.dat",
+      "entry": 984,
+      "offset": 175217,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "479b5dbb8b5654b9d14dcd9e9c68c275b490f74112be8beb9f04dee502d363b8"
+    },
+    {
+      "resource": "talk18_jp.dat",
+      "entry": 499,
+      "offset": 99743,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "b79482b961161b2b03e4c03397250f737acd53c1bcaae0e7c61230f6419f03de"
+    },
+    {
+      "resource": "talk18_jp.dat",
+      "entry": 509,
+      "offset": 120391,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "9ddd6dbbb7bbff43f57b28aafd02ae0f334d6105ca6dd1b6d1b3eeaaf6f05756"
+    },
+    {
+      "resource": "talk18_jp.dat",
+      "entry": 511,
+      "offset": 126244,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "6a7663bd20ca4af44e9393c070db90f814ac9291d760de2db4e22465b1da5621"
+    },
+    {
+      "resource": "talk18_jp.dat",
+      "entry": 511,
+      "offset": 126820,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "6a7663bd20ca4af44e9393c070db90f814ac9291d760de2db4e22465b1da5621"
+    },
+    {
+      "resource": "talk07_jp.dat",
+      "entry": 966,
+      "offset": 172885,
+      "kind": "JP-verified concise equivalent",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica parece una persona muy bondadosa。",
+          "Angélique parece muy bondadosa。",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "c008eba15e05d30ccc6583103185cccf365cfacfa285a9c166546fbe58c3fe8b"
+    },
+    {
+      "resource": "talk07_jp.dat",
+      "entry": 52,
+      "offset": 37947,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7e7b65a40ed7017ab3674325f902254aaef8d0cf5c01d462525cda7da5d9dc1a"
+    },
+    {
+      "resource": "talk07_jp.dat",
+      "entry": 350,
+      "offset": 78362,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "9b284938e56e0647e08636cf6b39285507c1ac5d5df054df7576ee2c7e1a1f95"
+    },
+    {
+      "resource": "talk07_jp.dat",
+      "entry": 387,
+      "offset": 83569,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "a1b0c274ecae664e5b12b6c4177bf7e87d439d013a54a468e6d75c4a9c996cb4"
+    },
+    {
+      "resource": "talk07_jp.dat",
+      "entry": 738,
+      "offset": 125335,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "d2bbcb39d49d5e0129657abd51f281ecb85a2c3854d568e19fe3f4a4883a747b"
+    },
+    {
+      "resource": "talk07_jp.dat",
+      "entry": 741,
+      "offset": 126654,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "8a0c3031fd6f1b68b723ddb35f97e51c36e5ae08c86618858c2ff18de8d6b3a8"
+    },
+    {
+      "resource": "talk07_jp.dat",
+      "entry": 742,
+      "offset": 127052,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "f83856841457fa39508a13baabbf067062513ec4c015f0ce0f54c302bf7e2a10"
+    },
+    {
+      "resource": "talk07_jp.dat",
+      "entry": 742,
+      "offset": 127566,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "f83856841457fa39508a13baabbf067062513ec4c015f0ce0f54c302bf7e2a10"
+    },
+    {
+      "resource": "talk07_jp.dat",
+      "entry": 778,
+      "offset": 133381,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "dbe773bc44a3a774f6f3e0b711bf8df7646847995c29bbfbf64640e7ede2e1b6"
+    },
+    {
+      "resource": "talk07_jp.dat",
+      "entry": 860,
+      "offset": 151931,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ],
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7995523d32dcc4f049b9ef5a047fd3c316277ab2adca743eeb4a58c2f0611cd1"
+    },
+    {
+      "resource": "talk07_jp.dat",
+      "entry": 872,
+      "offset": 155111,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "31ead7e11e7acdc100ae9368f6b390a28eca5b79e74ac7fe22b7fa3725a53b33"
+    },
+    {
+      "resource": "talk07_jp.dat",
+      "entry": 876,
+      "offset": 156219,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "ff867f869057c366f6f5a1284a83b80090d987a64f8e5c3e72bbb4880e9078f6"
+    },
+    {
+      "resource": "talk07_jp.dat",
+      "entry": 884,
+      "offset": 158549,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "92688c6bae50290e785b685f526ee171baa614cabb0060b69184502b1fe1a58f"
+    },
+    {
+      "resource": "talk07_jp.dat",
+      "entry": 961,
+      "offset": 172010,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "a7d9d5c5967554bbb238ca252aad76419f78b74ff6926781ee555ea23dc92e3d"
+    },
+    {
+      "resource": "talk07_jp.dat",
+      "entry": 971,
+      "offset": 173991,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "82d3c17e581b8d982217e87fecc68a8ab0fe61277653fd77d94e09498bbb1155"
+    },
+    {
+      "resource": "talk07_jp.dat",
+      "entry": 972,
+      "offset": 174148,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "eba891a2e8c3d00a2d429c9f5fd2d8cd927cba026ab202f5a70fb201b369ed6e"
+    },
+    {
+      "resource": "talk07_jp.dat",
+      "entry": 974,
+      "offset": 174443,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "c185fecb397c7b3913c8324fddb08435dee780e8b80cc689b96965ed5a27056d"
+    },
+    {
+      "resource": "talk07_jp.dat",
+      "entry": 976,
+      "offset": 174706,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "0e6d7b4f4ba512550dd2a6ecc7f1a87aca241b12ee9b5922f5166032a1993db7"
+    },
+    {
+      "resource": "talk07_jp.dat",
+      "entry": 978,
+      "offset": 175025,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "36c60b880ea364fa86dba72fa08f9fc77311d62ff3dbbb36c8149d21ea8902f0"
+    },
+    {
+      "resource": "talk07_jp.dat",
+      "entry": 984,
+      "offset": 175980,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "479b5dbb8b5654b9d14dcd9e9c68c275b490f74112be8beb9f04dee502d363b8"
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "entry": 966,
+      "offset": 173173,
+      "kind": "JP-verified concise equivalent",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica parece una persona muy bondadosa。",
+          "Angélique parece muy bondadosa。",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "c008eba15e05d30ccc6583103185cccf365cfacfa285a9c166546fbe58c3fe8b"
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "entry": 52,
+      "offset": 38235,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7e7b65a40ed7017ab3674325f902254aaef8d0cf5c01d462525cda7da5d9dc1a"
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "entry": 350,
+      "offset": 78650,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "9b284938e56e0647e08636cf6b39285507c1ac5d5df054df7576ee2c7e1a1f95"
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "entry": 387,
+      "offset": 83857,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "a1b0c274ecae664e5b12b6c4177bf7e87d439d013a54a468e6d75c4a9c996cb4"
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "entry": 738,
+      "offset": 125623,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "d2bbcb39d49d5e0129657abd51f281ecb85a2c3854d568e19fe3f4a4883a747b"
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "entry": 741,
+      "offset": 126942,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "8a0c3031fd6f1b68b723ddb35f97e51c36e5ae08c86618858c2ff18de8d6b3a8"
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "entry": 742,
+      "offset": 127340,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "f83856841457fa39508a13baabbf067062513ec4c015f0ce0f54c302bf7e2a10"
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "entry": 742,
+      "offset": 127854,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "f83856841457fa39508a13baabbf067062513ec4c015f0ce0f54c302bf7e2a10"
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "entry": 778,
+      "offset": 133669,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "dbe773bc44a3a774f6f3e0b711bf8df7646847995c29bbfbf64640e7ede2e1b6"
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "entry": 860,
+      "offset": 152219,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ],
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7995523d32dcc4f049b9ef5a047fd3c316277ab2adca743eeb4a58c2f0611cd1"
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "entry": 872,
+      "offset": 155399,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "31ead7e11e7acdc100ae9368f6b390a28eca5b79e74ac7fe22b7fa3725a53b33"
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "entry": 876,
+      "offset": 156507,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "ff867f869057c366f6f5a1284a83b80090d987a64f8e5c3e72bbb4880e9078f6"
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "entry": 884,
+      "offset": 158837,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "92688c6bae50290e785b685f526ee171baa614cabb0060b69184502b1fe1a58f"
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "entry": 961,
+      "offset": 172298,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "a7d9d5c5967554bbb238ca252aad76419f78b74ff6926781ee555ea23dc92e3d"
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "entry": 971,
+      "offset": 174279,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "82d3c17e581b8d982217e87fecc68a8ab0fe61277653fd77d94e09498bbb1155"
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "entry": 972,
+      "offset": 174436,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "eba891a2e8c3d00a2d429c9f5fd2d8cd927cba026ab202f5a70fb201b369ed6e"
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "entry": 974,
+      "offset": 174731,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "c185fecb397c7b3913c8324fddb08435dee780e8b80cc689b96965ed5a27056d"
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "entry": 976,
+      "offset": 174994,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "0e6d7b4f4ba512550dd2a6ecc7f1a87aca241b12ee9b5922f5166032a1993db7"
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "entry": 978,
+      "offset": 175313,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "36c60b880ea364fa86dba72fa08f9fc77311d62ff3dbbb36c8149d21ea8902f0"
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "entry": 984,
+      "offset": 176268,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "479b5dbb8b5654b9d14dcd9e9c68c275b490f74112be8beb9f04dee502d363b8"
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "entry": 1021,
+      "offset": 228321,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "c224f9344c6d2585f94a5ec4606df7d7fb0594f3d6badb19a6021bbb80b20e40"
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "entry": 1021,
+      "offset": 233880,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "c224f9344c6d2585f94a5ec4606df7d7fb0594f3d6badb19a6021bbb80b20e40"
+    },
+    {
+      "resource": "talk11_jp.dat",
+      "entry": 1021,
+      "offset": 238620,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "c224f9344c6d2585f94a5ec4606df7d7fb0594f3d6badb19a6021bbb80b20e40"
+    },
+    {
+      "resource": "talk02_jp.dat",
+      "entry": 966,
+      "offset": 171738,
+      "kind": "JP-verified concise equivalent",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica parece una persona muy bondadosa。",
+          "Angélique parece muy bondadosa。",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "c008eba15e05d30ccc6583103185cccf365cfacfa285a9c166546fbe58c3fe8b"
+    },
+    {
+      "resource": "talk02_jp.dat",
+      "entry": 52,
+      "offset": 38476,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7e7b65a40ed7017ab3674325f902254aaef8d0cf5c01d462525cda7da5d9dc1a"
+    },
+    {
+      "resource": "talk02_jp.dat",
+      "entry": 350,
+      "offset": 78527,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "9b284938e56e0647e08636cf6b39285507c1ac5d5df054df7576ee2c7e1a1f95"
+    },
+    {
+      "resource": "talk02_jp.dat",
+      "entry": 387,
+      "offset": 83704,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "a1b0c274ecae664e5b12b6c4177bf7e87d439d013a54a468e6d75c4a9c996cb4"
+    },
+    {
+      "resource": "talk02_jp.dat",
+      "entry": 738,
+      "offset": 125085,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "d2bbcb39d49d5e0129657abd51f281ecb85a2c3854d568e19fe3f4a4883a747b"
+    },
+    {
+      "resource": "talk02_jp.dat",
+      "entry": 741,
+      "offset": 126382,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "8a0c3031fd6f1b68b723ddb35f97e51c36e5ae08c86618858c2ff18de8d6b3a8"
+    },
+    {
+      "resource": "talk02_jp.dat",
+      "entry": 742,
+      "offset": 126744,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "f83856841457fa39508a13baabbf067062513ec4c015f0ce0f54c302bf7e2a10"
+    },
+    {
+      "resource": "talk02_jp.dat",
+      "entry": 742,
+      "offset": 127258,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "f83856841457fa39508a13baabbf067062513ec4c015f0ce0f54c302bf7e2a10"
+    },
+    {
+      "resource": "talk02_jp.dat",
+      "entry": 778,
+      "offset": 132959,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "dbe773bc44a3a774f6f3e0b711bf8df7646847995c29bbfbf64640e7ede2e1b6"
+    },
+    {
+      "resource": "talk02_jp.dat",
+      "entry": 860,
+      "offset": 151003,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ],
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7995523d32dcc4f049b9ef5a047fd3c316277ab2adca743eeb4a58c2f0611cd1"
+    },
+    {
+      "resource": "talk02_jp.dat",
+      "entry": 872,
+      "offset": 154086,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "31ead7e11e7acdc100ae9368f6b390a28eca5b79e74ac7fe22b7fa3725a53b33"
+    },
+    {
+      "resource": "talk02_jp.dat",
+      "entry": 876,
+      "offset": 155160,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "ff867f869057c366f6f5a1284a83b80090d987a64f8e5c3e72bbb4880e9078f6"
+    },
+    {
+      "resource": "talk02_jp.dat",
+      "entry": 884,
+      "offset": 157460,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "92688c6bae50290e785b685f526ee171baa614cabb0060b69184502b1fe1a58f"
+    },
+    {
+      "resource": "talk02_jp.dat",
+      "entry": 961,
+      "offset": 170891,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "a7d9d5c5967554bbb238ca252aad76419f78b74ff6926781ee555ea23dc92e3d"
+    },
+    {
+      "resource": "talk02_jp.dat",
+      "entry": 971,
+      "offset": 172821,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "82d3c17e581b8d982217e87fecc68a8ab0fe61277653fd77d94e09498bbb1155"
+    },
+    {
+      "resource": "talk02_jp.dat",
+      "entry": 972,
+      "offset": 173043,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "eba891a2e8c3d00a2d429c9f5fd2d8cd927cba026ab202f5a70fb201b369ed6e"
+    },
+    {
+      "resource": "talk02_jp.dat",
+      "entry": 974,
+      "offset": 173346,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "c185fecb397c7b3913c8324fddb08435dee780e8b80cc689b96965ed5a27056d"
+    },
+    {
+      "resource": "talk02_jp.dat",
+      "entry": 976,
+      "offset": 173619,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "0e6d7b4f4ba512550dd2a6ecc7f1a87aca241b12ee9b5922f5166032a1993db7"
+    },
+    {
+      "resource": "talk02_jp.dat",
+      "entry": 978,
+      "offset": 173944,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "36c60b880ea364fa86dba72fa08f9fc77311d62ff3dbbb36c8149d21ea8902f0"
+    },
+    {
+      "resource": "talk02_jp.dat",
+      "entry": 984,
+      "offset": 174897,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "479b5dbb8b5654b9d14dcd9e9c68c275b490f74112be8beb9f04dee502d363b8"
+    },
+    {
+      "resource": "talk03_jp.dat",
+      "entry": 966,
+      "offset": 172346,
+      "kind": "JP-verified concise equivalent",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica parece una persona muy bondadosa。",
+          "Angélique parece muy bondadosa。",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "c008eba15e05d30ccc6583103185cccf365cfacfa285a9c166546fbe58c3fe8b"
+    },
+    {
+      "resource": "talk03_jp.dat",
+      "entry": 52,
+      "offset": 39084,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7e7b65a40ed7017ab3674325f902254aaef8d0cf5c01d462525cda7da5d9dc1a"
+    },
+    {
+      "resource": "talk03_jp.dat",
+      "entry": 350,
+      "offset": 79135,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "9b284938e56e0647e08636cf6b39285507c1ac5d5df054df7576ee2c7e1a1f95"
+    },
+    {
+      "resource": "talk03_jp.dat",
+      "entry": 387,
+      "offset": 84312,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "a1b0c274ecae664e5b12b6c4177bf7e87d439d013a54a468e6d75c4a9c996cb4"
+    },
+    {
+      "resource": "talk03_jp.dat",
+      "entry": 738,
+      "offset": 125693,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "d2bbcb39d49d5e0129657abd51f281ecb85a2c3854d568e19fe3f4a4883a747b"
+    },
+    {
+      "resource": "talk03_jp.dat",
+      "entry": 741,
+      "offset": 126990,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "8a0c3031fd6f1b68b723ddb35f97e51c36e5ae08c86618858c2ff18de8d6b3a8"
+    },
+    {
+      "resource": "talk03_jp.dat",
+      "entry": 742,
+      "offset": 127352,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "f83856841457fa39508a13baabbf067062513ec4c015f0ce0f54c302bf7e2a10"
+    },
+    {
+      "resource": "talk03_jp.dat",
+      "entry": 742,
+      "offset": 127866,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "f83856841457fa39508a13baabbf067062513ec4c015f0ce0f54c302bf7e2a10"
+    },
+    {
+      "resource": "talk03_jp.dat",
+      "entry": 778,
+      "offset": 133567,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "dbe773bc44a3a774f6f3e0b711bf8df7646847995c29bbfbf64640e7ede2e1b6"
+    },
+    {
+      "resource": "talk03_jp.dat",
+      "entry": 860,
+      "offset": 151611,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ],
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7995523d32dcc4f049b9ef5a047fd3c316277ab2adca743eeb4a58c2f0611cd1"
+    },
+    {
+      "resource": "talk03_jp.dat",
+      "entry": 872,
+      "offset": 154694,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "31ead7e11e7acdc100ae9368f6b390a28eca5b79e74ac7fe22b7fa3725a53b33"
+    },
+    {
+      "resource": "talk03_jp.dat",
+      "entry": 876,
+      "offset": 155768,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "ff867f869057c366f6f5a1284a83b80090d987a64f8e5c3e72bbb4880e9078f6"
+    },
+    {
+      "resource": "talk03_jp.dat",
+      "entry": 884,
+      "offset": 158068,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "92688c6bae50290e785b685f526ee171baa614cabb0060b69184502b1fe1a58f"
+    },
+    {
+      "resource": "talk03_jp.dat",
+      "entry": 961,
+      "offset": 171499,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "a7d9d5c5967554bbb238ca252aad76419f78b74ff6926781ee555ea23dc92e3d"
+    },
+    {
+      "resource": "talk03_jp.dat",
+      "entry": 971,
+      "offset": 173429,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "82d3c17e581b8d982217e87fecc68a8ab0fe61277653fd77d94e09498bbb1155"
+    },
+    {
+      "resource": "talk03_jp.dat",
+      "entry": 972,
+      "offset": 173651,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "eba891a2e8c3d00a2d429c9f5fd2d8cd927cba026ab202f5a70fb201b369ed6e"
+    },
+    {
+      "resource": "talk03_jp.dat",
+      "entry": 974,
+      "offset": 173954,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "c185fecb397c7b3913c8324fddb08435dee780e8b80cc689b96965ed5a27056d"
+    },
+    {
+      "resource": "talk03_jp.dat",
+      "entry": 976,
+      "offset": 174227,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "0e6d7b4f4ba512550dd2a6ecc7f1a87aca241b12ee9b5922f5166032a1993db7"
+    },
+    {
+      "resource": "talk03_jp.dat",
+      "entry": 978,
+      "offset": 174552,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "36c60b880ea364fa86dba72fa08f9fc77311d62ff3dbbb36c8149d21ea8902f0"
+    },
+    {
+      "resource": "talk03_jp.dat",
+      "entry": 984,
+      "offset": 175505,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "479b5dbb8b5654b9d14dcd9e9c68c275b490f74112be8beb9f04dee502d363b8"
+    },
+    {
+      "resource": "talk03_jp.dat",
+      "entry": 1009,
+      "offset": 192306,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "acf78025e85d736816f3af0616633e3a9699f3f345ed6095498d4b9ef998639a"
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "entry": 966,
+      "offset": 171962,
+      "kind": "JP-verified concise equivalent",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica parece una persona muy bondadosa。",
+          "Angélique parece muy bondadosa。",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "c008eba15e05d30ccc6583103185cccf365cfacfa285a9c166546fbe58c3fe8b"
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "entry": 52,
+      "offset": 38700,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7e7b65a40ed7017ab3674325f902254aaef8d0cf5c01d462525cda7da5d9dc1a"
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "entry": 350,
+      "offset": 78751,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "9b284938e56e0647e08636cf6b39285507c1ac5d5df054df7576ee2c7e1a1f95"
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "entry": 387,
+      "offset": 83928,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "a1b0c274ecae664e5b12b6c4177bf7e87d439d013a54a468e6d75c4a9c996cb4"
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "entry": 738,
+      "offset": 125309,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "d2bbcb39d49d5e0129657abd51f281ecb85a2c3854d568e19fe3f4a4883a747b"
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "entry": 741,
+      "offset": 126606,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "8a0c3031fd6f1b68b723ddb35f97e51c36e5ae08c86618858c2ff18de8d6b3a8"
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "entry": 742,
+      "offset": 126968,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "f83856841457fa39508a13baabbf067062513ec4c015f0ce0f54c302bf7e2a10"
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "entry": 742,
+      "offset": 127482,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "f83856841457fa39508a13baabbf067062513ec4c015f0ce0f54c302bf7e2a10"
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "entry": 778,
+      "offset": 133183,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "dbe773bc44a3a774f6f3e0b711bf8df7646847995c29bbfbf64640e7ede2e1b6"
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "entry": 860,
+      "offset": 151227,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ],
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7995523d32dcc4f049b9ef5a047fd3c316277ab2adca743eeb4a58c2f0611cd1"
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "entry": 872,
+      "offset": 154310,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "31ead7e11e7acdc100ae9368f6b390a28eca5b79e74ac7fe22b7fa3725a53b33"
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "entry": 876,
+      "offset": 155384,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "ff867f869057c366f6f5a1284a83b80090d987a64f8e5c3e72bbb4880e9078f6"
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "entry": 884,
+      "offset": 157684,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "92688c6bae50290e785b685f526ee171baa614cabb0060b69184502b1fe1a58f"
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "entry": 961,
+      "offset": 171115,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "a7d9d5c5967554bbb238ca252aad76419f78b74ff6926781ee555ea23dc92e3d"
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "entry": 971,
+      "offset": 173045,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "82d3c17e581b8d982217e87fecc68a8ab0fe61277653fd77d94e09498bbb1155"
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "entry": 972,
+      "offset": 173267,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "eba891a2e8c3d00a2d429c9f5fd2d8cd927cba026ab202f5a70fb201b369ed6e"
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "entry": 974,
+      "offset": 173570,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "c185fecb397c7b3913c8324fddb08435dee780e8b80cc689b96965ed5a27056d"
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "entry": 976,
+      "offset": 173843,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "0e6d7b4f4ba512550dd2a6ecc7f1a87aca241b12ee9b5922f5166032a1993db7"
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "entry": 978,
+      "offset": 174168,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "36c60b880ea364fa86dba72fa08f9fc77311d62ff3dbbb36c8149d21ea8902f0"
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "entry": 984,
+      "offset": 175121,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "479b5dbb8b5654b9d14dcd9e9c68c275b490f74112be8beb9f04dee502d363b8"
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "entry": 966,
+      "offset": 173141,
+      "kind": "JP-verified concise equivalent",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica parece una persona muy bondadosa。",
+          "Angélique parece muy bondadosa。",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "c008eba15e05d30ccc6583103185cccf365cfacfa285a9c166546fbe58c3fe8b"
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "entry": 52,
+      "offset": 38203,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7e7b65a40ed7017ab3674325f902254aaef8d0cf5c01d462525cda7da5d9dc1a"
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "entry": 350,
+      "offset": 78618,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "9b284938e56e0647e08636cf6b39285507c1ac5d5df054df7576ee2c7e1a1f95"
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "entry": 387,
+      "offset": 83825,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "a1b0c274ecae664e5b12b6c4177bf7e87d439d013a54a468e6d75c4a9c996cb4"
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "entry": 738,
+      "offset": 125591,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "d2bbcb39d49d5e0129657abd51f281ecb85a2c3854d568e19fe3f4a4883a747b"
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "entry": 741,
+      "offset": 126910,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "8a0c3031fd6f1b68b723ddb35f97e51c36e5ae08c86618858c2ff18de8d6b3a8"
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "entry": 742,
+      "offset": 127308,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "f83856841457fa39508a13baabbf067062513ec4c015f0ce0f54c302bf7e2a10"
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "entry": 742,
+      "offset": 127822,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "f83856841457fa39508a13baabbf067062513ec4c015f0ce0f54c302bf7e2a10"
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "entry": 778,
+      "offset": 133637,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "dbe773bc44a3a774f6f3e0b711bf8df7646847995c29bbfbf64640e7ede2e1b6"
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "entry": 860,
+      "offset": 152187,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ],
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7995523d32dcc4f049b9ef5a047fd3c316277ab2adca743eeb4a58c2f0611cd1"
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "entry": 872,
+      "offset": 155367,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "31ead7e11e7acdc100ae9368f6b390a28eca5b79e74ac7fe22b7fa3725a53b33"
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "entry": 876,
+      "offset": 156475,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "ff867f869057c366f6f5a1284a83b80090d987a64f8e5c3e72bbb4880e9078f6"
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "entry": 884,
+      "offset": 158805,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "92688c6bae50290e785b685f526ee171baa614cabb0060b69184502b1fe1a58f"
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "entry": 961,
+      "offset": 172266,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "a7d9d5c5967554bbb238ca252aad76419f78b74ff6926781ee555ea23dc92e3d"
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "entry": 971,
+      "offset": 174247,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "82d3c17e581b8d982217e87fecc68a8ab0fe61277653fd77d94e09498bbb1155"
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "entry": 972,
+      "offset": 174404,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "eba891a2e8c3d00a2d429c9f5fd2d8cd927cba026ab202f5a70fb201b369ed6e"
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "entry": 974,
+      "offset": 174699,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "c185fecb397c7b3913c8324fddb08435dee780e8b80cc689b96965ed5a27056d"
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "entry": 976,
+      "offset": 174962,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "0e6d7b4f4ba512550dd2a6ecc7f1a87aca241b12ee9b5922f5166032a1993db7"
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "entry": 978,
+      "offset": 175281,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "36c60b880ea364fa86dba72fa08f9fc77311d62ff3dbbb36c8149d21ea8902f0"
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "entry": 984,
+      "offset": 176236,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "479b5dbb8b5654b9d14dcd9e9c68c275b490f74112be8beb9f04dee502d363b8"
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "entry": 1017,
+      "offset": 217128,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "8a7433862232c150f47abcd1b1e8aa6d67695e4a68c47b12d4220a3ef09e6982"
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "entry": 1017,
+      "offset": 218170,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "8a7433862232c150f47abcd1b1e8aa6d67695e4a68c47b12d4220a3ef09e6982"
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "entry": 1017,
+      "offset": 218416,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "8a7433862232c150f47abcd1b1e8aa6d67695e4a68c47b12d4220a3ef09e6982"
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "entry": 1017,
+      "offset": 218744,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "8a7433862232c150f47abcd1b1e8aa6d67695e4a68c47b12d4220a3ef09e6982"
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "entry": 1017,
+      "offset": 218948,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "8a7433862232c150f47abcd1b1e8aa6d67695e4a68c47b12d4220a3ef09e6982"
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "entry": 1017,
+      "offset": 221121,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angélica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "8a7433862232c150f47abcd1b1e8aa6d67695e4a68c47b12d4220a3ef09e6982"
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "entry": 966,
+      "offset": 172186,
+      "kind": "JP-verified concise equivalent",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica parece una persona muy bondadosa。",
+          "Angélique parece muy bondadosa。",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "c008eba15e05d30ccc6583103185cccf365cfacfa285a9c166546fbe58c3fe8b"
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "entry": 52,
+      "offset": 38924,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7e7b65a40ed7017ab3674325f902254aaef8d0cf5c01d462525cda7da5d9dc1a"
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "entry": 350,
+      "offset": 78975,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "9b284938e56e0647e08636cf6b39285507c1ac5d5df054df7576ee2c7e1a1f95"
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "entry": 387,
+      "offset": 84152,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "a1b0c274ecae664e5b12b6c4177bf7e87d439d013a54a468e6d75c4a9c996cb4"
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "entry": 738,
+      "offset": 125533,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "d2bbcb39d49d5e0129657abd51f281ecb85a2c3854d568e19fe3f4a4883a747b"
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "entry": 741,
+      "offset": 126830,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "8a0c3031fd6f1b68b723ddb35f97e51c36e5ae08c86618858c2ff18de8d6b3a8"
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "entry": 742,
+      "offset": 127192,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "f83856841457fa39508a13baabbf067062513ec4c015f0ce0f54c302bf7e2a10"
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "entry": 742,
+      "offset": 127706,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "f83856841457fa39508a13baabbf067062513ec4c015f0ce0f54c302bf7e2a10"
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "entry": 778,
+      "offset": 133407,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "dbe773bc44a3a774f6f3e0b711bf8df7646847995c29bbfbf64640e7ede2e1b6"
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "entry": 860,
+      "offset": 151451,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ],
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "7995523d32dcc4f049b9ef5a047fd3c316277ab2adca743eeb4a58c2f0611cd1"
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "entry": 872,
+      "offset": 154534,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "31ead7e11e7acdc100ae9368f6b390a28eca5b79e74ac7fe22b7fa3725a53b33"
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "entry": 876,
+      "offset": 155608,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "ff867f869057c366f6f5a1284a83b80090d987a64f8e5c3e72bbb4880e9078f6"
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "entry": 884,
+      "offset": 157908,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_bib",
+          "biblioteca real",
+          "Biblioteca Real",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "92688c6bae50290e785b685f526ee171baa614cabb0060b69184502b1fe1a58f"
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "entry": 961,
+      "offset": 171339,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "a7d9d5c5967554bbb238ca252aad76419f78b74ff6926781ee555ea23dc92e3d"
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "entry": 971,
+      "offset": 173269,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "82d3c17e581b8d982217e87fecc68a8ab0fe61277653fd77d94e09498bbb1155"
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "entry": 972,
+      "offset": 173491,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "eba891a2e8c3d00a2d429c9f5fd2d8cd927cba026ab202f5a70fb201b369ed6e"
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "entry": 974,
+      "offset": 173794,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "c185fecb397c7b3913c8324fddb08435dee780e8b80cc689b96965ed5a27056d"
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "entry": 976,
+      "offset": 174067,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "0e6d7b4f4ba512550dd2a6ecc7f1a87aca241b12ee9b5922f5166032a1993db7"
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "entry": 978,
+      "offset": 174392,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_casa",
+          "Angelica",
+          "Angélique",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "36c60b880ea364fa86dba72fa08f9fc77311d62ff3dbbb36c8149d21ea8902f0"
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "entry": 984,
+      "offset": 175345,
+      "kind": "dialogue",
+      "changes": [
+        [
+          "zone_castle",
+          "castillo de Cresson",
+          "Castillo de Cresson",
+          1
+        ]
+      ],
+      "jp_event_header_sha256": "479b5dbb8b5654b9d14dcd9e9c68c275b490f74112be8beb9f04dee502d363b8"
+    }
+  ],
+  "unresolved": [],
+  "source_unmatched": [],
+  "version": "P32BC experimental",
+  "base_sha256": "35db140f91cc69be0cac43f711635d9cd5393bf0bde0b1d578908f982b532041",
+  "source_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+  "target_sha256": "a4c0af643df36f213ae7f28d1a67f0c7018c23f167942a73634a699c8b2da183",
+  "target_bytes": 731088896,
+  "elf": [
+    {
+      "offset": 764678,
+      "capacity": 30,
+      "source": "地下城塞モンブラン",
+      "old": "Fortaleza Montblanc",
+      "new": "Fortaleza de Montblanc",
+      "width": 158
+    },
+    {
+      "offset": 764878,
+      "capacity": 30,
+      "source": "グランドシャンピニオン",
+      "old": "Gran Champiñón",
+      "new": "Grand Champignon",
+      "width": 117
+    },
+    {
+      "offset": 764918,
+      "capacity": 30,
+      "source": "クレソン城",
+      "old": "Castillo Cresson",
+      "new": "Castillo de Cresson",
+      "width": 129
+    },
+    {
+      "offset": 765238,
+      "capacity": 30,
+      "source": "王家の書庫",
+      "old": "Biblioteca real",
+      "new": "Biblioteca Real",
+      "width": 98
+    },
+    {
+      "offset": 765278,
+      "capacity": 30,
+      "source": "アンジェリカの家",
+      "old": "Casa de Angélica",
+      "new": "Casa de Angélique",
+      "width": 119
+    }
+  ],
+  "graphics": {
+    "level": {
+      "label": "Nivel +",
+      "source": "native Level + N from JP sys3, native plus; i derived from l",
+      "ink_bbox": [
+        19,
+        3,
+        138,
+        29
+      ]
+    },
+    "loading": {
+      "donor_rect": [
+        124,
+        120,
+        110,
+        24
+      ],
+      "source_palette_sha256": "4058f52c163f045a80edf3b37bb30022c4766c5b2e04ffe4638b01db85bee22b",
+      "proportional_resize": [
+        73,
+        16
+      ],
+      "destination": [
+        0,
+        240,
+        140,
+        16
+      ],
+      "donor_texture_sha256": "4e4a999f3f0d892fcb8c9f7977efe3a5e3736572bf109d074cf6a2a0a40436cc",
+      "no_horizontal_stretch": true
+    },
+    "palette_unchanged": true,
+    "outside_slots_unchanged": true,
+    "reaction": {
+      "label": "¡Reacción!",
+      "source": "native JP Re-Action glyphs, a/acute/inverted punctuation derived from native pixels",
+      "palette_unchanged": true,
+      "outside_body_unchanged": true
+    },
+    "zones": [
+      {
+        "group": "9401",
+        "previous": "Casa de Angélique",
+        "canonical": "Casa de Angélique",
+        "physical_occurrences": 1,
+        "modified": false,
+        "width": 315,
+        "method": "exact existing approved P32N pixels"
+      },
+      {
+        "group": "9402",
+        "previous": "Ciudad deshabitada",
+        "canonical": "Ciudad de Utsusemi",
+        "physical_occurrences": 1,
+        "modified": true,
+        "width": 336,
+        "method": "native blank ornament and existing P32N 26px baseline; local same-family Noto Serif Bold"
+      },
+      {
+        "group": "9404",
+        "previous": "Las tinieblas del corazón de Éclair",
+        "canonical": "Las tinieblas del corazón de Éclair",
+        "physical_occurrences": 1,
+        "modified": false,
+        "width": 527,
+        "method": "exact existing approved P32N pixels"
+      },
+      {
+        "group": "9408",
+        "previous": "Habitación de Hermes",
+        "canonical": "Habitación de Hermes",
+        "physical_occurrences": 1,
+        "modified": false,
+        "width": 369,
+        "method": "exact existing approved P32N pixels"
+      },
+      {
+        "group": "9411",
+        "previous": "Aldea Cuscús",
+        "canonical": "Aldea Cuscús",
+        "physical_occurrences": 1,
+        "modified": false,
+        "width": 250,
+        "method": "exact existing approved P32N pixels"
+      },
+      {
+        "group": "9412",
+        "previous": "Monte Champignon",
+        "canonical": "Grand Champignon",
+        "physical_occurrences": 1,
+        "modified": true,
+        "width": 332,
+        "method": "native blank ornament and existing P32N 26px baseline; local same-family Noto Serif Bold"
+      },
+      {
+        "group": "9413",
+        "previous": "Castillo de Cresson",
+        "canonical": "Castillo de Cresson",
+        "physical_occurrences": 1,
+        "modified": false,
+        "width": 325,
+        "method": "exact existing approved P32N pixels"
+      },
+      {
+        "group": "9415",
+        "previous": "Patio del castillo de Cresson",
+        "canonical": "Patio de Cresson",
+        "physical_occurrences": 1,
+        "modified": true,
+        "width": 293,
+        "method": "native blank ornament and existing P32N 26px baseline; local same-family Noto Serif Bold"
+      },
+      {
+        "group": "9419",
+        "previous": "Colina Chou-Fleur",
+        "canonical": "Colina Chou-Fleur",
+        "physical_occurrences": 1,
+        "modified": false,
+        "width": 314,
+        "method": "exact existing approved P32N pixels"
+      },
+      {
+        "group": "9420",
+        "previous": "Monte Tarte",
+        "canonical": "Monte Tarte",
+        "physical_occurrences": 1,
+        "modified": false,
+        "width": 237,
+        "method": "exact existing approved P32N pixels"
+      },
+      {
+        "group": "9422",
+        "previous": "Bosque Meunière",
+        "canonical": "Bosque Meuniere",
+        "physical_occurrences": 1,
+        "modified": true,
+        "width": 304,
+        "method": "native blank ornament and existing P32N 26px baseline; local same-family Noto Serif Bold"
+      },
+      {
+        "group": "9423",
+        "previous": "Estómago del Diablo",
+        "canonical": "Estómago del Diablo",
+        "physical_occurrences": 1,
+        "modified": false,
+        "width": 344,
+        "method": "exact existing approved P32N pixels"
+      },
+      {
+        "group": "9424",
+        "previous": "Cueva de las Ruinas",
+        "canonical": "Cueva de las Ruinas",
+        "physical_occurrences": 1,
+        "modified": false,
+        "width": 335,
+        "method": "exact existing approved P32N pixels"
+      },
+      {
+        "group": "9425",
+        "previous": "Biblioteca Real",
+        "canonical": "Biblioteca Real",
+        "physical_occurrences": 2,
+        "modified": false,
+        "width": 273,
+        "method": "exact existing approved P32N pixels"
+      },
+      {
+        "group": "9426",
+        "previous": "Puerto Mayonesa",
+        "canonical": "Puerto Mayonesa",
+        "physical_occurrences": 2,
+        "modified": false,
+        "width": 303,
+        "method": "exact existing approved P32N pixels"
+      },
+      {
+        "group": "9432",
+        "previous": "Fortaleza subterránea de Montblanc",
+        "canonical": "Fortaleza de Montblanc",
+        "physical_occurrences": 1,
+        "modified": true,
+        "width": 386,
+        "method": "native blank ornament and existing P32N 26px baseline; local same-family Noto Serif Bold"
+      },
+      {
+        "group": "9433",
+        "previous": "Halo Angelical",
+        "canonical": "Halo Angelical",
+        "physical_occurrences": 1,
+        "modified": false,
+        "width": 268,
+        "method": "exact existing approved P32N pixels"
+      }
+    ],
+    "donor_patch_sha256": "8c9bc985e3264ab41508b83f3395ce1f13258b923c2b18d71302bdfa87fc44c7"
+  },
+  "layout": {
+    "rows_by_class": {
+      "native_metric": 37978,
+      "native_symbol": 312,
+      "variable_upper_bound": 35
+    },
+    "possible_overflow": [],
+    "machine_model_differences": [],
+    "source_event_identity_counts": {
+      "talk00.dat": 627,
+      "talk06_jp.dat": 1043,
+      "talk10_jp.dat": 1029,
+      "talk09_jp.dat": 1017,
+      "talk08_jp.dat": 1022,
+      "talk17_jp.dat": 506,
+      "talk05_jp.dat": 1045,
+      "talk18_jp.dat": 537,
+      "talk07_jp.dat": 1017,
+      "talk11_jp.dat": 1026,
+      "talk02_jp.dat": 1035,
+      "talk15_jp.dat": 501,
+      "talk03_jp.dat": 1054,
+      "talk16_jp.dat": 509,
+      "talk04_jp.dat": 1042,
+      "talk12_jp.dat": 1025,
+      "talk01_jp.dat": 1049
+    }
+  },
+  "shop": {
+    "native_sections": {
+      "item_lookup": {
+        "start": 620004,
+        "end_exclusive": 620096,
+        "sha256": "9bbbb940d7cab9cd485fb8c7a2be90c6cf2211d90df2d8e5af1c55b8414709f4"
+      },
+      "item_constructor": {
+        "start": 176636,
+        "end_exclusive": 179428,
+        "sha256": "05d7dbefd06aa5883492145763653fbdde6d5fa852e7994f37156f64bce6b2d7"
+      },
+      "price": {
+        "start": 620096,
+        "end_exclusive": 620332,
+        "sha256": "0d4a52e4a58b952b687b7959adb8ba346d2373b5f929f5e2afd876e78805f9d5"
+      },
+      "buy_display_confirm": {
+        "start": 343632,
+        "end_exclusive": 345020,
+        "sha256": "8374e7758e9d4acf956e38a459f9826a3c4860a76bdab6a07c530b762ec8123d"
+      },
+      "buy_charge": {
+        "start": 345168,
+        "end_exclusive": 345552,
+        "sha256": "d0f5e305b22b4afb2a98b86b606c1fa97d488a740ea5e2eac8a4be44dad485d5"
+      },
+      "try_and_buy": {
+        "start": 346788,
+        "end_exclusive": 347104,
+        "sha256": "4aa1be7884407998bb579c825f7f5057b6cdb79e1734476b5c7d62c9211bd982"
+      },
+      "buy_inventory_commit": {
+        "start": 347452,
+        "end_exclusive": 347520,
+        "sha256": "8e5f3b0671e6ee4de9e718041244a914dde7718269dd09d0bfc81cfa79b613cc"
+      },
+      "sell_commit": {
+        "start": 348160,
+        "end_exclusive": 348324,
+        "sha256": "49240bcf240b05a8a8e6d44cb58de4924f1d298645541ee12da345729a046456"
+      },
+      "inventory_insert": {
+        "start": 179572,
+        "end_exclusive": 179712,
+        "sha256": "26369aa58660cd6dfe1a75cf41491ed6f28deb65a4e24fe8bf43c0b6fdb052a4"
+      },
+      "inventory_remove": {
+        "start": 179712,
+        "end_exclusive": 180060,
+        "sha256": "1d86d02d869aaea457f809bc46f8614d19ba5b904daef7bc712ffde0993eef6d"
+      },
+      "stock_insert": {
+        "start": 180060,
+        "end_exclusive": 180188,
+        "sha256": "c5ecefdc1b3fdce74d557ba05ba7ebc29de9055b6713ab9ed97ed5a059226620"
+      },
+      "stock_remove": {
+        "start": 180296,
+        "end_exclusive": 180380,
+        "sha256": "0b9258381845983f91f29e6cb0e45dbf5b5308b6ac8d30b3586530636c0ab562"
+      },
+      "mul64": {
+        "start": 394648,
+        "end_exclusive": 394692,
+        "sha256": "4a475fd81d0d04d2c57c1fdde68d9d61d8adac34a0edd9564999585f58d560a7"
+      },
+      "div64": {
+        "start": 396380,
+        "end_exclusive": 397600,
+        "sha256": "fbbd13215cd2f974552f227b5887497c6c59ce69527d06ebcf1cf6c0f48fd5aa"
+      }
+    },
+    "datasets": [
+      {
+        "resource": "ISO/kis.dat",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      },
+      {
+        "resource": "DL_JP_00.EDAT",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      },
+      {
+        "resource": "DL_JP_01.EDAT",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      },
+      {
+        "resource": "DL_JP_02.EDAT",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      },
+      {
+        "resource": "DL_JP_03.EDAT",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      }
+    ],
+    "synthetic_price_execution_cases": 10120,
+    "native_wallet_arithmetic_cases": 10,
+    "intentional_mutations_rejected": [
+      "header",
+      "price",
+      "item_stat",
+      "debit_instruction"
+    ],
+    "runtime_shop_tested": false,
+    "limitations": "Synthetic runtime item structs; helper arithmetic modeled; native instructions pinned; no full UI or RNG execution."
+  },
+  "dlc": [
+    {
+      "fixed": [
+        {
+          "resource": "mapinfo.dat",
+          "record": 27,
+          "source": "クレソン城中庭",
+          "old": [
+            "Jardín del Castillo",
+            "Jardín del Castillo"
+          ],
+          "new": "Patio de Cresson",
+          "width": 113,
+          "fields": [
+            [
+              3476,
+              28
+            ],
+            [
+              3560,
+              32
+            ]
+          ]
+        }
+      ],
+      "talk": [
+        {
+          "resource": "talk00.dat",
+          "entry": 369,
+          "offset": 78485,
+          "kind": "dialogue",
+          "changes": [
+            [
+              "zone_casa",
+              "Angelica",
+              "Angélique",
+              1
+            ]
+          ],
+          "jp_event_header_sha256": "e8fb76c155ef003286b3485a30a9814e17545c9d64648b09143cd3b7d4e8976f"
+        }
+      ],
+      "unresolved": [],
+      "source_unmatched": [],
+      "file": "DL_JP_00.EDAT",
+      "layout": {
+        "rows_by_class": {
+          "native_metric": 1597,
+          "native_symbol": 8,
+          "variable_upper_bound": 35
+        },
+        "possible_overflow": [],
+        "machine_model_differences": [],
+        "source_event_identity_counts": {
+          "talk00.dat": 590
+        }
+      },
+      "sha256": "6b5e4725e9520d0206036b33967c21e6ffa3e16c5a048d4cfc2f14abf40cc659"
+    },
+    {
+      "fixed": [
+        {
+          "resource": "mapinfo.dat",
+          "record": 27,
+          "source": "クレソン城中庭",
+          "old": [
+            "Jardín del Castillo",
+            "Jardín del Castillo"
+          ],
+          "new": "Patio de Cresson",
+          "width": 113,
+          "fields": [
+            [
+              3476,
+              28
+            ],
+            [
+              3560,
+              32
+            ]
+          ]
+        }
+      ],
+      "talk": [
+        {
+          "resource": "talk00.dat",
+          "entry": 369,
+          "offset": 78453,
+          "kind": "dialogue",
+          "changes": [
+            [
+              "zone_casa",
+              "Angelica",
+              "Angélique",
+              1
+            ]
+          ],
+          "jp_event_header_sha256": "e8fb76c155ef003286b3485a30a9814e17545c9d64648b09143cd3b7d4e8976f"
+        }
+      ],
+      "unresolved": [],
+      "source_unmatched": [],
+      "file": "DL_JP_01.EDAT",
+      "layout": {
+        "rows_by_class": {
+          "native_metric": 1671,
+          "native_symbol": 8,
+          "variable_upper_bound": 35
+        },
+        "possible_overflow": [],
+        "machine_model_differences": [],
+        "source_event_identity_counts": {
+          "talk00.dat": 589
+        }
+      },
+      "sha256": "5053f964dc2c3e9bdcb014b18e6db287f0e82c751cad508a259545b71de2188b"
+    },
+    {
+      "fixed": [
+        {
+          "resource": "mapinfo.dat",
+          "record": 27,
+          "source": "クレソン城中庭",
+          "old": [
+            "Jardín del Castillo",
+            "Jardín del Castillo"
+          ],
+          "new": "Patio de Cresson",
+          "width": 113,
+          "fields": [
+            [
+              3476,
+              28
+            ],
+            [
+              3560,
+              32
+            ]
+          ]
+        }
+      ],
+      "talk": [
+        {
+          "resource": "talk00.dat",
+          "entry": 369,
+          "offset": 78677,
+          "kind": "dialogue",
+          "changes": [
+            [
+              "zone_casa",
+              "Angelica",
+              "Angélique",
+              1
+            ]
+          ],
+          "jp_event_header_sha256": "e8fb76c155ef003286b3485a30a9814e17545c9d64648b09143cd3b7d4e8976f"
+        }
+      ],
+      "unresolved": [],
+      "source_unmatched": [],
+      "file": "DL_JP_02.EDAT",
+      "layout": {
+        "rows_by_class": {
+          "native_metric": 1746,
+          "native_symbol": 8,
+          "variable_upper_bound": 35
+        },
+        "possible_overflow": [],
+        "machine_model_differences": [],
+        "source_event_identity_counts": {
+          "talk00.dat": 596
+        }
+      },
+      "sha256": "08f157b92a6a32c32ab3546c461bdeb6cfd33f90669ab8b5a824432e0be9d681"
+    },
+    {
+      "fixed": [
+        {
+          "resource": "mapinfo.dat",
+          "record": 27,
+          "source": "クレソン城中庭",
+          "old": [
+            "Jardín del Castillo",
+            "Jardín del Castillo"
+          ],
+          "new": "Patio de Cresson",
+          "width": 113,
+          "fields": [
+            [
+              3476,
+              28
+            ],
+            [
+              3560,
+              32
+            ]
+          ]
+        }
+      ],
+      "talk": [
+        {
+          "resource": "talk00.dat",
+          "entry": 369,
+          "offset": 78645,
+          "kind": "dialogue",
+          "changes": [
+            [
+              "zone_casa",
+              "Angelica",
+              "Angélique",
+              1
+            ]
+          ],
+          "jp_event_header_sha256": "e8fb76c155ef003286b3485a30a9814e17545c9d64648b09143cd3b7d4e8976f"
+        }
+      ],
+      "unresolved": [],
+      "source_unmatched": [],
+      "file": "DL_JP_03.EDAT",
+      "layout": {
+        "rows_by_class": {
+          "native_metric": 1813,
+          "native_symbol": 9,
+          "variable_upper_bound": 35
+        },
+        "possible_overflow": [],
+        "machine_model_differences": [],
+        "source_event_identity_counts": {
+          "talk00.dat": 595
+        }
+      },
+      "sha256": "34ee62c20ea82b7dcdf0eb3866aefe1f21b02bb832a8da33d6e830f8194c2490"
+    }
+  ],
+  "rar_sha256": "a14ed1b9f633878aa079c4df85bd5d9e242abd38953ce4611c7eb6a0903b66f1",
+  "runtime_verified": false,
+  "release_allowed": false,
+  "source_ap_patch_sha256": "2a5caf752de0c59e9d6f208dd01847e9e4e1cc472eeab72756939cafb041753e",
+  "patch_sha256": "e784468af1b4a2c4a84aac36f0560673c18b4bdd6d2b9f15a4f0378105f13879",
+  "patch_bytes": 67195173,
+  "unchanged_vcdiff_windows": 1545,
+  "changed_vcdiff_windows": 110,
+  "independent_vcdiff_windows": 1655,
+  "independent_vcdiff_sha_match": true,
+  "independent_alias_audit": [
+    {
+      "dataset": "ISO",
+      "events": 9124,
+      "residual": []
+    },
+    {
+      "dataset": "DL_JP_00.EDAT",
+      "events": 307,
+      "residual": []
+    },
+    {
+      "dataset": "DL_JP_01.EDAT",
+      "events": 302,
+      "residual": []
+    },
+    {
+      "dataset": "DL_JP_02.EDAT",
+      "events": 300,
+      "residual": []
+    },
+    {
+      "dataset": "DL_JP_03.EDAT",
+      "events": 295,
+      "residual": []
+    }
+  ],
+  "rar_independent_extraction_byte_equal": true,
+  "rar_bytes": 21582972,
+  "prior_alias_audit": [
+    {
+      "dataset": "ISO",
+      "events": 9124,
+      "residual": []
+    },
+    {
+      "dataset": "DL_JP_00.EDAT",
+      "events": 307,
+      "residual": []
+    },
+    {
+      "dataset": "DL_JP_01.EDAT",
+      "events": 302,
+      "residual": []
+    },
+    {
+      "dataset": "DL_JP_02.EDAT",
+      "events": 300,
+      "residual": []
+    },
+    {
+      "dataset": "DL_JP_03.EDAT",
+      "events": 295,
+      "residual": []
+    }
+  ],
+  "delivery": {
+    "xdelta": "https://drive.google.com/file/d/1_Gvn_rBfqaKQCfSItuTcaDNCIuwmPvG2/view?usp=drivesdk",
+    "rar": "https://drive.google.com/file/d/1osFpZZA0nhtWoXbrRSKEmfegMLKE_dPf/view?usp=drivesdk",
+    "remote_sha256_verified": true
+  }
+}
