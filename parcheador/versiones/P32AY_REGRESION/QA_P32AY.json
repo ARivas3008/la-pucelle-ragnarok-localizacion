@@ -1,0 +1,1088 @@
+{
+  "version": "P32AY experimental",
+  "base_sha256": "82b78b45933863796b10c8e1e9e8cfbff75a63997bd7bb617f93a6f759a5c474",
+  "source_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+  "target_sha256": "c09ca35729c375aa3b9d2f72c2c9921fcadb63c2ce799901e07f0c0c0620b5bd",
+  "target_bytes": 731088896,
+  "iso_members_unchanged": 22,
+  "start_resource_changed": "talk00.dat",
+  "variable_dialogue_corrections": [
+    {
+      "entry": 33,
+      "offset": 43469,
+      "jp_event_identity_sha256": "657058b76003246551f8b909f06e43158d15a8c2ae6c6a72b1e91b042d63e0b5",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 34,
+      "offset": 43746,
+      "jp_event_identity_sha256": "3742f8f5c4cb85630e01228d0bc162a6a8f7cded030b8ce049f36e9a0a96413b",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 35,
+      "offset": 44009,
+      "jp_event_identity_sha256": "feeb0c641bdebd4d244adbb5718ec10832e2a0535bb900b2f02beaf975ce79a9",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 36,
+      "offset": 44197,
+      "jp_event_identity_sha256": "e31493b59dc499e005a33549c0ee89aa34d511468d865b2789a5a32416387db7",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 37,
+      "offset": 44440,
+      "jp_event_identity_sha256": "ebaeacbe6064143cdc2bcb3cff8395cac35f684fad0771a2efbaf80191467d4d",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 38,
+      "offset": 44785,
+      "jp_event_identity_sha256": "f8c57d82216abdf0a19b8027b9bd45cee5b324248f737e914bf3b7a6fb4c502c",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 39,
+      "offset": 45132,
+      "jp_event_identity_sha256": "1ec1db2da144a4c09d947636c4d1791de33e6f7e60cd773b254b8482f57247e0",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 40,
+      "offset": 45483,
+      "jp_event_identity_sha256": "dccf168ffb4161dc0c74b5890ace76dc72e41a73b13e4ef25a1c5ef6ffc110a9",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 41,
+      "offset": 45812,
+      "jp_event_identity_sha256": "2457e4f80aa1a46d4413eb5cd00e814d197d9126428b7dba88cab07838372bc1",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 42,
+      "offset": 46115,
+      "jp_event_identity_sha256": "8d1071464b10f00b98af721e26ef9447affce50c546633ee12f60f5925591198",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 43,
+      "offset": 46305,
+      "jp_event_identity_sha256": "91f01cfd47db6b64c5a60ac5604c59ba9d39a63f206e0eab74c1c232cca64a79",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 44,
+      "offset": 46503,
+      "jp_event_identity_sha256": "e23fa175a3da77b3193875a6acb54ff46323b6aa6a960a470c708fe8d65914da",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 45,
+      "offset": 46824,
+      "jp_event_identity_sha256": "88f25cec6db00140f6c737794793c8be4fb17caf7982f293e6b5f895293e9011",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 46,
+      "offset": 47107,
+      "jp_event_identity_sha256": "8ea12796f0804f8aab106c3dbf72e0e9d21157b86c90f325aadd4c215108e80e",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 47,
+      "offset": 47313,
+      "jp_event_identity_sha256": "a0cf809580dd85a3048b3673b70d8a07195fb030a5c524830d11b23e3311b4b5",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 48,
+      "offset": 47545,
+      "jp_event_identity_sha256": "8f0c44071cc1f54ab154972be3e99e1abc322afb01d305db147a0c4dc286232e",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 49,
+      "offset": 47745,
+      "jp_event_identity_sha256": "02899eb2f7090799f5c2e00e04406c59b20a098bee10567755554e34e4e27a16",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 50,
+      "offset": 47955,
+      "jp_event_identity_sha256": "e075015a691c6fdb07195adafa504cb7f94265673f9dc7138f758b144a527c60",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 51,
+      "offset": 48306,
+      "jp_event_identity_sha256": "4a1d188823ef1ae6f54ad03a04ad7883214817825f97bec2601aae01cd92bd18",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 52,
+      "offset": 48496,
+      "jp_event_identity_sha256": "a42618ac27e238af3d5303e89f800db03ecbb6b3cca47d337f97997d0b44995a",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 53,
+      "offset": 48803,
+      "jp_event_identity_sha256": "8c8359a9a718fca6a1e32e519f2f2ad89e9bb116daec37b1c94820e7abb66c8a",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 54,
+      "offset": 49142,
+      "jp_event_identity_sha256": "ffc0a998248f9d3f94161e584157930c8d0e93abfb230bf7e373ac7609ab0570",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 55,
+      "offset": 49451,
+      "jp_event_identity_sha256": "b58969b4b4384289dc166b5ca7626c7fb5ff3cee2f6181ebdd854f7cee4deba2",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 56,
+      "offset": 49643,
+      "jp_event_identity_sha256": "a5a0f636c190ea4b34707896e8068f7cf43e61be0d8e29e2e6d2599384dbf3c2",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 57,
+      "offset": 49805,
+      "jp_event_identity_sha256": "17218a02f850fcdb4e3eb653b95c6f1af70c2db508746425ebc1f62917f594a2",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 58,
+      "offset": 50086,
+      "jp_event_identity_sha256": "2f47b936dd880badb8fe95af9f328cb986f0216c648652a08d3c5819eb2b7d93",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 59,
+      "offset": 50278,
+      "jp_event_identity_sha256": "bfc50f8eb6a4b2d707c973f45fafede4e6ceed78f30b738c8ff7bd199dcc6f20",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 60,
+      "offset": 50562,
+      "jp_event_identity_sha256": "d87251d2e51e6b94e2c667fbecebdda35b238584860b7287dd43c498558360bb",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 61,
+      "offset": 50728,
+      "jp_event_identity_sha256": "efdc8c4641b44e497f0a403e99e563f0ff6d10f0c2ce14d9196ea1c5cb4a8f8f",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 62,
+      "offset": 51101,
+      "jp_event_identity_sha256": "cbf468e0b3123f5dbe5e40d9200b84d9a0cbe9138c83a1e503489ed48bd54757",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 63,
+      "offset": 51480,
+      "jp_event_identity_sha256": "a179fd5f780119d1f9a6e973dd3c0ea0d41bbccb8b2ddb24f8168f3a4f3ed85c",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 64,
+      "offset": 51837,
+      "jp_event_identity_sha256": "20cbf779178332cd9c5f402b46050321100dad15594d93c84d0c0f4bc7f856d2",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 65,
+      "offset": 52170,
+      "jp_event_identity_sha256": "654c0baf15a201a5717ebc91ca1bae8e91925adce1afbaeb8b99692752374d06",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 66,
+      "offset": 52539,
+      "jp_event_identity_sha256": "654842290b886b941d96096bad4f59ec5c216f7977884186ef20b332a6edc484",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    },
+    {
+      "entry": 67,
+      "offset": 52966,
+      "jp_event_identity_sha256": "74743876cd20104d5de81366e46011a50ffb2f66ff93ea55178ad06cd2396036",
+      "before": [
+        "En cuanto a",
+        "«A1»、 a",
+        "quien usted nos recomendó、"
+      ],
+      "after": [
+        "En cuanto a",
+        "«A1»、",
+        "que usted nos recomendó:"
+      ]
+    }
+  ],
+  "talk_audit": {
+    "rows_by_class": {
+      "measured": 37978,
+      "static_upper_bound": 312,
+      "variable_upper_bound": 35
+    },
+    "possible_overflow": [
+      {
+        "resource": "talk00.dat",
+        "entry": 18,
+        "offset": 32357,
+        "kind": "static_upper_bound",
+        "bound_px": 534,
+        "capacity_px": 428
+      },
+      {
+        "resource": "talk00.dat",
+        "entry": 18,
+        "offset": 32646,
+        "kind": "static_upper_bound",
+        "bound_px": 551,
+        "capacity_px": 428
+      },
+      {
+        "resource": "talk00.dat",
+        "entry": 68,
+        "offset": 53298,
+        "kind": "static_upper_bound",
+        "bound_px": 405,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk00.dat",
+        "entry": 83,
+        "offset": 62937,
+        "kind": "static_upper_bound",
+        "bound_px": 347,
+        "capacity_px": 326
+      },
+      {
+        "resource": "talk00.dat",
+        "entry": 91,
+        "offset": 67002,
+        "kind": "static_upper_bound",
+        "bound_px": 342,
+        "capacity_px": 326
+      },
+      {
+        "resource": "talk06_jp.dat",
+        "entry": 155,
+        "offset": 51056,
+        "kind": "static_upper_bound",
+        "bound_px": 445,
+        "capacity_px": 390
+      },
+      {
+        "resource": "talk10_jp.dat",
+        "entry": 155,
+        "offset": 50783,
+        "kind": "static_upper_bound",
+        "bound_px": 445,
+        "capacity_px": 390
+      },
+      {
+        "resource": "talk10_jp.dat",
+        "entry": 1011,
+        "offset": 187351,
+        "kind": "static_upper_bound",
+        "bound_px": 402,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk10_jp.dat",
+        "entry": 1013,
+        "offset": 189236,
+        "kind": "static_upper_bound",
+        "bound_px": 425,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk10_jp.dat",
+        "entry": 1019,
+        "offset": 197755,
+        "kind": "static_upper_bound",
+        "bound_px": 388,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk10_jp.dat",
+        "entry": 1019,
+        "offset": 201090,
+        "kind": "static_upper_bound",
+        "bound_px": 466,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk09_jp.dat",
+        "entry": 155,
+        "offset": 50399,
+        "kind": "static_upper_bound",
+        "bound_px": 445,
+        "capacity_px": 390
+      },
+      {
+        "resource": "talk09_jp.dat",
+        "entry": 1013,
+        "offset": 197139,
+        "kind": "static_upper_bound",
+        "bound_px": 482,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk08_jp.dat",
+        "entry": 155,
+        "offset": 50559,
+        "kind": "static_upper_bound",
+        "bound_px": 445,
+        "capacity_px": 390
+      },
+      {
+        "resource": "talk05_jp.dat",
+        "entry": 155,
+        "offset": 51120,
+        "kind": "static_upper_bound",
+        "bound_px": 445,
+        "capacity_px": 390
+      },
+      {
+        "resource": "talk05_jp.dat",
+        "entry": 1009,
+        "offset": 188186,
+        "kind": "static_upper_bound",
+        "bound_px": 470,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk05_jp.dat",
+        "entry": 1009,
+        "offset": 189481,
+        "kind": "static_upper_bound",
+        "bound_px": 458,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk05_jp.dat",
+        "entry": 1009,
+        "offset": 189775,
+        "kind": "static_upper_bound",
+        "bound_px": 492,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk05_jp.dat",
+        "entry": 1017,
+        "offset": 197348,
+        "kind": "static_upper_bound",
+        "bound_px": 473,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk05_jp.dat",
+        "entry": 1025,
+        "offset": 210180,
+        "kind": "static_upper_bound",
+        "bound_px": 478,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk05_jp.dat",
+        "entry": 1025,
+        "offset": 213975,
+        "kind": "static_upper_bound",
+        "bound_px": 448,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk05_jp.dat",
+        "entry": 1025,
+        "offset": 215502,
+        "kind": "static_upper_bound",
+        "bound_px": 477,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk05_jp.dat",
+        "entry": 1027,
+        "offset": 218157,
+        "kind": "static_upper_bound",
+        "bound_px": 478,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk05_jp.dat",
+        "entry": 1027,
+        "offset": 223330,
+        "kind": "static_upper_bound",
+        "bound_px": 448,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk05_jp.dat",
+        "entry": 1027,
+        "offset": 224857,
+        "kind": "static_upper_bound",
+        "bound_px": 477,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk05_jp.dat",
+        "entry": 1029,
+        "offset": 227524,
+        "kind": "static_upper_bound",
+        "bound_px": 478,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk05_jp.dat",
+        "entry": 1029,
+        "offset": 234431,
+        "kind": "static_upper_bound",
+        "bound_px": 448,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk05_jp.dat",
+        "entry": 1029,
+        "offset": 235958,
+        "kind": "static_upper_bound",
+        "bound_px": 477,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk07_jp.dat",
+        "entry": 155,
+        "offset": 50399,
+        "kind": "static_upper_bound",
+        "bound_px": 445,
+        "capacity_px": 390
+      },
+      {
+        "resource": "talk07_jp.dat",
+        "entry": 1011,
+        "offset": 191178,
+        "kind": "static_upper_bound",
+        "bound_px": 426,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk07_jp.dat",
+        "entry": 1015,
+        "offset": 197926,
+        "kind": "static_upper_bound",
+        "bound_px": 382,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk11_jp.dat",
+        "entry": 155,
+        "offset": 50687,
+        "kind": "static_upper_bound",
+        "bound_px": 445,
+        "capacity_px": 390
+      },
+      {
+        "resource": "talk11_jp.dat",
+        "entry": 1009,
+        "offset": 191475,
+        "kind": "static_upper_bound",
+        "bound_px": 368,
+        "capacity_px": 326
+      },
+      {
+        "resource": "talk11_jp.dat",
+        "entry": 1009,
+        "offset": 199080,
+        "kind": "static_upper_bound",
+        "bound_px": 388,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk11_jp.dat",
+        "entry": 1013,
+        "offset": 209396,
+        "kind": "static_upper_bound",
+        "bound_px": 426,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk11_jp.dat",
+        "entry": 1019,
+        "offset": 225279,
+        "kind": "static_upper_bound",
+        "bound_px": 477,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk11_jp.dat",
+        "entry": 1021,
+        "offset": 229091,
+        "kind": "static_upper_bound",
+        "bound_px": 460,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk11_jp.dat",
+        "entry": 1021,
+        "offset": 232488,
+        "kind": "static_upper_bound",
+        "bound_px": 454,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk02_jp.dat",
+        "entry": 155,
+        "offset": 50800,
+        "kind": "static_upper_bound",
+        "bound_px": 445,
+        "capacity_px": 390
+      },
+      {
+        "resource": "talk03_jp.dat",
+        "entry": 155,
+        "offset": 51408,
+        "kind": "static_upper_bound",
+        "bound_px": 445,
+        "capacity_px": 390
+      },
+      {
+        "resource": "talk04_jp.dat",
+        "entry": 155,
+        "offset": 51024,
+        "kind": "static_upper_bound",
+        "bound_px": 445,
+        "capacity_px": 390
+      },
+      {
+        "resource": "talk12_jp.dat",
+        "entry": 155,
+        "offset": 50655,
+        "kind": "static_upper_bound",
+        "bound_px": 445,
+        "capacity_px": 390
+      },
+      {
+        "resource": "talk01_jp.dat",
+        "entry": 155,
+        "offset": 51248,
+        "kind": "static_upper_bound",
+        "bound_px": 445,
+        "capacity_px": 390
+      },
+      {
+        "resource": "talk01_jp.dat",
+        "entry": 1016,
+        "offset": 190701,
+        "kind": "static_upper_bound",
+        "bound_px": 481,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk01_jp.dat",
+        "entry": 1016,
+        "offset": 191286,
+        "kind": "static_upper_bound",
+        "bound_px": 422,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk01_jp.dat",
+        "entry": 1019,
+        "offset": 197807,
+        "kind": "static_upper_bound",
+        "bound_px": 428,
+        "capacity_px": 364
+      },
+      {
+        "resource": "talk01_jp.dat",
+        "entry": 1019,
+        "offset": 198861,
+        "kind": "static_upper_bound",
+        "bound_px": 358,
+        "capacity_px": 326
+      }
+    ]
+  },
+  "shop_guard": {
+    "native_sections": {
+      "item_lookup": {
+        "start": 620004,
+        "end_exclusive": 620096,
+        "sha256": "9bbbb940d7cab9cd485fb8c7a2be90c6cf2211d90df2d8e5af1c55b8414709f4"
+      },
+      "item_constructor": {
+        "start": 176636,
+        "end_exclusive": 179428,
+        "sha256": "05d7dbefd06aa5883492145763653fbdde6d5fa852e7994f37156f64bce6b2d7"
+      },
+      "price": {
+        "start": 620096,
+        "end_exclusive": 620332,
+        "sha256": "0d4a52e4a58b952b687b7959adb8ba346d2373b5f929f5e2afd876e78805f9d5"
+      },
+      "buy_display_confirm": {
+        "start": 343632,
+        "end_exclusive": 345020,
+        "sha256": "8374e7758e9d4acf956e38a459f9826a3c4860a76bdab6a07c530b762ec8123d"
+      },
+      "buy_charge": {
+        "start": 345168,
+        "end_exclusive": 345552,
+        "sha256": "d0f5e305b22b4afb2a98b86b606c1fa97d488a740ea5e2eac8a4be44dad485d5"
+      },
+      "try_and_buy": {
+        "start": 346788,
+        "end_exclusive": 347104,
+        "sha256": "4aa1be7884407998bb579c825f7f5057b6cdb79e1734476b5c7d62c9211bd982"
+      },
+      "buy_inventory_commit": {
+        "start": 347452,
+        "end_exclusive": 347520,
+        "sha256": "8e5f3b0671e6ee4de9e718041244a914dde7718269dd09d0bfc81cfa79b613cc"
+      },
+      "sell_commit": {
+        "start": 348160,
+        "end_exclusive": 348324,
+        "sha256": "49240bcf240b05a8a8e6d44cb58de4924f1d298645541ee12da345729a046456"
+      },
+      "inventory_insert": {
+        "start": 179572,
+        "end_exclusive": 179712,
+        "sha256": "26369aa58660cd6dfe1a75cf41491ed6f28deb65a4e24fe8bf43c0b6fdb052a4"
+      },
+      "inventory_remove": {
+        "start": 179712,
+        "end_exclusive": 180060,
+        "sha256": "1d86d02d869aaea457f809bc46f8614d19ba5b904daef7bc712ffde0993eef6d"
+      },
+      "stock_insert": {
+        "start": 180060,
+        "end_exclusive": 180188,
+        "sha256": "c5ecefdc1b3fdce74d557ba05ba7ebc29de9055b6713ab9ed97ed5a059226620"
+      },
+      "stock_remove": {
+        "start": 180296,
+        "end_exclusive": 180380,
+        "sha256": "0b9258381845983f91f29e6cb0e45dbf5b5308b6ac8d30b3586530636c0ab562"
+      },
+      "mul64": {
+        "start": 394648,
+        "end_exclusive": 394692,
+        "sha256": "4a475fd81d0d04d2c57c1fdde68d9d61d8adac34a0edd9564999585f58d560a7"
+      },
+      "div64": {
+        "start": 396380,
+        "end_exclusive": 397600,
+        "sha256": "fbbd13215cd2f974552f227b5887497c6c59ce69527d06ebcf1cf6c0f48fd5aa"
+      }
+    },
+    "datasets": [
+      {
+        "resource": "ISO/kis.dat",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      },
+      {
+        "resource": "DL_JP_00.EDAT",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      },
+      {
+        "resource": "DL_JP_01.EDAT",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      },
+      {
+        "resource": "DL_JP_02.EDAT",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      },
+      {
+        "resource": "DL_JP_03.EDAT",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      }
+    ],
+    "synthetic_price_execution_cases": 10120,
+    "native_wallet_arithmetic_cases": 10,
+    "intentional_mutations_rejected": [
+      "header",
+      "price",
+      "item_stat",
+      "debit_instruction"
+    ],
+    "runtime_shop_tested": false,
+    "limitations": "Synthetic runtime item structs; helper arithmetic modeled; native instructions pinned; no full UI or RNG execution."
+  },
+  "dlc": [
+    {
+      "file": "DL_JP_00.EDAT",
+      "base_sha256": "3214734513442ceaed4f52f75621e41d7d65a631b208f3705391f059aa580967",
+      "target_sha256": "bc64927612dbd9aada3d83d56859b36c5fc4e179c51d301f11477d41fb4d4c00",
+      "variable_dialogues_changed": 35
+    },
+    {
+      "file": "DL_JP_01.EDAT",
+      "base_sha256": "5429b33cf80b7491ff34d5c1672097946c255a9560eccfc6a442946501021219",
+      "target_sha256": "18655594cd7698da5b0933a9ec8844c9a8d1163c5ea467d0725f31edbd84e2d1",
+      "variable_dialogues_changed": 35
+    },
+    {
+      "file": "DL_JP_02.EDAT",
+      "base_sha256": "f91f1fd16c2e1808146f6db0e8218e374a3d0345faf6969dbd759df72492e5a3",
+      "target_sha256": "92823b612f05be6ca6ffff58ad91f7df95eba3fa37dbafb15f4b10e305f2fd13",
+      "variable_dialogues_changed": 35
+    },
+    {
+      "file": "DL_JP_03.EDAT",
+      "base_sha256": "72ceb201bc31d8fe31962bd60256d062361738698958a931cddf78873357b607",
+      "target_sha256": "8278b8265832bfc144ad3a03c54da4a1766b345b3aaeba9b93a4804fae0d4acb",
+      "variable_dialogues_changed": 35
+    }
+  ],
+  "rar_sha256": "f5c01cf68e8fb60bd64b39355b548145592bc1de601a1a7b0433bee2cac610f9",
+  "rar_bytes": 21582861,
+  "runtime_verified": false,
+  "release_allowed": false,
+  "source_ap_patch_sha256": "351cabf3cf0e070d0be8ce83aa243f10dcaa32723452b72bdb367a54adaf2c04",
+  "patch_sha256": "4427c4863bf518cd119d31e5f845a13da80999f7eefd00c7f0e0b9bd5ada5ab9",
+  "patch_bytes": 63470086,
+  "unchanged_vcdiff_windows": 1631,
+  "changed_vcdiff_windows": 24,
+  "independent_vcdiff_windows": 1655,
+  "independent_vcdiff_sha_match": true,
+  "rar_independently_extracted_byte_identical": true,
+  "runtime_baseline_observations": {
+    "version": "P32AX",
+    "emulator": "PPSSPP 1.20.4",
+    "title": true,
+    "first_scene": true,
+    "skip_prompt_cursor_clear": true,
+    "shop_transaction": false
+  }
+}
