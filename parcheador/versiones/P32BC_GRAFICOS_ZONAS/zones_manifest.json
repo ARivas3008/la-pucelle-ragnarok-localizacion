@@ -1,0 +1,593 @@
+{
+  "version": "P32N",
+  "source_iso_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+  "shared_font_size": 26,
+  "baseline": 30,
+  "background_method": "Blank native pieces, compact ends and 3px text margins; no P32M pixels reused",
+  "source_pieces": {
+    "group": 9420,
+    "left_xyxy": [
+      0,
+      0,
+      36,
+      45
+    ],
+    "middle_xyxy": [
+      184,
+      58,
+      195,
+      103
+    ],
+    "right_xyxy": [
+      196,
+      58,
+      231,
+      103
+    ]
+  },
+  "groups": {
+    "9401": {
+      "text": "Casa de Angélique",
+      "source_sha256": "9f32d72e4b27d72802220e22906b091698a5c045ea7f20d3952cf2f6f8163f71",
+      "target_sha256": "24578e650b6223b6a7939a81334017c3c0eb0ba82d628aa52d302e2516aeb25a",
+      "locations": [
+        {
+          "member": "anm4007.dat",
+          "offset": 397776,
+          "size": 34736
+        }
+      ],
+      "plaque_visible_width": 315,
+      "native_max_width": 506,
+      "plaque_start_x": 95,
+      "tiles": [
+        [
+          0,
+          0,
+          249,
+          45
+        ],
+        [
+          6,
+          53,
+          210,
+          45
+        ],
+        [
+          29,
+          110,
+          47,
+          45
+        ]
+      ]
+    },
+    "9402": {
+      "text": "Ciudad deshabitada",
+      "source_sha256": "cc569d227fcda43061a7cb4e1e0c0ce78be5209182dd3e734f23c4b17cb25e44",
+      "target_sha256": "e44014f4854a7ad436145778034a9d65cbf68c28557c14e9dce9b73e93d87815",
+      "locations": [
+        {
+          "member": "anm4002.dat",
+          "offset": 486544,
+          "size": 18336
+        }
+      ],
+      "plaque_visible_width": 337,
+      "native_max_width": 409,
+      "plaque_start_x": 36,
+      "tiles": [
+        [
+          0,
+          0,
+          247,
+          45
+        ],
+        [
+          80,
+          55,
+          162,
+          45
+        ]
+      ]
+    },
+    "9404": {
+      "text": "Las tinieblas del corazón de Éclair",
+      "source_sha256": "9005c7654b5bab017540a1340f72e4a97882c4681fe516a6ba2e21ceb835877a",
+      "target_sha256": "41fdaaf12918004daa9b27a5aa08366936cc0bc7ea7fa75a0df892c010d71d81",
+      "locations": [
+        {
+          "member": "anm4103.dat",
+          "offset": 439456,
+          "size": 34768
+        }
+      ],
+      "plaque_visible_width": 527,
+      "native_max_width": 557,
+      "plaque_start_x": 15,
+      "tiles": [
+        [
+          0,
+          0,
+          243,
+          45
+        ],
+        [
+          2,
+          54,
+          252,
+          45
+        ],
+        [
+          19,
+          111,
+          62,
+          45
+        ]
+      ]
+    },
+    "9408": {
+      "text": "Habitación de Hermes",
+      "source_sha256": "1237f305f2e5c899577e55280d5e88564c10bbbc05fbfa3f8a53e176dafe4330",
+      "target_sha256": "1569d007408aeab02349061ece1444fb416275b9368440ecdcdbfe42700bd373",
+      "locations": [
+        {
+          "member": "anm3609.dat",
+          "offset": 527920,
+          "size": 18400
+        }
+      ],
+      "plaque_visible_width": 369,
+      "native_max_width": 460,
+      "plaque_start_x": 45,
+      "tiles": [
+        [
+          0,
+          0,
+          197,
+          45
+        ],
+        [
+          7,
+          73,
+          216,
+          45
+        ],
+        [
+          205,
+          10,
+          47,
+          45
+        ]
+      ]
+    },
+    "9411": {
+      "text": "Aldea Cuscús",
+      "source_sha256": "729f5994eda203a1a7d50b827cb57c86c75189253b11def0df281946e6ea5391",
+      "target_sha256": "a435c6e677b26e9f783eaa3b23d1cc991a196322a5aa35b56bf5d75a0f8613c7",
+      "locations": [
+        {
+          "member": "anm3901.dat",
+          "offset": 1437568,
+          "size": 18336
+        }
+      ],
+      "plaque_visible_width": 250,
+      "native_max_width": 358,
+      "plaque_start_x": 54,
+      "tiles": [
+        [
+          0,
+          0,
+          201,
+          45
+        ],
+        [
+          31,
+          56,
+          157,
+          45
+        ]
+      ]
+    },
+    "9412": {
+      "text": "Monte Champignon",
+      "source_sha256": "48f3b4c88f981b84b1c80e6b04b96081f265f31b4878aef586ee0db022eb14b9",
+      "target_sha256": "a94bfbc721138ab0875606196ffcbf015eb2dae36884a651b05d483a7212e03b",
+      "locations": [
+        {
+          "member": "anm3409.dat",
+          "offset": 37872,
+          "size": 34800
+        }
+      ],
+      "plaque_visible_width": 333,
+      "native_max_width": 601,
+      "plaque_start_x": 134,
+      "tiles": [
+        [
+          0,
+          0,
+          179,
+          45
+        ],
+        [
+          7,
+          57,
+          197,
+          45
+        ],
+        [
+          7,
+          114,
+          225,
+          45
+        ]
+      ]
+    },
+    "9413": {
+      "text": "Castillo de Cresson",
+      "source_sha256": "fe0c43e13542666a2fe92294c8fe05220dec4643a25514ee105f7367aaaa266e",
+      "target_sha256": "fa1aa92b3e9f8324dae62b47e2d11a839010b8d56f777d122819ecc66b637e8b",
+      "locations": [
+        {
+          "member": "anm3302.dat",
+          "offset": 411712,
+          "size": 18352
+        }
+      ],
+      "plaque_visible_width": 325,
+      "native_max_width": 358,
+      "plaque_start_x": 16,
+      "tiles": [
+        [
+          0,
+          0,
+          200,
+          45
+        ],
+        [
+          43,
+          59,
+          158,
+          45
+        ]
+      ]
+    },
+    "9415": {
+      "text": "Patio del castillo de Cresson",
+      "source_sha256": "4aed00e1febbccec61116af86c7068f4bea4a4bcce75b034501336ae0569b387",
+      "target_sha256": "f26de276377e6817c43b27698e84b4da759009157c7a3940ae6d13455bfa6ad0",
+      "locations": [
+        {
+          "member": "anm3602.dat",
+          "offset": 565200,
+          "size": 18400
+        }
+      ],
+      "plaque_visible_width": 444,
+      "native_max_width": 460,
+      "plaque_start_x": 8,
+      "tiles": [
+        [
+          0,
+          0,
+          200,
+          45
+        ],
+        [
+          6,
+          69,
+          213,
+          45
+        ],
+        [
+          206,
+          5,
+          47,
+          45
+        ]
+      ]
+    },
+    "9419": {
+      "text": "Colina Chou-Fleur",
+      "source_sha256": "a77adaba3d898b6f25ca75e51522862a0872e5358a5765ffc00a47e73de5e8ab",
+      "target_sha256": "5976b3bb26b3df72c77d9afeb0ffec8e3ac5128592c6a158225c416b4721c1b2",
+      "locations": [
+        {
+          "member": "anm4003.dat",
+          "offset": 456336,
+          "size": 34784
+        }
+      ],
+      "plaque_visible_width": 314,
+      "native_max_width": 557,
+      "plaque_start_x": 121,
+      "tiles": [
+        [
+          0,
+          0,
+          210,
+          45
+        ],
+        [
+          35,
+          50,
+          175,
+          45
+        ],
+        [
+          39,
+          108,
+          172,
+          45
+        ]
+      ]
+    },
+    "9420": {
+      "text": "Monte Tarte",
+      "source_sha256": "e4deb725820182b6bfd47265ad530fbdac53788f4cb96cdfffebeced319067b5",
+      "target_sha256": "0e70af2a6403480b1444d410ff2eacabec8c6ea5b5a68e76d4627eaf339cd34c",
+      "locations": [
+        {
+          "member": "anm3204.dat",
+          "offset": 277008,
+          "size": 18352
+        }
+      ],
+      "plaque_visible_width": 237,
+      "native_max_width": 297,
+      "plaque_start_x": 30,
+      "tiles": [
+        [
+          0,
+          0,
+          249,
+          45
+        ],
+        [
+          183,
+          58,
+          48,
+          45
+        ]
+      ]
+    },
+    "9422": {
+      "text": "Bosque Meunière",
+      "source_sha256": "20e6b5ab7054ccb2e06dd440704ebb58974f077b25600d4d5253a70850a0188b",
+      "target_sha256": "9dc6b2b8654eecd84b3a4bbc00874d095b325913808f2fd503db21a33106141a",
+      "locations": [
+        {
+          "member": "anm3304.dat",
+          "offset": 216672,
+          "size": 18336
+        }
+      ],
+      "plaque_visible_width": 304,
+      "native_max_width": 460,
+      "plaque_start_x": 78,
+      "tiles": [
+        [
+          0,
+          0,
+          245,
+          45
+        ],
+        [
+          31,
+          54,
+          215,
+          45
+        ]
+      ]
+    },
+    "9423": {
+      "text": "Estómago del Diablo",
+      "source_sha256": "53b9740ef505473a45ea3fe7317a8f8cfc0ba57f754c0b68c4a6b24712c3ed98",
+      "target_sha256": "07208080932235728006d84963e7bc584cf76dd67f649907e7954671af67b7c1",
+      "locations": [
+        {
+          "member": "anm3102.dat",
+          "offset": 16,
+          "size": 18320
+        }
+      ],
+      "plaque_visible_width": 344,
+      "native_max_width": 358,
+      "plaque_start_x": 7,
+      "tiles": [
+        [
+          0,
+          0,
+          250,
+          45
+        ],
+        [
+          142,
+          54,
+          108,
+          45
+        ]
+      ]
+    },
+    "9424": {
+      "text": "Cueva de las Ruinas",
+      "source_sha256": "0a662c71aa1d63d1619e7c567a15a0465c1c4dd00fd98617099b0aebe91c20d3",
+      "target_sha256": "c6788257db8d21859c53d434d59008a525360d1f6ac3791f460806ded14420e7",
+      "locations": [
+        {
+          "member": "anm3803.dat",
+          "offset": 105136,
+          "size": 18368
+        }
+      ],
+      "plaque_visible_width": 335,
+      "native_max_width": 358,
+      "plaque_start_x": 11,
+      "tiles": [
+        [
+          0,
+          0,
+          250,
+          45
+        ],
+        [
+          8,
+          56,
+          108,
+          45
+        ]
+      ]
+    },
+    "9425": {
+      "text": "Biblioteca Real",
+      "source_sha256": "f5fbcc61c43f8c9feb36cce1e09b345faa4c9cfcfc2fa0bec2523e3f78ee80b2",
+      "target_sha256": "64ff195ce1b9edf292d11c7caee303146052b716466550e6595c416af4427e36",
+      "locations": [
+        {
+          "member": "anm4102.dat",
+          "offset": 426960,
+          "size": 18352
+        },
+        {
+          "member": "anm3608.dat",
+          "offset": 427568,
+          "size": 18352
+        }
+      ],
+      "plaque_visible_width": 273,
+      "native_max_width": 358,
+      "plaque_start_x": 42,
+      "tiles": [
+        [
+          0,
+          0,
+          203,
+          45
+        ],
+        [
+          25,
+          61,
+          155,
+          45
+        ]
+      ]
+    },
+    "9426": {
+      "text": "Puerto Mayonesa",
+      "source_sha256": "954ba75f8996fd5513a55999e4ce4999a5ab10c26e3d4ce5d0f825a8f5129edc",
+      "target_sha256": "b426390ff33e719762092d8681fbf2eaa451bff00f8fb92e613a1ec82e9531b7",
+      "locations": [
+        {
+          "member": "anm3402.dat",
+          "offset": 963248,
+          "size": 34784
+        },
+        {
+          "member": "anm4102.dat",
+          "offset": 445312,
+          "size": 34784
+        }
+      ],
+      "plaque_visible_width": 303,
+      "native_max_width": 506,
+      "plaque_start_x": 101,
+      "tiles": [
+        [
+          0,
+          0,
+          246,
+          45
+        ],
+        [
+          3,
+          57,
+          213,
+          45
+        ],
+        [
+          45,
+          107,
+          47,
+          45
+        ]
+      ]
+    },
+    "9432": {
+      "text": "Fortaleza subterránea de Montblanc",
+      "source_sha256": "01cb3e4f8c418270cbeeff207fdaa5cd08ca96de25879de07b80064a2504f8bc",
+      "target_sha256": "f91f06ef29396afee4443603d3f4e9e96ce96c097c984de3a1485321493670f3",
+      "locations": [
+        {
+          "member": "anm3103.dat",
+          "offset": 144448,
+          "size": 34800
+        }
+      ],
+      "plaque_visible_width": 555,
+      "native_max_width": 557,
+      "plaque_start_x": 1,
+      "tiles": [
+        [
+          0,
+          0,
+          252,
+          45
+        ],
+        [
+          1,
+          62,
+          252,
+          45
+        ],
+        [
+          25,
+          126,
+          53,
+          45
+        ]
+      ]
+    },
+    "9433": {
+      "text": "Halo Angelical",
+      "source_sha256": "dff5bfb920911febc593a6c2eb9d925acd5e8fb5acc05bd68c9acbda89f76a3d",
+      "target_sha256": "c00e4201bb619850ed265a518c0135f1e22f3de88e938693c1a8a1116e25a914",
+      "locations": [
+        {
+          "member": "anm4201.dat",
+          "offset": 1008368,
+          "size": 34784
+        }
+      ],
+      "plaque_visible_width": 268,
+      "native_max_width": 557,
+      "plaque_start_x": 144,
+      "tiles": [
+        [
+          0,
+          0,
+          203,
+          45
+        ],
+        [
+          6,
+          54,
+          196,
+          45
+        ],
+        [
+          45,
+          109,
+          158,
+          45
+        ]
+      ]
+    }
+  },
+  "runtime_verified": false,
+  "ANMPACK_source_sha256": "bf407acc05a543a506c59292af7fdbbfd81caaebd81e8f1a8aaae55f38de8f57",
+  "ANMPACK_target_sha256": "f57006a6d76a92fb042b5cef85d46ff6a5335e74cde66d5c8d9d88fc23f2b3f6",
+  "physical_occurrences": 19,
+  "laboratory_iso_sha256": "74db622a4d07efbdf0ff8523e6acb0e4b1bc7e2aeef25de5bb4e0bc7c40e74ff",
+  "other_iso_bytes_identical": true
+}
