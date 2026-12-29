@@ -23,7 +23,7 @@ Fecha: 2026-12-29 (Lima). Candidata experimental acumulativa de P32AX; **no fina
 - Entrega privada en Drive; no publicar ISO ni recursos originales en GitHub. Los enlaces privados y los hashes se han verificado mediante metadata de Drive.
 
 ## QA en emulador
-P32AX (base) arrancó con PPSSPP 1.20.4, llegó al título y a la primera escena. Se abrió el diálogo de omisión: Sí y No se observan separados del cursor. La prueba de tienda interactiva aún no está completada. P32AY no tiene una certificación de arranque o recorrido integral propia. No debe prometerse ausencia de cualquier error hasta finalizar las pruebas dinámicas.
+P32AX (base) arrancó con PPSSPP 1.20.4, llegó al título y a la primera escena. Se abrió el diálogo de omisión: Sí y No se observan separados del cursor. Posteriormente se completaron dos compras, dos ventas y una compra bloqueada por fondos insuficientes en P32AX; véase [QA_TIENDA_PPSSPP.md](QA_TIENDA_PPSSPP.md). El rótulo exterior de Rosenqueen aún recorta la n final. P32AY no tiene una certificación de arranque o recorrido integral propia. No debe prometerse ausencia de cualquier error hasta finalizar las pruebas dinámicas.
 
 ## Reproducibilidad
 Ejecutar build_ay.py con la ISO P32AX, la ISO JP, EBOOT JP descifrado, directorios de DLC JP y AX, salida ISO, scratch, salida RAR, salida QA y packer LZS de la rama. Aplicar el generador P32AW_INTEGRAL/emit_aw.py con JP, delta AU, ISO AU, ISO AY, informe, salida delta y temporal. El informe JSON incluye identidad, cobertura y casos no resueltos.
