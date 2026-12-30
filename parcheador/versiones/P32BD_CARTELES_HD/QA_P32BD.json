@@ -1,0 +1,520 @@
+{
+  "version": "P32BD experimental",
+  "source_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+  "base_sha256": "a4c0af643df36f213ae7f28d1a67f0c7018c23f167942a73634a699c8b2da183",
+  "target_sha256": "29d580cf0983cb2037f9556024e8b06f787b76c8aa9862914162282ac8e23ac4",
+  "target_bytes": 731088896,
+  "font": "DejaVuSerif-BoldItalic.ttf",
+  "font_sha256": "ed336a3d81f5a2d6a3d12c16dda400b28ba7304792254fc9e96c0d6835fbeab2",
+  "hd_supersampling": 16,
+  "level": {
+    "font_size_hd": 516,
+    "scale": 16,
+    "ink_box_hd": [
+      262,
+      40,
+      2250,
+      440
+    ],
+    "baseline_hd": 432,
+    "tracking_native": 0.15,
+    "minimum_core_distance_native": 3.183,
+    "glyphs": [
+      {
+        "char": "N",
+        "bbox_native": [
+          16.375,
+          3.5,
+          47.75,
+          27.0
+        ]
+      },
+      {
+        "char": "i",
+        "bbox_native": [
+          48.0,
+          2.5,
+          57.75,
+          27.0
+        ]
+      },
+      {
+        "char": "v",
+        "bbox_native": [
+          59.938,
+          10.25,
+          78.25,
+          27.0
+        ]
+      },
+      {
+        "char": "e",
+        "bbox_native": [
+          79.25,
+          9.812,
+          97.312,
+          27.438
+        ]
+      },
+      {
+        "char": "l",
+        "bbox_native": [
+          99.938,
+          2.5,
+          110.25,
+          27.0
+        ]
+      },
+      {
+        "char": "+",
+        "bbox_native": [
+          120.438,
+          6.75,
+          140.625,
+          27.0
+        ]
+      }
+    ],
+    "seam_projected_core_gap": null,
+    "center_shift_x_native": 0.0,
+    "native_visible_pixels_per_glyph": [
+      {
+        "char": "N",
+        "native_light_pixels": 234
+      },
+      {
+        "char": "i",
+        "native_light_pixels": 116
+      },
+      {
+        "char": "v",
+        "native_light_pixels": 121
+      },
+      {
+        "char": "e",
+        "native_light_pixels": 148
+      },
+      {
+        "char": "l",
+        "native_light_pixels": 128
+      },
+      {
+        "char": "+",
+        "native_light_pixels": 110
+      }
+    ],
+    "label": "Nivel +",
+    "native_slot": [
+      81,
+      64,
+      157,
+      30
+    ],
+    "ink_bbox": [
+      15,
+      1,
+      142,
+      29
+    ],
+    "font": "DejaVuSerif-BoldItalic.ttf",
+    "palette_preserved": true,
+    "hd_size": [
+      2512,
+      480
+    ]
+  },
+  "reaction": {
+    "font_size_hd": 252,
+    "scale": 16,
+    "ink_box_hd": [
+      730,
+      132,
+      2254,
+      380
+    ],
+    "baseline_hd": 334,
+    "tracking_native": 0.3,
+    "minimum_core_distance_native": 1.438,
+    "glyphs": [
+      {
+        "char": "¡",
+        "bbox_native": [
+          45.625,
+          12.062,
+          50.562,
+          23.75
+        ]
+      },
+      {
+        "char": "R",
+        "bbox_native": [
+          51.562,
+          9.375,
+          64.188,
+          20.875
+        ]
+      },
+      {
+        "char": "e",
+        "bbox_native": [
+          65.875,
+          12.5,
+          74.688,
+          21.125
+        ]
+      },
+      {
+        "char": "a",
+        "bbox_native": [
+          76.125,
+          12.5,
+          84.75,
+          21.125
+        ]
+      },
+      {
+        "char": "c",
+        "bbox_native": [
+          86.688,
+          12.5,
+          95.5,
+          21.125
+        ]
+      },
+      {
+        "char": "c",
+        "bbox_native": [
+          96.562,
+          12.5,
+          105.375,
+          21.125
+        ]
+      },
+      {
+        "char": "i",
+        "bbox_native": [
+          106.5,
+          8.938,
+          111.25,
+          20.875
+        ]
+      },
+      {
+        "char": "ó",
+        "bbox_native": [
+          112.812,
+          8.25,
+          122.25,
+          21.125
+        ]
+      },
+      {
+        "char": "n",
+        "bbox_native": [
+          123.938,
+          12.5,
+          133.5,
+          20.875
+        ]
+      },
+      {
+        "char": "!",
+        "bbox_native": [
+          135.938,
+          9.375,
+          140.812,
+          21.125
+        ]
+      }
+    ],
+    "seam_projected_core_gap": 1.0625,
+    "center_shift_x_native": -1.75,
+    "native_visible_pixels_per_glyph": [
+      {
+        "char": "¡",
+        "native_light_pixels": 12
+      },
+      {
+        "char": "R",
+        "native_light_pixels": 60
+      },
+      {
+        "char": "e",
+        "native_light_pixels": 29
+      },
+      {
+        "char": "a",
+        "native_light_pixels": 34
+      },
+      {
+        "char": "c",
+        "native_light_pixels": 22
+      },
+      {
+        "char": "c",
+        "native_light_pixels": 22
+      },
+      {
+        "char": "i",
+        "native_light_pixels": 23
+      },
+      {
+        "char": "ó",
+        "native_light_pixels": 39
+      },
+      {
+        "char": "n",
+        "native_light_pixels": 39
+      },
+      {
+        "char": "!",
+        "native_light_pixels": 15
+      }
+    ],
+    "acute_accent_visible": true,
+    "label": "¡Reacción!",
+    "native_logical_slot": [
+      40,
+      6,
+      114,
+      20
+    ],
+    "font": "DejaVuSerif-BoldItalic.ttf",
+    "hd_size": [
+      3040,
+      512
+    ],
+    "gutter_width": 2,
+    "gutter_preserved": true,
+    "palette_preserved": true,
+    "ink_bbox": [
+      44,
+      7,
+      142,
+      25
+    ]
+  },
+  "iso_members_changed": [
+    "PSP_GAME/SYSDIR/EBOOT.BIN",
+    "PSP_GAME/USRDIR/START_JP.LZS"
+  ],
+  "iso_members_unchanged": 21,
+  "start_resources_unchanged": 35,
+  "start_resources_changed": [
+    "sys7.txp"
+  ],
+  "sys7_sha256": "338512db77eca34e8cacb80bf146d678245abc7c0de018e9c996d29ee8257b7f",
+  "eboot_bytes_changed": 1118,
+  "other_eboot_bytes_identical": true,
+  "palette_bytes_identical": true,
+  "other_texture_pixels_identical": true,
+  "shop": {
+    "native_sections": {
+      "item_lookup": {
+        "start": 620004,
+        "end_exclusive": 620096,
+        "sha256": "9bbbb940d7cab9cd485fb8c7a2be90c6cf2211d90df2d8e5af1c55b8414709f4"
+      },
+      "item_constructor": {
+        "start": 176636,
+        "end_exclusive": 179428,
+        "sha256": "05d7dbefd06aa5883492145763653fbdde6d5fa852e7994f37156f64bce6b2d7"
+      },
+      "price": {
+        "start": 620096,
+        "end_exclusive": 620332,
+        "sha256": "0d4a52e4a58b952b687b7959adb8ba346d2373b5f929f5e2afd876e78805f9d5"
+      },
+      "buy_display_confirm": {
+        "start": 343632,
+        "end_exclusive": 345020,
+        "sha256": "8374e7758e9d4acf956e38a459f9826a3c4860a76bdab6a07c530b762ec8123d"
+      },
+      "buy_charge": {
+        "start": 345168,
+        "end_exclusive": 345552,
+        "sha256": "d0f5e305b22b4afb2a98b86b606c1fa97d488a740ea5e2eac8a4be44dad485d5"
+      },
+      "try_and_buy": {
+        "start": 346788,
+        "end_exclusive": 347104,
+        "sha256": "4aa1be7884407998bb579c825f7f5057b6cdb79e1734476b5c7d62c9211bd982"
+      },
+      "buy_inventory_commit": {
+        "start": 347452,
+        "end_exclusive": 347520,
+        "sha256": "8e5f3b0671e6ee4de9e718041244a914dde7718269dd09d0bfc81cfa79b613cc"
+      },
+      "sell_commit": {
+        "start": 348160,
+        "end_exclusive": 348324,
+        "sha256": "49240bcf240b05a8a8e6d44cb58de4924f1d298645541ee12da345729a046456"
+      },
+      "inventory_insert": {
+        "start": 179572,
+        "end_exclusive": 179712,
+        "sha256": "26369aa58660cd6dfe1a75cf41491ed6f28deb65a4e24fe8bf43c0b6fdb052a4"
+      },
+      "inventory_remove": {
+        "start": 179712,
+        "end_exclusive": 180060,
+        "sha256": "1d86d02d869aaea457f809bc46f8614d19ba5b904daef7bc712ffde0993eef6d"
+      },
+      "stock_insert": {
+        "start": 180060,
+        "end_exclusive": 180188,
+        "sha256": "c5ecefdc1b3fdce74d557ba05ba7ebc29de9055b6713ab9ed97ed5a059226620"
+      },
+      "stock_remove": {
+        "start": 180296,
+        "end_exclusive": 180380,
+        "sha256": "0b9258381845983f91f29e6cb0e45dbf5b5308b6ac8d30b3586530636c0ab562"
+      },
+      "mul64": {
+        "start": 394648,
+        "end_exclusive": 394692,
+        "sha256": "4a475fd81d0d04d2c57c1fdde68d9d61d8adac34a0edd9564999585f58d560a7"
+      },
+      "div64": {
+        "start": 396380,
+        "end_exclusive": 397600,
+        "sha256": "fbbd13215cd2f974552f227b5887497c6c59ce69527d06ebcf1cf6c0f48fd5aa"
+      }
+    },
+    "datasets": [
+      {
+        "resource": "ISO/kis.dat",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      },
+      {
+        "resource": "DL_JP_00.EDAT",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      },
+      {
+        "resource": "DL_JP_01.EDAT",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      },
+      {
+        "resource": "DL_JP_02.EDAT",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      },
+      {
+        "resource": "DL_JP_03.EDAT",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      }
+    ],
+    "synthetic_price_execution_cases": 10120,
+    "native_wallet_arithmetic_cases": 10,
+    "intentional_mutations_rejected": [
+      "header",
+      "price",
+      "item_stat",
+      "debit_instruction"
+    ],
+    "runtime_shop_tested": false,
+    "limitations": "Synthetic runtime item structs; helper arithmetic modeled; native instructions pinned; no full UI or RNG execution."
+  },
+  "dlc": [
+    {
+      "file": "DL_JP_00.EDAT",
+      "source_sha256": "6b5e4725e9520d0206036b33967c21e6ffa3e16c5a048d4cfc2f14abf40cc659",
+      "target_sha256": "66b88bb78fbdccef6abe3f22d2a9f465ebc26b99c5bab0ad2da8f3b3274f39fd",
+      "changed_resources": [
+        "sys7.txp"
+      ],
+      "target_sys7_sha256": "338512db77eca34e8cacb80bf146d678245abc7c0de018e9c996d29ee8257b7f",
+      "preserved_other_resources": 35
+    },
+    {
+      "file": "DL_JP_01.EDAT",
+      "source_sha256": "5053f964dc2c3e9bdcb014b18e6db287f0e82c751cad508a259545b71de2188b",
+      "target_sha256": "518aae6466a748476616c11cfa5498ab9e68a79ee2988f8be62c2f79cdfbcdd8",
+      "changed_resources": [
+        "sys7.txp"
+      ],
+      "target_sys7_sha256": "338512db77eca34e8cacb80bf146d678245abc7c0de018e9c996d29ee8257b7f",
+      "preserved_other_resources": 35
+    },
+    {
+      "file": "DL_JP_02.EDAT",
+      "source_sha256": "08f157b92a6a32c32ab3546c461bdeb6cfd33f90669ab8b5a824432e0be9d681",
+      "target_sha256": "bd9bd6cfe6829067fc700aacf8f913ee370806e02a04811ec5bb27bead9c2179",
+      "changed_resources": [
+        "sys7.txp"
+      ],
+      "target_sys7_sha256": "338512db77eca34e8cacb80bf146d678245abc7c0de018e9c996d29ee8257b7f",
+      "preserved_other_resources": 35
+    },
+    {
+      "file": "DL_JP_03.EDAT",
+      "source_sha256": "34ee62c20ea82b7dcdf0eb3866aefe1f21b02bb832a8da33d6e830f8194c2490",
+      "target_sha256": "3351cfe53fa737603e853b802e4be19f0e8fac78f1116bea8077f174947742ad",
+      "changed_resources": [
+        "sys7.txp"
+      ],
+      "target_sys7_sha256": "338512db77eca34e8cacb80bf146d678245abc7c0de018e9c996d29ee8257b7f",
+      "preserved_other_resources": 35
+    }
+  ],
+  "rar_sha256": "036fea25bce12810aae0ac108c06b70d6626972dd8bccea3a7a94a371af8942c",
+  "rar_bytes": 21583384,
+  "hd_artifacts": {
+    "Nivel_HD.png": "f87cbae60fb447683e3ca3bf3f5cddba7c3a5d5b642e76c97be609192d12165a",
+    "Reaccion_HD.png": "dce1ff4b4a8ad90bd6d3795ad3be20390fdbf663b40d7869ce0e3b01458365d1",
+    "Nivel_native.png": "6962f2ea0c856a357f0bf280e961b3031cfc629008019a9b3821a3b1cc532483",
+    "Reaccion_native.png": "d774f83f4fb140500716dbeb281a9b82c041ee8ee2530529b563b9f206c96c9c",
+    "Comparacion.png": "d10849ff251867573109278c92eae7f9e62be864d2d41235b537ff85b5736730"
+  },
+  "runtime_verified": false,
+  "release_allowed": false,
+  "source_ap_patch_sha256": "e784468af1b4a2c4a84aac36f0560673c18b4bdd6d2b9f15a4f0378105f13879",
+  "patch_sha256": "73f7c68109daaecf6eae0821174baac8595d04de8194821439da0d1d4acf94cb",
+  "patch_bytes": 67195173,
+  "unchanged_vcdiff_windows": 1651,
+  "changed_vcdiff_windows": 4,
+  "independent_vcdiff_windows": 1655,
+  "independent_vcdiff_sha_match": true,
+  "rar_independent_extraction_byte_equal": true,
+  "source_bc_patch_verified": true,
+  "font_match_basis": "DejaVu Serif Bold Italic; assessed candidate legacy English silhouettes, same family, no individual scaling",
+  "validated_at_native_resolution": true,
+  "other_graphics_preserved": "all pixels outside two caption rectangles are identical to P32BC; other START resources and ISO members byte-identical",
+  "delivery": {
+    "LaPucelle_P32BD_JP_ES_Experimental.xdelta": {
+      "url": "https://drive.google.com/file/d/1Egs8xIlZbSZtI70nP9EbnwFTWWrun39g/view?usp=drivesdk",
+      "sha256": "73f7c68109daaecf6eae0821174baac8595d04de8194821439da0d1d4acf94cb",
+      "size": 67195173
+    },
+    "LaPucelle_P32BD_DLC.rar": {
+      "url": "https://drive.google.com/file/d/1SzAdk9zJ0biBwdjnauOxHZ0N9auPCk2v/view?usp=drivesdk",
+      "sha256": "036fea25bce12810aae0ac108c06b70d6626972dd8bccea3a7a94a371af8942c",
+      "size": 21583384
+    },
+    "P32BD_MAESTROS_HD_Y_QA.zip": {
+      "url": "https://drive.google.com/file/d/1L8_N597foTuMaWKhoj3ly2sCUOhBADUb/view?usp=drivesdk",
+      "sha256": "f492a11369bd1b1495a344d1a3efb6f733f350e389c71337da06f9d3ccdd8c6d",
+      "size": 188264
+    },
+    "P32BD_Comparacion.png": {
+      "url": "https://drive.google.com/file/d/1REDrXHIfRNbGFLi3i8xyk89qzXT-HKXR/view?usp=drivesdk",
+      "sha256": "d10849ff251867573109278c92eae7f9e62be864d2d41235b537ff85b5736730",
+      "size": 32630
+    }
+  },
+  "remote_sha256_verified": true
+}
