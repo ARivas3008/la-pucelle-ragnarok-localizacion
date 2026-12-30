@@ -1,0 +1,282 @@
+{
+  "version": "P32BE experimental",
+  "source_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+  "base_sha256": "29d580cf0983cb2037f9556024e8b06f787b76c8aa9862914162282ac8e23ac4",
+  "target_sha256": "ab23473e2bd73a1456fbd8e2b03f23f5ad794ff2d51b6985d9af1a2f1ae3d444",
+  "target_bytes": 731088896,
+  "reaction": {
+    "changed_native_pixels": 18,
+    "restored_coordinates_yx": [
+      [
+        6,
+        40
+      ],
+      [
+        6,
+        41
+      ],
+      [
+        6,
+        42
+      ],
+      [
+        6,
+        150
+      ],
+      [
+        6,
+        151
+      ],
+      [
+        6,
+        152
+      ],
+      [
+        6,
+        153
+      ],
+      [
+        7,
+        40
+      ],
+      [
+        7,
+        153
+      ],
+      [
+        23,
+        153
+      ],
+      [
+        24,
+        152
+      ],
+      [
+        24,
+        153
+      ],
+      [
+        25,
+        40
+      ],
+      [
+        25,
+        41
+      ],
+      [
+        25,
+        150
+      ],
+      [
+        25,
+        151
+      ],
+      [
+        25,
+        152
+      ],
+      [
+        25,
+        153
+      ]
+    ],
+    "rim_exact": true,
+    "alpha_plane_matches_jp": true,
+    "text_pixels_identical": true,
+    "nonrim_pixels_identical": true,
+    "palette_identical": true,
+    "gutter_identical": true,
+    "hd_nonrim_pixels_identical": true
+  },
+  "iso_members_changed": [
+    "PSP_GAME/USRDIR/START_JP.LZS"
+  ],
+  "iso_members_unchanged": 22,
+  "eboot_identical": true,
+  "nivel_plus_identical": true,
+  "start_resources_changed": [
+    "sys7.txp"
+  ],
+  "start_resources_unchanged": 35,
+  "sys7_sha256": "2b538bbe7b010c7407399e9a120d6e24fea91f2a096d74308bf4655eb96a8049",
+  "dlc": [
+    {
+      "file": "DL_JP_00.EDAT",
+      "source_sha256": "66b88bb78fbdccef6abe3f22d2a9f465ebc26b99c5bab0ad2da8f3b3274f39fd",
+      "target_sha256": "2a3c98ec701d7201abdac86f5d9e4337c3f9c079436019d085dc5e7d69f2562b",
+      "changed_resources": [
+        "sys7.txp"
+      ],
+      "target_sys7_sha256": "2b538bbe7b010c7407399e9a120d6e24fea91f2a096d74308bf4655eb96a8049",
+      "other_resources_preserved": 35
+    },
+    {
+      "file": "DL_JP_01.EDAT",
+      "source_sha256": "518aae6466a748476616c11cfa5498ab9e68a79ee2988f8be62c2f79cdfbcdd8",
+      "target_sha256": "1b37ef00d202d9504a9a07827c13da0c87cc53b9f55e8320611620d1d362dea6",
+      "changed_resources": [
+        "sys7.txp"
+      ],
+      "target_sys7_sha256": "2b538bbe7b010c7407399e9a120d6e24fea91f2a096d74308bf4655eb96a8049",
+      "other_resources_preserved": 35
+    },
+    {
+      "file": "DL_JP_02.EDAT",
+      "source_sha256": "bd9bd6cfe6829067fc700aacf8f913ee370806e02a04811ec5bb27bead9c2179",
+      "target_sha256": "1a6561c19b4fd67099806e3289913c6c83b3d20a0dc91e0184642dc9950f8a05",
+      "changed_resources": [
+        "sys7.txp"
+      ],
+      "target_sys7_sha256": "2b538bbe7b010c7407399e9a120d6e24fea91f2a096d74308bf4655eb96a8049",
+      "other_resources_preserved": 35
+    },
+    {
+      "file": "DL_JP_03.EDAT",
+      "source_sha256": "3351cfe53fa737603e853b802e4be19f0e8fac78f1116bea8077f174947742ad",
+      "target_sha256": "ec17a77b09dbce9966abaf1e16883caa109b1335eac851d47a9a34d50d35672a",
+      "changed_resources": [
+        "sys7.txp"
+      ],
+      "target_sys7_sha256": "2b538bbe7b010c7407399e9a120d6e24fea91f2a096d74308bf4655eb96a8049",
+      "other_resources_preserved": 35
+    }
+  ],
+  "rar_sha256": "485684ed29785d9ff5f475cd6828ce6d7fa2cd14f59bfa6cfa770b0845ad8aa9",
+  "rar_bytes": 21583396,
+  "shop": {
+    "native_sections": {
+      "item_lookup": {
+        "start": 620004,
+        "end_exclusive": 620096,
+        "sha256": "9bbbb940d7cab9cd485fb8c7a2be90c6cf2211d90df2d8e5af1c55b8414709f4"
+      },
+      "item_constructor": {
+        "start": 176636,
+        "end_exclusive": 179428,
+        "sha256": "05d7dbefd06aa5883492145763653fbdde6d5fa852e7994f37156f64bce6b2d7"
+      },
+      "price": {
+        "start": 620096,
+        "end_exclusive": 620332,
+        "sha256": "0d4a52e4a58b952b687b7959adb8ba346d2373b5f929f5e2afd876e78805f9d5"
+      },
+      "buy_display_confirm": {
+        "start": 343632,
+        "end_exclusive": 345020,
+        "sha256": "8374e7758e9d4acf956e38a459f9826a3c4860a76bdab6a07c530b762ec8123d"
+      },
+      "buy_charge": {
+        "start": 345168,
+        "end_exclusive": 345552,
+        "sha256": "d0f5e305b22b4afb2a98b86b606c1fa97d488a740ea5e2eac8a4be44dad485d5"
+      },
+      "try_and_buy": {
+        "start": 346788,
+        "end_exclusive": 347104,
+        "sha256": "4aa1be7884407998bb579c825f7f5057b6cdb79e1734476b5c7d62c9211bd982"
+      },
+      "buy_inventory_commit": {
+        "start": 347452,
+        "end_exclusive": 347520,
+        "sha256": "8e5f3b0671e6ee4de9e718041244a914dde7718269dd09d0bfc81cfa79b613cc"
+      },
+      "sell_commit": {
+        "start": 348160,
+        "end_exclusive": 348324,
+        "sha256": "49240bcf240b05a8a8e6d44cb58de4924f1d298645541ee12da345729a046456"
+      },
+      "inventory_insert": {
+        "start": 179572,
+        "end_exclusive": 179712,
+        "sha256": "26369aa58660cd6dfe1a75cf41491ed6f28deb65a4e24fe8bf43c0b6fdb052a4"
+      },
+      "inventory_remove": {
+        "start": 179712,
+        "end_exclusive": 180060,
+        "sha256": "1d86d02d869aaea457f809bc46f8614d19ba5b904daef7bc712ffde0993eef6d"
+      },
+      "stock_insert": {
+        "start": 180060,
+        "end_exclusive": 180188,
+        "sha256": "c5ecefdc1b3fdce74d557ba05ba7ebc29de9055b6713ab9ed97ed5a059226620"
+      },
+      "stock_remove": {
+        "start": 180296,
+        "end_exclusive": 180380,
+        "sha256": "0b9258381845983f91f29e6cb0e45dbf5b5308b6ac8d30b3586530636c0ab562"
+      },
+      "mul64": {
+        "start": 394648,
+        "end_exclusive": 394692,
+        "sha256": "4a475fd81d0d04d2c57c1fdde68d9d61d8adac34a0edd9564999585f58d560a7"
+      },
+      "div64": {
+        "start": 396380,
+        "end_exclusive": 397600,
+        "sha256": "fbbd13215cd2f974552f227b5887497c6c59ce69527d06ebcf1cf6c0f48fd5aa"
+      }
+    },
+    "datasets": [
+      {
+        "resource": "ISO/kis.dat",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      },
+      {
+        "resource": "DL_JP_00.EDAT",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      },
+      {
+        "resource": "DL_JP_01.EDAT",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      },
+      {
+        "resource": "DL_JP_02.EDAT",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      },
+      {
+        "resource": "DL_JP_03.EDAT",
+        "records": 253,
+        "min_price": 1,
+        "max_price": 800000000,
+        "metadata_bytes_per_record": 70
+      }
+    ],
+    "synthetic_price_execution_cases": 10120,
+    "native_wallet_arithmetic_cases": 10,
+    "intentional_mutations_rejected": [
+      "header",
+      "price",
+      "item_stat",
+      "debit_instruction"
+    ],
+    "runtime_shop_tested": false,
+    "limitations": "Synthetic runtime item structs; helper arithmetic modeled; native instructions pinned; no full UI or RNG execution."
+  },
+  "runtime_verified": false,
+  "release_allowed": false,
+  "source_ap_patch_sha256": "73f7c68109daaecf6eae0821174baac8595d04de8194821439da0d1d4acf94cb",
+  "patch_sha256": "1391fc719e8e727b75b929aff12fbfeab3fdfc2cfca015bbe0f16d7a45b7255d",
+  "patch_bytes": 67195173,
+  "unchanged_vcdiff_windows": 1652,
+  "changed_vcdiff_windows": 3,
+  "independent_vcdiff_windows": 1655,
+  "independent_vcdiff_sha_match": true,
+  "rar_independent_extraction_byte_match": true,
+  "evidence": {
+    "Comparacion_P32BE.png": "4f5eb5165fde8c00b199578b19b5072c6e39040111a16a8a1d53a89c4036e8d9",
+    "Reaccion_HD.png": "c9e9badbfb66afd38bb8fc0c3da2a19d76cd68d4f7b2c849d0966904e786f0b3",
+    "Reaccion_native.png": "b3917ba3253d95436f8e630ae6685896f35f6e3f1a3f6e2762e9914a679db838"
+  }
+}
