@@ -1,0 +1,1895 @@
+{
+  "version": "P32BG experimental",
+  "base_sha256": "41db6131852868eaac63f3f7784870c70348f079fe4593d9f93e40531c62741d",
+  "donor_patch_sha256": "8328ffc85ba52788fe8d388cf1f2b42f67a6317ccb86549f746b18d2dfc1580c",
+  "donor_font_sha256": {
+    "fontB.fnt": "e6e6767b0f87e3e785b8e66b035622c978dbb966d3ab55d47bcdeccfd823b8d5",
+    "fontB.ftd": "80107527760cd0b4bf06bc4922279f8111cf99648e0db23596e70ff62df77eda",
+    "FontB0000.txp": "c74e894bbbf8fb11e94e63c3f551cb92647ef8f209478cd23add89fef638d7c3",
+    "FontB0001.txp": "8b1f3c4421f7d68230e1f493f3c0f5056ce913507d36cf1c61c952626a882883"
+  },
+  "donor_eboot_sha256": "9038ea84cc5d1a99ee2f5d7eb5efe703f3cfd38fbb825afabac3596501fa8c66",
+  "donor_literal_bytes": 10874742,
+  "source_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+  "target_sha256": "3e170424c9a9b9893e6152c33638646f15bf5029995dd7eba064ea2d5999a46f",
+  "target_bytes": 731088896,
+  "transferred_glyphs": {
+    "a": {
+      "source_code": "f066",
+      "target_codes": [
+        "8281",
+        "61"
+      ],
+      "advance": 8,
+      "class": 1,
+      "bbox": [
+        0,
+        4,
+        6,
+        12
+      ]
+    },
+    "b": {
+      "source_code": "f067",
+      "target_codes": [
+        "8282",
+        "62"
+      ],
+      "advance": 8,
+      "class": 2,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "c": {
+      "source_code": "f068",
+      "target_codes": [
+        "8283",
+        "63"
+      ],
+      "advance": 8,
+      "class": 3,
+      "bbox": [
+        0,
+        4,
+        6,
+        12
+      ]
+    },
+    "d": {
+      "source_code": "f069",
+      "target_codes": [
+        "8284",
+        "64"
+      ],
+      "advance": 8,
+      "class": 4,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "e": {
+      "source_code": "f06a",
+      "target_codes": [
+        "8285",
+        "65"
+      ],
+      "advance": 8,
+      "class": 5,
+      "bbox": [
+        0,
+        4,
+        6,
+        12
+      ]
+    },
+    "f": {
+      "source_code": "f06b",
+      "target_codes": [
+        "8286",
+        "66"
+      ],
+      "advance": 8,
+      "class": 6,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "g": {
+      "source_code": "f06c",
+      "target_codes": [
+        "8287",
+        "67"
+      ],
+      "advance": 8,
+      "class": 7,
+      "bbox": [
+        0,
+        4,
+        6,
+        13
+      ]
+    },
+    "h": {
+      "source_code": "f06d",
+      "target_codes": [
+        "8288",
+        "68"
+      ],
+      "advance": 8,
+      "class": 8,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "i": {
+      "source_code": "f06e",
+      "target_codes": [
+        "8289",
+        "69"
+      ],
+      "advance": 3,
+      "class": 9,
+      "bbox": [
+        0,
+        1,
+        1,
+        12
+      ]
+    },
+    "j": {
+      "source_code": "f06f",
+      "target_codes": [
+        "828a",
+        "6a"
+      ],
+      "advance": 6,
+      "class": 10,
+      "bbox": [
+        0,
+        1,
+        4,
+        13
+      ]
+    },
+    "k": {
+      "source_code": "f070",
+      "target_codes": [
+        "828b",
+        "6b"
+      ],
+      "advance": 8,
+      "class": 11,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "l": {
+      "source_code": "f071",
+      "target_codes": [
+        "828c",
+        "6c"
+      ],
+      "advance": 4,
+      "class": 12,
+      "bbox": [
+        0,
+        1,
+        2,
+        12
+      ]
+    },
+    "m": {
+      "source_code": "f072",
+      "target_codes": [
+        "828d",
+        "6d"
+      ],
+      "advance": 8,
+      "class": 13,
+      "bbox": [
+        0,
+        4,
+        6,
+        12
+      ]
+    },
+    "n": {
+      "source_code": "f073",
+      "target_codes": [
+        "828e",
+        "6e"
+      ],
+      "advance": 8,
+      "class": 14,
+      "bbox": [
+        0,
+        4,
+        6,
+        12
+      ]
+    },
+    "o": {
+      "source_code": "f074",
+      "target_codes": [
+        "828f",
+        "6f"
+      ],
+      "advance": 8,
+      "class": 15,
+      "bbox": [
+        0,
+        4,
+        6,
+        12
+      ]
+    },
+    "p": {
+      "source_code": "f075",
+      "target_codes": [
+        "8290",
+        "70"
+      ],
+      "advance": 8,
+      "class": 16,
+      "bbox": [
+        0,
+        4,
+        6,
+        13
+      ]
+    },
+    "q": {
+      "source_code": "f076",
+      "target_codes": [
+        "8291",
+        "71"
+      ],
+      "advance": 8,
+      "class": 17,
+      "bbox": [
+        0,
+        4,
+        6,
+        13
+      ]
+    },
+    "r": {
+      "source_code": "f077",
+      "target_codes": [
+        "8292",
+        "72"
+      ],
+      "advance": 6,
+      "class": 18,
+      "bbox": [
+        0,
+        4,
+        4,
+        12
+      ]
+    },
+    "s": {
+      "source_code": "f078",
+      "target_codes": [
+        "8293",
+        "73"
+      ],
+      "advance": 8,
+      "class": 19,
+      "bbox": [
+        0,
+        4,
+        6,
+        12
+      ]
+    },
+    "t": {
+      "source_code": "f079",
+      "target_codes": [
+        "8294",
+        "74"
+      ],
+      "advance": 8,
+      "class": 20,
+      "bbox": [
+        0,
+        2,
+        6,
+        12
+      ]
+    },
+    "u": {
+      "source_code": "f07a",
+      "target_codes": [
+        "8295",
+        "75"
+      ],
+      "advance": 8,
+      "class": 21,
+      "bbox": [
+        0,
+        4,
+        6,
+        12
+      ]
+    },
+    "v": {
+      "source_code": "f07b",
+      "target_codes": [
+        "8296",
+        "76"
+      ],
+      "advance": 8,
+      "class": 22,
+      "bbox": [
+        0,
+        4,
+        6,
+        12
+      ]
+    },
+    "w": {
+      "source_code": "f07c",
+      "target_codes": [
+        "8297",
+        "77"
+      ],
+      "advance": 8,
+      "class": 23,
+      "bbox": [
+        0,
+        4,
+        6,
+        12
+      ]
+    },
+    "x": {
+      "source_code": "f07d",
+      "target_codes": [
+        "8298",
+        "78"
+      ],
+      "advance": 8,
+      "class": 24,
+      "bbox": [
+        0,
+        4,
+        6,
+        12
+      ]
+    },
+    "y": {
+      "source_code": "f07e",
+      "target_codes": [
+        "8299",
+        "79"
+      ],
+      "advance": 8,
+      "class": 25,
+      "bbox": [
+        0,
+        4,
+        6,
+        13
+      ]
+    },
+    "z": {
+      "source_code": "f080",
+      "target_codes": [
+        "829a",
+        "7a"
+      ],
+      "advance": 8,
+      "class": 26,
+      "bbox": [
+        0,
+        4,
+        6,
+        12
+      ]
+    },
+    "A": {
+      "source_code": "f081",
+      "target_codes": [
+        "8260",
+        "41"
+      ],
+      "advance": 8,
+      "class": 27,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "B": {
+      "source_code": "f082",
+      "target_codes": [
+        "8261",
+        "42"
+      ],
+      "advance": 8,
+      "class": 28,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "C": {
+      "source_code": "f083",
+      "target_codes": [
+        "8262",
+        "43"
+      ],
+      "advance": 8,
+      "class": 29,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "D": {
+      "source_code": "f084",
+      "target_codes": [
+        "8263",
+        "44"
+      ],
+      "advance": 8,
+      "class": 30,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "E": {
+      "source_code": "f085",
+      "target_codes": [
+        "8264",
+        "45"
+      ],
+      "advance": 8,
+      "class": 31,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "F": {
+      "source_code": "f086",
+      "target_codes": [
+        "8265",
+        "46"
+      ],
+      "advance": 8,
+      "class": 32,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "G": {
+      "source_code": "f087",
+      "target_codes": [
+        "8266",
+        "47"
+      ],
+      "advance": 8,
+      "class": 33,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "H": {
+      "source_code": "f088",
+      "target_codes": [
+        "8267",
+        "48"
+      ],
+      "advance": 8,
+      "class": 34,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "I": {
+      "source_code": "f089",
+      "target_codes": [
+        "8268",
+        "49"
+      ],
+      "advance": 4,
+      "class": 35,
+      "bbox": [
+        0,
+        1,
+        2,
+        12
+      ]
+    },
+    "J": {
+      "source_code": "f08a",
+      "target_codes": [
+        "8269",
+        "4a"
+      ],
+      "advance": 8,
+      "class": 36,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "K": {
+      "source_code": "f08b",
+      "target_codes": [
+        "826a",
+        "4b"
+      ],
+      "advance": 8,
+      "class": 37,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "L": {
+      "source_code": "f08c",
+      "target_codes": [
+        "826b",
+        "4c"
+      ],
+      "advance": 8,
+      "class": 38,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "M": {
+      "source_code": "f08d",
+      "target_codes": [
+        "826c",
+        "4d"
+      ],
+      "advance": 8,
+      "class": 39,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "N": {
+      "source_code": "f08e",
+      "target_codes": [
+        "826d",
+        "4e"
+      ],
+      "advance": 8,
+      "class": 40,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "O": {
+      "source_code": "f08f",
+      "target_codes": [
+        "826e",
+        "4f"
+      ],
+      "advance": 8,
+      "class": 41,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "P": {
+      "source_code": "f090",
+      "target_codes": [
+        "826f",
+        "50"
+      ],
+      "advance": 8,
+      "class": 42,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "Q": {
+      "source_code": "f091",
+      "target_codes": [
+        "8270",
+        "51"
+      ],
+      "advance": 8,
+      "class": 43,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "R": {
+      "source_code": "f092",
+      "target_codes": [
+        "8271",
+        "52"
+      ],
+      "advance": 8,
+      "class": 44,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "S": {
+      "source_code": "f093",
+      "target_codes": [
+        "8272",
+        "53"
+      ],
+      "advance": 8,
+      "class": 45,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "T": {
+      "source_code": "f094",
+      "target_codes": [
+        "8273",
+        "54"
+      ],
+      "advance": 8,
+      "class": 46,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "U": {
+      "source_code": "f095",
+      "target_codes": [
+        "8274",
+        "55"
+      ],
+      "advance": 8,
+      "class": 47,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "V": {
+      "source_code": "f096",
+      "target_codes": [
+        "8275",
+        "56"
+      ],
+      "advance": 8,
+      "class": 48,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "W": {
+      "source_code": "f097",
+      "target_codes": [
+        "8276",
+        "57"
+      ],
+      "advance": 8,
+      "class": 49,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "X": {
+      "source_code": "f098",
+      "target_codes": [
+        "8277",
+        "58"
+      ],
+      "advance": 8,
+      "class": 50,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "Y": {
+      "source_code": "f099",
+      "target_codes": [
+        "8278",
+        "59"
+      ],
+      "advance": 8,
+      "class": 51,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "Z": {
+      "source_code": "f09a",
+      "target_codes": [
+        "8279",
+        "5a"
+      ],
+      "advance": 8,
+      "class": 52,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "0": {
+      "source_code": "f05c",
+      "target_codes": [
+        "824f",
+        "30"
+      ],
+      "advance": 8,
+      "class": 0,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "1": {
+      "source_code": "f05d",
+      "target_codes": [
+        "8250",
+        "31"
+      ],
+      "advance": 5,
+      "class": 0,
+      "bbox": [
+        0,
+        1,
+        3,
+        12
+      ]
+    },
+    "2": {
+      "source_code": "f05e",
+      "target_codes": [
+        "8251",
+        "32"
+      ],
+      "advance": 8,
+      "class": 0,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "3": {
+      "source_code": "f05f",
+      "target_codes": [
+        "8252",
+        "33"
+      ],
+      "advance": 8,
+      "class": 0,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "4": {
+      "source_code": "f060",
+      "target_codes": [
+        "8253",
+        "34"
+      ],
+      "advance": 8,
+      "class": 0,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "5": {
+      "source_code": "f061",
+      "target_codes": [
+        "8254",
+        "35"
+      ],
+      "advance": 8,
+      "class": 0,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "6": {
+      "source_code": "f062",
+      "target_codes": [
+        "8255",
+        "36"
+      ],
+      "advance": 8,
+      "class": 0,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "7": {
+      "source_code": "f063",
+      "target_codes": [
+        "8256",
+        "37"
+      ],
+      "advance": 8,
+      "class": 0,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "8": {
+      "source_code": "f064",
+      "target_codes": [
+        "8257",
+        "38"
+      ],
+      "advance": 8,
+      "class": 0,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "9": {
+      "source_code": "f065",
+      "target_codes": [
+        "8258",
+        "39"
+      ],
+      "advance": 8,
+      "class": 0,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "á": {
+      "source_code": "f040",
+      "target_codes": [
+        "f040"
+      ],
+      "advance": 8,
+      "class": 53,
+      "bbox": [
+        0,
+        0,
+        6,
+        12
+      ]
+    },
+    "é": {
+      "source_code": "f041",
+      "target_codes": [
+        "f041"
+      ],
+      "advance": 8,
+      "class": 54,
+      "bbox": [
+        0,
+        0,
+        6,
+        12
+      ]
+    },
+    "í": {
+      "source_code": "f042",
+      "target_codes": [
+        "f042"
+      ],
+      "advance": 4,
+      "class": 55,
+      "bbox": [
+        0,
+        0,
+        2,
+        12
+      ]
+    },
+    "ó": {
+      "source_code": "f043",
+      "target_codes": [
+        "f043"
+      ],
+      "advance": 8,
+      "class": 56,
+      "bbox": [
+        0,
+        0,
+        6,
+        12
+      ]
+    },
+    "ú": {
+      "source_code": "f044",
+      "target_codes": [
+        "f044"
+      ],
+      "advance": 8,
+      "class": 57,
+      "bbox": [
+        0,
+        0,
+        6,
+        12
+      ]
+    },
+    "Á": {
+      "source_code": "f045",
+      "target_codes": [
+        "f045"
+      ],
+      "advance": 8,
+      "class": 58,
+      "bbox": [
+        0,
+        0,
+        6,
+        13
+      ]
+    },
+    "É": {
+      "source_code": "f046",
+      "target_codes": [
+        "f046"
+      ],
+      "advance": 8,
+      "class": 59,
+      "bbox": [
+        0,
+        0,
+        6,
+        13
+      ]
+    },
+    "Í": {
+      "source_code": "f047",
+      "target_codes": [
+        "f047"
+      ],
+      "advance": 4,
+      "class": 60,
+      "bbox": [
+        0,
+        0,
+        2,
+        13
+      ]
+    },
+    "Ó": {
+      "source_code": "f048",
+      "target_codes": [
+        "f048"
+      ],
+      "advance": 8,
+      "class": 61,
+      "bbox": [
+        0,
+        0,
+        6,
+        13
+      ]
+    },
+    "Ú": {
+      "source_code": "f049",
+      "target_codes": [
+        "f049"
+      ],
+      "advance": 8,
+      "class": 62,
+      "bbox": [
+        0,
+        0,
+        6,
+        13
+      ]
+    },
+    "ñ": {
+      "source_code": "f04a",
+      "target_codes": [
+        "f04a"
+      ],
+      "advance": 8,
+      "class": 63,
+      "bbox": [
+        0,
+        0,
+        6,
+        12
+      ]
+    },
+    "Ñ": {
+      "source_code": "f04b",
+      "target_codes": [
+        "f04b"
+      ],
+      "advance": 8,
+      "class": 64,
+      "bbox": [
+        0,
+        0,
+        6,
+        13
+      ]
+    },
+    "ü": {
+      "source_code": "f04c",
+      "target_codes": [
+        "f04c"
+      ],
+      "advance": 8,
+      "class": 65,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "Ü": {
+      "source_code": "f04d",
+      "target_codes": [
+        "f04d"
+      ],
+      "advance": 8,
+      "class": 66,
+      "bbox": [
+        0,
+        0,
+        6,
+        13
+      ]
+    },
+    "¿": {
+      "source_code": "f055",
+      "target_codes": [
+        "f04e"
+      ],
+      "advance": 8,
+      "class": 0,
+      "bbox": [
+        0,
+        2,
+        6,
+        13
+      ]
+    },
+    "¡": {
+      "source_code": "f054",
+      "target_codes": [
+        "f04f"
+      ],
+      "advance": 4,
+      "class": 0,
+      "bbox": [
+        0,
+        1,
+        2,
+        13
+      ]
+    },
+    "«": {
+      "source_code": "f056",
+      "target_codes": [
+        "f050"
+      ],
+      "advance": 9,
+      "class": 0,
+      "bbox": [
+        0,
+        4,
+        7,
+        9
+      ]
+    },
+    "»": {
+      "source_code": "f057",
+      "target_codes": [
+        "f051"
+      ],
+      "advance": 9,
+      "class": 0,
+      "bbox": [
+        0,
+        4,
+        7,
+        9
+      ]
+    },
+    "!": {
+      "source_code": "f09b",
+      "target_codes": [
+        "8149",
+        "21"
+      ],
+      "advance": 4,
+      "class": 0,
+      "bbox": [
+        0,
+        1,
+        2,
+        13
+      ]
+    },
+    "?": {
+      "source_code": "f0af",
+      "target_codes": [
+        "8148",
+        "3f"
+      ],
+      "advance": 8,
+      "class": 0,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    ",": {
+      "source_code": "f0a6",
+      "target_codes": [
+        "8141",
+        "2c"
+      ],
+      "advance": 3,
+      "class": 0,
+      "bbox": [
+        0,
+        11,
+        1,
+        13
+      ]
+    },
+    ".": {
+      "source_code": "f0a8",
+      "target_codes": [
+        "8142",
+        "2e"
+      ],
+      "advance": 3,
+      "class": 0,
+      "bbox": [
+        0,
+        11,
+        1,
+        12
+      ]
+    },
+    ";": {
+      "source_code": "f0ab",
+      "target_codes": [
+        "8147",
+        "3b"
+      ],
+      "advance": 4,
+      "class": 0,
+      "bbox": [
+        0,
+        3,
+        2,
+        12
+      ]
+    },
+    ":": {
+      "source_code": "f0aa",
+      "target_codes": [
+        "8146",
+        "3a"
+      ],
+      "advance": 4,
+      "class": 0,
+      "bbox": [
+        0,
+        4,
+        2,
+        12
+      ]
+    },
+    "(": {
+      "source_code": "f0a2",
+      "target_codes": [
+        "8169",
+        "28"
+      ],
+      "advance": 5,
+      "class": 0,
+      "bbox": [
+        0,
+        0,
+        3,
+        13
+      ]
+    },
+    ")": {
+      "source_code": "f0a3",
+      "target_codes": [
+        "816a",
+        "29"
+      ],
+      "advance": 5,
+      "class": 0,
+      "bbox": [
+        0,
+        0,
+        3,
+        13
+      ]
+    },
+    "-": {
+      "source_code": "f0a7",
+      "target_codes": [
+        "817c",
+        "2d"
+      ],
+      "advance": 8,
+      "class": 0,
+      "bbox": [
+        0,
+        6,
+        6,
+        7
+      ]
+    },
+    "+": {
+      "source_code": "f0a5",
+      "target_codes": [
+        "817b",
+        "2b"
+      ],
+      "advance": 8,
+      "class": 0,
+      "bbox": [
+        0,
+        4,
+        6,
+        10
+      ]
+    },
+    "%": {
+      "source_code": "f09f",
+      "target_codes": [
+        "8193",
+        "25"
+      ],
+      "advance": 8,
+      "class": 0,
+      "bbox": [
+        0,
+        1,
+        6,
+        13
+      ]
+    },
+    "&": {
+      "source_code": "f0a0",
+      "target_codes": [
+        "8195",
+        "26"
+      ],
+      "advance": 8,
+      "class": 0,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "/": {
+      "source_code": "f0a9",
+      "target_codes": [
+        "815e",
+        "2f"
+      ],
+      "advance": 8,
+      "class": 0,
+      "bbox": [
+        0,
+        0,
+        6,
+        13
+      ]
+    },
+    "<": {
+      "source_code": "f0ac",
+      "target_codes": [
+        "8183",
+        "3c"
+      ],
+      "advance": 8,
+      "class": 0,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    ">": {
+      "source_code": "f0ae",
+      "target_codes": [
+        "8184",
+        "3e"
+      ],
+      "advance": 8,
+      "class": 0,
+      "bbox": [
+        0,
+        1,
+        6,
+        12
+      ]
+    },
+    "*": {
+      "source_code": "f0a4",
+      "target_codes": [
+        "8196",
+        "2a"
+      ],
+      "advance": 8,
+      "class": 0,
+      "bbox": [
+        0,
+        2,
+        6,
+        8
+      ]
+    },
+    "=": {
+      "source_code": "f0ad",
+      "target_codes": [
+        "8181",
+        "3d"
+      ],
+      "advance": 8,
+      "class": 0,
+      "bbox": [
+        0,
+        5,
+        6,
+        9
+      ]
+    },
+    "'": {
+      "source_code": "f0a1",
+      "target_codes": [
+        "eefb",
+        "27"
+      ],
+      "advance": 4,
+      "class": 0,
+      "bbox": [
+        0,
+        0,
+        2,
+        4
+      ]
+    },
+    "_": {
+      "source_code": "f0b5",
+      "target_codes": [
+        "8151",
+        "5f"
+      ],
+      "advance": 8,
+      "class": 0,
+      "bbox": [
+        0,
+        13,
+        6,
+        13
+      ]
+    }
+  },
+  "encoded_glyph_entries": 182,
+  "kerning_pairs": 4356,
+  "changed_eboot_bytes": 2127,
+  "unchanged_iso_members": 21,
+  "talk_byte_exact": true,
+  "changed_iso_members": [
+    "PSP_GAME/USRDIR/START_JP.LZS",
+    "PSP_GAME/SYSDIR/EBOOT.BIN"
+  ],
+  "iso_audit": {
+    "talk00.dat": {
+      "groups": 930,
+      "rows": 1608,
+      "max_bytes": 120,
+      "measured": 1565,
+      "max_measured_width": 389,
+      "max_linear_rows": 3,
+      "choice_records": 63,
+      "unmeasured": 43,
+      "overflows_measured": 0,
+      "nonfinal_width_sum": 187126,
+      "nonfinal_budget_sum": 238990
+    },
+    "talk06_jp.dat": {
+      "groups": 1722,
+      "rows": 2728,
+      "max_bytes": 118,
+      "measured": 2700,
+      "max_measured_width": 384,
+      "max_linear_rows": 3,
+      "choice_records": 6,
+      "unmeasured": 28,
+      "overflows_measured": 0,
+      "nonfinal_width_sum": 295881,
+      "nonfinal_budget_sum": 361492
+    },
+    "talk10_jp.dat": {
+      "groups": 1670,
+      "rows": 2634,
+      "max_bytes": 118,
+      "measured": 2597,
+      "max_measured_width": 384,
+      "max_linear_rows": 3,
+      "choice_records": 6,
+      "unmeasured": 37,
+      "overflows_measured": 0,
+      "nonfinal_width_sum": 281353,
+      "nonfinal_budget_sum": 344780
+    },
+    "talk09_jp.dat": {
+      "groups": 1398,
+      "rows": 2264,
+      "max_bytes": 118,
+      "measured": 2241,
+      "max_measured_width": 384,
+      "max_linear_rows": 3,
+      "choice_records": 6,
+      "unmeasured": 23,
+      "overflows_measured": 0,
+      "nonfinal_width_sum": 254245,
+      "nonfinal_budget_sum": 311102
+    },
+    "talk08_jp.dat": {
+      "groups": 1389,
+      "rows": 2259,
+      "max_bytes": 118,
+      "measured": 2240,
+      "max_measured_width": 384,
+      "max_linear_rows": 3,
+      "choice_records": 8,
+      "unmeasured": 19,
+      "overflows_measured": 0,
+      "nonfinal_width_sum": 254987,
+      "nonfinal_budget_sum": 311674
+    },
+    "talk17_jp.dat": {
+      "groups": 684,
+      "rows": 1220,
+      "max_bytes": 118,
+      "measured": 1219,
+      "max_measured_width": 375,
+      "max_linear_rows": 3,
+      "choice_records": 0,
+      "unmeasured": 1,
+      "overflows_measured": 0,
+      "nonfinal_width_sum": 161800,
+      "nonfinal_budget_sum": 197530
+    },
+    "talk05_jp.dat": {
+      "groups": 1796,
+      "rows": 2897,
+      "max_bytes": 118,
+      "measured": 2848,
+      "max_measured_width": 384,
+      "max_linear_rows": 3,
+      "choice_records": 6,
+      "unmeasured": 49,
+      "overflows_measured": 0,
+      "nonfinal_width_sum": 320298,
+      "nonfinal_budget_sum": 391958
+    },
+    "talk18_jp.dat": {
+      "groups": 874,
+      "rows": 1483,
+      "max_bytes": 118,
+      "measured": 1482,
+      "max_measured_width": 392,
+      "max_linear_rows": 3,
+      "choice_records": 0,
+      "unmeasured": 1,
+      "overflows_measured": 0,
+      "nonfinal_width_sum": 184471,
+      "nonfinal_budget_sum": 224294
+    },
+    "talk07_jp.dat": {
+      "groups": 1363,
+      "rows": 2237,
+      "max_bytes": 118,
+      "measured": 2217,
+      "max_measured_width": 384,
+      "max_linear_rows": 3,
+      "choice_records": 6,
+      "unmeasured": 20,
+      "overflows_measured": 0,
+      "nonfinal_width_sum": 255714,
+      "nonfinal_budget_sum": 312766
+    },
+    "talk11_jp.dat": {
+      "groups": 1784,
+      "rows": 2873,
+      "max_bytes": 120,
+      "measured": 2839,
+      "max_measured_width": 390,
+      "max_linear_rows": 3,
+      "choice_records": 6,
+      "unmeasured": 34,
+      "overflows_measured": 0,
+      "nonfinal_width_sum": 320371,
+      "nonfinal_budget_sum": 391508
+    },
+    "talk02_jp.dat": {
+      "groups": 1697,
+      "rows": 2658,
+      "max_bytes": 118,
+      "measured": 2643,
+      "max_measured_width": 384,
+      "max_linear_rows": 3,
+      "choice_records": 6,
+      "unmeasured": 15,
+      "overflows_measured": 0,
+      "nonfinal_width_sum": 282563,
+      "nonfinal_budget_sum": 344656
+    },
+    "talk15_jp.dat": {
+      "groups": 661,
+      "rows": 1166,
+      "max_bytes": 118,
+      "measured": 1164,
+      "max_measured_width": 375,
+      "max_linear_rows": 3,
+      "choice_records": 0,
+      "unmeasured": 2,
+      "overflows_measured": 0,
+      "nonfinal_width_sum": 153216,
+      "nonfinal_budget_sum": 186040
+    },
+    "talk03_jp.dat": {
+      "groups": 1799,
+      "rows": 2893,
+      "max_bytes": 118,
+      "measured": 2876,
+      "max_measured_width": 384,
+      "max_linear_rows": 3,
+      "choice_records": 6,
+      "unmeasured": 17,
+      "overflows_measured": 0,
+      "nonfinal_width_sum": 320944,
+      "nonfinal_budget_sum": 392750
+    },
+    "talk16_jp.dat": {
+      "groups": 715,
+      "rows": 1293,
+      "max_bytes": 118,
+      "measured": 1291,
+      "max_measured_width": 375,
+      "max_linear_rows": 3,
+      "choice_records": 0,
+      "unmeasured": 2,
+      "overflows_measured": 0,
+      "nonfinal_width_sum": 172056,
+      "nonfinal_budget_sum": 212154
+    },
+    "talk04_jp.dat": {
+      "groups": 1611,
+      "rows": 2569,
+      "max_bytes": 118,
+      "measured": 2550,
+      "max_measured_width": 384,
+      "max_linear_rows": 3,
+      "choice_records": 8,
+      "unmeasured": 19,
+      "overflows_measured": 0,
+      "nonfinal_width_sum": 281416,
+      "nonfinal_budget_sum": 343732
+    },
+    "talk12_jp.dat": {
+      "groups": 1663,
+      "rows": 2647,
+      "max_bytes": 118,
+      "measured": 2632,
+      "max_measured_width": 384,
+      "max_linear_rows": 3,
+      "choice_records": 6,
+      "unmeasured": 15,
+      "overflows_measured": 0,
+      "nonfinal_width_sum": 288483,
+      "nonfinal_budget_sum": 352372
+    },
+    "talk01_jp.dat": {
+      "groups": 1649,
+      "rows": 2671,
+      "max_bytes": 118,
+      "measured": 2649,
+      "max_measured_width": 386,
+      "max_linear_rows": 3,
+      "choice_records": 12,
+      "unmeasured": 22,
+      "overflows_measured": 0,
+      "nonfinal_width_sum": 300435,
+      "nonfinal_budget_sum": 367094
+    }
+  },
+  "iso_total": {
+    "groups": 23405,
+    "rows": 38100,
+    "max_bytes": 2010,
+    "measured": 37753,
+    "max_measured_width": 6522,
+    "max_linear_rows": 51,
+    "choice_records": 145,
+    "unmeasured": 347,
+    "overflows_measured": 0,
+    "nonfinal_width_sum": 4315359,
+    "nonfinal_budget_sum": 5284892
+  },
+  "dlc": [
+    {
+      "file": "DL_JP_00.EDAT",
+      "base_sha256": "a72a385e76682a13d196c4f73998408409e255f5a58d6b09ebc41fd476661f84",
+      "target_sha256": "77496cc0b79b19a77e7b08802b4f28721e795cacff6a0e23819abe0a51e10c56",
+      "audit": {
+        "groups": 937,
+        "rows": 1638,
+        "max_bytes": 120,
+        "measured": 1595,
+        "max_measured_width": 389,
+        "max_linear_rows": 3,
+        "choice_records": 63,
+        "unmeasured": 43,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 193205,
+        "nonfinal_budget_sum": 247712
+      }
+    },
+    {
+      "file": "DL_JP_01.EDAT",
+      "base_sha256": "a8c6fec660c52f671e91ebac7f94e78396227aa465d58105558cb8a050b09e32",
+      "target_sha256": "3e1d60c2133191bd0c661a81696b222052d631f959b008a0cfa8ee7d2b6c322b",
+      "audit": {
+        "groups": 978,
+        "rows": 1712,
+        "max_bytes": 120,
+        "measured": 1669,
+        "max_measured_width": 389,
+        "max_linear_rows": 3,
+        "choice_records": 63,
+        "unmeasured": 43,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 202874,
+        "nonfinal_budget_sum": 259520
+      }
+    },
+    {
+      "file": "DL_JP_02.EDAT",
+      "base_sha256": "990eee9b9269ea09f7ee2d43301369521d0397d7ed7ebd29cff1f2dbd012cd5e",
+      "target_sha256": "763739d23b2d2d7e163fa730ad69a98a4cc2a6e3179f6032717663fc2f0dc830",
+      "audit": {
+        "groups": 1026,
+        "rows": 1787,
+        "max_bytes": 120,
+        "measured": 1744,
+        "max_measured_width": 389,
+        "max_linear_rows": 3,
+        "choice_records": 63,
+        "unmeasured": 43,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 210158,
+        "nonfinal_budget_sum": 269234
+      }
+    },
+    {
+      "file": "DL_JP_03.EDAT",
+      "base_sha256": "06ec636a3b2d61a03d02551fef5900d6906b7c9a1d888620dd79121e4bd9fe4b",
+      "target_sha256": "d7ac347e5d77d81d8686d09de817d4b7760c9d5c0bfad31c3da595f0092c83c1",
+      "audit": {
+        "groups": 1074,
+        "rows": 1855,
+        "max_bytes": 120,
+        "measured": 1811,
+        "max_measured_width": 389,
+        "max_linear_rows": 3,
+        "choice_records": 63,
+        "unmeasured": 44,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 216000,
+        "nonfinal_budget_sum": 276412
+      }
+    }
+  ],
+  "dlc_total": {
+    "groups": 4015,
+    "rows": 6992,
+    "max_bytes": 480,
+    "measured": 6819,
+    "max_measured_width": 1556,
+    "max_linear_rows": 12,
+    "choice_records": 252,
+    "unmeasured": 173,
+    "overflows_measured": 0,
+    "nonfinal_width_sum": 822237,
+    "nonfinal_budget_sum": 1052878
+  },
+  "rar_sha256": "4d754226e1b10468454161171b13ad2b7f3c91ea9ffa504c8e0d837237be229c",
+  "rar_bytes": 21580875,
+  "preview": [
+    {
+      "sample": 0,
+      "version": "P32BF",
+      "width": 302
+    },
+    {
+      "sample": 0,
+      "version": "P32BG (A09AT)",
+      "width": 242
+    },
+    {
+      "sample": 1,
+      "version": "P32BF",
+      "width": 328
+    },
+    {
+      "sample": 1,
+      "version": "P32BG (A09AT)",
+      "width": 264
+    },
+    {
+      "sample": 2,
+      "version": "P32BF",
+      "width": 302
+    },
+    {
+      "sample": 2,
+      "version": "P32BG (A09AT)",
+      "width": 234
+    },
+    {
+      "sample": 3,
+      "version": "P32BF",
+      "width": 225
+    },
+    {
+      "sample": 3,
+      "version": "P32BG (A09AT)",
+      "width": 174
+    }
+  ],
+  "runtime_verified": true,
+  "release_allowed": false,
+  "source_ap_patch_sha256": "88e77d1710a95f4680a584247dd2e4fd48892b78b528dec20178010a8df29c6e",
+  "patch_sha256": "39aa8cce656537a39d38da1fe81bffa03489ed9520e04f042d55ac1e3b4ba26e",
+  "patch_bytes": 67195173,
+  "unchanged_vcdiff_windows": 1651,
+  "changed_vcdiff_windows": 4,
+  "independent_vcdiff_windows": 1655,
+  "independent_vcdiff_sha_match": true,
+  "selector_mips": {
+    "total": 397,
+    "common_exact": 397,
+    "max_common_width": 217,
+    "native_wide_pair_tests": 4356
+  },
+  "donor_matrix_exact": true,
+  "independent_font_and_talk_reread": true,
+  "rar_independent_extraction_byte_match": true,
+  "runtime_scope": "PPSSPP 1.20.4, Booted log only; no visual capture or DLC activation",
+  "delivery": {
+    "xdelta": {
+      "file_id": "1Y1hTC8s35G15DihIMKiGdraLZfl_SIb2",
+      "sha256": "39aa8cce656537a39d38da1fe81bffa03489ed9520e04f042d55ac1e3b4ba26e"
+    },
+    "rar": {
+      "file_id": "1jnshZ52ADbq1Lu4mHGJid_4IyyCwu5vw",
+      "sha256": "4d754226e1b10468454161171b13ad2b7f3c91ea9ffa504c8e0d837237be229c"
+    },
+    "preview": {
+      "file_id": "1iz-67Mqi20tgBXJdjKTEqVuZI7wQU07Z",
+      "sha256": "0419f54b3bb8d1808f014a0f964a8b5d2fa341b6de419664fcddebeea4349178"
+    },
+    "drive_hashes_match": true
+  }
+}
