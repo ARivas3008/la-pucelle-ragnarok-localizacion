@@ -1,0 +1,156 @@
+{"resource": "talk06_jp.dat", "event": 276, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [944, 736], "row_widths": [372, 266]}
+{"resource": "talk06_jp.dat", "event": 283, "run": 1, "occurrences": 3, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [1024, 1024, 704], "row_widths": [388, 386, 284]}
+{"resource": "talk06_jp.dat", "event": 293, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [1024, 432], "row_widths": [383, 169]}
+{"resource": "talk06_jp.dat", "event": 307, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [768, 752, 912, 432], "row_widths": [292, 278, 330, 170]}
+{"resource": "talk06_jp.dat", "event": 311, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 3, "new_pages": 3, "row_bits": [816, 944, 704, 288, 352], "row_widths": [310, 345, 272, 111, null]}
+{"resource": "talk06_jp.dat", "event": 312, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [848], "row_widths": [321]}
+{"resource": "talk06_jp.dat", "event": 475, "run": 3, "occurrences": 2, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [848, 752, 864], "row_widths": [326, 278, 310]}
+{"resource": "talk10_jp.dat", "event": 276, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [976, 768], "row_widths": [383, 285]}
+{"resource": "talk10_jp.dat", "event": 283, "run": 1, "occurrences": 3, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [1024, 1024, 704], "row_widths": [388, 386, 284]}
+{"resource": "talk10_jp.dat", "event": 293, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [1040, 608], "row_widths": [377, 237]}
+{"resource": "talk10_jp.dat", "event": 307, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [768, 752, 912, 432], "row_widths": [292, 278, 330, 170]}
+{"resource": "talk10_jp.dat", "event": 311, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 3, "new_pages": 3, "row_bits": [832, 944, 928, 352], "row_widths": [310, 350, 356, null]}
+{"resource": "talk10_jp.dat", "event": 312, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [848], "row_widths": [321]}
+{"resource": "talk10_jp.dat", "event": 475, "run": 3, "occurrences": 2, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [848, 752, 864], "row_widths": [326, 278, 310]}
+{"resource": "talk09_jp.dat", "event": 276, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [976, 768], "row_widths": [383, 285]}
+{"resource": "talk09_jp.dat", "event": 283, "run": 1, "occurrences": 3, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [1024, 1024, 704], "row_widths": [388, 386, 284]}
+{"resource": "talk09_jp.dat", "event": 293, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [1040, 608], "row_widths": [377, 237]}
+{"resource": "talk09_jp.dat", "event": 307, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [768, 752, 912, 432], "row_widths": [292, 278, 330, 170]}
+{"resource": "talk09_jp.dat", "event": 311, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 3, "new_pages": 3, "row_bits": [832, 944, 928, 352], "row_widths": [310, 350, 356, null]}
+{"resource": "talk09_jp.dat", "event": 312, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [848], "row_widths": [321]}
+{"resource": "talk09_jp.dat", "event": 475, "run": 3, "occurrences": 2, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [848, 752, 864], "row_widths": [326, 278, 310]}
+{"resource": "talk08_jp.dat", "event": 276, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [976, 768], "row_widths": [383, 285]}
+{"resource": "talk08_jp.dat", "event": 283, "run": 1, "occurrences": 3, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [1024, 1024, 704], "row_widths": [388, 386, 284]}
+{"resource": "talk08_jp.dat", "event": 293, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [1040, 608], "row_widths": [377, 237]}
+{"resource": "talk08_jp.dat", "event": 307, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [768, 752, 912, 432], "row_widths": [292, 278, 330, 170]}
+{"resource": "talk08_jp.dat", "event": 311, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 3, "new_pages": 3, "row_bits": [832, 944, 928, 352], "row_widths": [310, 350, 356, null]}
+{"resource": "talk08_jp.dat", "event": 312, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [848], "row_widths": [321]}
+{"resource": "talk08_jp.dat", "event": 475, "run": 3, "occurrences": 2, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [848, 752, 864], "row_widths": [326, 278, 310]}
+{"resource": "talk17_jp.dat", "event": 30, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [944, 944, 128], "row_widths": [368, 356, 53]}
+{"resource": "talk17_jp.dat", "event": 31, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [944, 944, 128], "row_widths": [368, 356, 53]}
+{"resource": "talk17_jp.dat", "event": 32, "run": 4, "occurrences": 1, "added_rows": 1, "old_pages": 1, "new_pages": 1, "row_bits": [944, 752, 256], "row_widths": [348, 291, 97]}
+{"resource": "talk17_jp.dat", "event": 33, "run": 3, "occurrences": 1, "added_rows": 1, "old_pages": 1, "new_pages": 1, "row_bits": [944, 752, 256], "row_widths": [348, 291, 97]}
+{"resource": "talk17_jp.dat", "event": 282, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [800, 848, 832, 80], "row_widths": [309, 321, 314, 29]}
+{"resource": "talk17_jp.dat", "event": 283, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [800, 848, 832, 80], "row_widths": [309, 321, 314, 29]}
+{"resource": "talk17_jp.dat", "event": 285, "run": 7, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [864, 736], "row_widths": [326, 287]}
+{"resource": "talk17_jp.dat", "event": 286, "run": 6, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [864, 736], "row_widths": [326, 287]}
+{"resource": "talk17_jp.dat", "event": 287, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [816, 688, 336], "row_widths": [326, 265, 119]}
+{"resource": "talk17_jp.dat", "event": 288, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [816, 688, 336], "row_widths": [326, 265, 119]}
+{"resource": "talk17_jp.dat", "event": 294, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [672, 192], "row_widths": [255, 79]}
+{"resource": "talk17_jp.dat", "event": 295, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [672, 192], "row_widths": [255, 79]}
+{"resource": "talk17_jp.dat", "event": 296, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [704, 192], "row_widths": [271, 79]}
+{"resource": "talk17_jp.dat", "event": 297, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [704, 192], "row_widths": [271, 79]}
+{"resource": "talk17_jp.dat", "event": 299, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [784, 208], "row_widths": [317, 93]}
+{"resource": "talk17_jp.dat", "event": 300, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [784, 208], "row_widths": [317, 93]}
+{"resource": "talk17_jp.dat", "event": 301, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [768, 224], "row_widths": [279, 87]}
+{"resource": "talk17_jp.dat", "event": 302, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [768, 224], "row_widths": [279, 87]}
+{"resource": "talk05_jp.dat", "event": 276, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [944, 736], "row_widths": [372, 266]}
+{"resource": "talk05_jp.dat", "event": 283, "run": 1, "occurrences": 3, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [1024, 1024, 704], "row_widths": [388, 386, 284]}
+{"resource": "talk05_jp.dat", "event": 293, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [1024, 432], "row_widths": [383, 169]}
+{"resource": "talk05_jp.dat", "event": 307, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [768, 752, 912, 432], "row_widths": [292, 278, 330, 170]}
+{"resource": "talk05_jp.dat", "event": 311, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 3, "new_pages": 3, "row_bits": [816, 944, 704, 288, 352], "row_widths": [310, 345, 272, 111, null]}
+{"resource": "talk05_jp.dat", "event": 312, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [848], "row_widths": [321]}
+{"resource": "talk05_jp.dat", "event": 475, "run": 3, "occurrences": 2, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [832, 736, 864], "row_widths": [323, 275, 310]}
+{"resource": "talk18_jp.dat", "event": 30, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [944, 944, 128], "row_widths": [368, 356, 53]}
+{"resource": "talk18_jp.dat", "event": 31, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [944, 944, 128], "row_widths": [368, 356, 53]}
+{"resource": "talk18_jp.dat", "event": 32, "run": 4, "occurrences": 1, "added_rows": 1, "old_pages": 1, "new_pages": 1, "row_bits": [944, 752, 256], "row_widths": [348, 291, 97]}
+{"resource": "talk18_jp.dat", "event": 33, "run": 3, "occurrences": 1, "added_rows": 1, "old_pages": 1, "new_pages": 1, "row_bits": [944, 752, 256], "row_widths": [348, 291, 97]}
+{"resource": "talk18_jp.dat", "event": 282, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [800, 848, 832, 80], "row_widths": [309, 321, 314, 29]}
+{"resource": "talk18_jp.dat", "event": 283, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [800, 848, 832, 80], "row_widths": [309, 321, 314, 29]}
+{"resource": "talk18_jp.dat", "event": 285, "run": 7, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [864, 736], "row_widths": [326, 287]}
+{"resource": "talk18_jp.dat", "event": 286, "run": 6, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [864, 736], "row_widths": [326, 287]}
+{"resource": "talk18_jp.dat", "event": 287, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [816, 688, 336], "row_widths": [326, 265, 119]}
+{"resource": "talk18_jp.dat", "event": 288, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [816, 688, 336], "row_widths": [326, 265, 119]}
+{"resource": "talk18_jp.dat", "event": 294, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [672, 192], "row_widths": [255, 79]}
+{"resource": "talk18_jp.dat", "event": 295, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [672, 192], "row_widths": [255, 79]}
+{"resource": "talk18_jp.dat", "event": 296, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [704, 192], "row_widths": [271, 79]}
+{"resource": "talk18_jp.dat", "event": 297, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [704, 192], "row_widths": [271, 79]}
+{"resource": "talk18_jp.dat", "event": 299, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [784, 208], "row_widths": [317, 93]}
+{"resource": "talk18_jp.dat", "event": 300, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [784, 208], "row_widths": [317, 93]}
+{"resource": "talk18_jp.dat", "event": 301, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [768, 224], "row_widths": [279, 87]}
+{"resource": "talk18_jp.dat", "event": 302, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [768, 224], "row_widths": [279, 87]}
+{"resource": "talk07_jp.dat", "event": 276, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [976, 768], "row_widths": [383, 285]}
+{"resource": "talk07_jp.dat", "event": 283, "run": 1, "occurrences": 3, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [1024, 1024, 704], "row_widths": [388, 386, 284]}
+{"resource": "talk07_jp.dat", "event": 293, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [1040, 608], "row_widths": [377, 237]}
+{"resource": "talk07_jp.dat", "event": 307, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [768, 752, 912, 432], "row_widths": [292, 278, 330, 170]}
+{"resource": "talk07_jp.dat", "event": 311, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 3, "new_pages": 3, "row_bits": [832, 944, 928, 352], "row_widths": [310, 350, 356, null]}
+{"resource": "talk07_jp.dat", "event": 312, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [848], "row_widths": [321]}
+{"resource": "talk07_jp.dat", "event": 475, "run": 3, "occurrences": 2, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [848, 752, 864], "row_widths": [326, 278, 310]}
+{"resource": "talk11_jp.dat", "event": 276, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [976, 768], "row_widths": [383, 285]}
+{"resource": "talk11_jp.dat", "event": 283, "run": 1, "occurrences": 3, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [1024, 1024, 704], "row_widths": [388, 386, 284]}
+{"resource": "talk11_jp.dat", "event": 293, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [1040, 608], "row_widths": [377, 237]}
+{"resource": "talk11_jp.dat", "event": 307, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [768, 752, 912, 432], "row_widths": [292, 278, 330, 170]}
+{"resource": "talk11_jp.dat", "event": 311, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 3, "new_pages": 3, "row_bits": [832, 944, 928, 352], "row_widths": [310, 350, 356, null]}
+{"resource": "talk11_jp.dat", "event": 312, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [848], "row_widths": [321]}
+{"resource": "talk11_jp.dat", "event": 475, "run": 3, "occurrences": 2, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [848, 752, 864], "row_widths": [326, 278, 310]}
+{"resource": "talk02_jp.dat", "event": 276, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [944, 736], "row_widths": [372, 266]}
+{"resource": "talk02_jp.dat", "event": 283, "run": 1, "occurrences": 3, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [1024, 1024, 704], "row_widths": [388, 386, 284]}
+{"resource": "talk02_jp.dat", "event": 293, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [1024, 432], "row_widths": [383, 169]}
+{"resource": "talk02_jp.dat", "event": 307, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [768, 752, 912, 432], "row_widths": [292, 278, 330, 170]}
+{"resource": "talk02_jp.dat", "event": 311, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 3, "new_pages": 3, "row_bits": [816, 944, 704, 288, 352], "row_widths": [310, 345, 272, 111, null]}
+{"resource": "talk02_jp.dat", "event": 312, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [848], "row_widths": [321]}
+{"resource": "talk02_jp.dat", "event": 475, "run": 3, "occurrences": 2, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [832, 736, 864], "row_widths": [323, 275, 310]}
+{"resource": "talk15_jp.dat", "event": 30, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [944, 944, 128], "row_widths": [368, 356, 53]}
+{"resource": "talk15_jp.dat", "event": 31, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [944, 944, 128], "row_widths": [368, 356, 53]}
+{"resource": "talk15_jp.dat", "event": 32, "run": 4, "occurrences": 1, "added_rows": 1, "old_pages": 1, "new_pages": 1, "row_bits": [944, 752, 256], "row_widths": [348, 291, 97]}
+{"resource": "talk15_jp.dat", "event": 33, "run": 3, "occurrences": 1, "added_rows": 1, "old_pages": 1, "new_pages": 1, "row_bits": [944, 752, 256], "row_widths": [348, 291, 97]}
+{"resource": "talk15_jp.dat", "event": 282, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [800, 848, 832, 80], "row_widths": [309, 321, 314, 29]}
+{"resource": "talk15_jp.dat", "event": 283, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [800, 848, 832, 80], "row_widths": [309, 321, 314, 29]}
+{"resource": "talk15_jp.dat", "event": 285, "run": 7, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [864, 736], "row_widths": [326, 287]}
+{"resource": "talk15_jp.dat", "event": 286, "run": 6, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [864, 736], "row_widths": [326, 287]}
+{"resource": "talk15_jp.dat", "event": 287, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [816, 688, 336], "row_widths": [326, 265, 119]}
+{"resource": "talk15_jp.dat", "event": 288, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [816, 688, 336], "row_widths": [326, 265, 119]}
+{"resource": "talk15_jp.dat", "event": 294, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [672, 192], "row_widths": [255, 79]}
+{"resource": "talk15_jp.dat", "event": 295, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [672, 192], "row_widths": [255, 79]}
+{"resource": "talk15_jp.dat", "event": 296, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [704, 192], "row_widths": [271, 79]}
+{"resource": "talk15_jp.dat", "event": 297, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [704, 192], "row_widths": [271, 79]}
+{"resource": "talk15_jp.dat", "event": 299, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [784, 208], "row_widths": [317, 93]}
+{"resource": "talk15_jp.dat", "event": 300, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [784, 208], "row_widths": [317, 93]}
+{"resource": "talk15_jp.dat", "event": 301, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [768, 224], "row_widths": [279, 87]}
+{"resource": "talk15_jp.dat", "event": 302, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [768, 224], "row_widths": [279, 87]}
+{"resource": "talk03_jp.dat", "event": 276, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [944, 736], "row_widths": [372, 266]}
+{"resource": "talk03_jp.dat", "event": 283, "run": 1, "occurrences": 3, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [1024, 1024, 704], "row_widths": [388, 386, 284]}
+{"resource": "talk03_jp.dat", "event": 293, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [1024, 432], "row_widths": [383, 169]}
+{"resource": "talk03_jp.dat", "event": 307, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [768, 752, 912, 432], "row_widths": [292, 278, 330, 170]}
+{"resource": "talk03_jp.dat", "event": 311, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 3, "new_pages": 3, "row_bits": [816, 944, 704, 288, 352], "row_widths": [310, 345, 272, 111, null]}
+{"resource": "talk03_jp.dat", "event": 312, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [848], "row_widths": [321]}
+{"resource": "talk03_jp.dat", "event": 475, "run": 3, "occurrences": 2, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [832, 736, 864], "row_widths": [323, 275, 310]}
+{"resource": "talk16_jp.dat", "event": 30, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [944, 944, 128], "row_widths": [368, 356, 53]}
+{"resource": "talk16_jp.dat", "event": 31, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [944, 944, 128], "row_widths": [368, 356, 53]}
+{"resource": "talk16_jp.dat", "event": 32, "run": 4, "occurrences": 1, "added_rows": 1, "old_pages": 1, "new_pages": 1, "row_bits": [944, 752, 256], "row_widths": [348, 291, 97]}
+{"resource": "talk16_jp.dat", "event": 33, "run": 3, "occurrences": 1, "added_rows": 1, "old_pages": 1, "new_pages": 1, "row_bits": [944, 752, 256], "row_widths": [348, 291, 97]}
+{"resource": "talk16_jp.dat", "event": 282, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [800, 848, 832, 80], "row_widths": [309, 321, 314, 29]}
+{"resource": "talk16_jp.dat", "event": 283, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [800, 848, 832, 80], "row_widths": [309, 321, 314, 29]}
+{"resource": "talk16_jp.dat", "event": 285, "run": 7, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [864, 736], "row_widths": [326, 287]}
+{"resource": "talk16_jp.dat", "event": 286, "run": 6, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [864, 736], "row_widths": [326, 287]}
+{"resource": "talk16_jp.dat", "event": 287, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [816, 688, 336], "row_widths": [326, 265, 119]}
+{"resource": "talk16_jp.dat", "event": 288, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [816, 688, 336], "row_widths": [326, 265, 119]}
+{"resource": "talk16_jp.dat", "event": 294, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [672, 192], "row_widths": [255, 79]}
+{"resource": "talk16_jp.dat", "event": 295, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [672, 192], "row_widths": [255, 79]}
+{"resource": "talk16_jp.dat", "event": 296, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [704, 192], "row_widths": [271, 79]}
+{"resource": "talk16_jp.dat", "event": 297, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [704, 192], "row_widths": [271, 79]}
+{"resource": "talk16_jp.dat", "event": 299, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [784, 208], "row_widths": [317, 93]}
+{"resource": "talk16_jp.dat", "event": 300, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [784, 208], "row_widths": [317, 93]}
+{"resource": "talk16_jp.dat", "event": 301, "run": 4, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [768, 224], "row_widths": [279, 87]}
+{"resource": "talk16_jp.dat", "event": 302, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [768, 224], "row_widths": [279, 87]}
+{"resource": "talk04_jp.dat", "event": 276, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [944, 736], "row_widths": [372, 266]}
+{"resource": "talk04_jp.dat", "event": 283, "run": 1, "occurrences": 3, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [1024, 1024, 704], "row_widths": [388, 386, 284]}
+{"resource": "talk04_jp.dat", "event": 293, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [1024, 432], "row_widths": [383, 169]}
+{"resource": "talk04_jp.dat", "event": 307, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [768, 752, 912, 432], "row_widths": [292, 278, 330, 170]}
+{"resource": "talk04_jp.dat", "event": 311, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 3, "new_pages": 3, "row_bits": [816, 944, 704, 288, 352], "row_widths": [310, 345, 272, 111, null]}
+{"resource": "talk04_jp.dat", "event": 312, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [848], "row_widths": [321]}
+{"resource": "talk04_jp.dat", "event": 475, "run": 3, "occurrences": 2, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [832, 736, 864], "row_widths": [323, 275, 310]}
+{"resource": "talk12_jp.dat", "event": 276, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [976, 768], "row_widths": [383, 285]}
+{"resource": "talk12_jp.dat", "event": 283, "run": 1, "occurrences": 3, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [1024, 1024, 704], "row_widths": [388, 386, 284]}
+{"resource": "talk12_jp.dat", "event": 293, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [1040, 608], "row_widths": [377, 237]}
+{"resource": "talk12_jp.dat", "event": 307, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [768, 752, 912, 432], "row_widths": [292, 278, 330, 170]}
+{"resource": "talk12_jp.dat", "event": 311, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 3, "new_pages": 3, "row_bits": [832, 944, 928, 352], "row_widths": [310, 350, 356, null]}
+{"resource": "talk12_jp.dat", "event": 312, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [848], "row_widths": [321]}
+{"resource": "talk12_jp.dat", "event": 475, "run": 3, "occurrences": 2, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [848, 752, 864], "row_widths": [326, 278, 310]}
+{"resource": "talk01_jp.dat", "event": 276, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [944, 736], "row_widths": [372, 266]}
+{"resource": "talk01_jp.dat", "event": 283, "run": 1, "occurrences": 3, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [1024, 1024, 704], "row_widths": [388, 386, 284]}
+{"resource": "talk01_jp.dat", "event": 293, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [1024, 432], "row_widths": [383, 169]}
+{"resource": "talk01_jp.dat", "event": 307, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [768, 752, 912, 432], "row_widths": [292, 278, 330, 170]}
+{"resource": "talk01_jp.dat", "event": 311, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 3, "new_pages": 3, "row_bits": [816, 944, 704, 288, 352], "row_widths": [310, 345, 272, 111, null]}
+{"resource": "talk01_jp.dat", "event": 312, "run": 3, "occurrences": 1, "added_rows": 0, "old_pages": 1, "new_pages": 1, "row_bits": [848], "row_widths": [321]}
+{"resource": "talk01_jp.dat", "event": 475, "run": 3, "occurrences": 2, "added_rows": 0, "old_pages": 2, "new_pages": 2, "row_bits": [832, 736, 864], "row_widths": [323, 275, 310]}
