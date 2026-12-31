@@ -1,0 +1,648 @@
+{
+  "version": "P32BL experimental",
+  "source_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+  "base_patch_sha256": "4d516cd722c8b7ca5d602fdef25578e7f37dc13933b472101f1f0a37af872536",
+  "patch_sha256": "0ae4f3646364a9ba9f9dec9ff948049964ee39bda08b4b10c4065441b32a53b4",
+  "target_sha256": "8d291bf01b5fbe2aceb8ad417c8ea7f0058ffdbe036224700601749151859523",
+  "verified_full_iso_bytes": 731088896,
+  "modified_windows": 25,
+  "iso_only": true,
+  "byte_identical_outside_overlays": true,
+  "storage": {
+    "row_payload_bits": 2048,
+    "page_payload_bits": 6144,
+    "row_slot_bytes": 257,
+    "rows": 3
+  },
+  "stats": {
+    "right_anchor": 330,
+    "callers": [
+      389560,
+      389660,
+      389756,
+      389852,
+      389948,
+      390044,
+      390168,
+      390264,
+      390360,
+      390456,
+      390552
+    ],
+    "wrapper": 3913536,
+    "percent_only_in_label": true
+  },
+  "mips_edits": [
+    {
+      "offset": 389536,
+      "old": "262400dc",
+      "new": "2624014a",
+      "type": "right_column_anchor"
+    },
+    {
+      "offset": 389560,
+      "old": "0e209806",
+      "new": "0e2efdbb",
+      "type": "right_alignment_call"
+    },
+    {
+      "offset": 389636,
+      "old": "262400dc",
+      "new": "2624014a",
+      "type": "right_column_anchor"
+    },
+    {
+      "offset": 389660,
+      "old": "0e209806",
+      "new": "0e2efdbb",
+      "type": "right_alignment_call"
+    },
+    {
+      "offset": 389732,
+      "old": "262400dc",
+      "new": "2624014a",
+      "type": "right_column_anchor"
+    },
+    {
+      "offset": 389756,
+      "old": "0e209806",
+      "new": "0e2efdbb",
+      "type": "right_alignment_call"
+    },
+    {
+      "offset": 389828,
+      "old": "262400dc",
+      "new": "2624014a",
+      "type": "right_column_anchor"
+    },
+    {
+      "offset": 389852,
+      "old": "0e209806",
+      "new": "0e2efdbb",
+      "type": "right_alignment_call"
+    },
+    {
+      "offset": 389924,
+      "old": "262400dc",
+      "new": "2624014a",
+      "type": "right_column_anchor"
+    },
+    {
+      "offset": 389948,
+      "old": "0e209806",
+      "new": "0e2efdbb",
+      "type": "right_alignment_call"
+    },
+    {
+      "offset": 390020,
+      "old": "262400dc",
+      "new": "2624014a",
+      "type": "right_column_anchor"
+    },
+    {
+      "offset": 390044,
+      "old": "0e209806",
+      "new": "0e2efdbb",
+      "type": "right_alignment_call"
+    },
+    {
+      "offset": 390144,
+      "old": "262400dc",
+      "new": "2624014a",
+      "type": "right_column_anchor"
+    },
+    {
+      "offset": 390168,
+      "old": "0e209806",
+      "new": "0e2efdbb",
+      "type": "right_alignment_call"
+    },
+    {
+      "offset": 390240,
+      "old": "262400dc",
+      "new": "2624014a",
+      "type": "right_column_anchor"
+    },
+    {
+      "offset": 390264,
+      "old": "0e209806",
+      "new": "0e2efdbb",
+      "type": "right_alignment_call"
+    },
+    {
+      "offset": 390336,
+      "old": "262400dc",
+      "new": "2624014a",
+      "type": "right_column_anchor"
+    },
+    {
+      "offset": 390360,
+      "old": "0e209806",
+      "new": "0e2efdbb",
+      "type": "right_alignment_call"
+    },
+    {
+      "offset": 390432,
+      "old": "262400dc",
+      "new": "2624014a",
+      "type": "right_column_anchor"
+    },
+    {
+      "offset": 390456,
+      "old": "0e209806",
+      "new": "0e2efdbb",
+      "type": "right_alignment_call"
+    },
+    {
+      "offset": 390528,
+      "old": "262400dc",
+      "new": "2624014a",
+      "type": "right_column_anchor"
+    },
+    {
+      "offset": 390552,
+      "old": "0e209806",
+      "new": "0e2efdbb",
+      "type": "right_alignment_call"
+    },
+    {
+      "offset": 786180,
+      "old": "2564819300000000",
+      "new": "2564000000000000",
+      "type": "percent_unit_left_only"
+    }
+  ],
+  "totals": {
+    "events": 15084,
+    "runs": 19037,
+    "pages_before": 23071,
+    "rows_before": 33457,
+    "guarded_first_pages": 8892,
+    "prose_groups": 18509,
+    "pages_after": 21626,
+    "rows_after": 31841,
+    "groups_changed": 2649,
+    "runs_changed": 2648,
+    "protected_symbol": 79,
+    "protected_dynamic": 35,
+    "protected_unmeasured": 246,
+    "protected_reaction_or_numeric": 348,
+    "measured_rows_before": 33110,
+    "measured_rows_after": 31494,
+    "unmeasured_rows": 347,
+    "overflow_after": 0
+  },
+  "talk": {
+    "talk00.dat": {
+      "events": 627,
+      "runs": 708,
+      "pages_before": 915,
+      "rows_before": 1430,
+      "guarded_first_pages": 264,
+      "prose_groups": 689,
+      "pages_after": 827,
+      "rows_after": 1361,
+      "groups_changed": 59,
+      "runs_changed": 58,
+      "protected_symbol": 6,
+      "protected_dynamic": 35,
+      "protected_unmeasured": 6,
+      "protected_reaction_or_numeric": 16,
+      "measured_rows_before": 1387,
+      "measured_rows_after": 1318,
+      "unmeasured_rows": 43,
+      "overflow_after": 0
+    },
+    "talk06_jp.dat": {
+      "events": 1043,
+      "runs": 1386,
+      "pages_before": 1698,
+      "rows_before": 2404,
+      "guarded_first_pages": 639,
+      "prose_groups": 1340,
+      "groups_changed": 211,
+      "pages_after": 1590,
+      "rows_after": 2277,
+      "runs_changed": 211,
+      "protected_reaction_or_numeric": 29,
+      "protected_unmeasured": 20,
+      "protected_symbol": 7,
+      "measured_rows_before": 2376,
+      "measured_rows_after": 2249,
+      "unmeasured_rows": 28,
+      "overflow_after": 0
+    },
+    "talk10_jp.dat": {
+      "events": 1029,
+      "runs": 1327,
+      "pages_before": 1643,
+      "rows_before": 2315,
+      "guarded_first_pages": 633,
+      "prose_groups": 1273,
+      "groups_changed": 209,
+      "pages_after": 1528,
+      "rows_after": 2183,
+      "runs_changed": 209,
+      "protected_reaction_or_numeric": 30,
+      "protected_unmeasured": 25,
+      "protected_symbol": 9,
+      "measured_rows_before": 2278,
+      "measured_rows_after": 2146,
+      "unmeasured_rows": 37,
+      "overflow_after": 0
+    },
+    "talk09_jp.dat": {
+      "events": 1017,
+      "runs": 1056,
+      "pages_before": 1371,
+      "rows_before": 1981,
+      "guarded_first_pages": 627,
+      "prose_groups": 1022,
+      "groups_changed": 208,
+      "pages_after": 1256,
+      "rows_after": 1848,
+      "runs_changed": 208,
+      "protected_reaction_or_numeric": 21,
+      "protected_unmeasured": 18,
+      "protected_symbol": 5,
+      "measured_rows_before": 1958,
+      "measured_rows_after": 1825,
+      "unmeasured_rows": 23,
+      "overflow_after": 0
+    },
+    "talk08_jp.dat": {
+      "events": 1022,
+      "runs": 1040,
+      "pages_before": 1362,
+      "rows_before": 1975,
+      "guarded_first_pages": 629,
+      "prose_groups": 1009,
+      "groups_changed": 209,
+      "pages_after": 1244,
+      "rows_after": 1841,
+      "runs_changed": 209,
+      "protected_reaction_or_numeric": 24,
+      "protected_unmeasured": 14,
+      "protected_symbol": 5,
+      "measured_rows_before": 1956,
+      "measured_rows_after": 1822,
+      "unmeasured_rows": 19,
+      "overflow_after": 0
+    },
+    "talk17_jp.dat": {
+      "events": 506,
+      "runs": 668,
+      "pages_before": 678,
+      "rows_before": 1072,
+      "guarded_first_pages": 249,
+      "prose_groups": 664,
+      "pages_after": 677,
+      "rows_after": 1068,
+      "groups_changed": 22,
+      "runs_changed": 22,
+      "protected_symbol": 1,
+      "protected_unmeasured": 2,
+      "protected_reaction_or_numeric": 2,
+      "measured_rows_before": 1071,
+      "measured_rows_after": 1067,
+      "unmeasured_rows": 1,
+      "overflow_after": 0
+    },
+    "talk05_jp.dat": {
+      "events": 1045,
+      "runs": 1462,
+      "pages_before": 1774,
+      "rows_before": 2543,
+      "guarded_first_pages": 642,
+      "prose_groups": 1395,
+      "groups_changed": 209,
+      "pages_after": 1663,
+      "rows_after": 2422,
+      "runs_changed": 209,
+      "protected_reaction_or_numeric": 28,
+      "protected_unmeasured": 45,
+      "protected_symbol": 4,
+      "measured_rows_before": 2494,
+      "measured_rows_after": 2373,
+      "unmeasured_rows": 49,
+      "overflow_after": 0
+    },
+    "talk18_jp.dat": {
+      "events": 537,
+      "runs": 857,
+      "pages_before": 868,
+      "rows_before": 1307,
+      "guarded_first_pages": 255,
+      "prose_groups": 850,
+      "pages_after": 867,
+      "rows_after": 1303,
+      "groups_changed": 20,
+      "runs_changed": 20,
+      "protected_symbol": 1,
+      "protected_reaction_or_numeric": 5,
+      "protected_unmeasured": 3,
+      "measured_rows_before": 1306,
+      "measured_rows_after": 1302,
+      "unmeasured_rows": 1,
+      "overflow_after": 0
+    },
+    "talk07_jp.dat": {
+      "events": 1017,
+      "runs": 1020,
+      "pages_before": 1336,
+      "rows_before": 1956,
+      "guarded_first_pages": 627,
+      "prose_groups": 990,
+      "groups_changed": 211,
+      "pages_after": 1221,
+      "rows_after": 1824,
+      "runs_changed": 211,
+      "protected_reaction_or_numeric": 21,
+      "protected_unmeasured": 16,
+      "protected_symbol": 4,
+      "measured_rows_before": 1936,
+      "measured_rows_after": 1804,
+      "unmeasured_rows": 20,
+      "overflow_after": 0
+    },
+    "talk11_jp.dat": {
+      "events": 1026,
+      "runs": 1437,
+      "pages_before": 1755,
+      "rows_before": 2535,
+      "guarded_first_pages": 633,
+      "prose_groups": 1376,
+      "groups_changed": 216,
+      "pages_after": 1640,
+      "rows_after": 2401,
+      "runs_changed": 216,
+      "protected_reaction_or_numeric": 38,
+      "protected_unmeasured": 28,
+      "protected_symbol": 6,
+      "measured_rows_before": 2501,
+      "measured_rows_after": 2367,
+      "unmeasured_rows": 34,
+      "overflow_after": 0
+    },
+    "talk02_jp.dat": {
+      "events": 1035,
+      "runs": 1367,
+      "pages_before": 1677,
+      "rows_before": 2339,
+      "guarded_first_pages": 638,
+      "prose_groups": 1336,
+      "groups_changed": 202,
+      "pages_after": 1568,
+      "rows_after": 2220,
+      "runs_changed": 202,
+      "protected_reaction_or_numeric": 26,
+      "protected_unmeasured": 11,
+      "protected_symbol": 4,
+      "measured_rows_before": 2324,
+      "measured_rows_after": 2205,
+      "unmeasured_rows": 15,
+      "overflow_after": 0
+    },
+    "talk15_jp.dat": {
+      "events": 501,
+      "runs": 642,
+      "pages_before": 654,
+      "rows_before": 1025,
+      "guarded_first_pages": 247,
+      "prose_groups": 640,
+      "pages_after": 653,
+      "rows_after": 1021,
+      "groups_changed": 20,
+      "runs_changed": 20,
+      "protected_symbol": 2,
+      "protected_reaction_or_numeric": 2,
+      "measured_rows_before": 1023,
+      "measured_rows_after": 1019,
+      "unmeasured_rows": 2,
+      "overflow_after": 0
+    },
+    "talk03_jp.dat": {
+      "events": 1054,
+      "runs": 1466,
+      "pages_before": 1779,
+      "rows_before": 2528,
+      "guarded_first_pages": 645,
+      "prose_groups": 1435,
+      "groups_changed": 211,
+      "pages_after": 1669,
+      "rows_after": 2408,
+      "runs_changed": 211,
+      "protected_reaction_or_numeric": 25,
+      "protected_unmeasured": 12,
+      "protected_symbol": 5,
+      "measured_rows_before": 2511,
+      "measured_rows_after": 2391,
+      "unmeasured_rows": 17,
+      "overflow_after": 0
+    },
+    "talk16_jp.dat": {
+      "events": 509,
+      "runs": 692,
+      "pages_before": 706,
+      "rows_before": 1127,
+      "guarded_first_pages": 248,
+      "prose_groups": 683,
+      "pages_after": 705,
+      "rows_after": 1123,
+      "groups_changed": 18,
+      "runs_changed": 18,
+      "protected_symbol": 2,
+      "protected_unmeasured": 8,
+      "protected_reaction_or_numeric": 4,
+      "measured_rows_before": 1125,
+      "measured_rows_after": 1121,
+      "unmeasured_rows": 2,
+      "overflow_after": 0
+    },
+    "talk04_jp.dat": {
+      "events": 1042,
+      "runs": 1282,
+      "pages_before": 1592,
+      "rows_before": 2258,
+      "guarded_first_pages": 642,
+      "prose_groups": 1252,
+      "groups_changed": 207,
+      "pages_after": 1483,
+      "rows_after": 2136,
+      "runs_changed": 207,
+      "protected_reaction_or_numeric": 21,
+      "protected_unmeasured": 14,
+      "protected_symbol": 5,
+      "measured_rows_before": 2239,
+      "measured_rows_after": 2117,
+      "unmeasured_rows": 19,
+      "overflow_after": 0
+    },
+    "talk12_jp.dat": {
+      "events": 1025,
+      "runs": 1320,
+      "pages_before": 1635,
+      "rows_before": 2327,
+      "guarded_first_pages": 631,
+      "prose_groups": 1283,
+      "groups_changed": 208,
+      "pages_after": 1520,
+      "rows_after": 2195,
+      "runs_changed": 208,
+      "protected_reaction_or_numeric": 32,
+      "protected_unmeasured": 11,
+      "protected_symbol": 4,
+      "measured_rows_before": 2312,
+      "measured_rows_after": 2180,
+      "unmeasured_rows": 15,
+      "overflow_after": 0
+    },
+    "talk01_jp.dat": {
+      "events": 1049,
+      "runs": 1307,
+      "pages_before": 1628,
+      "rows_before": 2335,
+      "guarded_first_pages": 643,
+      "prose_groups": 1272,
+      "groups_changed": 209,
+      "pages_after": 1515,
+      "rows_after": 2210,
+      "runs_changed": 209,
+      "protected_reaction_or_numeric": 24,
+      "protected_unmeasured": 13,
+      "protected_symbol": 9,
+      "measured_rows_before": 2313,
+      "measured_rows_after": 2188,
+      "unmeasured_rows": 22,
+      "overflow_after": 0
+    }
+  },
+  "example": [
+    {
+      "resource": "talk00.dat",
+      "event": 70,
+      "run": 6,
+      "old_pages": 11,
+      "new_pages": 7,
+      "old_rows": 25,
+      "new_rows": 19,
+      "text_sha256": "01099753d2c4862e5889939e81b02a63ca9c50c7f5594714d0d3705e2cf7e79e",
+      "example_before": [
+        [
+          "Se trata de un arte secreto del",
+          "Mundo Oscuro, desconocido aquí:",
+          "la"
+        ],
+        [
+          "«Síntesis mágica»."
+        ]
+      ],
+      "example_after": [
+        [
+          "de un arte secreto del Mundo Oscuro, desconocido aquí: la",
+          "«Síntesis mágica». Equipe a la persona que desee",
+          "recomendarnos con los objetos que desee fusionar."
+        ]
+      ]
+    }
+  ],
+  "runtime_verified": false,
+  "independent_tests": {
+    "events": 15084,
+    "choices_preserved": 145,
+    "pages_before": 23071,
+    "pages_after": 21626,
+    "rows_before": 33457,
+    "rows_after": 31841,
+    "measured_rows": 31494,
+    "unmeasured_rows": 347,
+    "container_padding_added": 8,
+    "max_row_payload_bits": 1216,
+    "max_page_payload_bits": 3344,
+    "non_talk_members_identical": true,
+    "stats_value_cases": 1512,
+    "stats_rightmost_ink": 328,
+    "minimum_label_value_gap": 17,
+    "stats_cases": [
+      {
+        "label": "Tiempo total",
+        "values_tested": 252,
+        "rightmost_ink": 328,
+        "max_value_width": 80,
+        "minimum_gap": 168
+      },
+      {
+        "label": "Ciclos",
+        "values_tested": 1026,
+        "rightmost_ink": 328,
+        "max_value_width": 85,
+        "minimum_gap": 202
+      },
+      {
+        "label": "Daño máximo",
+        "values_tested": 26,
+        "rightmost_ink": 328,
+        "max_value_width": 85,
+        "minimum_gap": 165
+      },
+      {
+        "label": "Daño total máximo",
+        "values_tested": 26,
+        "rightmost_ink": 328,
+        "max_value_width": 85,
+        "minimum_gap": 131
+      },
+      {
+        "label": "Purificación máxima",
+        "values_tested": 26,
+        "rightmost_ink": 328,
+        "max_value_width": 85,
+        "minimum_gap": 125
+      },
+      {
+        "label": "Bajas aliadas (vuelta)",
+        "values_tested": 26,
+        "rightmost_ink": 328,
+        "max_value_width": 85,
+        "minimum_gap": 109
+      },
+      {
+        "label": "Bajas enemigas",
+        "values_tested": 26,
+        "rightmost_ink": 328,
+        "max_value_width": 85,
+        "minimum_gap": 151
+      },
+      {
+        "label": "Nivel máximo",
+        "values_tested": 26,
+        "rightmost_ink": 328,
+        "max_value_width": 85,
+        "minimum_gap": 166
+      },
+      {
+        "label": "Objetos obtenidos (%)",
+        "values_tested": 26,
+        "rightmost_ink": 328,
+        "max_value_width": 85,
+        "minimum_gap": 106
+      },
+      {
+        "label": "Visitas al Mundo Oscuro",
+        "values_tested": 26,
+        "rightmost_ink": 328,
+        "max_value_width": 85,
+        "minimum_gap": 100
+      },
+      {
+        "label": "Estrato máximo del Mundo Oscuro",
+        "values_tested": 26,
+        "rightmost_ink": 328,
+        "max_value_width": 112,
+        "minimum_gap": 17
+      }
+    ],
+    "repeated_pass_audit": {},
+    "visual_overflow_after": 0
+  }
+}
