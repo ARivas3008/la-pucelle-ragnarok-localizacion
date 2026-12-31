@@ -1,0 +1,74 @@
+resource,offset,original,proposal,status,pixels,budget,bytes_needed,reason
+EBOOT.BIN,766620,Dem. sup.,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,766632,Dios dem.,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,766644,S. demonio,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,766656,Gran S.dem.,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,768476,Dir. Santa Doncella,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,768576,S. dem. supremo,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,768596,S. demonio,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,768616,Dios dem.,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,769364,S. dem.,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,770192,At. físico,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,770204,At. mágico,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,770216,□Ins.,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,770540,△Hab.,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,770640,□Ord.,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,770748,△Ord.,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,780785,Alfanum.,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,783624,×Atr.,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,784296,Efecto elem.,Efecto elemental,ampliada,99,102,17,Puntero reubicado; avance real del motor más 1 px de margen.
+EBOOT.BIN,785924,Armad.,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,786092,Purif. máxima,Purificación máxima,ampliada,112,200,22,Puntero reubicado; avance real del motor más 1 px de margen.
+EBOOT.BIN,786136,Bajas enem.,Bajas enemigas,ampliada,86,200,15,Puntero reubicado; avance real del motor más 1 px de margen.
+EBOOT.BIN,786152,Nivel máx.,Nivel máximo,ampliada,71,200,14,Puntero reubicado; avance real del motor más 1 px de margen.
+EBOOT.BIN,786164,Obj. obtenidos%,Objetos obtenidos (%),ampliada,131,200,22,Puntero reubicado; avance real del motor más 1 px de margen.
+EBOOT.BIN,786188,Visitas M. osc.,Visitas al Mundo Oscuro,ampliada,137,200,24,Puntero reubicado; avance real del motor más 1 px de margen.
+EBOOT.BIN,786204,Estrato M. osc. max,Estrato máximo del Mundo Oscuro,ampliada,193,200,33,Puntero reubicado; avance real del motor más 1 px de margen.
+EBOOT.BIN,789232,Puerta M.O.,Puerta del Mundo Oscuro,conservar_ancho,145,75,24,La interfaz estrecha no admite la cadena completa.
+EBOOT.BIN,789560,Pur.,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,789832,△Hab.,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,790020,△Ord.,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,791148,Dem. sup.,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,791160,Dios dem.,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,791172,S. demonio,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,791184,Gran S.dem.,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,791776,S. dem.,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,791784,S. sup.,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,791792,G. dem.,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,792392,Purif. %9d,,pendiente_formato_numerico,,,,Formato printf: medir número máximo y conservar conversiones.
+EBOOT.BIN,792412,Purif. total%9d,,pendiente_formato_numerico,,,,Formato printf: medir número máximo y conservar conversiones.
+EBOOT.BIN,792949,Vel. del texto: lenta,Velocidad del texto: lenta,bloqueada_ubicacion,,,27,Cadenas contiguas; exige reubicar referencias sin pisar la siguiente.
+EBOOT.BIN,792971,Vel. del texto: normal,Velocidad del texto: normal,bloqueada_ubicacion,,,28,Cadenas contiguas; exige reubicar referencias sin pisar la siguiente.
+EBOOT.BIN,792994,Vel. del texto: rápida,Velocidad del texto: rápida,bloqueada_ubicacion,,,29,Cadenas contiguas; exige reubicar referencias sin pisar la siguiente.
+EBOOT.BIN,793018,Vel. del texto: máxima,Velocidad del texto: máxima,bloqueada_ubicacion,,,29,Cadenas contiguas; exige reubicar referencias sin pisar la siguiente.
+EBOOT.BIN,793392,Prier Señora Dem.,Prier Señora Demonio,ampliada,124,165,22,Puntero reubicado; avance real del motor más 1 px de margen.
+EBOOT.BIN,793764,Prueba div.,Prueba divina,bloqueada_clave,,,,Clave comparada por la lógica; sincronizar comparación y consumidores.
+EBOOT.BIN,793944,Ir: Prueba div.,Ir: Prueba divina,ampliada,94,214,18,Puntero reubicado; avance real del motor más 1 px de margen.
+EBOOT.BIN,794016,Purif.,Purificación,ampliada,70,159,14,Puntero reubicado; avance real del motor más 1 px de margen.
+EBOOT.BIN,794024,Puerta M. osc.,Puerta del Mundo Oscuro,ampliada,145,159,24,Puntero reubicado; avance real del motor más 1 px de margen.
+EBOOT.BIN,794040,Índ. osc.,Índice oscuro,ampliada,79,159,15,Puntero reubicado; avance real del motor más 1 px de margen.
+EBOOT.BIN,795228,Obj. de recompensa,Objetos de recompensa,ampliada,138,206,22,Puntero reubicado; avance real del motor más 1 px de margen.
+EBOOT.BIN,795280,S. dem.,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+EBOOT.BIN,795288,G. dem.,,pendiente_geometria_contexto,,,,"Confirmar ancho real, consumidores y significado antes de ampliar."
+skill.dat,6936,Alcance purif. +1,Alcance purificación +1,bloqueada_20_bytes,,,25,"Campo nominal de 20 bytes, incluida terminación; no sobrescribir descripción."
+skill.dat,7064,Alcance purif. +2,Alcance purificación +2,bloqueada_20_bytes,,,25,"Campo nominal de 20 bytes, incluida terminación; no sobrescribir descripción."
+skill.dat,7192,Alcance purif. +3,Alcance purificación +3,bloqueada_20_bytes,,,25,"Campo nominal de 20 bytes, incluida terminación; no sobrescribir descripción."
+skill.dat,7320,Alcance purif. +4,Alcance purificación +4,bloqueada_20_bytes,,,25,"Campo nominal de 20 bytes, incluida terminación; no sobrescribir descripción."
+skill.dat,7448,Alcance purif. +5,Alcance purificación +5,bloqueada_20_bytes,,,25,"Campo nominal de 20 bytes, incluida terminación; no sobrescribir descripción."
+skill.dat,7576,Alcance purif. +6,Alcance purificación +6,bloqueada_20_bytes,,,25,"Campo nominal de 20 bytes, incluida terminación; no sobrescribir descripción."
+skill.dat,7704,Alcance purif. +7,Alcance purificación +7,bloqueada_20_bytes,,,25,"Campo nominal de 20 bytes, incluida terminación; no sobrescribir descripción."
+skill.dat,7832,Alcance purif. +8,Alcance purificación +8,bloqueada_20_bytes,,,25,"Campo nominal de 20 bytes, incluida terminación; no sobrescribir descripción."
+skill.dat,7960,Potencia purif. +1,Potencia purificación +1,bloqueada_20_bytes,,,26,"Campo nominal de 20 bytes, incluida terminación; no sobrescribir descripción."
+skill.dat,8088,Potencia purif. +2,Potencia purificación +2,bloqueada_20_bytes,,,26,"Campo nominal de 20 bytes, incluida terminación; no sobrescribir descripción."
+skill.dat,8216,Potencia purif. +3,Potencia purificación +3,bloqueada_20_bytes,,,26,"Campo nominal de 20 bytes, incluida terminación; no sobrescribir descripción."
+skill.dat,8344,Potencia purif. +4,Potencia purificación +4,bloqueada_20_bytes,,,26,"Campo nominal de 20 bytes, incluida terminación; no sobrescribir descripción."
+skill.dat,8472,Potencia purif. +5,Potencia purificación +5,bloqueada_20_bytes,,,26,"Campo nominal de 20 bytes, incluida terminación; no sobrescribir descripción."
+skill.dat,8600,Potencia purif. +6,Potencia purificación +6,bloqueada_20_bytes,,,26,"Campo nominal de 20 bytes, incluida terminación; no sobrescribir descripción."
+skill.dat,8728,Potencia purif. +7,Potencia purificación +7,bloqueada_20_bytes,,,26,"Campo nominal de 20 bytes, incluida terminación; no sobrescribir descripción."
+skill.dat,8856,Potencia purif. +8,Potencia purificación +8,bloqueada_20_bytes,,,26,"Campo nominal de 20 bytes, incluida terminación; no sobrescribir descripción."
+skill.dat,8984,Potencia purif. +9,Potencia purificación +9,bloqueada_20_bytes,,,26,"Campo nominal de 20 bytes, incluida terminación; no sobrescribir descripción."
+skill.dat,9112,Potencia purif. +10,Potencia purificación +10,bloqueada_20_bytes,,,27,"Campo nominal de 20 bytes, incluida terminación; no sobrescribir descripción."
+kis.dat,18973,Facilita la subida de nivel de DEF.,Facilita la subida de nivel de DEF.,conservar_codigo,,,,DEF y RES son códigos de estadísticas; punto final de oración.
+kis.dat,19565,Facilita la subida de nivel de RES.,Facilita la subida de nivel de RES.,conservar_codigo,,,,DEF y RES son códigos de estadísticas; punto final de oración.
+kis.dat,20157,Facilita la subida de nivel de DEF.,Facilita la subida de nivel de DEF.,conservar_codigo,,,,DEF y RES son códigos de estadísticas; punto final de oración.
+kis.dat,20749,Facilita la subida de nivel de RES.,Facilita la subida de nivel de RES.,conservar_codigo,,,,DEF y RES son códigos de estadísticas; punto final de oración.
