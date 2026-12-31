@@ -1,0 +1,375 @@
+{
+  "version": "P32BF experimental",
+  "source_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+  "base_sha256": "ab23473e2bd73a1456fbd8e2b03f23f5ad794ff2d51b6985d9af1a2f1ae3d444",
+  "target_sha256": "41db6131852868eaac63f3f7784870c70348f079fe4593d9f93e40531c62741d",
+  "target_bytes": 731088896,
+  "iso_totals": {
+    "events": 15084,
+    "events_aligned": 14994,
+    "runs": 19037,
+    "rows_before": 38325,
+    "pages_before": 23643,
+    "already_filled": 16501,
+    "rows_after": 38100,
+    "pages_after": 23405,
+    "events_changed": 456,
+    "multipage_original_or_ambiguous_protected": 2553,
+    "artificial_multipage_candidates": 534,
+    "unmeasured_or_spacing": 177,
+    "events_protected_unaligned": 90,
+    "runs_protected_unaligned": 361,
+    "single_word": 1082,
+    "control_or_nonprose": 375,
+    "artificial_pages_reflowed": 347,
+    "runs_changed": 512,
+    "rows_saved": 225,
+    "pages_saved": 238,
+    "manual_break": 11,
+    "within_pages_reflowed": 165,
+    "choices_preserved": 145,
+    "inherited_nonzero_state": 18
+  },
+  "dlc_totals": {
+    "events": 2370,
+    "events_aligned": 2358,
+    "runs": 3125,
+    "rows_before": 7000,
+    "pages_before": 4042,
+    "already_filled": 2735,
+    "rows_after": 6992,
+    "pages_after": 4015,
+    "events_changed": 51,
+    "multipage_original_or_ambiguous_protected": 204,
+    "artificial_multipage_candidates": 121,
+    "unmeasured_or_spacing": 56,
+    "events_protected_unaligned": 12,
+    "runs_protected_unaligned": 24,
+    "single_word": 150,
+    "control_or_nonprose": 100,
+    "artificial_pages_reflowed": 47,
+    "runs_changed": 55,
+    "rows_saved": 8,
+    "pages_saved": 27,
+    "manual_break": 5,
+    "within_pages_reflowed": 8,
+    "choices_preserved": 252
+  },
+  "iso_talk_tables": 17,
+  "dlc_unique_talk_variants": 4,
+  "dlc": [
+    {
+      "file": "DL_JP_00.EDAT",
+      "base_sha256": "2a3c98ec701d7201abdac86f5d9e4337c3f9c079436019d085dc5e7d69f2562b",
+      "jp_sha256": "723720fb885a092d1adb71b7ca24b90b6b03e828460669edb662ae6f38dfef00",
+      "target_sha256": "a72a385e76682a13d196c4f73998408409e255f5a58d6b09ebc41fd476661f84",
+      "unchanged_start_resources": 35,
+      "talk_variant_sha256": "a4bbb28f1b2fe08dc8de47a9afa1e6f37e74c9b9e35eb3bc92677132cdd3b32c",
+      "target_talk_sha256": "e50daa34174cc082224c5b78e229059e53c14e8a7aa467ede4c2cb467b1f5c4b"
+    },
+    {
+      "file": "DL_JP_01.EDAT",
+      "base_sha256": "1b37ef00d202d9504a9a07827c13da0c87cc53b9f55e8320611620d1d362dea6",
+      "jp_sha256": "fc2bcc6cdb9ff84d0a365b1f873e12d7d4546b5215a165473eb292a8d72ce17d",
+      "target_sha256": "a8c6fec660c52f671e91ebac7f94e78396227aa465d58105558cb8a050b09e32",
+      "unchanged_start_resources": 35,
+      "talk_variant_sha256": "2280141e310c42402099722192301ce645e38388d72ffb74f65c2a572359dedb",
+      "target_talk_sha256": "421654c72b468aec1860360f7b293a47095615ba1b78c11dcd53adca165ae4e2"
+    },
+    {
+      "file": "DL_JP_02.EDAT",
+      "base_sha256": "1a6561c19b4fd67099806e3289913c6c83b3d20a0dc91e0184642dc9950f8a05",
+      "jp_sha256": "bd88a3409a1d78b810ff1a07f1eb0d4ded05b9056bea874e720dbdca64bc329e",
+      "target_sha256": "990eee9b9269ea09f7ee2d43301369521d0397d7ed7ebd29cff1f2dbd012cd5e",
+      "unchanged_start_resources": 35,
+      "talk_variant_sha256": "d5e6fdad549a7714c5030dad98bea44b0c261c9d8aeb8c70fff11ef9ad08913d",
+      "target_talk_sha256": "fa941e16fcec9db1696dac8e2b615fddba1f849e35361ab7d331af7f362dc5ed"
+    },
+    {
+      "file": "DL_JP_03.EDAT",
+      "base_sha256": "ec17a77b09dbce9966abaf1e16883caa109b1335eac851d47a9a34d50d35672a",
+      "jp_sha256": "bb879fc608d42e326f41d1e460f97a6beacf6ead86b5734e2c200e515847175e",
+      "target_sha256": "06ec636a3b2d61a03d02551fef5900d6906b7c9a1d888620dd79121e4bd9fe4b",
+      "unchanged_start_resources": 35,
+      "talk_variant_sha256": "66fe6cd8a686e52294686785dd6501a1650fbd04515895dddc6650edd5171d4b",
+      "target_talk_sha256": "3a964d7bcae1575819ce95693ca9abd7dc5421064e27dd31e2119aec3edcc927"
+    }
+  ],
+  "unchanged_iso_members": 21,
+  "changed_iso_members": [
+    "PSP_GAME/USRDIR/START_JP.LZS",
+    "PSP_GAME/USRDIR/SCRIPTPACK.DAT"
+  ],
+  "eboot_identical": true,
+  "non_talk_members_identical": true,
+  "rar_sha256": "e99a633ad7237ed6313cbfda0206056ab35412fe9ad5c6b1a31ff35c70f2be3f",
+  "rar_bytes": 21583371,
+  "row_bytes_including_terminator": 129,
+  "geometry": {
+    "portrait": [
+      364,
+      364,
+      326
+    ],
+    "no_portrait": [
+      428,
+      428,
+      390
+    ],
+    "unknown_row_state": "326/390 px conservatively"
+  },
+  "runtime_verified": false,
+  "release_allowed": false,
+  "source_ap_patch_sha256": "1391fc719e8e727b75b929aff12fbfeab3fdfc2cfca015bbe0f16d7a45b7255d",
+  "patch_sha256": "88e77d1710a95f4680a584247dd2e4fd48892b78b528dec20178010a8df29c6e",
+  "patch_bytes": 67195173,
+  "unchanged_vcdiff_windows": 1636,
+  "changed_vcdiff_windows": 19,
+  "independent_vcdiff_windows": 1655,
+  "independent_vcdiff_sha_match": true,
+  "independent_talk_parser": {
+    "talk00.dat": {
+      "events": 627,
+      "rows_before": 1610,
+      "rows_after": 1608,
+      "pages_before": 936,
+      "pages_after": 930,
+      "choices": 63,
+      "changed_page_shapes": 12
+    },
+    "talk06_jp.dat": {
+      "events": 1043,
+      "rows_before": 2743,
+      "rows_after": 2728,
+      "pages_before": 1731,
+      "pages_after": 1722,
+      "choices": 6,
+      "changed_page_shapes": 19
+    },
+    "talk10_jp.dat": {
+      "events": 1029,
+      "rows_before": 2646,
+      "rows_after": 2634,
+      "pages_before": 1678,
+      "pages_after": 1670,
+      "choices": 6,
+      "changed_page_shapes": 16
+    },
+    "talk09_jp.dat": {
+      "events": 1017,
+      "rows_before": 2277,
+      "rows_after": 2264,
+      "pages_before": 1406,
+      "pages_after": 1398,
+      "choices": 6,
+      "changed_page_shapes": 16
+    },
+    "talk08_jp.dat": {
+      "events": 1022,
+      "rows_before": 2271,
+      "rows_after": 2259,
+      "pages_before": 1396,
+      "pages_after": 1389,
+      "choices": 8,
+      "changed_page_shapes": 15
+    },
+    "talk17_jp.dat": {
+      "events": 506,
+      "rows_before": 1234,
+      "rows_after": 1220,
+      "pages_before": 708,
+      "pages_after": 684,
+      "choices": 0,
+      "changed_page_shapes": 35
+    },
+    "talk05_jp.dat": {
+      "events": 1045,
+      "rows_before": 2910,
+      "rows_after": 2897,
+      "pages_before": 1810,
+      "pages_after": 1796,
+      "choices": 6,
+      "changed_page_shapes": 26
+    },
+    "talk18_jp.dat": {
+      "events": 537,
+      "rows_before": 1500,
+      "rows_after": 1483,
+      "pages_before": 905,
+      "pages_after": 874,
+      "choices": 0,
+      "changed_page_shapes": 42
+    },
+    "talk07_jp.dat": {
+      "events": 1017,
+      "rows_before": 2249,
+      "rows_after": 2237,
+      "pages_before": 1370,
+      "pages_after": 1363,
+      "choices": 6,
+      "changed_page_shapes": 15
+    },
+    "talk11_jp.dat": {
+      "events": 1026,
+      "rows_before": 2890,
+      "rows_after": 2873,
+      "pages_before": 1803,
+      "pages_after": 1784,
+      "choices": 6,
+      "changed_page_shapes": 32
+    },
+    "talk02_jp.dat": {
+      "events": 1035,
+      "rows_before": 2671,
+      "rows_after": 2658,
+      "pages_before": 1709,
+      "pages_after": 1697,
+      "choices": 6,
+      "changed_page_shapes": 20
+    },
+    "talk15_jp.dat": {
+      "events": 501,
+      "rows_before": 1181,
+      "rows_after": 1166,
+      "pages_before": 678,
+      "pages_after": 661,
+      "choices": 0,
+      "changed_page_shapes": 31
+    },
+    "talk03_jp.dat": {
+      "events": 1054,
+      "rows_before": 2906,
+      "rows_after": 2893,
+      "pages_before": 1818,
+      "pages_after": 1799,
+      "choices": 6,
+      "changed_page_shapes": 28
+    },
+    "talk16_jp.dat": {
+      "events": 509,
+      "rows_before": 1307,
+      "rows_after": 1293,
+      "pages_before": 733,
+      "pages_after": 715,
+      "choices": 0,
+      "changed_page_shapes": 31
+    },
+    "talk04_jp.dat": {
+      "events": 1042,
+      "rows_before": 2582,
+      "rows_after": 2569,
+      "pages_before": 1623,
+      "pages_after": 1611,
+      "choices": 8,
+      "changed_page_shapes": 19
+    },
+    "talk12_jp.dat": {
+      "events": 1025,
+      "rows_before": 2660,
+      "rows_after": 2647,
+      "pages_before": 1675,
+      "pages_after": 1663,
+      "choices": 6,
+      "changed_page_shapes": 21
+    },
+    "talk01_jp.dat": {
+      "events": 1049,
+      "rows_before": 2688,
+      "rows_after": 2671,
+      "pages_before": 1664,
+      "pages_after": 1649,
+      "choices": 12,
+      "changed_page_shapes": 29
+    },
+    "DL_JP_00.EDAT": {
+      "events": 590,
+      "rows_before": 1640,
+      "rows_after": 1638,
+      "pages_before": 943,
+      "pages_after": 937,
+      "choices": 63,
+      "changed_page_shapes": 12
+    },
+    "DL_JP_01.EDAT": {
+      "events": 589,
+      "rows_before": 1714,
+      "rows_after": 1712,
+      "pages_before": 985,
+      "pages_after": 978,
+      "choices": 63,
+      "changed_page_shapes": 13
+    },
+    "DL_JP_02.EDAT": {
+      "events": 596,
+      "rows_before": 1789,
+      "rows_after": 1787,
+      "pages_before": 1033,
+      "pages_after": 1026,
+      "choices": 63,
+      "changed_page_shapes": 13
+    },
+    "DL_JP_03.EDAT": {
+      "events": 595,
+      "rows_before": 1857,
+      "rows_after": 1855,
+      "pages_before": 1081,
+      "pages_after": 1074,
+      "choices": 63,
+      "changed_page_shapes": 13
+    }
+  },
+  "independent_talk_reparse_verified": true,
+  "rar_independent_extraction_byte_match": true,
+  "runtime_boot_log_verified": true,
+  "runtime_boot_limitation": "PPSSPP 1.20.4 SDL offscreen output Booted twice; visual title/dialogue and DLC activation not verified.",
+  "static_layout_metrics": {
+    "iso": {
+      "before": {
+        "rows": 38325,
+        "measured": 37978,
+        "unmeasured": 347,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 4842538,
+        "nonfinal_budget_sum": 5282562,
+        "max_bytes": 120,
+        "max_rows": 3,
+        "nonfinal_width_utilization": 0.9167025394117475
+      },
+      "after": {
+        "rows": 38100,
+        "measured": 37753,
+        "unmeasured": 347,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 4856439,
+        "nonfinal_budget_sum": 5284892,
+        "max_bytes": 120,
+        "max_rows": 3,
+        "nonfinal_width_utilization": 0.9189287122612912
+      }
+    },
+    "dlc": {
+      "before": {
+        "rows": 7000,
+        "measured": 6827,
+        "unmeasured": 173,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 917520,
+        "nonfinal_budget_sum": 1046114,
+        "max_bytes": 120,
+        "max_rows": 3,
+        "nonfinal_width_utilization": 0.8770745826936643
+      },
+      "after": {
+        "rows": 6992,
+        "measured": 6819,
+        "unmeasured": 173,
+        "overflows_measured": 0,
+        "nonfinal_width_sum": 924569,
+        "nonfinal_budget_sum": 1052878,
+        "max_bytes": 120,
+        "max_rows": 3,
+        "nonfinal_width_utilization": 0.8781349786015094
+      }
+    }
+  }
+}
