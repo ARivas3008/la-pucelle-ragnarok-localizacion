@@ -1,0 +1,784 @@
+{
+  "version": "P32BK reconstruida experimental",
+  "source_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+  "base_patch_sha256": "39a1915adf39ccc62c43f0bd9094b20f96a99808394b4f67b690beae934f6a1d",
+  "patch_sha256": "4d516cd722c8b7ca5d602fdef25578e7f37dc13933b472101f1f0a37af872536",
+  "target_sha256": "3847bbc9ed8883a8de4437089f615ddad442e350350dd6e9a18c453cfdba5eb0",
+  "verified_full_iso_bytes": 731088896,
+  "modified_windows": 17,
+  "iso_only": true,
+  "byte_identical_outside_overlays": true,
+  "labels": [
+    {
+      "old": "Purif. máxima",
+      "new": "Purificación máxima",
+      "source": 786092,
+      "destination": 3913248,
+      "high": 389864,
+      "low": 389884,
+      "width": 111,
+      "budget": 200,
+      "bytes_needed": 22,
+      "status": "ampliada"
+    },
+    {
+      "old": "Bajas enem.",
+      "new": "Bajas enemigas",
+      "source": 786136,
+      "destination": 3913272,
+      "high": 390084,
+      "low": 390104,
+      "width": 85,
+      "budget": 200,
+      "bytes_needed": 15,
+      "status": "ampliada"
+    },
+    {
+      "old": "Nivel máx.",
+      "new": "Nivel máximo",
+      "source": 786152,
+      "destination": 3913288,
+      "high": 390180,
+      "low": 390200,
+      "width": 70,
+      "budget": 200,
+      "bytes_needed": 14,
+      "status": "ampliada"
+    },
+    {
+      "old": "Obj. obtenidos%",
+      "new": "Objetos obtenidos (%)",
+      "source": 786164,
+      "destination": 3913304,
+      "high": 390276,
+      "low": 390296,
+      "width": 130,
+      "budget": 200,
+      "bytes_needed": 22,
+      "status": "ampliada"
+    },
+    {
+      "old": "Visitas M. osc.",
+      "new": "Visitas al Mundo Oscuro",
+      "source": 786188,
+      "destination": 3913328,
+      "high": 390372,
+      "low": 390392,
+      "width": 136,
+      "budget": 200,
+      "bytes_needed": 24,
+      "status": "ampliada"
+    },
+    {
+      "old": "Estrato M. osc. max",
+      "new": "Estrato máximo del Mundo Oscuro",
+      "source": 786204,
+      "destination": 3913352,
+      "high": 390468,
+      "low": 390488,
+      "width": 192,
+      "budget": 200,
+      "bytes_needed": 33,
+      "status": "ampliada"
+    },
+    {
+      "old": "Efecto elem.",
+      "new": "Efecto elemental",
+      "source": 784296,
+      "destination": 3913388,
+      "high": 335328,
+      "low": 335352,
+      "width": 98,
+      "budget": 102,
+      "bytes_needed": 17,
+      "status": "ampliada"
+    },
+    {
+      "old": "Prier Señora Dem.",
+      "new": "Prier Señora Demonio",
+      "source": 793392,
+      "destination": 3913408,
+      "high": 614680,
+      "low": 614700,
+      "width": 123,
+      "budget": 165,
+      "bytes_needed": 22,
+      "status": "ampliada"
+    },
+    {
+      "old": "Obj. de recompensa",
+      "new": "Objetos de recompensa",
+      "source": 795228,
+      "destination": 3913432,
+      "high": 629552,
+      "low": 629568,
+      "width": 137,
+      "budget": 206,
+      "bytes_needed": 22,
+      "status": "ampliada"
+    },
+    {
+      "old": "Purif.",
+      "new": "Purificación",
+      "source": 794016,
+      "destination": 3913456,
+      "high": 627156,
+      "low": 627200,
+      "width": 69,
+      "budget": 159,
+      "bytes_needed": 14,
+      "status": "ampliada"
+    },
+    {
+      "old": "Puerta M. osc.",
+      "new": "Puerta del Mundo Oscuro",
+      "source": 794024,
+      "destination": 3913472,
+      "high": 627416,
+      "low": 627440,
+      "width": 144,
+      "budget": 159,
+      "bytes_needed": 24,
+      "status": "ampliada"
+    },
+    {
+      "old": "Índ. osc.",
+      "new": "Índice oscuro",
+      "source": 794040,
+      "destination": 3913496,
+      "high": 627456,
+      "low": 627476,
+      "width": 78,
+      "budget": 159,
+      "bytes_needed": 15,
+      "status": "ampliada"
+    },
+    {
+      "old": "Ir: Prueba div.",
+      "new": "Ir: Prueba divina",
+      "source": 793944,
+      "destination": 3913512,
+      "high": 626496,
+      "low": 626508,
+      "width": 93,
+      "budget": 214,
+      "bytes_needed": 18,
+      "status": "ampliada"
+    }
+  ],
+  "mips_edits": [
+    {
+      "offset": 361452,
+      "old": "0a2eefbb",
+      "new": "0a2efd44",
+      "type": "native_ascii_draw"
+    },
+    {
+      "offset": 3911564,
+      "old": "240d002e",
+      "new": "0a2efd58",
+      "type": "native_ascii_width"
+    },
+    {
+      "offset": 3911568,
+      "old": "112df5fc",
+      "new": "00000000",
+      "type": "native_ascii_width"
+    },
+    {
+      "offset": 3913192,
+      "old": "0a2efbcf",
+      "new": "0a2efd67",
+      "type": "width_original_fallback"
+    },
+    {
+      "offset": 3912108,
+      "old": "8c880008",
+      "new": "0a2efd6c",
+      "type": "acute_y_plus_one"
+    },
+    {
+      "offset": 3912112,
+      "old": "2508fffe",
+      "new": "00000000",
+      "type": "acute_y_plus_one"
+    },
+    {
+      "offset": 389864,
+      "old": "3c08088c",
+      "new": "3c0808bc",
+      "type": "label_pointer"
+    },
+    {
+      "offset": 389884,
+      "old": "25083e58",
+      "new": "2508f5cc",
+      "type": "label_pointer"
+    },
+    {
+      "offset": 390084,
+      "old": "3c08088c",
+      "new": "3c0808bc",
+      "type": "label_pointer"
+    },
+    {
+      "offset": 390104,
+      "old": "25083e84",
+      "new": "2508f5e4",
+      "type": "label_pointer"
+    },
+    {
+      "offset": 390180,
+      "old": "3c08088c",
+      "new": "3c0808bc",
+      "type": "label_pointer"
+    },
+    {
+      "offset": 390200,
+      "old": "25083e94",
+      "new": "2508f5f4",
+      "type": "label_pointer"
+    },
+    {
+      "offset": 390276,
+      "old": "3c08088c",
+      "new": "3c0808bc",
+      "type": "label_pointer"
+    },
+    {
+      "offset": 390296,
+      "old": "25083ea0",
+      "new": "2508f604",
+      "type": "label_pointer"
+    },
+    {
+      "offset": 390372,
+      "old": "3c08088c",
+      "new": "3c0808bc",
+      "type": "label_pointer"
+    },
+    {
+      "offset": 390392,
+      "old": "25083eb8",
+      "new": "2508f61c",
+      "type": "label_pointer"
+    },
+    {
+      "offset": 390468,
+      "old": "3c08088c",
+      "new": "3c0808bc",
+      "type": "label_pointer"
+    },
+    {
+      "offset": 390488,
+      "old": "25083ec8",
+      "new": "2508f634",
+      "type": "label_pointer"
+    },
+    {
+      "offset": 335328,
+      "old": "3c08088c",
+      "new": "3c0808bc",
+      "type": "label_pointer"
+    },
+    {
+      "offset": 335352,
+      "old": "25083754",
+      "new": "2508f658",
+      "type": "label_pointer"
+    },
+    {
+      "offset": 614680,
+      "old": "3c08088c",
+      "new": "3c0808bc",
+      "type": "label_pointer"
+    },
+    {
+      "offset": 614700,
+      "old": "25085adc",
+      "new": "2508f66c",
+      "type": "label_pointer"
+    },
+    {
+      "offset": 629552,
+      "old": "3c08088c",
+      "new": "3c0808bc",
+      "type": "label_pointer"
+    },
+    {
+      "offset": 629568,
+      "old": "25086208",
+      "new": "2508f684",
+      "type": "label_pointer"
+    },
+    {
+      "offset": 627156,
+      "old": "3c08088c",
+      "new": "3c0808bc",
+      "type": "label_pointer"
+    },
+    {
+      "offset": 627200,
+      "old": "25085d4c",
+      "new": "2508f69c",
+      "type": "label_pointer"
+    },
+    {
+      "offset": 627416,
+      "old": "3c08088c",
+      "new": "3c0808bc",
+      "type": "label_pointer"
+    },
+    {
+      "offset": 627440,
+      "old": "25085d54",
+      "new": "2508f6ac",
+      "type": "label_pointer"
+    },
+    {
+      "offset": 627456,
+      "old": "3c08088c",
+      "new": "3c0808bc",
+      "type": "label_pointer"
+    },
+    {
+      "offset": 627476,
+      "old": "25085d64",
+      "new": "2508f6c4",
+      "type": "label_pointer"
+    },
+    {
+      "offset": 626496,
+      "old": "3c05088c",
+      "new": "3c0508bc",
+      "type": "label_pointer"
+    },
+    {
+      "offset": 626508,
+      "old": "24a55d04",
+      "new": "24a5f6d4",
+      "type": "label_pointer"
+    }
+  ],
+  "hooks": {
+    "draw": 3913060,
+    "width": 3913140,
+    "vertical": 3913220,
+    "table": 3912996,
+    "added_load_bytes": 4096
+  },
+  "punctuation": [
+    {
+      "resource": "talk17_jp.dat",
+      "event": 242,
+      "run": 3,
+      "sign_groups": 1
+    },
+    {
+      "resource": "talk17_jp.dat",
+      "event": 395,
+      "run": 4,
+      "sign_groups": 1
+    },
+    {
+      "resource": "talk17_jp.dat",
+      "event": 396,
+      "run": 3,
+      "sign_groups": 1
+    },
+    {
+      "resource": "talk05_jp.dat",
+      "event": 1017,
+      "run": 100,
+      "sign_groups": 1
+    },
+    {
+      "resource": "talk18_jp.dat",
+      "event": 242,
+      "run": 3,
+      "sign_groups": 1
+    },
+    {
+      "resource": "talk18_jp.dat",
+      "event": 395,
+      "run": 4,
+      "sign_groups": 1
+    },
+    {
+      "resource": "talk18_jp.dat",
+      "event": 396,
+      "run": 3,
+      "sign_groups": 1
+    },
+    {
+      "resource": "talk15_jp.dat",
+      "event": 242,
+      "run": 3,
+      "sign_groups": 1
+    },
+    {
+      "resource": "talk15_jp.dat",
+      "event": 395,
+      "run": 4,
+      "sign_groups": 1
+    },
+    {
+      "resource": "talk15_jp.dat",
+      "event": 396,
+      "run": 3,
+      "sign_groups": 1
+    },
+    {
+      "resource": "talk16_jp.dat",
+      "event": 242,
+      "run": 3,
+      "sign_groups": 1
+    },
+    {
+      "resource": "talk16_jp.dat",
+      "event": 395,
+      "run": 4,
+      "sign_groups": 1
+    },
+    {
+      "resource": "talk16_jp.dat",
+      "event": 396,
+      "run": 3,
+      "sign_groups": 1
+    },
+    {
+      "resource": "talk04_jp.dat",
+      "event": 1019,
+      "run": 286,
+      "sign_groups": 3
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "event": 1009,
+      "run": 215,
+      "sign_groups": 1
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "event": 1015,
+      "run": 31,
+      "sign_groups": 1
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "event": 1015,
+      "run": 79,
+      "sign_groups": 1
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "event": 1015,
+      "run": 89,
+      "sign_groups": 1
+    },
+    {
+      "resource": "talk12_jp.dat",
+      "event": 1017,
+      "run": 360,
+      "sign_groups": 1
+    },
+    {
+      "resource": "talk01_jp.dat",
+      "event": 1026,
+      "run": 27,
+      "sign_groups": 1
+    }
+  ],
+  "width_audit": {
+    "talk00.dat": {
+      "before": {
+        "maxrows": 3,
+        "maxbytes": 152,
+        "measured": 1387,
+        "unmeasured": 43,
+        "overflow": 0
+      },
+      "after": {
+        "maxrows": 3,
+        "maxbytes": 152,
+        "measured": 1387,
+        "unmeasured": 43,
+        "overflow": 0
+      }
+    },
+    "talk06_jp.dat": {
+      "before": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 2376,
+        "unmeasured": 28,
+        "overflow": 0
+      },
+      "after": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 2376,
+        "unmeasured": 28,
+        "overflow": 0
+      }
+    },
+    "talk10_jp.dat": {
+      "before": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 2278,
+        "unmeasured": 37,
+        "overflow": 0
+      },
+      "after": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 2278,
+        "unmeasured": 37,
+        "overflow": 0
+      }
+    },
+    "talk09_jp.dat": {
+      "before": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 1958,
+        "unmeasured": 23,
+        "overflow": 0
+      },
+      "after": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 1958,
+        "unmeasured": 23,
+        "overflow": 0
+      }
+    },
+    "talk08_jp.dat": {
+      "before": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 1956,
+        "unmeasured": 19,
+        "overflow": 0
+      },
+      "after": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 1956,
+        "unmeasured": 19,
+        "overflow": 0
+      }
+    },
+    "talk17_jp.dat": {
+      "before": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 1071,
+        "unmeasured": 1,
+        "overflow": 0
+      },
+      "after": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 1071,
+        "unmeasured": 1,
+        "overflow": 0
+      }
+    },
+    "talk05_jp.dat": {
+      "before": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 2494,
+        "unmeasured": 49,
+        "overflow": 0
+      },
+      "after": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 2494,
+        "unmeasured": 49,
+        "overflow": 0
+      }
+    },
+    "talk18_jp.dat": {
+      "before": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 1306,
+        "unmeasured": 1,
+        "overflow": 0
+      },
+      "after": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 1306,
+        "unmeasured": 1,
+        "overflow": 0
+      }
+    },
+    "talk07_jp.dat": {
+      "before": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 1936,
+        "unmeasured": 20,
+        "overflow": 0
+      },
+      "after": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 1936,
+        "unmeasured": 20,
+        "overflow": 0
+      }
+    },
+    "talk11_jp.dat": {
+      "before": {
+        "maxrows": 3,
+        "maxbytes": 150,
+        "measured": 2501,
+        "unmeasured": 34,
+        "overflow": 0
+      },
+      "after": {
+        "maxrows": 3,
+        "maxbytes": 150,
+        "measured": 2501,
+        "unmeasured": 34,
+        "overflow": 0
+      }
+    },
+    "talk02_jp.dat": {
+      "before": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 2324,
+        "unmeasured": 15,
+        "overflow": 0
+      },
+      "after": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 2324,
+        "unmeasured": 15,
+        "overflow": 0
+      }
+    },
+    "talk15_jp.dat": {
+      "before": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 1023,
+        "unmeasured": 2,
+        "overflow": 0
+      },
+      "after": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 1023,
+        "unmeasured": 2,
+        "overflow": 0
+      }
+    },
+    "talk03_jp.dat": {
+      "before": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 2511,
+        "unmeasured": 17,
+        "overflow": 0
+      },
+      "after": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 2511,
+        "unmeasured": 17,
+        "overflow": 0
+      }
+    },
+    "talk16_jp.dat": {
+      "before": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 1125,
+        "unmeasured": 2,
+        "overflow": 0
+      },
+      "after": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 1125,
+        "unmeasured": 2,
+        "overflow": 0
+      }
+    },
+    "talk04_jp.dat": {
+      "before": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 2239,
+        "unmeasured": 19,
+        "overflow": 0
+      },
+      "after": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 2239,
+        "unmeasured": 19,
+        "overflow": 0
+      }
+    },
+    "talk12_jp.dat": {
+      "before": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 2312,
+        "unmeasured": 15,
+        "overflow": 0
+      },
+      "after": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 2312,
+        "unmeasured": 15,
+        "overflow": 0
+      }
+    },
+    "talk01_jp.dat": {
+      "before": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 2313,
+        "unmeasured": 22,
+        "overflow": 0
+      },
+      "after": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 2313,
+        "unmeasured": 22,
+        "overflow": 0
+      }
+    }
+  },
+  "runtime_verified": false,
+  "independent_tests": {
+    "decoder_instruction_paths": 88320,
+    "width_mapping_cases": 90,
+    "accent_vertical_instruction_paths": 2592,
+    "events": 15084,
+    "choices_preserved": 145,
+    "measured_rows": 33110,
+    "unmeasured_rows": 347,
+    "visual_overflow_before": 0,
+    "visual_overflow_after": 0,
+    "non_talk_resources_unchanged": true,
+    "all_label_pointers_verified": true,
+    "parenthesis_advance_before": 69,
+    "parenthesis_advance_after": 49,
+    "stats_row_before": 147,
+    "stats_row_after": 127
+  }
+}
