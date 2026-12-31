@@ -1,0 +1,586 @@
+{
+  "version": "P32BJ experimental",
+  "source_sha256": "304b5dc4c51b06abed312c2215215a55ec20326dea4adfd960f913790fd1dfc1",
+  "base_patch_sha256": "4420144103186cd64662c5e1a3a76f6e5d5b5ecfa7068e6a829c29f59a10ad5e",
+  "patch_sha256": "39a1915adf39ccc62c43f0bd9094b20f96a99808394b4f67b690beae934f6a1d",
+  "target_sha256": "2e7180e256727ce62a4639e5204be8998c6f3b2e193a5fdee1e4b46a111a21a8",
+  "verified_full_iso_bytes": 731088896,
+  "modified_windows": 24,
+  "iso_only": true,
+  "original_iso_authenticated": true,
+  "byte_identical_outside_overlays": true,
+  "corrected_ok": 14,
+  "reflow_runs": 1097,
+  "rows_over_previous_limit": 1399,
+  "max_payload_bits": 1216,
+  "max_expanded_bits": 1216,
+  "talk": {
+    "talk00.dat": {
+      "corrected": 0,
+      "max_payload_bits": 1216,
+      "max_expanded_bits": 1216,
+      "variables": 35,
+      "rows_over_previous_limit": 94,
+      "reflow_runs": 26,
+      "rows_saved": 21,
+      "pages_saved": 0,
+      "width_audit": {
+        "maxrows": 3,
+        "maxbytes": 152,
+        "measured": 1387,
+        "unmeasured": 43,
+        "overflow": 0
+      }
+    },
+    "talk06_jp.dat": {
+      "corrected": 1,
+      "max_payload_bits": 1184,
+      "max_expanded_bits": 1184,
+      "variables": 0,
+      "rows_over_previous_limit": 93,
+      "reflow_runs": 74,
+      "rows_saved": 26,
+      "pages_saved": 0,
+      "width_audit": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 2376,
+        "unmeasured": 28,
+        "overflow": 0
+      }
+    },
+    "talk10_jp.dat": {
+      "corrected": 1,
+      "max_payload_bits": 1184,
+      "max_expanded_bits": 1184,
+      "variables": 0,
+      "rows_over_previous_limit": 94,
+      "reflow_runs": 75,
+      "rows_saved": 29,
+      "pages_saved": 0,
+      "width_audit": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 2278,
+        "unmeasured": 37,
+        "overflow": 0
+      }
+    },
+    "talk09_jp.dat": {
+      "corrected": 1,
+      "max_payload_bits": 1184,
+      "max_expanded_bits": 1184,
+      "variables": 0,
+      "rows_over_previous_limit": 100,
+      "reflow_runs": 81,
+      "rows_saved": 34,
+      "pages_saved": 0,
+      "width_audit": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 1958,
+        "unmeasured": 23,
+        "overflow": 0
+      }
+    },
+    "talk08_jp.dat": {
+      "corrected": 1,
+      "max_payload_bits": 1184,
+      "max_expanded_bits": 1184,
+      "variables": 0,
+      "rows_over_previous_limit": 88,
+      "reflow_runs": 68,
+      "rows_saved": 27,
+      "pages_saved": 0,
+      "width_audit": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 1956,
+        "unmeasured": 19,
+        "overflow": 0
+      }
+    },
+    "talk17_jp.dat": {
+      "corrected": 0,
+      "max_payload_bits": 1184,
+      "max_expanded_bits": 1184,
+      "variables": 0,
+      "rows_over_previous_limit": 45,
+      "reflow_runs": 44,
+      "rows_saved": 8,
+      "pages_saved": 0,
+      "width_audit": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 1071,
+        "unmeasured": 1,
+        "overflow": 0
+      }
+    },
+    "talk05_jp.dat": {
+      "corrected": 1,
+      "max_payload_bits": 1184,
+      "max_expanded_bits": 1184,
+      "variables": 0,
+      "rows_over_previous_limit": 95,
+      "reflow_runs": 76,
+      "rows_saved": 26,
+      "pages_saved": 0,
+      "width_audit": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 2494,
+        "unmeasured": 49,
+        "overflow": 0
+      }
+    },
+    "talk18_jp.dat": {
+      "corrected": 0,
+      "max_payload_bits": 1184,
+      "max_expanded_bits": 1184,
+      "variables": 0,
+      "rows_over_previous_limit": 46,
+      "reflow_runs": 45,
+      "rows_saved": 9,
+      "pages_saved": 0,
+      "width_audit": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 1306,
+        "unmeasured": 1,
+        "overflow": 0
+      }
+    },
+    "talk07_jp.dat": {
+      "corrected": 1,
+      "max_payload_bits": 1184,
+      "max_expanded_bits": 1184,
+      "variables": 0,
+      "rows_over_previous_limit": 89,
+      "reflow_runs": 70,
+      "rows_saved": 29,
+      "pages_saved": 0,
+      "width_audit": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 1936,
+        "unmeasured": 20,
+        "overflow": 0
+      }
+    },
+    "talk11_jp.dat": {
+      "corrected": 1,
+      "max_payload_bits": 1200,
+      "max_expanded_bits": 1200,
+      "variables": 0,
+      "rows_over_previous_limit": 101,
+      "reflow_runs": 81,
+      "rows_saved": 28,
+      "pages_saved": 0,
+      "width_audit": {
+        "maxrows": 3,
+        "maxbytes": 150,
+        "measured": 2501,
+        "unmeasured": 34,
+        "overflow": 0
+      }
+    },
+    "talk02_jp.dat": {
+      "corrected": 1,
+      "max_payload_bits": 1184,
+      "max_expanded_bits": 1184,
+      "variables": 0,
+      "rows_over_previous_limit": 94,
+      "reflow_runs": 75,
+      "rows_saved": 27,
+      "pages_saved": 0,
+      "width_audit": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 2324,
+        "unmeasured": 15,
+        "overflow": 0
+      }
+    },
+    "talk15_jp.dat": {
+      "corrected": 0,
+      "max_payload_bits": 1184,
+      "max_expanded_bits": 1184,
+      "variables": 0,
+      "rows_over_previous_limit": 41,
+      "reflow_runs": 40,
+      "rows_saved": 8,
+      "pages_saved": 0,
+      "width_audit": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 1023,
+        "unmeasured": 2,
+        "overflow": 0
+      }
+    },
+    "talk03_jp.dat": {
+      "corrected": 1,
+      "max_payload_bits": 1184,
+      "max_expanded_bits": 1184,
+      "variables": 0,
+      "rows_over_previous_limit": 93,
+      "reflow_runs": 74,
+      "rows_saved": 26,
+      "pages_saved": 0,
+      "width_audit": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 2511,
+        "unmeasured": 17,
+        "overflow": 0
+      }
+    },
+    "talk16_jp.dat": {
+      "corrected": 0,
+      "max_payload_bits": 1184,
+      "max_expanded_bits": 1184,
+      "variables": 0,
+      "rows_over_previous_limit": 39,
+      "reflow_runs": 38,
+      "rows_saved": 7,
+      "pages_saved": 0,
+      "width_audit": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 1125,
+        "unmeasured": 2,
+        "overflow": 0
+      }
+    },
+    "talk04_jp.dat": {
+      "corrected": 1,
+      "max_payload_bits": 1184,
+      "max_expanded_bits": 1184,
+      "variables": 0,
+      "rows_over_previous_limit": 94,
+      "reflow_runs": 75,
+      "rows_saved": 28,
+      "pages_saved": 0,
+      "width_audit": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 2239,
+        "unmeasured": 19,
+        "overflow": 0
+      }
+    },
+    "talk12_jp.dat": {
+      "corrected": 1,
+      "max_payload_bits": 1184,
+      "max_expanded_bits": 1184,
+      "variables": 0,
+      "rows_over_previous_limit": 86,
+      "reflow_runs": 67,
+      "rows_saved": 27,
+      "pages_saved": 0,
+      "width_audit": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 2312,
+        "unmeasured": 15,
+        "overflow": 0
+      }
+    },
+    "talk01_jp.dat": {
+      "corrected": 3,
+      "max_payload_bits": 1184,
+      "max_expanded_bits": 1184,
+      "variables": 0,
+      "rows_over_previous_limit": 107,
+      "reflow_runs": 88,
+      "rows_saved": 32,
+      "pages_saved": 0,
+      "width_audit": {
+        "maxrows": 3,
+        "maxbytes": 148,
+        "measured": 2313,
+        "unmeasured": 22,
+        "overflow": 0
+      }
+    }
+  },
+  "storage": {
+    "old_payload_bits": 1024,
+    "new_payload_bits": 2048,
+    "slot_bits": 2056,
+    "slot_bytes": 257,
+    "terminator_bits": 8,
+    "rows": 3,
+    "choice_buffer_unchanged": true
+  },
+  "nv_routes": [
+    148268,
+    302188,
+    303564,
+    304412,
+    308568,
+    329224,
+    339304,
+    567692,
+    576960
+  ],
+  "nv_new_positions": 5,
+  "mips_edits": [
+    {
+      "offset": 261952,
+      "old": "8100b526",
+      "new": "0101b526",
+      "type": "row_stride"
+    },
+    {
+      "offset": 264644,
+      "old": "c0210500",
+      "new": "00220500",
+      "type": "row_stride"
+    },
+    {
+      "offset": 264776,
+      "old": "c0190400",
+      "new": "001a0400",
+      "type": "row_stride"
+    },
+    {
+      "offset": 264844,
+      "old": "c0210500",
+      "new": "00220500",
+      "type": "row_stride"
+    },
+    {
+      "offset": 264876,
+      "old": "c0210500",
+      "new": "00220500",
+      "type": "row_stride"
+    },
+    {
+      "offset": 264908,
+      "old": "c0210500",
+      "new": "00220500",
+      "type": "row_stride"
+    },
+    {
+      "offset": 264628,
+      "old": "291000a2",
+      "new": "a91000a2",
+      "type": "row_clear"
+    },
+    {
+      "offset": 264632,
+      "old": "aa1000a2",
+      "new": "aa1100a2",
+      "type": "row_clear"
+    },
+    {
+      "offset": 3899200,
+      "old": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "new": "06004010000000002100282e050000156800b0a7eb70210a00000000e870210a00000000ed70210a00000000",
+      "type": "ascii_punctuation_guard"
+    },
+    {
+      "offset": 361452,
+      "old": "06004054",
+      "new": "bbef2e0a",
+      "type": "ascii_punctuation_hook"
+    },
+    {
+      "offset": 361456,
+      "old": "6800b0a7",
+      "new": "00000000",
+      "type": "ascii_punctuation_hook"
+    },
+    {
+      "offset": 389536,
+      "old": "b4002426",
+      "new": "dc002426",
+      "type": "stats_value_column"
+    },
+    {
+      "offset": 389636,
+      "old": "1d012426",
+      "new": "dc002426",
+      "type": "stats_value_column"
+    },
+    {
+      "offset": 389732,
+      "old": "d2002426",
+      "new": "dc002426",
+      "type": "stats_value_column"
+    },
+    {
+      "offset": 389828,
+      "old": "d2002426",
+      "new": "dc002426",
+      "type": "stats_value_column"
+    },
+    {
+      "offset": 389924,
+      "old": "0e012426",
+      "new": "dc002426",
+      "type": "stats_value_column"
+    },
+    {
+      "offset": 390020,
+      "old": "0e012426",
+      "new": "dc002426",
+      "type": "stats_value_column"
+    },
+    {
+      "offset": 390144,
+      "old": "e1002426",
+      "new": "dc002426",
+      "type": "stats_value_column"
+    },
+    {
+      "offset": 390240,
+      "old": "0e012426",
+      "new": "dc002426",
+      "type": "stats_value_column"
+    },
+    {
+      "offset": 390336,
+      "old": "0e012426",
+      "new": "dc002426",
+      "type": "stats_value_column"
+    },
+    {
+      "offset": 390432,
+      "old": "0e012426",
+      "new": "dc002426",
+      "type": "stats_value_column"
+    },
+    {
+      "offset": 390528,
+      "old": "ff002426",
+      "new": "dc002426",
+      "type": "stats_value_column"
+    },
+    {
+      "offset": 786020,
+      "old": "25346481462530326481462530326400",
+      "new": "25648146253032648146253032640000",
+      "type": "stats_format"
+    },
+    {
+      "offset": 786044,
+      "old": "25336400",
+      "new": "25640000",
+      "type": "stats_format"
+    },
+    {
+      "offset": 786064,
+      "old": "25386400",
+      "new": "25640000",
+      "type": "stats_format"
+    },
+    {
+      "offset": 786108,
+      "old": "25346400",
+      "new": "25640000",
+      "type": "stats_format"
+    },
+    {
+      "offset": 786148,
+      "old": "25376400",
+      "new": "25640000",
+      "type": "stats_format"
+    },
+    {
+      "offset": 786180,
+      "old": "253364819300",
+      "new": "256481930000",
+      "type": "stats_format"
+    },
+    {
+      "offset": 786224,
+      "old": "5069736f2025336400",
+      "new": "5069736f2025640000",
+      "type": "stats_format"
+    },
+    {
+      "offset": 390568,
+      "old": "71010424",
+      "new": "61010424",
+      "type": "footer_origin"
+    },
+    {
+      "offset": 327792,
+      "old": "5c000724",
+      "new": "6c000724",
+      "type": "footer_width"
+    },
+    {
+      "offset": 327896,
+      "old": "3e00a426",
+      "new": "4e00a426",
+      "type": "footer_counter_anchor"
+    },
+    {
+      "offset": 327964,
+      "old": "4600a626",
+      "new": "5600a626",
+      "type": "footer_counter_anchor"
+    },
+    {
+      "offset": 328000,
+      "old": "4e00a426",
+      "new": "5e00a426",
+      "type": "footer_counter_anchor"
+    },
+    {
+      "offset": 302168,
+      "old": "1e010624",
+      "new": "19010624",
+      "type": "nv_position"
+    },
+    {
+      "offset": 303544,
+      "old": "98000624",
+      "new": "95000624",
+      "type": "nv_position"
+    },
+    {
+      "offset": 304392,
+      "old": "a0000624",
+      "new": "9d000624",
+      "type": "nv_position"
+    },
+    {
+      "offset": 329196,
+      "old": "0600c627",
+      "new": "0300c627",
+      "type": "nv_position"
+    },
+    {
+      "offset": 576940,
+      "old": "52010624",
+      "new": "4f010624",
+      "type": "nv_position"
+    },
+    {
+      "offset": 302180,
+      "old": "0c000924",
+      "new": "10000924",
+      "type": "nv_native_destination_width"
+    }
+  ],
+  "runtime_verified": false,
+  "independent_tests": {
+    "punctuation_instruction_paths": 65536,
+    "storage_rows_tested": 3,
+    "full_row_payload_bits": 2048,
+    "stats_value_anchors": 11,
+    "stats_label_anchors": 11,
+    "footer_right": 461,
+    "events": 15084,
+    "dialogue_rows": 33457,
+    "choices_unchanged": 145,
+    "new_long_rows": 1399,
+    "max_payload_bits": 1216,
+    "all_other_members_preserved": true
+  }
+}
